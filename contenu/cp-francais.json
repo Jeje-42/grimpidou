@@ -1,0 +1,786 @@
+{"classe":"cp","matiere":"francais","sections":[
+{"id":"lettres-syllabes","titre":"Les lettres et les syllabes","icone":"🔡","lecon":[{"titre":"Grande et petite","texte":"Chaque lettre a une majuscule et une minuscule. C'est la même lettre.","exemple":"R et r."},{"titre":"Les voyelles","texte":"Les voyelles sont a, e, i, o, u, y. Les autres lettres sont des consonnes.","exemple":"Dans « mi », m est une consonne et i est une voyelle."},{"titre":"Les syllabes","texte":"Tape dans tes mains quand tu dis un mot. Chaque tape est une syllabe.","exemple":"ka - ki : deux tapes."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle est la même lettre que dans le cadre ?","p":"a","r":"a","f":["o","i"],"e":"La lettre du cadre est un a. On cherche la même forme.","a":"Regarde bien sa forme, puis compare."},
+{"k":"qcm","q":"Quelle est la même lettre que dans le cadre ?","p":"o","r":"o","f":["l","t"],"e":"La lettre du cadre est un o : elle est toute ronde.","a":"Est-ce qu'elle est ronde ou droite ?"},
+{"k":"mot","q":"Touche la lettre i.","p":"o i a","r":["i"],"e":"Le i est un petit trait avec un point.","a":"Cherche celle qui a un point."},
+{"k":"mot","q":"Touche la lettre m.","p":"s m l","r":["m"],"e":"Le m a trois petites jambes.","a":"Compte les jambes de chaque lettre."},
+{"k":"vf","q":"Ces deux lettres sont pareilles.","p":"u   u","r":true,"e":"Oui : c'est deux fois la lettre u.","a":"Compare les deux formes."},
+{"k":"vf","q":"Ces deux lettres sont pareilles.","p":"e   s","r":false,"e":"Ce sont deux lettres différentes : e et s.","a":"Compare les deux formes, doucement."}
+],
+[
+{"k":"qcm","q":"Trouve la majuscule de la lettre du cadre.","p":"a","r":"A","f":["O","E"],"e":"La grande lettre de a, c'est A.","a":"Dis le nom de la lettre, puis cherche la grande."},
+{"k":"qcm","q":"Trouve la minuscule de la lettre du cadre.","p":"M","r":"m","f":["n","u"],"e":"La petite lettre de M, c'est m, avec trois jambes.","a":"Compte bien les jambes."},
+{"k":"paires","q":"Relie la grande et la petite lettre.","r":[["O","o"],["I","i"],["L","l"]],"e":"Une majuscule et sa minuscule ont le même nom.","a":"Commence par la lettre ronde."},
+{"k":"vf","q":"C'est la même lettre, en grand et en petit.","p":"S   s","r":true,"e":"Oui : S et s sont la même lettre.","a":"Regarde si la forme se ressemble."},
+{"k":"mot","q":"Touche la majuscule.","p":"t R o","r":["R"],"e":"La majuscule est la grande lettre : R.","a":"Une lettre est écrite en grand."},
+{"k":"tri","q":"Grandes lettres ou petites lettres ?","r":{"Majuscules":["B","D"],"Minuscules":["p","f"]},"e":"Les majuscules sont les grandes lettres.","a":"Regarde comment chaque lettre est écrite."}
+],
+[
+{"k":"qcm","q":"Laquelle est une voyelle ?","r":"a","f":["p","t"],"e":"a est une voyelle : on peut la chanter seule.","a":"Essaie de chanter chaque lettre longtemps."},
+{"k":"qcm","q":"Laquelle est une consonne ?","r":"r","f":["o","u"],"e":"r est une consonne. o et u sont des voyelles.","a":"Récite les voyelles, puis cherche l'autre."},
+{"k":"tri","q":"Voyelle ou consonne ?","r":{"Voyelles":["i","o"],"Consonnes":["m","s"]},"e":"i et o sont des voyelles. m et s sont des consonnes.","a":"Les voyelles se chantent avec la bouche ouverte."},
+{"k":"mot","q":"Touche les deux voyelles.","p":"l a t i","r":["a","i"],"e":"a et i sont des voyelles.","a":"Il y en a deux."},
+{"k":"vf","q":"La lettre e est une voyelle.","r":true,"e":"Oui : e fait partie des voyelles.","a":"Récite les voyelles dans ta tête."},
+{"k":"vf","q":"La lettre v est une voyelle.","r":false,"e":"v est une consonne.","a":"Récite les voyelles sur tes doigts."}
+],
+[
+{"k":"paires","q":"Relie la grande et la petite lettre.","r":[["P","p"],["T","t"],["F","f"],["V","v"]],"e":"Chaque majuscule a sa minuscule.","a":"Dis le nom de chaque lettre."},
+{"k":"qcm","q":"Quelle lettre fait le son « mmm » ?","r":"m","f":["s","f"],"e":"La lettre m fait « mmm », la bouche fermée.","a":"Ferme la bouche et cherche la bonne lettre."},
+{"k":"qcm","q":"Quelle lettre fait le son « sss » ?","r":"s","f":["r","m"],"e":"La lettre s siffle comme un serpent : « sss ».","a":"C'est le bruit du serpent."},
+{"k":"ordre","q":"Range les lettres comme dans l'alphabet.","r":["A","B","C","D"],"e":"L'alphabet commence par A, B, C, D.","a":"Chante le début de l'alphabet."},
+{"k":"mot","q":"Touche les trois voyelles.","p":"o r u n e","r":["o","u","e"],"e":"o, u et e sont des voyelles.","a":"Il y en a trois."},
+{"k":"tri","q":"Voyelle ou consonne ?","r":{"Voyelles":["u","e","y"],"Consonnes":["b","l","n"]},"e":"u, e et y sont des voyelles.","a":"Récite les six voyelles."}
+],
+[
+{"k":"qcm","q":"Tape dans tes mains : « ami ». Combien de syllabes ?","v":"👫","r":"2","f":["1","3"],"e":"a - mi : on tape deux fois.","a":"Dis le mot très lentement en tapant."},
+{"k":"qcm","q":"Combien de syllabes dans « rat » ?","v":"🐀","r":"1","f":["2","3"],"e":"« rat » se dit en une seule fois.","a":"Tape dans tes mains en disant le mot."},
+{"k":"qcm","q":"Combien de syllabes dans « ananas » ?","v":"🍍","r":"3","f":["1","2"],"e":"a - na - nas : on tape trois fois.","a":"Dis le mot doucement et lève un doigt à chaque tape."},
+{"k":"vf","q":"Dans « tapis », il y a 2 syllabes.","r":true,"e":"Oui : ta - pis.","a":"Tape dans tes mains pour vérifier."},
+{"k":"vf","q":"Dans « nez », il y a 3 syllabes.","r":false,"v":"👃","e":"« nez » se dit en une seule fois : une syllabe.","a":"Dis le mot et tape dans tes mains."},
+{"k":"tri","q":"Range les mots : 1 ou 2 syllabes ?","r":{"1 syllabe":["sac","mur"],"2 syllabes":["bébé","judo"]},"e":"sac et mur : une tape. bé - bé et ju - do : deux tapes.","a":"Tape chaque mot dans tes mains."}
+],
+[
+{"k":"qcm","q":"Combien de syllabes dans « koala » ?","v":"🐨","r":"3","f":["2","4"],"e":"ko - a - la : on tape trois fois.","a":"Le a du milieu compte aussi : va lentement."},
+{"k":"qcm","q":"Combien de syllabes dans « macaroni » ?","v":"🍝","r":"4","f":["2","3"],"e":"ma - ca - ro - ni : quatre tapes.","a":"C'est un long mot : lève un doigt à chaque tape."},
+{"k":"tri","q":"Range les mots : 2 ou 3 syllabes ?","r":{"2 syllabes":["vélo","menu"],"3 syllabes":["lavabo","numéro"]},"e":"vé - lo et me - nu : deux. la - va - bo et nu - mé - ro : trois.","a":"Tape chaque mot dans tes mains."},
+{"k":"mot","q":"Touche le mot qui a 3 syllabes.","p":"sac cacao moto","r":["cacao"],"e":"ca - ca - o : trois syllabes.","a":"Lis chaque mot et tape dans tes mains."},
+{"k":"qcm","q":"Après A, B, C, quelle lettre vient ?","r":"D","f":["F","M"],"e":"Après A, B, C vient D.","a":"Chante le début de l'alphabet."},
+{"k":"vf","q":"Dans « pédalo », il y a 3 syllabes.","r":true,"e":"Oui : pé - da - lo.","a":"Tape dans tes mains pour vérifier."}
+],
+[
+{"k":"qcm","q":"Colle les deux syllabes. Quel mot lis-tu ?","p":"la + ma","r":"lama","f":["lime","mala"],"e":"la puis ma : on lit « lama ».","a":"Lis la première syllabe, puis la deuxième."},
+{"k":"qcm","q":"Colle les deux syllabes. Quel mot lis-tu ?","p":"so + fa","r":"sofa","f":["safo","sofi"],"e":"so puis fa : on lit « sofa ».","a":"Garde bien les syllabes dans le même ordre."},
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"👘","r":["ki","mo","no"],"e":"On dit « kimono » : ki, mo, no.","a":"Dis le nom du vêtement tout doucement."},
+{"k":"paires","q":"Relie les syllabes collées au mot.","r":[["mi + di","midi"],["pa + pi","papi"],["no + té","noté"]],"e":"On lit les deux syllabes à la suite.","a":"Lis chaque syllabe à voix haute."},
+{"k":"vf","q":"Ces deux syllabes font le mot « café ».","p":"ca + fé","v":"☕","r":true,"e":"Oui : ca puis fé font « café ».","a":"Lis les deux syllabes à la suite."},
+{"k":"txt","q":"Colle m et i. Écris la syllabe.","r":["mi"],"e":"m et i font « mi ».","a":"Fais chanter la consonne, puis la voyelle."}
+],
+[
+{"k":"qcm","q":"Quelle est la première syllabe de « lavabo » ?","r":"la","f":["va","bo"],"e":"la - va - bo : la première est « la ».","a":"Dis le mot lentement et arrête-toi vite."},
+{"k":"qcm","q":"Quelle est la première syllabe de « pirate » ?","r":"pi","f":["ra","te"],"e":"Dans « pirate », on entend d'abord « pi ».","a":"Écoute le tout début du mot."},
+{"k":"tri","q":"Quelle est la première syllabe ?","r":{"ma":["mamie","malade"],"po":["poli","polo"]},"e":"mamie et malade commencent par ma. poli et polo commencent par po.","a":"Lis seulement les deux premières lettres."},
+{"k":"mot","q":"Touche les deux mots qui commencent comme « ami ».","p":"ara sofa abri","r":["ara","abri"],"e":"ami, ara et abri commencent par le son « a ».","a":"Dis chaque mot et écoute le début."},
+{"k":"vf","q":"« rime » et « rire » commencent par le même son.","r":true,"e":"Oui : on entend « ri » au début des deux mots.","a":"Dis les deux mots tout haut."},
+{"k":"txt","q":"Écris la première syllabe de « domino ».","r":["do"],"e":"do - mi - no : la première est « do ».","a":"Tape le mot dans tes mains."}
+],
+[
+{"k":"qcm","q":"Complète le mot : mo…","v":"🏍️","r":"to","f":["lo","ro"],"e":"On lit « moto » : mo, to.","a":"Dis le nom de l'image et écoute la fin."},
+{"k":"qcm","q":"Complète le mot : bana…","v":"🍌","r":"ne","f":["de","re"],"e":"On lit « banane » : ba, na, ne.","a":"Dis le nom du fruit et écoute la fin."},
+{"k":"qcm","q":"Complète le mot : mou…","v":"🐑","r":"ton","f":["le","che"],"e":"On lit « mouton » : mou, ton.","a":"Dis le nom de l'animal et écoute la fin."},
+{"k":"txt","q":"Écris la syllabe qui manque : sa…de","v":"🥗","r":["la"],"e":"On écrit « salade » : sa, la, de.","a":"Dis le nom de l'image et écoute le milieu."},
+{"k":"paires","q":"Relie le début et la fin du mot.","r":[["ca","bane"],["ju","do"],["na","vire"]],"e":"ca-bane, ju-do, na-vire.","a":"Essaie chaque début avec chaque fin."},
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"⛱️","r":["pa","ra","sol"],"e":"On dit « parasol » : pa, ra, sol.","a":"Dis le nom de l'image tout doucement."}
+],
+[
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"🚁","r":["hé","li","co"],"e":"On dit « hélico » : hé, li, co.","a":"Dis le nom de l'image tout doucement."},
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"🍅","r":["to","ma","te"],"e":"On dit « tomate » : to, ma, te.","a":"Dis le nom de l'image, un morceau à la fois."},
+{"k":"qcm","q":"Colle les syllabes. Quel mot lis-tu ?","p":"ké + pi","r":"képi","f":["kipé","pépi"],"e":"ké puis pi : on lit « képi ».","a":"Lis de gauche à droite."},
+{"k":"tri","q":"Range les mots : 2 ou 3 syllabes ?","r":{"2 syllabes":["bijou","navet"],"3 syllabes":["pyjama","cinéma"]},"e":"bi - jou et na - vet : deux. py - ja - ma et ci - né - ma : trois.","a":"Tape chaque mot dans tes mains."},
+{"k":"txt","q":"Complète avec une syllabe : lé…mes","v":"🥕🥦","r":["gu"],"e":"On écrit « légumes » : lé, gu, mes.","a":"Dis le mot lentement et écoute le milieu."},
+{"k":"vf","q":"Dans « abricot », il y a 3 syllabes.","r":true,"e":"Oui : a - bri - cot.","a":"Tape dans tes mains pour vérifier."}
+],
+[
+{"k":"qcm","q":"Colle les syllabes. Quel mot lis-tu ?","p":"pi + lo + te","r":"pilote","f":["pelote","polite"],"e":"pi, lo, te : on lit « pilote ».","a":"Lis les syllabes une par une."},
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"🛋️","r":["ca","na","pé"],"e":"On dit « canapé » : ca, na, pé.","a":"On s'y assoit : dis son nom lentement."},
+{"k":"paires","q":"Relie les syllabes collées au mot.","r":[["mé + tro","métro"],["pu + ré","purée"],["vi + de","vide"]],"e":"On lit les deux syllabes à la suite.","a":"Lis chaque syllabe à voix haute."},
+{"k":"mot","q":"Touche le mot où l'on entend « pa » au début.","p":"lapin parasol repas","r":["parasol"],"e":"« parasol » commence par « pa ».","a":"Écoute seulement le début de chaque mot."},
+{"k":"txt","q":"Écris la syllabe qui manque : é…le","v":"🏫","r":["co"],"e":"On écrit « école » : é, co, le.","a":"Tu y vas pour apprendre : dis le mot lentement."},
+{"k":"tri","q":"Range : la première syllabe est « ca » ou « co » ?","r":{"ca":["cabine","camion"],"co":["copie","cobra"]},"e":"ca avec un a, co avec un o.","a":"Regarde la deuxième lettre."}
+],
+[
+{"k":"qcm","q":"Colle les syllabes. Quel mot lis-tu ?","p":"mou + choir","r":"mouchoir","f":["mouton","miroir"],"e":"mou puis choir : on lit « mouchoir ».","a":"ou et oi sont deux lettres qui vont ensemble."},
+{"k":"ordre","q":"Mets les syllabes dans l'ordre pour faire le mot.","v":"👖","r":["pan","ta","lon"],"e":"On dit « pantalon » : pan, ta, lon.","a":"Dis le nom du vêtement lentement."},
+{"k":"qcm","q":"Complète le mot : ci…","v":"🍋","r":"tron","f":["ba","lu"],"e":"On lit « citron » : ci, tron.","a":"Dis le nom du fruit et écoute la fin."},
+{"k":"mot","q":"Touche les deux mots qui ont 3 syllabes.","p":"domino toit animal chat","r":["domino","animal"],"e":"do - mi - no et a - ni - mal : trois syllabes.","a":"Tape chaque mot dans tes mains."},
+{"k":"tri","q":"Range les mots selon le son.","r":{"On entend « ou »":["hibou","genou"],"On entend « on »":["melon","citron"]},"e":"hibou et genou finissent par « ou ». melon et citron par « on ».","a":"Écoute la fin de chaque mot."},
+{"k":"txt","q":"Écris la syllabe qui manque : che…se","v":"👔","r":["mi"],"e":"On écrit « chemise » : che, mi, se.","a":"Dis le nom du vêtement lentement."}
+]
+]},
+{"id":"mots-simples","titre":"Je lis des mots simples","icone":"🐣","lecon":[{"titre":"Lettre après lettre","texte":"Lis les lettres de gauche à droite. Colle leurs sons ensemble.","exemple":"r, i, z : riz."},{"titre":"Syllabe après syllabe","texte":"Coupe le mot en petits morceaux. Puis lis-le en entier.","exemple":"la - ma : lama."},{"titre":"Lire une phrase","texte":"Lis chaque mot, puis pense à ce que dit la phrase.","exemple":"« Le feu est chaud. » C'est vrai."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🥣","r":"bol","f":["sel","bus"],"e":"On lit b - o - l : « bol ».","a":"Dis le nom de l'image, puis lis chaque mot."},
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🦙","r":"lama","f":["midi","vélo"],"e":"On lit la - ma : « lama ».","a":"Lis la première syllabe de chaque mot."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"sofa","v":"🛋️","r":true,"e":"Oui : on lit so - fa.","a":"Lis le mot, puis regarde l'image."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"os","v":"🚲","r":false,"e":"On lit « os », mais l'image montre un vélo.","a":"Lis le mot, puis regarde l'image."},
+{"k":"mot","q":"Touche le mot « ami ».","p":"ami sol épi","r":["ami"],"e":"a - mi : « ami ».","a":"Écoute le premier son du mot."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["sac","🎒"],["dé","🎲"],["os","🦴"]],"e":"sac, dé et os sont de petits mots à lire.","a":"Commence par le mot que tu lis le mieux."}
+],
+[
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"mur","r":"🧱","f":["🌹","🔑"],"e":"m - u - r : « mur ». Un mur est fait de briques.","a":"Lis les trois lettres une par une."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"ski","r":"🎿","f":["🚌","🍍"],"e":"s - k - i : « ski ».","a":"Lis les lettres de gauche à droite."},
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🚌","r":"bus","f":["bol","sel"],"e":"b - u - s : « bus ».","a":"Regarde la voyelle au milieu de chaque mot."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["koala","🐨"],["tomate","🍅"],["salade","🥗"]],"e":"Lis chaque mot en entier avant de relier.","a":"Regarde les premières lettres de chaque mot."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"sel","v":"🧂","r":true,"e":"Oui : s - e - l, « sel ».","a":"Lis le mot, puis regarde l'image."},
+{"k":"mot","q":"Touche le mot « sol ».","p":"sel sol sac","r":["sol"],"e":"s - o - l : « sol », avec un o au milieu.","a":"Écoute le son du milieu."}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🍌","r":"banane","f":["cabane","salade"],"e":"On lit ba - na - ne.","a":"Lis chaque mot jusqu'au bout."},
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"☕","r":"café","f":["cave","cane"],"e":"On lit ca - fé.","a":"Regarde bien la dernière syllabe."},
+{"k":"tri","q":"On le mange ou pas ?","r":{"On le mange":["purée","salade"],"On ne le mange pas":["mur","vélo"]},"e":"La purée et la salade se mangent. Le mur et le vélo, non.","a":"Lis le mot et imagine la chose."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["rose","🌹"],["pile","🔋"],["lune","🌙"]],"e":"rose, pile et lune finissent par un e qu'on n'entend pas.","a":"Lis le début de chaque mot."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"moto","v":"🏍️","r":true,"e":"Oui : on lit mo - to.","a":"Lis les deux syllabes."},
+{"k":"mot","q":"Touche les deux animaux.","p":"ara mur lama","r":["ara","lama"],"e":"Un ara est un grand perroquet. Le lama est aussi un animal.","a":"Un seul mot n'est pas un animal."}
+],
+[
+{"k":"qcm","q":"Quel mot colle à l'image ?","v":"🚲","r":"vélo","f":["volé","lavé"],"e":"vé puis lo : « vélo ».","a":"Dis le nom de l'image en deux morceaux."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"tipi","r":"⛺","f":["🦙","🎲"],"e":"ti - pi : un tipi est une sorte de tente.","a":"Lis les deux syllabes."},
+{"k":"tri","q":"Range les mots.","r":{"Animaux":["lama","koala"],"Habits":["robe","jupe"]},"e":"Le lama et le koala sont des animaux. La robe et la jupe sont des habits.","a":"Lis le mot, puis imagine la chose."},
+{"k":"ordre","q":"Mets les lettres dans l'ordre pour faire le mot.","v":"🎿","r":["s","k","i"],"e":"On écrit « ski » : s, k, i.","a":"Dis le mot et écoute le premier son."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"pirate","v":"🤖","r":false,"e":"On lit pi - ra - te, mais l'image montre un robot.","a":"Lis le mot, puis regarde l'image."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["papi","👴"],["île","🏝️"],["bus","🚌"]],"e":"Chaque mot a son image.","a":"Commence par le plus facile pour toi."}
+],
+[
+{"k":"tri","q":"Dans la maison ou dans le ciel ?","r":{"Dans la maison":["sofa","lavabo"],"Dans le ciel":["lune","nuage"]},"e":"On a un sofa et un lavabo chez soi. La lune et les nuages sont dans le ciel.","a":"Imagine où tu vois chaque chose."},
+{"k":"tri","q":"Range les mots.","r":{"Pour rouler":["vélo","moto"],"Pour boire":["tasse","bol"]},"e":"On roule à vélo ou à moto. On boit dans une tasse ou un bol.","a":"Qu'est-ce qui a des roues ?"},
+{"k":"qcm","q":"Quel mot ne va pas avec les autres ?","p":"purée - banane - mur - salade","r":"mur","f":["purée","banane","salade"],"e":"Le mur ne se mange pas.","a":"Trois mots se mangent."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"clé","r":"🔑","f":["🧂","🎿"],"e":"c - l - é : « clé ».","a":"Lis d'abord les deux consonnes ensemble."},
+{"k":"mot","q":"Touche la chose qui sert à jouer.","p":"sel dé mur","r":["dé"],"e":"On lance un dé pour jouer.","a":"Lis chaque mot, puis pense à un jeu."},
+{"k":"vf","q":"Le mot du cadre est un animal.","p":"tasse","r":false,"e":"Une tasse sert à boire : ce n'est pas un animal.","a":"Lis le mot et imagine la chose."}
+],
+[
+{"k":"qcm","q":"Complète avec la bonne syllabe : ro…","v":"🌹","r":"se","f":["be","bi"],"e":"On écrit « rose » : ro, se.","a":"Dis le nom de la fleur et écoute la fin."},
+{"k":"qcm","q":"Complète avec la bonne syllabe : vé…","v":"🚲","r":"lo","f":["la","li"],"e":"vé puis lo : « vélo ».","a":"Dis le nom de l'image et écoute la fin."},
+{"k":"txt","q":"Complète avec la bonne syllabe : toma…","v":"🍅","r":["te"],"e":"On écrit « tomate » : to, ma, te.","a":"Dis le nom de l'image et écoute la fin."},
+{"k":"ordre","q":"Mets les lettres dans l'ordre pour faire le mot.","v":"🧱","r":["m","u","r"],"e":"On écrit « mur » : m, u, r.","a":"Dis le mot très lentement."},
+{"k":"paires","q":"Relie le début et la fin du mot.","r":[["ro","be"],["ju","pe"],["lu","ne"]],"e":"ro-be, ju-pe, lu-ne.","a":"Essaie chaque début avec chaque fin."},
+{"k":"tri","q":"Un ou une ?","r":{"un":["sofa","vélo"],"une":["tasse","clé"]},"e":"On dit un sofa, un vélo, une tasse, une clé.","a":"Essaie « un » puis « une » tout haut."}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🌊","r":"mer","f":["mur","sel"],"e":"m - e - r : « mer ». Les vagues sont dans la mer.","a":"Regarde les voyelles de chaque mot."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"sac","r":"🎒","f":["🍚","🔥"],"e":"s - a - c : « sac ».","a":"Lis les trois lettres à la suite."},
+{"k":"txt","q":"Écris le mot.","v":"🎲","r":["dé","un dé"],"e":"On écrit « dé » avec un accent sur le e.","a":"Écoute les deux sons du mot."},
+{"k":"tri","q":"Range les mots : on entend « a » ou « i » ?","r":{"On entend « a »":["sac","car"],"On entend « i »":["fil","ski"]},"e":"sac et car ont un a. fil et ski ont un i.","a":"Lis chaque mot tout haut."},
+{"k":"mot","q":"Touche les deux mots qui ont un « o ».","p":"sol bus bol","r":["sol","bol"],"e":"On voit et on entend « o » dans sol et bol.","a":"Cherche la lettre ronde."},
+{"k":"ordre","q":"Mets les lettres dans l'ordre pour faire le mot.","v":"🚌","r":["b","u","s"],"e":"On écrit « bus » : b, u, s.","a":"Dis le mot et écoute le dernier son."}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🦉","r":"hibou","f":["bijou","bisou"],"e":"On lit hi - bou. Le h ne fait pas de bruit.","a":"Regarde le début de chaque mot."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"melon","r":"🍈","f":["🥝","🍍"],"e":"me - lon : « melon ».","a":"Les lettres o et n vont ensemble."},
+{"k":"txt","q":"Complète avec 2 lettres : une r…te","v":"🛣️","r":["ou"],"e":"« ou » s'écrit o puis u.","a":"Il faut deux voyelles pour ce son."},
+{"k":"tri","q":"Range les mots selon le son.","r":{"« ou » comme loup":["boule","four"],"« on » comme pont":["bonbon","savon"]},"e":"ou s'écrit o-u. on s'écrit o-n.","a":"Regarde la lettre après le o."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["bonbon","🍬"],["mouton","🐑"],["bouche","👄"]],"e":"Lis le mot en entier avant de relier.","a":"Commence par le mot le plus long."},
+{"k":"mot","q":"Touche les mots où tu entends « ou ».","p":"Le loup court sous la pluie.","r":["loup","court","sous"],"e":"loup, court et sous ont le son « ou ».","a":"Il y en a trois."}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🐄","r":"vache","f":["vase","poche"],"e":"On lit va - che : « vache ».","a":"Lis le début et la fin de chaque mot."},
+{"k":"qcm","q":"Quelle image va avec le mot du cadre ?","p":"boîte","r":"📦","f":["🌹","🧂"],"e":"boî - te : « boîte ».","a":"o et i vont ensemble."},
+{"k":"tri","q":"Range les mots selon le son.","r":{"On entend « ch »":["bûche","ruche"],"On entend « oi »":["toit","bois"]},"e":"ch s'écrit c-h. oi s'écrit o-i.","a":"Cherche les lettres c-h ou o-i."},
+{"k":"txt","q":"Complète avec 2 lettres : une ét…le","v":"⭐","r":["oi"],"e":"Dans « étoile », les lettres o et i font un seul son.","a":"Dis le mot et écoute le milieu."},
+{"k":"vf","q":"Le mot du cadre va avec l'image.","p":"manche","v":"🌙","r":false,"e":"On lit « manche », mais l'image montre la lune.","a":"Les lettres a et n vont ensemble."},
+{"k":"paires","q":"Relie le mot à son image.","r":[["chèvre","🐐"],["poire","🍐"],["ange","👼"]],"e":"chèvre avec ch, poire avec oi, ange avec an.","a":"Lis les sons de deux lettres."}
+],
+[
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"Le feu est chaud.","r":true,"e":"Oui : le feu brûle, il est chaud.","a":"Lis chaque mot, puis imagine."},
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"Un rat lit.","r":false,"e":"Un rat ne sait pas lire.","a":"Est-ce qu'un animal peut faire cela ?"},
+{"k":"vf","q":"Lis la phrase. Va-t-elle avec l'image ?","p":"Papi est à vélo.","v":"🚲👴","r":true,"e":"Oui : on voit un papi et un vélo.","a":"Cherche chaque chose de la phrase dans l'image."},
+{"k":"qcm","q":"Quelle phrase va avec l'image ?","v":"🐱😴","r":"Le chat dort.","f":["Le chat court.","Le rat dort."],"e":"On voit un chat qui dort.","a":"Regarde qui c'est et ce qu'il fait."},
+{"k":"ordre","q":"Mets les mots dans l'ordre pour faire une phrase.","r":["Léo","a","un","vélo."],"e":"On dit : Léo a un vélo.","a":"Le prénom vient d'abord."},
+{"k":"mot","q":"Touche le mot qui dit un animal.","p":"Lili voit un lama.","r":["lama"],"e":"Le lama est un animal.","a":"Lis chaque mot de la phrase."}
+],
+[
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"Une moto a deux roues.","r":true,"e":"Oui : une moto roule sur deux roues.","a":"Imagine une moto et compte."},
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"Un sofa peut voler.","r":false,"e":"Un sofa ne vole pas : on s'assoit dessus.","a":"As-tu déjà vu cela ?"},
+{"k":"vf","q":"Lis la phrase. Va-t-elle avec l'image ?","p":"Le koala est sur la moto.","v":"🐨🛋️","r":false,"e":"L'image montre un koala et un sofa, pas une moto.","a":"Lis la fin de la phrase et regarde l'image."},
+{"k":"qcm","q":"Quelle phrase va avec l'image ?","v":"👵🌹","r":"Mamie a une rose.","f":["Mamie a une pile.","Papi a une rose."],"e":"On voit une mamie et une rose.","a":"Regarde la personne, puis l'objet."},
+{"k":"ordre","q":"Mets les mots dans l'ordre pour faire une phrase.","r":["Nina","boit","du","sirop."],"e":"On dit : Nina boit du sirop.","a":"Qui boit ? Commence par là."},
+{"k":"txt","q":"Lis et complète avec 3 lettres : Le … va à la mare.","v":"🐀","r":["rat"],"e":"L'image montre un rat : r, a, t.","a":"Regarde l'image et écoute chaque son."}
+],
+[
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"La nuit, on voit la lune.","r":true,"e":"Oui : on peut voir la lune la nuit.","a":"Pense au ciel quand il fait noir."},
+{"k":"vf","q":"Lis la phrase. Est-elle vraie ?","p":"Un poisson marche dans la rue.","r":false,"e":"Un poisson nage dans l'eau, il ne marche pas.","a":"Où vit un poisson ?"},
+{"k":"qcm","q":"Lis. Que porte Sami ?","p":"Sami a froid. Il met un pull.","r":"un pull","f":["un bol","un sac"],"e":"La phrase dit : il met un pull.","a":"Relis la deuxième phrase."},
+{"k":"qcm","q":"Quelle phrase va avec l'image ?","v":"🐑🌧️","r":"Le mouton est sous la pluie.","f":["Le mouton est sur un toit.","Le loup est sous la pluie."],"e":"On voit un mouton et de la pluie.","a":"Regarde l'animal, puis le temps."},
+{"k":"ordre","q":"Mets les mots dans l'ordre pour faire une phrase.","r":["La","poule","va","dans","la","cour."],"e":"On dit : La poule va dans la cour.","a":"Commence par le mot avec la majuscule."},
+{"k":"paires","q":"Relie le début et la fin de la phrase.","r":[["Le bus","roule."],["Le coq","chante."],["Le feu","brûle."]],"e":"Un bus roule, un coq chante, un feu brûle.","a":"Qui peut rouler ?"}
+]
+]},
+{"id":"sons","titre":"Les sons","icone":"🔤","lecon":[{"titre":"Deux lettres, un son","texte":"Parfois, deux lettres font un seul son. On les lit ensemble.","exemple":"o + u font « ou », comme dans loup."},{"titre":"Un son, plusieurs écritures","texte":"Un même son peut s'écrire de plusieurs façons. Regarde bien le mot.","exemple":"« o » s'écrit o, au ou eau : moto, jaune, seau."},{"titre":"Les syllabes","texte":"Un mot se coupe en petits morceaux. Tape dans tes mains pour les compter.","exemple":"to - ma - te : 3 syllabes."}],"niveaux":[
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « a » ?","r":"sac","f":["sol","nid"],"e":"Dans « sac », on entend bien le son « a ».","a":"Dis chaque mot tout haut."},
+{"k":"vf","q":"Dans « ami », on entend le son « i ».","r":true,"v":"🤝","e":"Oui : a, puis mi. On entend « i » à la fin.","a":"Dis le mot lentement."},
+{"k":"qcm","q":"Quel son entends-tu dans « rat » ?","v":"🐀","r":"a","f":["i","o"],"e":"r et a font « ra » : dans « rat », on entend « a ».","a":"Dis le mot tout doucement."},
+{"k":"paires","q":"Relie les lettres à la syllabe.","r":[["m et a","ma"],["l et i","li"],["r et o","ro"]],"e":"La consonne et la voyelle se lisent ensemble.","a":"Dis les deux sons de plus en plus vite."},
+{"k":"tri","q":"Range les mots.","r":{"J'entends « a »":["rat","bal"],"J'entends « i »":["lit","riz"]},"e":"Chaque mot a un son que l'on entend bien : « a » ou « i ».","a":"Dis chaque mot doucement."},
+{"k":"mot","q":"Touche le mot où tu entends « u ».","p":"Il a vu le sol.","r":["vu"],"e":"Dans « vu », v et u font « vu ».","a":"Cherche la lettre u."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « ou » ?","r":"loup","f":["lit","lac"],"e":"Dans « loup », o et u font ensemble le son « ou ».","a":"Dis chaque mot tout haut, doucement."},
+{"k":"qcm","q":"Dans quel mot entends-tu « on » ?","r":"pont","f":["patte","porte"],"e":"Dans « pont », o et n font le son « on ».","a":"Cherche les lettres o et n côte à côte."},
+{"k":"vf","q":"Dans « roi », on entend le son « oi ».","r":true,"v":"🤴","e":"Oui : o et i se lisent ensemble « oi ».","a":"Lis le mot tout haut."},
+{"k":"qcm","q":"Complète : une p…le","v":"🐔","r":"ou","f":["on","oi"],"e":"On écrit « poule » avec « ou ».","a":"Dis le nom de l'animal et écoute."},
+{"k":"tri","q":"Range les mots.","r":{"J'entends « ou »":["roue","clou"],"J'entends « on »":["lion","savon"]},"e":"« ou » s'écrit o-u et « on » s'écrit o-n.","a":"Regarde la lettre qui suit le o."},
+{"k":"txt","q":"Écris l'animal.","v":"🐺","r":["loup"],"e":"On écrit « loup » : on entend « ou » et le p est muet.","a":"Le son « ou » s'écrit avec deux lettres."}
+],
+[
+{"k":"qcm","q":"Quelle syllabe entends-tu au début de « tomate » ?","v":"🍅","r":"to","f":["ta","ti"],"e":"On dit to - ma - te.","a":"Dis le mot en tapant dans tes mains."},
+{"k":"qcm","q":"Dans quel mot entends-tu « ou » ?","r":"cou","f":["col","cube"],"e":"Dans « cou », o et u font ensemble « ou ».","a":"Cherche o et u côte à côte."},
+{"k":"vf","q":"Dans « mon », on entend le son « on ».","r":true,"e":"Oui : o et n font le son « on ».","a":"Lis le mot tout haut."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🐨","r":["ko","a","la"],"e":"On dit « koala » : ko, a, la.","a":"Dis le nom de l’animal doucement."},
+{"k":"tri","q":"Range les mots.","r":{"J'entends « ou »":["fou","mou"],"J'entends « on »":["ton","son"]},"e":"« ou » s'écrit o-u et « on » s'écrit o-n.","a":"Regarde la lettre qui suit le o."},
+{"k":"txt","q":"Écris la lettre qui manque : un la…a","r":["m"],"e":"la - ma : il faut un m.","a":"Dis le nom de l'animal et écoute le milieu.","v":"🦙"}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « an » ?","r":"gant","f":["gâteau","gare"],"e":"Dans « gant », a et n font le son « an ».","a":"Cherche un a suivi d'un n."},
+{"k":"vf","q":"Dans « dent », on entend le son « an ».","r":true,"v":"🦷","e":"Oui : ici, les lettres e et n chantent « an ».","a":"Dis le mot tout haut."},
+{"k":"tri","q":"Comment s'écrit le son « an » ?","r":{"Avec an":["maman","orange"],"Avec en":["vent","lentement"]},"e":"Le son « an » peut s'écrire a-n ou e-n.","a":"Cherche a-n ou e-n dans chaque mot."},
+{"k":"qcm","q":"Complète : un enf…t","v":"🧒","r":"an","f":["on","ou"],"e":"On écrit « enfant » : en au début, an ensuite.","a":"Écoute la fin du mot."},
+{"k":"mot","q":"Touche les mots où tu entends « an ».","p":"Maman chante dans le jardin.","r":["Maman","chante","dans"],"e":"On entend « an » dans Maman, chante et dans.","a":"Il y a trois mots à toucher."},
+{"k":"txt","q":"Complète avec 2 lettres : une t…te ⛺","r":["en"],"e":"« tente » s'écrit avec e-n.","a":"Ce n'est pas la lettre a au début."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « an » ?","r":"manteau","f":["matin","marron"],"e":"Dans « manteau », a et n font le son « an ».","a":"Dis chaque mot et écoute le début."},
+{"k":"vf","q":"Dans « banane », on entend le son « an ».","r":false,"v":"🍌","e":"Dans « banane », on lit ba - na - ne : le n va avec le a qui suit.","a":"Coupe le mot en syllabes."},
+{"k":"tri","q":"Comment s'écrit le son « an » ?","r":{"Avec an":["sandale","ruban"],"Avec en":["pente","menton"]},"e":"Deux écritures pour un même son : a-n et e-n.","a":"Regarde la lettre placée avant le n."},
+{"k":"qcm","q":"Complète : un volc…","v":"🌋","r":"an","f":["in","on"],"e":"On écrit « volcan » avec a-n.","a":"Dis le mot et écoute la fin."},
+{"k":"txt","q":"Écris les 2 lettres qui manquent : une p…dule","r":["en"],"e":"« pendule » s'écrit avec e-n.","a":"Dis le mot tout haut et écoute le début.","v":"🕰️"},
+{"k":"mot","q":"Touche les mots où tu entends « an ».","p":"Le serpent avance sur le banc.","r":["serpent","avance","banc"],"e":"On entend « an » dans serpent, avance et banc.","a":"Il y a trois mots à toucher."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « in » ?","r":"lapin","f":["lune","ami"],"e":"Dans « lapin », i et n font le son « in ».","a":"Cherche un i suivi d'un n."},
+{"k":"tri","q":"Comment s'écrit le son « o » ?","r":{"Avec au":["jaune","chaud"],"Avec eau":["seau","bateau"]},"e":"Le son « o » peut s'écrire au ou eau.","a":"Regarde s'il y a un e devant au."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"⛵","r":"bateau","f":["batoi","batou"],"e":"« bateau » finit par les trois lettres e-a-u.","a":"Lis chaque mot et écoute le dernier son."},
+{"k":"vf","q":"Dans « eau », on entend le son « o ».","r":true,"v":"💧","e":"Oui : les trois lettres font un seul son, « o ».","a":"Lis le mot « eau » tout haut."},
+{"k":"mot","q":"Touche les mots où tu entends « in ».","p":"Le lapin est dans le sapin.","r":["lapin","sapin"],"e":"« lapin » et « sapin » finissent par le son « in ».","a":"Il y a deux mots à toucher."},
+{"k":"txt","q":"Complète avec 3 lettres : un gât… 🎂","r":["eau"],"e":"« gâteau » finit par e-a-u.","a":"Le son « o » s'écrit ici avec trois lettres."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « in » ?","r":"moulin","f":["mule","canine"],"e":"Dans « moulin », i et n font le son « in ».","a":"Dans « in », on n'entend ni le i ni le n tout seuls."},
+{"k":"tri","q":"Comment s'écrit le son « o » ?","r":{"Avec au, sans e":["épaule","taupe"],"Avec eau":["rideau","cadeau"]},"e":"Dans « rideau » et « cadeau », on voit un e avant au.","a":"Cherche les mots qui ont un e devant le a."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🐸","r":"crapaud","f":["crapou","crapeu"],"e":"« crapaud » s'écrit avec a-u et un d muet.","a":"Le dernier son est « o »."},
+{"k":"vf","q":"Dans « chaussure », on entend le son « o ».","r":true,"v":"👟","e":"Oui : les lettres a et u font le son « o ».","a":"Dis le mot lentement."},
+{"k":"txt","q":"Écris les 2 lettres qui manquent : un lut…","r":["in"],"e":"« lutin » s'écrit lu - tin.","a":"Dis le mot et écoute la fin.","v":"🧝"},
+{"k":"mot","q":"Touche les mots où tu entends « o ».","p":"Aude voit un beau drapeau.","r":["Aude","beau","drapeau"],"e":"au et eau se lisent « o ».","a":"Il y a trois mots. Cherche les lettres a et u."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « ch » ?","r":"vache","f":["sac","gare"],"e":"Dans « vache », c et h font le son « ch ».","a":"Cherche les lettres c et h ensemble."},
+{"k":"qcm","q":"Complète : une monta…e","v":"⛰️","r":"gn","f":["ch","ill"],"e":"« montagne » s'écrit avec g-n.","a":"Dis le mot et écoute la fin."},
+{"k":"tri","q":"Range les mots.","r":{"Avec ch":["chat","niche"],"Avec gn":["ligne","peigne"]},"e":"« ch » et « gn » sont deux sons différents.","a":"Cherche c-h ou g-n."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🍄","r":["cham","pi","gnon"],"e":"On dit « champignon » : cham, pi, gnon.","a":"Dis le nom de l'image tout doucement."},
+{"k":"vf","q":"Dans « agneau », on entend le son « gn ».","r":true,"v":"🐑","e":"Oui : on écrit a, puis g-n, puis e-a-u.","a":"Lis le mot lentement."},
+{"k":"txt","q":"Écris l'animal.","v":"🐱","r":["chat"],"e":"« chat » commence par c-h et finit par un t muet.","a":"Le premier son s'écrit avec deux lettres."}
+],
+[
+{"k":"qcm","q":"Dans quel mot entends-tu « ch » ?","r":"bouche","f":["bougie","boule"],"e":"Dans « bouche », c et h font le son « ch ».","a":"Cherche les lettres c et h côte à côte."},
+{"k":"qcm","q":"Complète : une arai…ée","v":"🕷️","r":"gn","f":["ch","ill"],"e":"« araignée » s'écrit avec g-n.","a":"Dis le nom de la petite bête et écoute."},
+{"k":"tri","q":"Range les mots.","r":{"Avec ch":["mouche","cheval"],"Avec gn":["cygne","beignet"]},"e":"Cheval a c-h, cygne a g-n.","a":"Regarde bien : c-h ou g-n ?"},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🧢","r":["cas","quet","te"],"e":"On dit « casquette » : cas, quet, te.","a":"Dis le nom de l'objet tout doucement."},
+{"k":"vf","q":"Dans « bûche », on entend le son « gn ».","r":false,"e":"Dans « bûche », on entend « ch ».","a":"Dis le mot et écoute la fin."},
+{"k":"txt","q":"Écris les 2 lettres qui manquent : un …ien","r":["ch"],"e":"« chien » s'écrit c-h, puis i-e-n.","a":"Ce son a besoin de deux lettres.","v":"🐶"}
+],
+[
+{"k":"qcm","q":"Complète : une f…e","v":"👧","r":"ill","f":["gn","ch"],"e":"« fille » s'écrit f, puis i-l-l, puis e.","a":"Dis le mot et écoute le milieu."},
+{"k":"qcm","q":"Quel mot rime avec « bille » ?","r":"quille","f":["balle","bulle"],"e":"« bille » et « quille » finissent par le même son.","a":"Écoute la fin de chaque mot."},
+{"k":"vf","q":"Dans « ville », « ill » se lit comme dans « fille ».","r":false,"e":"Dans « ville », on entend « il ». C'est un mot à retenir.","a":"Lis « ville » puis « fille » tout haut."},
+{"k":"tri","q":"Range les mots.","r":{"Comme dans fille":["bille","chenille"],"Comme dans ville":["mille","village"]},"e":"Dans ville, mille et village, on entend « il ».","a":"Lis chaque mot tout haut."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🦋","r":["pa","pi","llon"],"e":"On dit « papillon » : pa, pi, llon.","a":"Dis le nom de l'image tout doucement."},
+{"k":"mot","q":"Touche les mots qui ont « ill ».","p":"La fille joue aux billes avec moi.","r":["fille","billes"],"e":"« fille » et « billes » contiennent i-l-l.","a":"Cherche les deux l après un i."}
+],
+[
+{"k":"qcm","q":"Complète : une feu…e","v":"🍃","r":"ill","f":["gn","ch"],"e":"« feuille » s'écrit avec i-l-l.","a":"Dis le mot et écoute la fin."},
+{"k":"qcm","q":"Quel mot rime avec « grenouille » ?","r":"citrouille","f":["grenade","poule"],"e":"« grenouille » et « citrouille » se terminent par le même son.","a":"Écoute la fin de chaque mot."},
+{"k":"vf","q":"Dans « mille », « ill » se lit comme dans « bille ».","r":false,"e":"Dans « mille », on entend « il ».","a":"Lis les deux mots tout haut."},
+{"k":"tri","q":"Range les mots.","r":{"Comme dans bille":["coquillage","famille"],"Comme dans ville":["mille","tranquille"]},"e":"Dans « tranquille » et « mille », on entend « il ».","a":"Lis chaque mot tout haut."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🐊","r":["cro","co","dile"],"e":"On dit « crocodile » : cro, co, dile.","a":"Dis le nom de l'animal lentement."},
+{"k":"mot","q":"Touche les mots qui ont « ill ».","p":"Le gorille cueille une jonquille.","r":["gorille","cueille","jonquille"],"e":"Ces trois mots s'écrivent avec i-l-l.","a":"Cherche les deux l à côté d'un i."}
+],
+[
+{"k":"qcm","q":"Combien de syllabes dans « chocolat » ?","v":"🍫","r":"3","f":["2","4"],"e":"cho - co - lat : il y a 3 syllabes.","a":"Tape dans tes mains en disant le mot."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🐘","r":["é","lé","phant"],"e":"On dit « éléphant » : é, lé, phant.","a":"Dis le nom de l'animal lentement."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🐦","r":"oiseau","f":["oisau","ouaso"],"e":"« oiseau » s'écrit avec oi au début et eau à la fin.","a":"Ce mot a les sons « oi » et « o »."},
+{"k":"txt","q":"Écris l'animal.","v":"🦁","r":["lion"],"e":"« lion » s'écrit l, i, o, n.","a":"Il finit par le son « on »."},
+{"k":"tri","q":"Combien de syllabes ?","r":{"2 syllabes":["lapin","mouton"],"3 syllabes":["pantalon","domino"]},"e":"Chaque syllabe fait un petit battement.","a":"Tape dans tes mains pour chaque mot."},
+{"k":"mot","q":"Touche les mots où tu entends « oi ».","p":"Le roi voit une étoile le soir.","r":["roi","voit","étoile","soir"],"e":"roi, voit, étoile et soir ont tous le son « oi ».","a":"Il y a quatre mots à toucher."}
+]
+]},
+{"id":"mots","titre":"Les mots","icone":"📚","lecon":[{"titre":"Les contraires","texte":"Deux contraires disent l'inverse. Pense à une chose et à son opposé.","exemple":"grand et petit."},{"titre":"L'intrus","texte":"L'intrus ne va pas avec les autres. Cherche ce que les autres ont en commun.","exemple":"pomme, poire, vélo : l'intrus est vélo."},{"titre":"Les familles","texte":"On peut ranger les mots qui vont ensemble. On leur donne un nom.","exemple":"rose et tulipe sont des fleurs."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🍚","r":"riz","f":["rat","roi"],"e":"r et i font « ri » : du riz.","a":"Lis bien la voyelle de chaque mot."},
+{"k":"paires","q":"Relie le mot à l'image.","r":[["sac","🎒"],["feu","🔥"],["os","🦴"]],"e":"Lis chaque mot en entier.","a":"Relie d'abord le mot que tu lis le mieux."},
+{"k":"vf","q":"« non » est le contraire de « oui ».","r":true,"e":"Oui : oui et non disent l'inverse.","a":"Pense à ta tête qui bouge."},
+{"k":"tri","q":"Range les mots.","r":{"Animaux":["rat","coq"],"Fruits":["kiwi","ananas"]},"e":"Le rat et le coq sont des animaux. Le kiwi et l'ananas sont des fruits.","a":"Est-ce que ça peut courir ?"},
+{"k":"qcm","q":"Quel est l'intrus ?","r":"sac","f":["papa","mamie","papi"],"e":"Le sac est un objet, les autres sont des personnes.","a":"Trois mots sont des personnes."},
+{"k":"mot","q":"Touche le nom de l'animal.","p":"Lili a un rat.","r":["rat"],"e":"Le rat est un animal.","a":"Cherche une petite bête."}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🏠","r":"maison","f":["matin","raison"],"e":"L'image montre une maison : on lit mai - son.","a":"Lis chaque mot jusqu'au bout."},
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🚲","r":"vélo","f":["volet","valise"],"e":"On lit vé - lo.","a":"Regarde bien la première syllabe."},
+{"k":"paires","q":"Relie le mot à l'image.","r":[["chien","🐶"],["pomme","🍎"],["soleil","☀️"]],"e":"Lis le mot en entier avant de relier.","a":"Commence par le mot que tu lis le mieux."},
+{"k":"qcm","q":"Quel est le contraire de « grand » ?","r":"petit","f":["gros","haut"],"e":"Le contraire de grand, c'est petit.","a":"Pense à un géant et à une souris."},
+{"k":"vf","q":"« chaud » est le contraire de « froid ».","r":true,"e":"Oui : la soupe est chaude, la glace est froide.","a":"Pense à la soupe et à la glace."},
+{"k":"tri","q":"Range les mots.","r":{"Animaux":["vache","canard"],"Fruits":["banane","fraise"]},"e":"La vache et le canard sont des animaux, les autres sont des fruits.","a":"Demande-toi : est-ce que ça pousse sur une plante ?"}
+],
+[
+{"k":"qcm","q":"Quel mot va avec l'image ?","v":"🚂","r":"train","f":["grain","trois"],"e":"L'image montre un train.","a":"Lis chaque mot jusqu'au bout."},
+{"k":"paires","q":"Relie le mot à l'image.","r":[["lune","🌙"],["pizza","🍕"],["clé","🔑"]],"e":"Lis le mot en entier avant de relier.","a":"Relie d'abord le mot que tu lis le mieux."},
+{"k":"qcm","q":"Quel est le contraire de « haut » ?","r":"bas","f":["long","grand"],"e":"Le contraire de haut, c'est bas.","a":"Pense au plafond et au sol."},
+{"k":"vf","q":"« jour » est le contraire de « soir ».","r":false,"e":"Le contraire de jour, c'est « nuit ». Le soir est un moment de la journée.","a":"Quel mot dit qu'il fait tout noir ?"},
+{"k":"tri","q":"Range les mots.","r":{"Animaux":["âne","zèbre"],"Objets":["bol","balai"]},"e":"L'âne et le zèbre sont vivants, le bol et le balai sont des objets.","a":"Est-ce que ça peut manger ?"},
+{"k":"txt","q":"Écris le mot de l'image.","v":"🛏️","r":["lit"],"e":"On écrit « lit », avec un t muet.","a":"On s'y couche pour dormir."}
+],
+[
+{"k":"paires","q":"Relie les contraires.","r":[["haut","bas"],["jour","nuit"],["plein","vide"]],"e":"Deux contraires disent l'inverse l'un de l'autre.","a":"Pense à un verre : il peut être plein ou…"},
+{"k":"qcm","q":"Quel est l'intrus ?","r":"table","f":["chat","chien","lapin"],"e":"La table n'est pas un animal.","a":"Trois mots sont des animaux."},
+{"k":"qcm","q":"Le contraire de « ouvert » est…","r":"fermé","f":["cassé","grand"],"e":"Une porte est ouverte ou fermée.","a":"Pense à une porte."},
+{"k":"vf","q":"Une carotte est un légume.","r":true,"v":"🥕","e":"Oui : la carotte pousse dans la terre, c'est un légume.","a":"On la mange souvent avec les repas."},
+{"k":"tri","q":"Range les mots.","r":{"Vêtements":["pull","robe"],"Meubles":["lit","armoire"]},"e":"On porte les vêtements, on pose les meubles dans la maison.","a":"Est-ce qu'on peut l'enfiler ?"},
+{"k":"txt","q":"Le contraire de « nuit » est le…","r":["jour"],"e":"Le contraire de la nuit, c'est le jour.","a":"C'est le moment où il fait clair."}
+],
+[
+{"k":"paires","q":"Relie les contraires.","r":[["devant","derrière"],["dedans","dehors"],["avant","après"]],"e":"Deux contraires disent l'inverse.","a":"Cherche d'abord les deux mots qui parlent d'une maison."},
+{"k":"qcm","q":"Quel est l'intrus ?","r":"chaussette","f":["poire","cerise","prune"],"e":"La chaussette ne se mange pas, ce n'est pas un fruit.","a":"Trois mots se mangent."},
+{"k":"qcm","q":"Le contraire de « dur » est…","r":"mou","f":["lourd","rond"],"e":"Une pierre est dure, un coussin est mou.","a":"Pense à un coussin."},
+{"k":"vf","q":"Un marteau est un outil.","r":true,"v":"🔨","e":"Oui : on s'en sert pour planter des clous.","a":"À quoi sert-il ?"},
+{"k":"tri","q":"Range les mots.","r":{"Dans le ciel":["nuage","lune"],"Dans la mer":["requin","algue"]},"e":"Les nuages sont en haut, les algues sont dans l'eau.","a":"Faut-il lever la tête ou plonger ?"},
+{"k":"txt","q":"Le contraire de « tôt » est…","r":["tard"],"e":"On se lève tôt, ou bien on se lève tard.","a":"Pense à quelqu’un qui se couche après l’heure."}
+],
+[
+{"k":"qcm","q":"Quel est l'intrus ?","r":"marteau","f":["rouge","bleu","vert"],"e":"Le marteau est un outil, pas une couleur.","a":"Trois mots sont des couleurs."},
+{"k":"qcm","q":"« rose » et « tulipe » sont des…","r":"fleurs","f":["fruits","oiseaux"],"e":"La rose et la tulipe sont des fleurs.","a":"On les trouve dans un bouquet."},
+{"k":"paires","q":"Relie les contraires.","r":[["propre","sale"],["lourd","léger"],["rapide","lent"]],"e":"Une plume est légère, une pierre est lourde.","a":"Commence par la paire que tu connais."},
+{"k":"vf","q":"« content » veut dire la même chose que « joyeux ».","r":true,"e":"Oui : content et joyeux disent qu'on est heureux.","a":"Comment es-tu le jour de ton anniversaire ?"},
+{"k":"mot","q":"Touche les noms d'animaux.","p":"Le cheval et la poule sont à la ferme.","r":["cheval","poule"],"e":"Le cheval et la poule sont des animaux.","a":"Il y en a deux."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["fourmi","souris","chien","éléphant"],"e":"La fourmi est minuscule et l'éléphant est énorme.","a":"Imagine les quatre animaux côte à côte."}
+],
+[
+{"k":"qcm","q":"Quel est l'intrus ?","r":"genou","f":["pelle","râteau","arrosoir"],"e":"Le genou est une partie du corps, pas un objet de jardin.","a":"Trois mots servent à jardiner."},
+{"k":"qcm","q":"Le bras, le pied, le nez sont des parties du…","r":"corps","f":["repas","jardin"],"e":"Ce sont des parties du corps.","a":"Montre-les sur toi."},
+{"k":"paires","q":"Relie les contraires.","r":[["mouillé","sec"],["long","court"],["monter","descendre"]],"e":"Le linge est mouillé, puis il devient sec.","a":"Pense à un escalier pour l'une des paires."},
+{"k":"vf","q":"« triste » veut dire la même chose que « joyeux ».","r":false,"e":"Triste est le contraire de joyeux.","a":"Comment es-tu quand tu ris ?"},
+{"k":"mot","q":"Touche les noms de fruits.","p":"Papa met une pêche et un abricot dans le sac.","r":["pêche","abricot"],"e":"La pêche et l'abricot sont des fruits.","a":"Il y en a deux."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["puce","chat","cheval","baleine"],"e":"La puce est minuscule et la baleine est immense.","a":"Imagine les quatre animaux côte à côte."}
+],
+[
+{"k":"qcm","q":"Une petite maison, c'est une…","r":"maisonnette","f":["moisson","boisson"],"e":"« maisonnette » vient de « maison » : c'est une petite maison.","a":"Cherche le mot où l'on reconnaît « maison »."},
+{"k":"qcm","q":"Quel mot est de la famille de « lait » ?","r":"laitier","f":["laine","lapin"],"e":"Le laitier travaille avec le lait.","a":"Le mot doit parler de lait."},
+{"k":"tri","q":"Range les mots par famille.","r":{"Famille de dent":["dentiste","dentifrice"],"Famille de fleur":["fleuriste","fleurir"]},"e":"Les mots d'une famille ont un morceau et un sens en commun.","a":"Cherche « dent » ou « fleur » dans chaque mot."},
+{"k":"paires","q":"Relie le métier à l'objet.","r":[["boulanger","pain"],["facteur","lettre"],["coiffeur","ciseaux"]],"e":"Chaque métier a ses objets.","a":"Qui apporte le courrier ?"},
+{"k":"vf","q":"« jardinier » est de la famille de « jardin ».","r":true,"v":"🌷","e":"Oui : le jardinier s'occupe du jardin.","a":"Regarde le début des deux mots."},
+{"k":"qcm","q":"Une petite fille est une…","r":"fillette","f":["fillot","filleul"],"e":"Une petite fille est une fillette.","a":"Le mot garde « fille » en entier."}
+],
+[
+{"k":"qcm","q":"Une petite cloche, c'est une…","r":"clochette","f":["cloison","clocher"],"e":"Une clochette est une petite cloche.","a":"Cherche le mot qui veut dire « petite »."},
+{"k":"qcm","q":"Quel mot est de la famille de « chant » ?","r":"chanteur","f":["champ","chameau"],"e":"Le chanteur fait des chants.","a":"Le mot doit parler de chanson."},
+{"k":"tri","q":"Range les mots par famille.","r":{"Famille de porc":["porcherie","porcelet"],"Famille de lait":["laitage","laitière"]},"e":"Les mots d'une famille se ressemblent par la forme et le sens.","a":"Cherche « porc » ou « lait » dans chaque mot."},
+{"k":"paires","q":"Relie le métier à l'objet.","r":[["peintre","pinceau"],["pêcheur","filet"],["médecin","stéthoscope"]],"e":"Chaque métier a son objet.","a":"Qui attrape des poissons ?"},
+{"k":"vf","q":"« poisson » est de la famille de « poison ».","r":false,"e":"Ces mots se ressemblent, mais ils n'ont pas du tout le même sens.","a":"Pense au sens des deux mots."},
+{"k":"qcm","q":"Un petit jardin, c’est un…","r":"jardinet","f":["jardinier","jardinage"],"e":"Un jardinet est un petit jardin.","a":"Un seul de ces mots veut dire « petit jardin ». Les autres parlent du travail."}
+],
+[
+{"k":"qcm","q":"Quel est l'intrus ?","r":"cuillère","f":["vélo","bus","train"],"e":"La cuillère ne sert pas à se déplacer.","a":"Trois choses roulent."},
+{"k":"qcm","q":"Quel mot veut dire « très grand » ?","r":"géant","f":["minuscule","étroit"],"e":"Un géant est très, très grand.","a":"On le voit dans les contes."},
+{"k":"paires","q":"Relie les mots de même sens.","r":[["joli","beau"],["content","heureux"],["finir","terminer"]],"e":"Ces mots veulent dire presque la même chose.","a":"Essaie de mettre l'un à la place de l'autre."},
+{"k":"mot","q":"Touche les deux contraires.","p":"Le matin je monte et le soir je descends.","r":["matin","soir","monte","descends"],"e":"matin et soir, monte et descends sont des contraires.","a":"Il y a deux paires, donc quatre mots."},
+{"k":"tri","q":"Range les mots.","r":{"Pour l'école":["cahier","stylo","gomme"],"Pour la cuisine":["casserole","poêle","louche"]},"e":"On écrit à l'école et on prépare les repas en cuisine.","a":"Est-ce que ça peut aller dans un cartable ?"},
+{"k":"txt","q":"Le contraire de « gros » est…","r":["mince","maigre","fin","petit","menu"],"e":"Le contraire de gros peut être mince, maigre ou fin.","a":"Pense à un fil."}
+],
+[
+{"k":"qcm","q":"Quel est l'intrus ?","r":"nager","f":["flûte","piano","tambour"],"e":"Nager n'est pas un instrument de musique.","a":"Trois mots font de la musique."},
+{"k":"qcm","q":"Quel mot veut dire « très petit » ?","r":"minuscule","f":["énorme","large"],"e":"Minuscule veut dire très, très petit.","a":"Pense à la taille d'un grain de sable."},
+{"k":"paires","q":"Relie les mots de même sens.","r":[["vite","rapidement"],["habit","vêtement"],["auto","voiture"]],"e":"Ces mots veulent dire presque la même chose.","a":"Essaie de mettre l'un à la place de l'autre."},
+{"k":"mot","q":"Touche les deux contraires.","p":"Le loup est méchant mais le chien est gentil.","r":["méchant","gentil"],"e":"Méchant est le contraire de gentil.","a":"Cherche les mots qui disent comment ils sont."},
+{"k":"tri","q":"Range les mots.","r":{"Pour la toilette":["savon","peigne","shampoing"],"Pour le repas":["assiette","fourchette","nappe"]},"e":"On se lave avec les uns et on mange avec les autres.","a":"Où ranges-tu chaque objet ?"},
+{"k":"txt","q":"Le contraire de « vrai » est…","r":["faux"],"e":"Une chose est vraie, ou bien elle est fausse.","a":"On le dit quand une réponse ne va pas."}
+],
+[
+{"k":"qcm","q":"« Léo est fatigué. » Que veut-il faire ?","r":"se reposer","f":["courir vite","faire la fête"],"e":"Quand on est fatigué, on a besoin de se reposer.","a":"Que fais-tu quand tu es fatigué ?"},
+{"k":"qcm","q":"Quel mot les regroupe : marteau, scie, pince ?","r":"outils","f":["jouets","légumes"],"e":"Le marteau, la scie et la pince sont des outils.","a":"On s'en sert pour bricoler."},
+{"k":"vf","q":"« rapide » est le contraire de « vite ».","r":false,"e":"Rapide veut dire qu'on va vite. Le contraire est « lent ».","a":"Une fusée est rapide. Va-t-elle vite ?"},
+{"k":"tri","q":"Range les mots.","r":{"Pour voler":["avion","fusée"],"Pour flotter":["bateau","barque"],"Pour rouler":["camion","moto"]},"e":"L'avion vole, le bateau flotte, le camion roule.","a":"Où va chaque véhicule : ciel, eau ou route ?"},
+{"k":"ordre","q":"Range du plus froid au plus chaud.","r":["glacé","froid","tiède","brûlant"],"e":"Tiède, c'est entre le froid et le chaud.","a":"Commence par le mot de la glace."},
+{"k":"txt","q":"Il sert à voir l'heure : une …","v":"⌚","r":["montre","horloge"],"e":"On porte une montre au poignet pour lire l'heure.","a":"On la porte souvent au poignet."}
+]
+]},
+{"id":"phrase","titre":"La phrase","icone":"✏️","lecon":[{"titre":"Une phrase","texte":"Elle commence par une majuscule. Elle finit par un point.","exemple":"Le chat dort."},{"titre":"La question","texte":"Quand on pose une question, on met un point d'interrogation.","exemple":"Tu viens jouer ?"}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Il lit.","f":["il lit.","Il lit"],"e":"Une majuscule au début et un point à la fin.","a":"Regarde le début et la fin."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Léo","a","ri."],"e":"On dit : Léo a ri.","a":"Le mot à majuscule va au début."},
+{"k":"vf","q":"« Papi rit. » a une majuscule et un point.","r":true,"e":"Oui : P est une majuscule et il y a un point.","a":"Regarde bien le début et le bout."},
+{"k":"mot","q":"Touche le premier mot.","p":"Mila a un os.","r":["Mila"],"e":"Le premier mot est « Mila », avec une majuscule.","a":"Lis à partir de la gauche."},
+{"k":"qcm","q":"Cette phrase raconte : « Ali dort ». Quel signe à la fin ?","r":".","f":["?",","],"e":"La phrase raconte : on met un point.","a":"Est-ce qu'on demande quelque chose ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Il","a","un","vélo."],"e":"On dit : Il a un vélo.","a":"Le point va avec le dernier mot."}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Le chat dort.","f":["le chat dort.","Le chat dort"],"e":"Il faut une majuscule au début et un point à la fin.","a":"Regarde le début et la fin."},
+{"k":"vf","q":"Une phrase commence par une majuscule.","r":true,"e":"Oui, toujours une majuscule au début.","a":"Regarde les phrases d'un livre."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","bébé","pleure."],"e":"La majuscule est au début et le point à la fin.","a":"Cherche le mot avec la majuscule."},
+{"k":"qcm","q":"Cette phrase raconte : « Papa lit_ ». Quel signe mettre à la fin ?","r":".","f":["?",","],"e":"Cette phrase raconte : on met un point.","a":"Est-ce qu'on attend une réponse ?"},
+{"k":"mot","q":"Touche le mot qui a une majuscule.","p":"Nous jouons au ballon.","r":["Nous"],"e":"La majuscule est la grande lettre au début de la phrase.","a":"Regarde le début."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Lina","mange","une","pomme."],"e":"On dit : Lina mange une pomme.","a":"Qui fait l'action ? Commence par là."}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Le bus roule.","f":["le bus roule.","Le bus roule"],"e":"Il faut une majuscule au début et un point à la fin.","a":"Regarde le début, puis le bout."},
+{"k":"vf","q":"Un point se met à la fin d'une phrase.","r":true,"e":"Oui : le point montre que la phrase est finie.","a":"Regarde une phrase dans un livre."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["La","vache","broute."],"e":"On dit : La vache broute.","a":"Cherche le mot avec la majuscule."},
+{"k":"qcm","q":"Quel mot doit avoir une majuscule : « il neige. » ?","r":"il","f":["neige","aucun"],"e":"Le premier mot prend la majuscule : « Il neige. »","a":"Pense au début de la phrase."},
+{"k":"mot","q":"Touche le dernier mot de la phrase.","p":"Papi arrose ses salades.","r":["salades"],"e":"Le dernier mot est juste avant le point.","a":"Cherche le point."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Hugo","ferme","le","livre."],"e":"On dit : Hugo ferme le livre.","a":"Cherche d'abord qui fait l'action."}
+],
+[
+{"k":"qcm","q":"Que mets-tu à la fin : « Où est mon sac_ »","r":"?","f":[".",","],"e":"C'est une question : on met un point d'interrogation.","a":"Attend-on une réponse ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","chien","court","dans","le","jardin."],"e":"On dit : Le chien court dans le jardin.","a":"Qui court ? Puis où ?"},
+{"k":"vf","q":"« tu as faim ? » a tout ce qu'il faut.","r":false,"e":"Il manque la majuscule : « Tu as faim ? »","a":"Regarde la première lettre."},
+{"k":"qcm","q":"Quelle phrase est une question ?","r":"Tu viens ?","f":["Tu viens.","Viens vite."],"e":"Une question finit par le signe « ? ».","a":"Cherche le point d'interrogation."},
+{"k":"mot","q":"Touche le premier mot de la 2e phrase.","p":"Tom rit. Sa sœur chante.","r":["Sa"],"e":"Après le point, une nouvelle phrase commence avec une majuscule.","a":"Cherche le point, puis regarde après."},
+{"k":"txt","q":"Combien de phrases ?","t":"Il pleut. Je reste ici. Je dessine.","r":["3","trois"],"e":"Chaque point termine une phrase : il y en a 3.","a":"Compte les points."}
+],
+[
+{"k":"qcm","q":"Quel signe mets-tu à la fin : « Qui veut du pain » ?","r":"?","f":[".",","],"e":"C'est une question : on met un point d'interrogation.","a":"Attend-on une réponse ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","renard","sort","de","son","trou."],"e":"On dit : Le renard sort de son trou.","a":"Qui sort ? Puis d'où ?"},
+{"k":"vf","q":"« Il part ? » est une question.","r":true,"e":"Oui : le signe « ? » montre la question.","a":"Regarde le signe à la fin."},
+{"k":"qcm","q":"Quelle phrase est une question ?","r":"As-tu froid ?","f":["Tu as froid.","Mets ton pull."],"e":"Une question finit par le signe « ? ».","a":"Cherche le point d'interrogation."},
+{"k":"mot","q":"Touche le mot qui commence la question.","p":"Je suis prêt. Quand partons-nous ?","r":["Quand"],"e":"La question commence après le premier point.","a":"Cherche d'abord le point d'interrogation."},
+{"k":"txt","q":"Combien de phrases ?","t":"Le coq chante. Le soleil se lève.","r":["2","deux"],"e":"Chaque point termine une phrase : il y en a 2.","a":"Compte les points."}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Mon ami joue.","f":["mon ami joue.","Mon joue ami.","Mon ami joue"],"e":"Majuscule, mots dans l'ordre et point à la fin.","a":"Vérifie trois choses : début, ordre, fin."},
+{"k":"ordre","q":"Remets la question dans l'ordre.","r":["Où","est","mon","doudou ?"],"e":"On dit : Où est mon doudou ?","a":"La question commence par « Où »."},
+{"k":"tri","q":"Point ou question ?","r":{"Finit par .":["Il fait beau","Je suis là"],"Finit par ?":["Quelle heure est-il","Qui a sonné"]},"e":"Les questions demandent une réponse.","a":"Est-ce qu'on attend une réponse ?"},
+{"k":"qcm","q":"Quel signe finit une question ?","r":"?","f":[".",","],"e":"C'est le point d'interrogation : ?","a":"Il ressemble à un crochet avec un point."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Maman","lave","la","voiture."],"e":"C'est Maman qui lave la voiture.","a":"Qui peut laver quoi ?"},
+{"k":"vf","q":"Après un point, on met une majuscule.","r":true,"e":"Oui : une nouvelle phrase commence.","a":"Regarde un texte de ton livre."}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Ma sœur dessine.","f":["ma sœur dessine.","Ma dessine sœur.","Ma sœur dessine"],"e":"Majuscule, mots dans l'ordre et point à la fin.","a":"Vérifie le début, l'ordre et la fin."},
+{"k":"ordre","q":"Remets la question dans l'ordre.","r":["Qui","a","mon","crayon ?"],"e":"On dit : Qui a mon crayon ?","a":"Cherche le mot qui a une majuscule."},
+{"k":"tri","q":"Point ou question ?","r":{"Finit par .":["Le four est chaud","Nous sommes dix"],"Finit par ?":["Où est papa","Veux-tu jouer"]},"e":"Les questions attendent une réponse.","a":"Est-ce que la phrase demande quelque chose ?"},
+{"k":"qcm","q":"Cette phrase raconte : « Mon vélo est neuf ». Quel signe à la fin ?","r":".","f":["?",","],"e":"La phrase raconte quelque chose : on met un point.","a":"Est-ce que la phrase demande quelque chose ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","facteur","porte","un","colis."],"e":"C'est le facteur qui porte le colis.","a":"Qui peut porter quoi ?"},
+{"k":"vf","q":"Après un « ? », la phrase suivante prend une majuscule.","r":true,"e":"Oui : le « ? » termine aussi une phrase.","a":"Une nouvelle phrase commence-t-elle ?"}
+],
+[
+{"k":"qcm","q":"Quelle suite a un sens ?","r":"Le lapin mange une carotte.","f":["La carotte mange un lapin.","Mange lapin le une carotte."],"e":"C'est le lapin qui mange, pas la carotte.","a":"Qui peut manger ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","petit","garçon","boit","du","lait."],"e":"On dit : Le petit garçon boit du lait.","a":"Commence par « Le », puis cherche qui boit."},
+{"k":"qcm","q":"Choisis la bonne réponse à « Tu as quel âge ? »","r":"J'ai six ans.","f":["Je vais à pied.","Il est rouge."],"e":"On demande l'âge : on répond avec un nombre d'années.","a":"Que demande la question ?"},
+{"k":"mot","q":"Touche les mots qui ont une majuscule.","p":"Ce soir, Zoé invite Sami.","r":["Ce","Zoé","Sami"],"e":"Début de phrase et prénoms prennent une majuscule.","a":"Il y en a trois."},
+{"k":"vf","q":"Un prénom commence par une majuscule.","r":true,"e":"Oui : Léa, Tom, Sami prennent une majuscule.","a":"Pense à ton prénom."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Où vas-tu ?","À l'école."],["Qui est là ?","C'est papa."],["Tu as faim ?","Oui, très faim."]],"e":"Chaque question attend une réponse précise.","a":"« Où » demande un lieu."}
+],
+[
+{"k":"qcm","q":"Quelle suite a un sens ?","r":"La fille lit un livre.","f":["Le livre lit une fille.","Fille lit la livre un."],"e":"C'est la fille qui lit.","a":"Qui peut lire ?"},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","gros","ours","mange","du","miel."],"e":"On dit : Le gros ours mange du miel.","a":"Cherche qui mange."},
+{"k":"qcm","q":"Choisis la réponse à « Où dors-tu ? »","r":"Dans ma chambre.","f":["À huit heures.","Avec mon frère."],"e":"« Où » demande un lieu.","a":"La question veut-elle un lieu ou une heure ?"},
+{"k":"mot","q":"Touche les mots qui ont une majuscule.","p":"Demain, Malik ira chez Jade.","r":["Demain","Malik","Jade"],"e":"Le début de phrase et les prénoms prennent une majuscule.","a":"Il y en a trois."},
+{"k":"vf","q":"Au milieu d'une phrase, un prénom garde sa majuscule.","r":true,"e":"Oui : un prénom a toujours une majuscule.","a":"Pense à ton prénom écrit dans une phrase."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Quand viens-tu ?","Demain."],["Qui chante ?","C'est Mila."],["Que bois-tu ?","De l'eau."]],"e":"Chaque question attend sa réponse.","a":"« Quand » demande un moment."}
+],
+[
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["La","poule","a","pondu","un","œuf."],"e":"C'est la poule qui pond l'œuf.","a":"Qui peut pondre ?"},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Est-ce que tu viens ?","f":["est-ce que tu viens ?","Est-ce que tu viens.","Est-ce que tu viens"],"e":"Une question a une majuscule au début et un « ? » à la fin.","a":"Vérifie le début et la fin."},
+{"k":"txt","q":"Combien de phrases ?","t":"Qui a pris le ballon ? C'est Nino. Il joue dehors. Tu viens ?","r":["4","quatre"],"e":"Les points et les « ? » terminent les phrases : il y en a 4.","a":"Compte les points et les points d'interrogation."},
+{"k":"tri","q":"Phrase ou pas ?","r":{"C'est une phrase":["La lune brille.","Mon frère dort."],"Pas une phrase":["brille la","frère mon le"]},"e":"Une phrase a un sens, une majuscule et un point.","a":"Est-ce que tu comprends ce qui est dit ?"},
+{"k":"ordre","q":"Remets la question dans l'ordre.","r":["Est-ce","que","tu","aimes","le","pain ?"],"e":"On dit : Est-ce que tu aimes le pain ?","a":"La question commence par « Est-ce »."},
+{"k":"mot","q":"Touche le mot qui finit la 1re phrase.","p":"Nous allons au parc. Il y a des canards.","r":["parc"],"e":"La première phrase finit au premier point.","a":"Cherche le premier point."}
+],
+[
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Le","maçon","a","bâti","un","mur."],"e":"C'est le maçon qui bâtit le mur.","a":"Qui peut bâtir ?"},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Où vas-tu, Léo ?","f":["où vas-tu, Léo ?","Où vas-tu, léo ?","Où vas-tu, Léo."],"e":"Majuscule au début et au prénom, puis « ? » à la fin.","a":"Vérifie les deux majuscules et le signe."},
+{"k":"txt","q":"Combien de phrases ?","t":"J'ai un chiot. Il est roux. Il adore jouer. Veux-tu le voir ?","r":["4","quatre"],"e":"Les points et le « ? » terminent les phrases : il y en a 4.","a":"Compte les points et le point d'interrogation."},
+{"k":"tri","q":"Phrase ou pas ?","r":{"C'est une phrase":["Le feu est rouge.","Ana saute haut."],"Pas une phrase":["rouge le est","haut saute la"]},"e":"Une phrase a un sens, une majuscule et un point.","a":"Est-ce que tu comprends ce qui est dit ?"},
+{"k":"ordre","q":"Remets la question dans l'ordre.","r":["Pourquoi","ton","chien","aboie-t-il ?"],"e":"On dit : Pourquoi ton chien aboie-t-il ?","a":"Quel mot demande la raison ?"},
+{"k":"mot","q":"Touche le premier mot de la 3e phrase.","p":"Il vente. Les feuilles volent. Nous rentrons vite.","r":["Nous"],"e":"La 3e phrase commence après le 2e point.","a":"Compte les points un par un."}
+],
+[
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Mon","chat","noir","dort","sur","le","lit."],"e":"On dit : Mon chat noir dort sur le lit.","a":"Qui dort ? De quelle couleur ? Où ?"},
+{"k":"qcm","q":"Quelle question va avec « Il est midi. » ?","r":"Quelle heure est-il ?","f":["Où habites-tu ?","Comment vas-tu ?"],"e":"On répond une heure : la question parle de l'heure.","a":"De quoi parle la réponse ?"},
+{"k":"vf","q":"« Ferme la porte. » est une question.","r":false,"e":"C'est un ordre ou une demande. Il n'y a pas de « ? ».","a":"Regarde le signe à la fin."},
+{"k":"txt","q":"Verbe « aller » : « Je … à l'école. »","r":["vais"],"e":"On dit : Je vais à l'école.","a":"C'est le verbe « aller » avec « je »."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Demain,","nous","irons","à","la","mer."],"e":"La majuscule de « Demain » montre le début.","a":"Commence par le mot à majuscule."},
+{"k":"qcm","q":"Combien de mots : « Le petit âne est gris. » ?","r":"5","f":["4","3"],"e":"Le, petit, âne, est, gris : cela fait 5 mots.","a":"Compte chaque mot sur tes doigts, même les petits."}
+]
+]},
+{"id":"grammaire","titre":"La grammaire","icone":"🧩","lecon":[{"titre":"Les petits mots","texte":"Un, le vont avec les mots masculins. Une, la vont avec les mots féminins.","exemple":"un vélo, une pomme."},{"titre":"Plusieurs","texte":"Quand il y en a plusieurs, on met souvent un s à la fin.","exemple":"un chat, des chats."},{"titre":"Nom et verbe","texte":"Le nom désigne une personne, un animal ou une chose. Le verbe d'action dit ce qu'on fait.","exemple":"Le chien court : chien est le nom, court est le verbe."}],"niveaux":[
+[
+{"k":"qcm","q":"Complète : … rat","v":"🐀","r":"un","f":["une","des"],"e":"On dit « un rat ».","a":"Il n'y en a qu'un."},
+{"k":"qcm","q":"Complète : … moto","v":"🏍️","r":"une","f":["un","des"],"e":"On dit « une moto ».","a":"Dis les trois à voix haute."},
+{"k":"vf","q":"On dit « un banane ».","r":false,"v":"🍌","e":"On dit « une banane ».","a":"Écoute bien la phrase."},
+{"k":"tri","q":"Range : un ou une ?","r":{"un":["sac","lit"],"une":["mamie","tasse"]},"e":"On dit un sac, un lit, une mamie, une tasse.","a":"Essaie « un » puis « une » devant chaque mot."},
+{"k":"paires","q":"Relie le petit mot au nom.","r":[["un","papa"],["une","maman"],["des","amis"]],"e":"« des » va avec plusieurs : des amis.","a":"Cherche d'abord le nom qui a un s."},
+{"k":"mot","q":"Touche le petit mot devant « tomate ».","p":"Tom a une tomate.","r":["une"],"e":"On dit « une tomate ».","a":"Regarde juste avant « tomate »."}
+],
+[
+{"k":"qcm","q":"Complète : … pomme","v":"🍎","r":"une","f":["un","des"],"e":"On dit « une pomme ».","a":"Dis les trois à voix haute."},
+{"k":"qcm","q":"Complète : … vélo","v":"🚲","r":"un","f":["une","des"],"e":"On dit « un vélo ».","a":"Il n'y a qu'un seul vélo."},
+{"k":"tri","q":"Range : un ou une ?","r":{"un":["ballon","livre"],"une":["table","lune"]},"e":"On dit un ballon, un livre, une table, une lune.","a":"Essaie « un » puis « une » devant chaque mot."},
+{"k":"vf","q":"On dit « une soleil ».","r":false,"v":"☀️","e":"On dit « un soleil » ou « le soleil ».","a":"Écoute bien la phrase."},
+{"k":"paires","q":"Relie le petit mot au nom.","r":[["un","lapin"],["une","tortue"],["des","fleurs"]],"e":"« des » va avec plusieurs choses.","a":"Cherche d'abord le mot qui finit par s et qui est nombreux."},
+{"k":"txt","q":"Écris « un » ou « une » : … maison","r":["une"],"e":"On dit « une maison ».","a":"Dis la phrase à voix haute."}
+],
+[
+{"k":"qcm","q":"Complète : … pizza","v":"🍕","r":"une","f":["un","des"],"e":"On dit « une pizza ».","a":"Dis les trois à voix haute."},
+{"k":"qcm","q":"Complète : … ananas","v":"🍍","r":"un","f":["une","la"],"e":"On dit « un ananas ».","a":"Écoute ce qui sonne bien."},
+{"k":"tri","q":"Range : un ou une ?","r":{"un":["sapin","nid"],"une":["fleur","clé"]},"e":"On dit un sapin, un nid, une fleur, une clé.","a":"Essaie « un » puis « une » devant chaque mot."},
+{"k":"vf","q":"On dit « un fraise ».","r":false,"v":"🍓","e":"On dit « une fraise ».","a":"Écoute bien la phrase."},
+{"k":"paires","q":"Relie le petit mot au nom.","r":[["un","camion"],["une","chaise"],["des","jouets"]],"e":"« des » va avec plusieurs choses.","a":"Cherche d'abord le nom qui a un s."},
+{"k":"txt","q":"Écris « un » ou « une » : … bol","r":["un"],"e":"On dit « un bol ».","a":"Dis les deux façons à voix haute."}
+],
+[
+{"k":"qcm","q":"Complète : … soleil brille.","r":"Le","f":["La","Les"],"e":"On dit « le soleil ».","a":"Il n'y a qu'un soleil, et on dit « un soleil »."},
+{"k":"qcm","q":"Complète : … fille chante.","r":"La","f":["Le","Les"],"e":"On dit « la fille ».","a":"On dit « une fille »."},
+{"k":"tri","q":"Range : le, la ou les ?","r":{"le":["chien","sac"],"la":["porte","vache"],"les":["billes","mains"]},"e":"« les » s'utilise quand il y en a plusieurs.","a":"Regarde les mots qui ont un s."},
+{"k":"vf","q":"On met « les » quand il y a plusieurs choses.","r":true,"e":"Oui : les livres, les jouets.","a":"Pense à « les doigts »."},
+{"k":"txt","q":"Écris le, la ou les : … enfants jouent.","r":["les"],"e":"Il y a plusieurs enfants : les enfants.","a":"Regarde la fin du mot « enfants »."},
+{"k":"mot","q":"Touche le petit mot devant « lune ».","p":"Je vois la lune et les nuages.","r":["la"],"e":"On dit « la lune ».","a":"Regarde juste avant « lune »."}
+],
+[
+{"k":"qcm","q":"Complète : … porte est fermée.","r":"La","f":["Le","Les"],"e":"On dit « la porte ».","a":"On dit « une porte »."},
+{"k":"qcm","q":"Complète : … oiseaux chantent.","r":"Les","f":["Le","La"],"e":"Il y a plusieurs oiseaux : les oiseaux.","a":"Regarde la fin du nom."},
+{"k":"tri","q":"Range : le ou la ?","r":{"le":["mur","nez"],"la":["main","joue"]},"e":"On dit le mur, le nez, la main, la joue.","a":"Essaie « un » ou « une » dans ta tête."},
+{"k":"vf","q":"On dit « la ballon ».","r":false,"v":"⚽","e":"On dit « le ballon ».","a":"Dis « un ballon » ou « une ballon »."},
+{"k":"txt","q":"Écris le, la ou les : … vache donne du lait.","r":["la"],"e":"On dit « la vache ».","a":"On dit « une vache »."},
+{"k":"mot","q":"Touche le petit mot devant « chiens ».","p":"Le berger appelle les chiens dans la cour.","r":["les"],"e":"On dit « les chiens » : il y en a plusieurs.","a":"Regarde juste avant « chiens »."}
+],
+[
+{"k":"qcm","q":"Un chat, des …","v":"🐈🐈","r":"chats","f":["chat","chate"],"e":"Au pluriel, on ajoute un s : des chats.","a":"Il y en a plusieurs."},
+{"k":"tri","q":"Un seul ou plusieurs ?","r":{"Un seul":["une clé","un arbre"],"Plusieurs":["des clés","les arbres"]},"e":"« des » et « les » montrent qu'il y en a plusieurs.","a":"Regarde le petit mot et la fin du nom."},
+{"k":"txt","q":"Une balle, deux …","r":["balles"],"e":"Deux balles : on ajoute un s.","a":"Qu'ajoute-t-on quand il y en a plusieurs ?"},
+{"k":"vf","q":"On écrit « des livre ».","r":false,"v":"📚","e":"On écrit « des livres », avec un s.","a":"Regarde le mot « des »."},
+{"k":"paires","q":"Relie un et plusieurs.","r":[["un lit","des lits"],["une rue","des rues"],["un sac","des sacs"]],"e":"Au pluriel, on ajoute un s au nom.","a":"Retrouve le même nom."},
+{"k":"qcm","q":"Quel groupe est au pluriel ?","r":"les robes","f":["la robe","une robe"],"e":"« les robes » : il y en a plusieurs.","a":"Cherche le s à la fin."}
+],
+[
+{"k":"qcm","q":"Une pomme, trois …","v":"🍎🍎🍎","r":"pommes","f":["pomme","pomment"],"e":"Au pluriel, le nom prend un s.","a":"Il y en a plusieurs."},
+{"k":"tri","q":"Un seul ou plusieurs ?","r":{"Un seul":["un nid","la roue"],"Plusieurs":["des nids","les roues"]},"e":"« des » et « les » montrent qu'il y en a plusieurs.","a":"Regarde le petit mot."},
+{"k":"txt","q":"Un stylo, deux …","r":["stylos"],"e":"Deux stylos : on ajoute un s.","a":"Qu'ajoute-t-on quand il y en a plusieurs ?"},
+{"k":"vf","q":"On écrit « une jupes ».","r":false,"v":"👗","e":"« une » désigne une seule jupe : pas de s.","a":"Combien de jupes désigne « une » ?"},
+{"k":"paires","q":"Relie un et plusieurs.","r":[["une dent","des dents"],["une main","des mains"],["un pied","des pieds"]],"e":"Au pluriel, on ajoute un s au nom.","a":"Retrouve le même nom."},
+{"k":"qcm","q":"Quel groupe parle d'une seule chose ?","r":"la clé","f":["les clés","des clés"],"e":"« la clé » : il n'y en a qu'une.","a":"Cherche le mot sans s."}
+],
+[
+{"k":"qcm","q":"Complète : Les … dorment.","r":"bébés","f":["bébé","bébée"],"e":"Avec « les », le nom prend un s.","a":"Il y a plusieurs bébés."},
+{"k":"txt","q":"Mets au pluriel : « un ami » → des …","r":["amis"],"e":"Des amis : on ajoute un s.","a":"Une seule lettre à ajouter."},
+{"k":"mot","q":"Touche les noms au pluriel.","p":"Les filles lancent des cailloux dans l'eau.","r":["filles","cailloux"],"e":"Plusieurs filles, plusieurs cailloux. Cailloux prend un x !","a":"Regarde après « Les » et après « des »."},
+{"k":"tri","q":"Masculin ou féminin ?","r":{"un":["garage","nuage"],"une":["plage","image"]},"e":"On dit un garage, un nuage, une plage, une image.","a":"Essaie « un » puis « une » tout haut."},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Les lapins courent.","f":["Les lapin courent.","La lapins courent."],"e":"« Les » va avec « lapins » qui prend un s.","a":"Le petit mot et le nom doivent s'accorder."},
+{"k":"vf","q":"Dans « une tortue », « une » veut dire une seule.","r":true,"v":"🐢","e":"Oui : une tortue, c'est une seule tortue.","a":"Compte sur tes doigts."}
+],
+[
+{"k":"qcm","q":"Complète : Des … volent.","r":"avions","f":["avion","avione"],"e":"Avec « des », le nom prend un s.","a":"Il y en a plusieurs."},
+{"k":"txt","q":"Mets au pluriel : « une rose » → des …","r":["roses"],"e":"Des roses : on ajoute un s.","a":"Une seule lettre à ajouter."},
+{"k":"mot","q":"Touche les noms au pluriel.","p":"Les enfants ramassent des noix près du mur.","r":["enfants","noix"],"e":"« noix » ne change pas au pluriel : c'est « des » qui le montre.","a":"Regarde après « Les » et après « des »."},
+{"k":"tri","q":"Masculin ou féminin ?","r":{"un":["étage","village"],"une":["cage","page"]},"e":"On dit un étage, un village, une cage, une page.","a":"Essaie « un » puis « une » tout haut."},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Les poules picorent.","f":["Les poule picorent.","La poules picorent."],"e":"« Les » va avec « poules » qui prend un s.","a":"Le petit mot et le nom vont ensemble."},
+{"k":"vf","q":"Dans « des souris », il y a plusieurs souris.","r":true,"v":"🐭","e":"Oui : « des » montre qu'il y en a plusieurs.","a":"Regarde le petit mot devant."}
+],
+[
+{"k":"qcm","q":"Dans « Le chien joue. », quel est le verbe ?","r":"joue","f":["chien","Le"],"e":"« joue » dit ce que fait le chien.","a":"Quel mot dit l'action ?"},
+{"k":"mot","q":"Touche le verbe.","p":"Le bébé pleure.","r":["pleure"],"e":"« pleure » dit ce que fait le bébé.","a":"Que fait le bébé ?"},
+{"k":"mot","q":"Touche le nom.","p":"La tortue avance.","r":["tortue"],"e":"« tortue » est le nom d'un animal.","a":"Cherche un animal."},
+{"k":"tri","q":"Nom ou verbe d'action ?","r":{"Nom":["maison","cheval"],"Verbe d'action":["sauter","manger"]},"e":"Un verbe d'action dit ce qu'on fait. Un nom désigne une chose ou un être.","a":"Peut-on dire « Je vais … » ?"},
+{"k":"vf","q":"Dans « Tom saute », le verbe est « saute ».","r":true,"e":"Oui : sauter est une action.","a":"Que fait Tom ?"},
+{"k":"txt","q":"Écris le verbe : « Léa lit. »","r":["lit"],"e":"« lit » dit ce que fait Léa.","a":"Que fait Léa ?"}
+],
+[
+{"k":"qcm","q":"Dans « Le poisson nage. », quel est le verbe ?","r":"nage","f":["poisson","Le"],"e":"« nage » dit ce que fait le poisson.","a":"Quel mot dit l'action ?"},
+{"k":"mot","q":"Touche le verbe.","p":"La grenouille plonge.","r":["plonge"],"e":"« plonge » dit ce que fait la grenouille.","a":"Que fait la grenouille ?"},
+{"k":"mot","q":"Touche le nom.","p":"Le clown rigole.","r":["clown"],"e":"« clown » désigne une personne.","a":"Cherche qui fait l'action."},
+{"k":"tri","q":"Nom ou verbe d'action ?","r":{"Nom":["route","lapin"],"Verbe d'action":["couper","ranger"]},"e":"Un verbe d'action dit ce qu'on fait.","a":"Peut-on dire « Je vais … » ?"},
+{"k":"vf","q":"Dans « Nina dessine », le mot « Nina » dit l'action.","r":false,"e":"C'est « dessine » qui dit l'action. Nina est la personne.","a":"Qu'est-ce que Nina est en train de faire ?"},
+{"k":"txt","q":"Écris le verbe : « Malo court. »","r":["court"],"e":"« court » dit ce que fait Malo.","a":"Que fait Malo ?"}
+],
+[
+{"k":"mot","q":"Touche les noms.","p":"Le chat mange la soupe.","r":["chat","soupe"],"e":"« chat » est un animal et « soupe » une chose : ce sont des noms.","a":"Il y en a deux."},
+{"k":"mot","q":"Touche les verbes.","p":"Mon frère chante et ma sœur danse.","r":["chante","danse"],"e":"« chante » et « danse » sont des actions.","a":"Que font le frère et la sœur ?"},
+{"k":"mot","q":"Touche les noms.","p":"Une fille pousse le vélo dans la rue.","r":["fille","vélo","rue"],"e":"fille, vélo et rue désignent une personne, une chose et un lieu.","a":"Cherche les mots après les petits mots."},
+{"k":"tri","q":"Range les mots.","r":{"Nom":["crayon","oiseau","jardin"],"Verbe d'action":["courir","dessiner","nager"]},"e":"Les verbes disent ce qu'on fait.","a":"Peux-tu faire cette action avec ton corps ou tes mains ?"},
+{"k":"qcm","q":"Mets au pluriel : « Le canard nage. »","r":"Les canards nagent.","f":["Les canard nage.","Les canards nage."],"e":"Le nom prend un s et le verbe prend -nt.","a":"Tout le groupe change."},
+{"k":"txt","q":"Écris le nom : « Elle mange vite une poire. »","r":["poire"],"e":"« poire » est le nom d'un fruit.","a":"Cherche une chose que l'on peut toucher."}
+]
+]},
+{"id":"lecture","titre":"Je lis et je comprends","icone":"📖","lecon":[{"titre":"Lire deux fois","texte":"Lis le texte doucement, puis relis-le. Imagine la scène dans ta tête.","exemple":"« Le chat dort. » Je vois un chat qui dort."},{"titre":"Chercher la réponse","texte":"La réponse est dans le texte. Retourne le voir autant que tu veux.","exemple":"Qui ? Je cherche un nom. Où ? Je cherche un lieu."}],"niveaux":[
+[
+{"k":"qcm","q":"Qui a un sac ?","t":"Léa a un sac.","r":"Léa","f":["Tom","Ali"],"e":"Le texte dit : Léa a un sac.","a":"Cherche le prénom."},
+{"k":"vf","q":"Mila a un os.","t":"Mila a un rat.","r":false,"e":"Mila a un rat, pas un os.","a":"Lis le dernier mot."},
+{"k":"qcm","q":"Que lave Papa ?","t":"Papa lave le bol.","r":"le bol","f":["le lit","la moto"],"e":"Le texte dit : Papa lave le bol.","a":"Lis la fin de la phrase."},
+{"k":"paires","q":"Qui a quoi ?","t":"Ali a un kiwi. Zoé a une tomate. Léo a une banane.","r":[["Ali","🥝"],["Zoé","🍅"],["Léo","🍌"]],"e":"Chaque enfant a son fruit.","a":"Relis une phrase pour chaque prénom."},
+{"k":"ordre","q":"Qui arrive ? Range les noms.","t":"Léa arrive. Puis Tom. Puis Ali.","r":["Léa","Tom","Ali"],"e":"Léa d'abord, puis Tom, puis Ali.","a":"Suis le texte avec ton doigt."},
+{"k":"mot","q":"Touche le mot qui dit où est Tom.","p":"Tom est sur le mur.","r":["mur"],"e":"Tom est sur le mur.","a":"Cherche un lieu."}
+],
+[
+{"k":"qcm","q":"Que fait le chat ?","t":"Le chat de Lila dort sur le lit.","r":"Il dort.","f":["Il mange.","Il court."],"e":"Le texte dit : le chat dort.","a":"Relis le milieu de la phrase."},
+{"k":"qcm","q":"De quelle couleur est le ballon ?","t":"Tom a un ballon rouge. Il joue avec.","r":"rouge","f":["bleu","vert"],"e":"Le texte dit : un ballon rouge.","a":"Cherche un mot de couleur."},
+{"k":"vf","q":"Il pleut.","t":"Le ciel est gris. Il pleut. Nina prend son parapluie.","r":true,"e":"Le texte dit : « Il pleut. »","a":"Relis la deuxième phrase."},
+{"k":"txt","q":"Qui a un vélo ?","t":"Sami a un vélo. Il roule dans la cour.","r":["Sami"],"e":"C'est Sami qui a un vélo.","a":"Cherche le prénom."},
+{"k":"vf","q":"Zoé mange une poire.","t":"Zoé a faim. Elle mange une pomme.","r":false,"e":"Zoé mange une pomme, pas une poire.","a":"Cherche le nom du fruit."},
+{"k":"qcm","q":"Où joue Léo ?","t":"Léo joue dans le jardin avec son chien.","r":"dans le jardin","f":["dans la cuisine","à l'école"],"e":"Le texte dit : Léo joue dans le jardin.","a":"Cherche le lieu."}
+],
+[
+{"k":"qcm","q":"Que fait le chien ?","t":"Le chien mange un os.","r":"Il mange.","f":["Il dort.","Il nage."],"e":"Le texte dit : le chien mange.","a":"Relis le milieu de la phrase."},
+{"k":"qcm","q":"De quelle couleur est la robe ?","t":"Lina a une robe jaune. Elle est jolie.","r":"jaune","f":["rose","noire"],"e":"Le texte dit : une robe jaune.","a":"Cherche un mot de couleur."},
+{"k":"vf","q":"Il fait nuit.","t":"La lune brille. Il fait nuit. Sacha est au lit.","r":true,"e":"Le texte dit : « Il fait nuit. »","a":"Relis la deuxième phrase."},
+{"k":"txt","q":"Qui a une luge ?","t":"Inès a une luge. Elle glisse.","r":["Inès","ines"],"e":"C'est Inès qui a une luge.","a":"Cherche le prénom."},
+{"k":"vf","q":"Malo boit du lait.","t":"Malo a soif. Il boit du jus.","r":false,"e":"Malo boit du jus.","a":"Cherche ce qu'il boit."},
+{"k":"qcm","q":"Où est le canard ?","t":"Le canard nage sur la mare. Il fait « coin-coin ».","r":"sur la mare","f":["dans la grange","sur le toit"],"e":"Le texte dit : sur la mare.","a":"Cherche le lieu."}
+],
+[
+{"k":"qcm","q":"Que boit le bébé ?","t":"Le bébé a soif. Papa donne un biberon de lait. Le bébé boit.","r":"du lait","f":["du jus","de l'eau"],"e":"C'est un biberon de lait.","a":"Regarde ce que papa donne."},
+{"k":"txt","q":"Combien Mina a-t-elle de billes ?","t":"Mina a trois billes. Elles sont dans sa poche.","r":["3","trois"],"e":"Mina a trois billes.","a":"Cherche un nombre."},
+{"k":"vf","q":"Le poisson vit dans un bocal.","t":"Max a un poisson. Il nage dans un bocal rond.","r":true,"e":"Oui : il nage dans un bocal.","a":"Où nage le poisson ?"},
+{"k":"qcm","q":"Qui fait le gâteau ?","t":"Mamie fait un gâteau. Nino lèche la cuillère.","r":"Mamie","f":["Nino","Papa"],"e":"C'est Mamie qui fait le gâteau.","a":"Relis la première phrase."},
+{"k":"ordre","q":"Range l'histoire.","t":"Lou se lève. Puis elle mange. Après, elle part à l'école.","r":["Elle se lève","Elle mange","Elle part"],"e":"D'abord on se lève, puis on mange, puis on part.","a":"Les mots « puis » et « après » aident."},
+{"k":"qcm","q":"Pourquoi Tim met-il un bonnet ?","t":"Il neige. Tim a froid. Il met un bonnet.","r":"Il a froid.","f":["Il a faim.","Il a sommeil."],"e":"Tim met un bonnet parce qu'il a froid.","a":"Que ressent Tim ?"}
+],
+[
+{"k":"qcm","q":"Que mange le lapin ?","t":"Le lapin a faim. Jade lui donne une carotte. Il la croque.","r":"une carotte","f":["une salade","du pain"],"e":"Jade lui donne une carotte.","a":"Regarde ce que donne Jade."},
+{"k":"txt","q":"Combien y a-t-il d'œufs ?","t":"Dans le nid, il y a quatre œufs. La maman oiseau les garde au chaud.","r":["4","quatre"],"e":"Il y a quatre œufs.","a":"Cherche un nombre."},
+{"k":"vf","q":"La tortue est dans le salon.","t":"La tortue de Tim est dans le jardin. Elle avance sous les feuilles.","r":false,"e":"Elle est dans le jardin.","a":"Cherche le lieu."},
+{"k":"qcm","q":"Qui lit l'histoire ?","t":"Papi lit une histoire. Lou écoute sous sa couette.","r":"Papi","f":["Lou","Maman"],"e":"C'est Papi qui lit.","a":"Relis la première phrase."},
+{"k":"ordre","q":"Range l'histoire.","t":"Ali prend le savon. Puis il frotte ses mains. Après, il les essuie.","r":["Il prend le savon","Il frotte","Il essuie"],"e":"D'abord le savon, puis on frotte, puis on essuie.","a":"Les mots « puis » et « après » aident."},
+{"k":"qcm","q":"Pourquoi Mia ouvre-t-elle son parapluie ?","t":"Mia marche dans la rue. Des gouttes tombent. Elle ouvre son parapluie.","r":"Il pleut.","f":["Il fait chaud.","Il fait noir."],"e":"Les gouttes montrent qu'il pleut.","a":"Qu'est-ce qui tombe ?"}
+],
+[
+{"k":"qcm","q":"Où est la clé ?","t":"Papa cherche sa clé. Elle n'est pas sur la table. Elle est sous le livre.","r":"sous le livre","f":["sur la table","dans le sac"],"e":"La dernière phrase dit : sous le livre.","a":"Lis bien la dernière phrase."},
+{"k":"vf","q":"La clé est sur la table.","t":"Maman pose son sac sur la chaise et sa clé dans le tiroir.","r":false,"e":"La clé est dans le tiroir.","a":"Où maman met-elle la clé ?"},
+{"k":"paires","q":"Qui a quoi ?","t":"Ana a un chat. Bob a un lapin. Zoé a une tortue.","r":[["Ana","🐱"],["Bob","🐰"],["Zoé","🐢"]],"e":"Chaque enfant a son animal.","a":"Relis une phrase pour chaque prénom."},
+{"k":"txt","q":"Quel animal aboie ?","t":"La nuit, le chien Filou entend un bruit. Il aboie fort.","r":["chien","le chien","un chien","Filou"],"e":"C'est le chien Filou qui aboie.","a":"Relis la première phrase."},
+{"k":"qcm","q":"Quel temps fait-il ?","t":"Lili met ses lunettes de soleil et son chapeau. Elle a très chaud.","r":"Il fait beau et chaud.","f":["Il neige.","Il pleut fort."],"e":"Lunettes de soleil et chaleur : il fait beau.","a":"Que porte Lili ?"},
+{"k":"vf","q":"Paul a perdu une dent.","t":"Paul croque une pomme. Sa dent tombe ! Il la garde dans une boîte.","r":true,"e":"Oui : sa dent est tombée.","a":"Que se passe-t-il quand il croque ?"}
+],
+[
+{"k":"qcm","q":"Où est le doudou ?","t":"Noa cherche son doudou. Il n'est pas sur le lit. Il est dans le coffre.","r":"dans le coffre","f":["sur le lit","sous la chaise"],"e":"La dernière phrase dit : dans le coffre.","a":"Lis bien la dernière phrase."},
+{"k":"vf","q":"Les bottes sont près du feu.","t":"Papa range les bottes au garage et le manteau près du feu.","r":false,"e":"Les bottes sont au garage, c'est le manteau qui est près du feu.","a":"Où vont les bottes ?"},
+{"k":"paires","q":"Qui mange quoi ?","t":"Léa mange une crêpe. Yann mange une glace. Sofia mange une poire.","r":[["Léa","crêpe"],["Yann","glace"],["Sofia","poire"]],"e":"Chacun a son goûter.","a":"Relis une phrase pour chaque prénom."},
+{"k":"txt","q":"Quel animal miaule ?","t":"Le soir, Grisou gratte à la porte. Ce petit chat miaule pour entrer.","r":["chat","le chat","un chat","Grisou"],"e":"C'est Grisou, le petit chat, qui miaule.","a":"Relis la deuxième phrase."},
+{"k":"qcm","q":"Quelle est la saison ?","t":"Il neige depuis ce matin. Les enfants font un bonhomme. Ils ont des gants.","r":"l'hiver","f":["l'été","le printemps"],"e":"La neige et les gants montrent l'hiver.","a":"Quand fait-on des bonshommes de neige ?"},
+{"k":"vf","q":"Nils a gagné un ballon.","t":"À la fête, Nils lance trois boules. Il fait tomber les boîtes. Il gagne un ballon !","r":true,"e":"Oui : il gagne un ballon.","a":"Relis la dernière phrase."}
+],
+[
+{"k":"qcm","q":"Pourquoi Emma est-elle contente ?","t":"Emma attend le facteur. Il apporte une lettre de sa cousine. Emma sourit.","r":"Elle reçoit une lettre.","f":["Elle part en train.","Elle a un nouveau vélo."],"e":"La lettre de sa cousine la rend contente.","a":"Qu'apporte le facteur ?"},
+{"k":"ordre","q":"Range l'histoire.","t":"Noé creuse un trou. Il met une graine. Il verse de l'eau.","r":["Il creuse","Il met la graine","Il arrose"],"e":"On creuse, on sème, puis on arrose.","a":"Relis le texte dans l'ordre."},
+{"k":"txt","q":"Comment s'appelle le chien ?","t":"Jules a un chien. Il se nomme Pilou. Pilou adore courir.","r":["Pilou"],"e":"Le chien s'appelle Pilou.","a":"Cherche le nom après « se nomme »."},
+{"k":"vf","q":"Sara va à la piscine à pied.","t":"Sara va à la piscine. Elle prend le bus avec sa maman.","r":false,"e":"Sara prend le bus.","a":"Comment Sara se déplace-t-elle ?"},
+{"k":"qcm","q":"Qui est « il » ?","t":"Le renard voit une poule. Il a très faim.","r":"le renard","f":["la poule","le fermier"],"e":"« Il » remplace le renard.","a":"« Il » remplace un mot masculin."},
+{"k":"mot","q":"Touche le mot qui dit où est Léa.","p":"Léa lit un livre dans sa chambre.","r":["chambre"],"e":"Léa est dans sa chambre.","a":"Cherche un lieu."}
+],
+[
+{"k":"qcm","q":"Pourquoi Rémi est-il triste ?","t":"Rémi tient son ballon rouge. La ficelle glisse. Le ballon monte dans le ciel.","r":"Son ballon s'est envolé.","f":["Son ballon a éclaté.","Il a perdu son chien."],"e":"La ficelle a glissé et le ballon est parti.","a":"Où va le ballon à la fin ?"},
+{"k":"ordre","q":"Range l'histoire.","t":"Maya casse les œufs. Elle mélange la pâte. Elle met le plat au four.","r":["Elle casse les œufs","Elle mélange","Elle met au four"],"e":"On casse, on mélange, puis on fait cuire.","a":"Relis le texte dans l'ordre."},
+{"k":"txt","q":"Comment s'appelle le poisson ?","t":"Adam a un poisson. Il l'a appelé Bulle. Bulle tourne dans son bocal.","r":["Bulle"],"e":"Le poisson s'appelle Bulle.","a":"Cherche le nom après « appelé »."},
+{"k":"vf","q":"Élise part en vacances en avion.","t":"Élise part en vacances. Elle monte dans le train avec son papa.","r":false,"e":"Élise prend le train.","a":"Dans quoi monte-t-elle ?"},
+{"k":"qcm","q":"Qui est « elle » ?","t":"La chèvre voit le jardin. Elle mange toutes les salades.","r":"la chèvre","f":["la fermière","la salade"],"e":"« Elle » remplace la chèvre.","a":"Qui peut brouter les salades ?"},
+{"k":"mot","q":"Touche le mot qui dit où Tom a mis sa bille.","p":"Tom a mis sa bille dans sa poche.","r":["poche"],"e":"La bille est dans la poche.","a":"Cherche un lieu."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que c'est ?","t":"Il a deux roues. Il a un guidon. On pédale pour avancer.","r":"un vélo","f":["une voiture","un bateau"],"e":"Deux roues, un guidon et des pédales : c'est un vélo.","a":"Compte les roues."},
+{"k":"txt","q":"Qui suis-je ?","t":"Je fais « miaou ». J'aime le lait. J'ai des moustaches.","r":["chat","le chat","un chat"],"e":"C'est le chat qui fait « miaou ».","a":"Lis le premier indice."},
+{"k":"qcm","q":"Où se passe l'histoire ?","t":"Il y a du sable et des vagues. Hugo fait un château avec son seau.","r":"à la plage","f":["à la montagne","dans un bois"],"e":"Le sable et les vagues montrent la plage.","a":"Où trouve-t-on des vagues ?"},
+{"k":"vf","q":"Rose a oublié son goûter.","t":"À la récré, Rose ouvre son sac. Rien ! Son ami Ali partage ses biscuits.","r":true,"e":"Elle n'a rien dans son sac, alors Ali partage.","a":"Pourquoi Ali partage-t-il ?"},
+{"k":"ordre","q":"Range l'histoire.","t":"Le ciel devient noir. Puis la pluie tombe. Enfin, un arc-en-ciel apparaît.","r":["Ciel noir","Pluie","Arc-en-ciel"],"e":"D'abord les nuages, puis la pluie, puis l'arc-en-ciel.","a":"« Puis » et « Enfin » donnent l'ordre."},
+{"k":"qcm","q":"Comment est Marius ?","t":"Marius bâille. Ses yeux se ferment. Il prend son doudou.","r":"Il a sommeil.","f":["Il a faim.","Il a chaud."],"e":"Bâiller et fermer les yeux : on a sommeil.","a":"Quand bâilles-tu ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que c'est ?","t":"Il a des pages. Il a des images. On le lit avant de dormir.","r":"un livre","f":["un oreiller","une lampe"],"e":"Des pages et des images à lire : c'est un livre.","a":"Qu'est-ce qui a des pages ?"},
+{"k":"txt","q":"Qui suis-je ?","t":"J'ai une coquille sur le dos. J'avance très lentement. Je laisse une trace.","r":["escargot","un escargot","l'escargot"],"e":"C'est l'escargot qui porte sa coquille et laisse une trace.","a":"Pense à un petit animal qui sort après la pluie."},
+{"k":"qcm","q":"Où se passe l'histoire ?","t":"Il y a des rayons et des chariots. Maman paie à la caisse.","r":"au magasin","f":["à la piscine","à la gare"],"e":"Les rayons, les chariots et la caisse montrent un magasin.","a":"Où pousse-t-on un chariot pour acheter ?"},
+{"k":"vf","q":"C'est l'anniversaire de Zélie.","t":"Zélie souffle sept bougies. Tout le monde chante pour elle. Elle ouvre ses cadeaux.","r":true,"e":"Les bougies et les cadeaux montrent un anniversaire.","a":"Quand souffle-t-on des bougies ?"},
+{"k":"ordre","q":"Range l'histoire.","t":"La graine est dans la terre. Puis une tige sort. Enfin, une fleur s'ouvre.","r":["La graine","La tige","La fleur"],"e":"La graine donne une tige, puis une fleur.","a":"« Puis » et « Enfin » donnent l'ordre."},
+{"k":"qcm","q":"Comment est Victor ?","t":"Victor entend le tonnerre. Il tremble. Il se cache sous la table.","r":"Il a peur.","f":["Il a faim.","Il est content."],"e":"Trembler et se cacher montrent qu'on a peur.","a":"Pourquoi se cache-t-il ?"}
+],
+[
+{"k":"qcm","q":"Qui est arrivé le premier ?","t":"La tortue et le lièvre font la course. Le lièvre dort en route. La tortue passe la ligne avant lui.","r":"la tortue","f":["le lièvre","personne"],"e":"Le lièvre a dormi, la tortue est arrivée avant.","a":"Relis la dernière phrase."},
+{"k":"vf","q":"Lola a fait tomber le vase.","t":"Le vase est cassé. Lola joue au salon. Mais c'est le chat qui l'a fait tomber.","r":false,"e":"C'est le chat, pas Lola.","a":"Lis bien la phrase qui commence par « Mais »."},
+{"k":"txt","q":"Quel jour sommes-nous ?","t":"Hier, c'était lundi. Aujourd'hui, Yanis va à la piscine.","r":["mardi"],"e":"Après lundi vient mardi.","a":"Que vient-il après le jour d'hier ?"},
+{"k":"paires","q":"Qui fait quoi ?","t":"Au jardin, Papa coupe l'herbe, Maman arrose et Tess cueille des fraises.","r":[["Papa","coupe l'herbe"],["Maman","arrose"],["Tess","cueille des fraises"]],"e":"Chacun a sa tâche.","a":"Cherche chaque prénom dans le texte."},
+{"k":"qcm","q":"Pourquoi Ben court-il ?","t":"Le bus arrive. Ben est encore loin de l'arrêt. Il court vite.","r":"pour ne pas rater le bus","f":["pour faire une course","pour se réchauffer"],"e":"Ben est loin et le bus arrive : il se dépêche.","a":"Que se passe-t-il s'il marche ?"},
+{"k":"ordre","q":"Range l'histoire.","t":"Avant de dormir, Iris prend son bain. Ensuite elle dîne. Puis elle écoute une histoire.","r":["Le bain","Le dîner","L'histoire"],"e":"Le bain, puis le dîner, puis l'histoire.","a":"Cherche « Ensuite » et « Puis »."}
+]
+]},
+{"id":"dictee","titre":"La dictée","icone":"🎧","lecon":[{"titre":"J'écoute","texte":"Écoute le mot en entier. Coupe-le en syllabes dans ta tête.","exemple":"mo - to."},{"titre":"J'écris et je relis","texte":"Écris chaque son, puis relis. Dans une phrase, pense à la majuscule et au point.","exemple":"Papa a une moto."}],"niveaux":[
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"ami","r":["ami"],"e":"« ami » : a - mi.","a":"Deux petites syllabes."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"joli","r":["joli"],"e":"« joli » : jo - li.","a":"Deux petites syllabes."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🧱","r":"mur","f":["mru","mu"],"e":"m, u, r : un mur.","a":"Dis chaque son dans l'ordre."},
+{"k":"ordre","q":"Remets les lettres dans l'ordre.","v":"🥣","r":["b","o","l"],"e":"b, o, l : un bol.","a":"Dis le nom de l'image et écoute le premier son."},
+{"k":"tri","q":"Range selon la première lettre.","r":{"Avec m":["mamie","mare"],"Avec l":["lama","lave"]},"e":"Le premier son aide à trouver la première lettre.","a":"Regarde le début de chaque mot."},
+{"k":"paires","q":"Relie les morceaux d'un mot.","r":[["ki","wi"],["ju","do"],["la","ma"]],"e":"ki-wi, ju-do, la-ma.","a":"Dis les deux morceaux à la suite."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"papa","r":["papa"],"e":"« papa » : pa - pa.","a":"Deux syllabes pareilles."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"moto","r":["moto"],"e":"« moto » : mo - to.","a":"Écris une syllabe après l'autre."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"vélo","r":["vélo"],"e":"« vélo » : vé avec un accent, puis lo.","a":"Pense à l'accent sur le e."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"lune","r":["lune"],"e":"« lune » finit par un e que l'on n'entend pas.","a":"Il y a une lettre muette à la fin."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🍅","r":"tomate","f":["tomat","tomatte"],"e":"« tomate » : to - ma - te.","a":"Compte les syllabes et les lettres."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🍌","r":["ba","na","ne"],"e":"On dit « banane » : ba, na, ne.","a":"Dis le nom du fruit doucement."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"midi","r":["midi"],"e":"« midi » : mi - di.","a":"Deux petites syllabes avec la même voyelle."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"sofa","r":["sofa"],"e":"« sofa » : so - fa.","a":"Écris une syllabe après l'autre."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🥔","r":"patate","f":["patat","pattate"],"e":"« patate » : pa - ta - te.","a":"Compte les syllabes et les lettres."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🏫","r":["é","co","le"],"e":"On dit « école » : é, co, le.","a":"Dis le nom doucement."},
+{"k":"txt","q":"Écris la lettre qui manque : une tor…ue","v":"🐢","r":["t"],"e":"« tortue » : tor - tue. Il manquait le t.","a":"Dis le nom de l’animal et écoute la fin."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🎒","r":"sac","f":["sak","sacc"],"e":"« sac » s'écrit s, a, c.","a":"Ce mot est très court."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"salade","r":["salade"],"e":"« salade » : sa - la - de.","a":"Trois petits morceaux."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"domino","r":["domino"],"e":"« domino » : do - mi - no.","a":"Écris syllabe par syllabe."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"robe","r":["robe"],"e":"« robe » finit par un e muet.","a":"N'oublie pas la dernière lettre."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"cabane","r":["cabane"],"e":"« cabane » : ca - ba - ne.","a":"Le premier son « k » s'écrit avec c."},
+{"k":"txt","q":"Complète : une tu…pe 🌷","r":["li"],"e":"« tulipe » : tu - li - pe.","a":"Dis le mot en syllabes."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🎹","r":"piano","f":["pinao","pyano"],"e":"« piano » : p, i, a, n, o.","a":"Lis chaque mot lentement."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"farine","r":["farine"],"e":"« farine » : fa - ri - ne.","a":"Trois petits morceaux."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"pirate","r":["pirate"],"e":"« pirate » : pi - ra - te.","a":"Écris syllabe par syllabe."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🍐","r":"poire","f":["poir","pouare"],"e":"« poire » : le son « oi » s'écrit o-i, avec un e à la fin.","a":"Pense à la lettre muette."},
+{"k":"vf","q":"Le mot « sucre » s'écrit s, u, c, r, e.","r":true,"e":"Oui : sucre, avec un e à la fin.","a":"Vérifie lettre par lettre."},
+{"k":"ordre","q":"Remets les syllabes dans l'ordre.","v":"🔺","r":["py","ra","mide"],"e":"On dit « pyramide » : py, ra, mide.","a":"Dis le mot lentement."},
+{"k":"txt","q":"Écris les 2 lettres qui manquent : de la pu…e","r":["ré"],"e":"« purée » : pu - rée. Il reste « ré » avant le e.","a":"Dis le mot en syllabes.","v":"🥣"}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"mouton","r":["mouton"],"e":"« mouton » : mou avec ou, ton avec on.","a":"Deux sons à deux lettres."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"lapin","r":["lapin"],"e":"« lapin » finit par i-n.","a":"Le dernier son s'écrit avec deux lettres."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"cochon","r":["cochon"],"e":"« cochon » : co - chon.","a":"Pense à c-h."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"jardin","r":["jardin"],"e":"« jardin » : jar - din.","a":"Le mot finit comme « lapin »."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🚗","r":"voiture","f":["vouature","voitur"],"e":"« voiture » : voi - tu - re.","a":"Le son « oi » s'écrit o-i."},
+{"k":"vf","q":"Le mot « poule » s'écrit bien p, o, u, l, e.","r":true,"v":"🐔","e":"Oui : poule, avec un e à la fin.","a":"Vérifie lettre par lettre."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"bouton","r":["bouton"],"e":"« bouton » : bou avec ou, ton avec on.","a":"Deux sons à deux lettres."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"matin","r":["matin"],"e":"« matin » : ma - tin.","a":"Le dernier son s'écrit avec deux lettres."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","v":"🐜","r":"fourmi","f":["fourmie","fourmy"],"e":"« fourmi » finit par un simple i.","a":"Regarde bien la fin de chaque mot."},
+{"k":"tri","q":"Bien écrit ou mal écrit ?","r":{"Bien écrit":["mouche","lundi"],"Mal écrit":["mouhce","lundy"]},"e":"On écrit « mouche » et « lundi ».","a":"Lis chaque étiquette lettre par lettre."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"citron","r":["citron"],"e":"« citron » : ci - tron, avec un c.","a":"Le son « s » s'écrit ici avec un c."},
+{"k":"txt","q":"Écris la lettre qui manque : un cam…on","r":["i"],"e":"« camion » : ca - mion. Il manque le i.","a":"Dis le mot lentement.","v":"🚚"}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"maman","r":["maman"],"e":"« maman » : ma - man.","a":"La fin s'écrit avec a-n."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"bonjour","r":["bonjour"],"e":"« bonjour » : bon - jour.","a":"Deux mots cachés : « bon » et « jour »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Papa a une moto.","r":["Papa a une moto."],"e":"Majuscule à « Papa » et point à la fin.","a":"Il y a quatre mots."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le chat dort.","r":["Le chat dort."],"e":"« dort » finit par un t que l'on n'entend pas.","a":"Il y a trois mots."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Lili","lave","le","bol."],"e":"On dit : Lili lave le bol.","a":"Commence par le prénom."},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Il a un sac.","f":["Il a un saque.","il a un sac."],"e":"Majuscule au début et « sac » finit par c.","a":"Regarde la première lettre et le dernier mot."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"demain","r":["demain"],"e":"« demain » : le son « in » s'écrit a-i-n.","a":"Le dernier son a besoin de trois lettres."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"merci","r":["merci"],"e":"« merci » : mer - ci.","a":"Le son « s » s'écrit avec un c."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le vélo est rouge.","r":["Le vélo est rouge."],"e":"« est » s'écrit e, s, t.","a":"Il y a quatre mots."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Lola a une robe.","r":["Lola a une robe."],"e":"Majuscule à « Lola » et point à la fin.","a":"N'oublie pas le petit mot « a »."},
+{"k":"ordre","q":"Remets la phrase dans l'ordre.","r":["Sami","boit","du","jus."],"e":"On dit : Sami boit du jus.","a":"Qui fait l'action ? Et que fait-il ?"},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Elle a un nid.","f":["Elle a un ni.","elle a un nid."],"e":"Majuscule au début et « nid » finit par un d muet.","a":"Vérifie le début et le dernier mot."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"avec","r":["avec"],"e":"« avec » : a - vec.","a":"Le dernier son « k » s'écrit avec c."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"chapeau","r":["chapeau"],"e":"« chapeau » finit par e-a-u.","a":"Le son « o » a ici trois lettres."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"La poule est rousse.","r":["La poule est rousse."],"e":"« rousse » a deux s.","a":"Entre deux voyelles, le son « s » s'écrit souvent avec deux s."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Maman a un vélo.","r":["Maman a un vélo."],"e":"Majuscule, puis quatre mots et un point.","a":"N'oublie pas l'accent."},
+{"k":"txt","q":"Complète : Le chat … noir.","r":["est"],"e":"On écrit « est » avec e, s, t.","a":"C'est le verbe « être » avec « il »."},
+{"k":"qcm","q":"Complète : Je joue … Tom.","r":"avec","f":["avèc","avek"],"e":"« avec » n'a pas d'accent et finit par c.","a":"C'est un mot que l'on voit souvent."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"dehors","r":["dehors"],"e":"« dehors » a un h et un s que l'on n'entend pas.","a":"Il y a deux lettres muettes."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"bientôt","r":["bientôt"],"e":"« bientôt » : bien - tôt, avec un accent sur le o.","a":"Un petit chapeau se cache sur une lettre."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"La lune est ronde.","r":["La lune est ronde."],"e":"« ronde » finit par un e.","a":"Il y a quatre mots."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Tom joue avec une balle.","r":["Tom joue avec une balle."],"e":"« joue » a un e muet et « balle » a deux l.","a":"Il y a cinq mots."},
+{"k":"txt","q":"Complète : Tom … Lili jouent.","r":["et"],"e":"« et » relie Tom et Lili : il s’écrit e, t.","a":"Ce petit mot met deux prénoms ensemble."},
+{"k":"qcm","q":"Complète : Le chat est … la table.","r":"sous","f":["sou","souts"],"e":"« sous » a un s muet à la fin.","a":"Il y a une lettre que l'on n'entend pas."}
+],
+[
+{"k":"dictee","q":"Écoute et écris le mot.","d":"maison","r":["maison"],"e":"« maison » : mai avec a-i, et un seul s.","a":"Le son « z » s'écrit ici avec un s."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"beaucoup","r":["beaucoup"],"e":"« beaucoup » : beau - coup, avec un p muet.","a":"Il y a une lettre muette à la fin."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le lapin mange une carotte.","r":["Le lapin mange une carotte."],"e":"« carotte » a un r et deux t.","a":"Il y a cinq mots."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Il y a un oiseau dans le jardin.","r":["Il y a un oiseau dans le jardin."],"e":"« oiseau » s'écrit oi, s, eau.","a":"Écris mot après mot, puis relis."},
+{"k":"paires","q":"Relie les morceaux d'un mot.","r":[["mai","son"],["bal","lon"],["sou","ris"]],"e":"mai-son, bal-lon, sou-ris.","a":"Dis les deux morceaux à la suite."},
+{"k":"qcm","q":"Quel mot est bien écrit ?","r":"dans","f":["dan","danc"],"e":"« dans » finit par un s que l'on n'entend pas.","a":"C'est un mot que tu lis très souvent."}
+]
+]}
+]}

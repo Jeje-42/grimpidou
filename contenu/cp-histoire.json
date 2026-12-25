@@ -1,0 +1,100 @@
+{"classe":"cp","matiere":"histoire","sections":[
+{"id":"temps","titre":"Le temps qui passe","icone":"⏰","lecon":[{"titre":"La semaine","texte":"Une semaine a 7 jours. Ils reviennent toujours dans le même ordre.","exemple":"lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche."},{"titre":"L'année","texte":"Une année a 12 mois et 4 saisons.","exemple":"janvier est le premier mois."},{"titre":"Hier et demain","texte":"Hier est passé. Demain va venir.","exemple":"Aujourd'hui lundi : hier dimanche, demain mardi."}],"niveaux":[
+[
+{"k":"vf","q":"La nuit, on dort.","r":true,"v":"😴","e":"Oui, la nuit sert à dormir.","a":"Que fais-tu dans ton lit ?"},
+{"k":"vf","q":"Le soleil brille la nuit.","r":false,"v":"☀️","e":"Le soleil brille le jour.","a":"La nuit, fait-il noir ?"},
+{"k":"qcm","q":"Que voit-on la nuit ?","r":"🌙","f":["☀️","🌈"],"e":"La nuit, on voit la lune.","a":"Regarde le ciel tout noir."},
+{"k":"qcm","q":"Quand prends-tu ton cartable ?","v":"🎒","r":"le matin","f":["la nuit","en dormant"],"e":"Le matin, on part à l'école.","a":"Quand vas-tu à l'école ?"},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🛏️","dormir"],["🥣","manger"],["🛁","se laver"]],"e":"Ce sont les moments de la journée.","a":"Que fais-tu dans un lit ?"},
+{"k":"tri","q":"Jour ou nuit ?","r":{"Le jour":["☀️","🏫"],"La nuit":["🌙","😴"]},"e":"Le jour on apprend, la nuit on dort.","a":"Quand fait-il noir ?"}
+],
+[
+{"k":"qcm","q":"Quel jour vient après lundi ?","r":"mardi","f":["jeudi","dimanche"],"e":"Après lundi vient mardi.","a":"Récite les jours depuis le début."},
+{"k":"vf","q":"Le matin, on se lève.","r":true,"v":"⏰","e":"Oui : la journée commence le matin.","a":"Quand sors-tu du lit ?"},
+{"k":"qcm","q":"Quand dit-on « bonne nuit » ?","r":"le soir","f":["le matin","à midi"],"e":"On dit bonne nuit le soir, avant de dormir.","a":"Quand va-t-on se coucher ?"},
+{"k":"txt","q":"Combien de jours dans une semaine ?","r":["7","sept"],"e":"Une semaine a 7 jours.","a":"Compte-les de lundi à dimanche."},
+{"k":"ordre","q":"Range la journée.","r":["matin","midi","soir"],"e":"Le matin, puis midi, puis le soir.","a":"On commence au réveil."},
+{"k":"paires","q":"Relie le moment au repas.","r":[["matin","petit-déjeuner"],["midi","déjeuner"],["soir","dîner"]],"e":"Chaque moment a son repas.","a":"Le dîner est le dernier."}
+],
+[
+{"k":"vf","q":"La nuit, il fait noir.","r":true,"v":"🌃","e":"Oui, le soleil n'est pas là.","a":"Regarde dehors la nuit."},
+{"k":"vf","q":"On dîne le matin.","r":false,"e":"Le dîner est le soir.","a":"Quand dînes-tu ?"},
+{"k":"qcm","q":"Quand prend-on le petit-déjeuner ?","v":"🥛","r":"le matin","f":["le soir","la nuit"],"e":"C'est le repas du matin.","a":"Tu viens de te lever."},
+{"k":"qcm","q":"Quel jour vient après mercredi ?","r":"jeudi","f":["mardi","samedi"],"e":"Après mercredi vient jeudi.","a":"Récite les jours."},
+{"k":"paires","q":"Relie l'image au moment.","r":[["🌅","le matin"],["☀️","le midi"],["🌙","la nuit"]],"e":"La lune se voit la nuit.","a":"Que vois-tu dans le ciel ?"},
+{"k":"tri","q":"Le matin ou la nuit ?","r":{"Le matin":["je me lève","je m'habille"],"La nuit":["je dors","je rêve"]},"e":"Le matin on se lève, la nuit on dort.","a":"Quand es-tu au lit ?"}
+],
+[
+{"k":"ordre","q":"Range les jours.","r":["lundi","mardi","mercredi","jeudi"],"e":"Lundi, mardi, mercredi, jeudi.","a":"Commence par le premier jour d'école."},
+{"k":"qcm","q":"Quel jour vient après vendredi ?","r":"samedi","f":["jeudi","lundi"],"e":"Après vendredi vient samedi.","a":"C'est le début du week-end."},
+{"k":"qcm","q":"Quel jour vient après samedi ?","r":"dimanche","f":["vendredi","lundi"],"e":"Après samedi vient dimanche.","a":"C'est le dernier jour de la semaine."},
+{"k":"vf","q":"Demain, c'est le jour d'après aujourd'hui.","r":true,"e":"Oui : demain n'est pas encore arrivé.","a":"Demain est-il passé ?"},
+{"k":"tri","q":"Matin ou soir ?","r":{"Le matin":["se réveiller","prendre son cartable"],"Le soir":["mettre son pyjama","se coucher"]},"e":"Le matin on part, le soir on se prépare à dormir.","a":"Quand portes-tu ton pyjama pour te coucher ?"},
+{"k":"qcm","q":"Quels jours font le week-end ?","r":"samedi et dimanche","f":["lundi et mardi","mardi et jeudi"],"e":"Le week-end, c'est samedi et dimanche.","a":"Ce sont les deux derniers jours."}
+],
+[
+{"k":"qcm","q":"Quel jour vient avant mercredi ?","r":"mardi","f":["jeudi","lundi"],"e":"Juste avant mercredi, il y a mardi.","a":"Récite les jours et arrête-toi à mercredi."},
+{"k":"ordre","q":"Range la fin de la semaine.","r":["jeudi","vendredi","samedi","dimanche"],"e":"Jeudi, vendredi, samedi, dimanche.","a":"Récite les jours jusqu’au bout."},
+{"k":"txt","q":"Quel jour vient après dimanche ?","r":["lundi"],"e":"La semaine recommence avec lundi.","a":"Une nouvelle semaine commence."},
+{"k":"vf","q":"Après le midi vient l'après-midi.","r":true,"e":"Oui : après-midi veut dire après midi.","a":"Regarde bien le mot."},
+{"k":"tri","q":"Avant ou après l'école ?","r":{"Avant l'école":["se lever","déjeuner le matin"],"Après l'école":["goûter","faire ses devoirs"]},"e":"Le matin on se prépare. Après l'école, on goûte.","a":"Quand manges-tu ton goûter ?"},
+{"k":"qcm","q":"Combien de jours dure le week-end ?","r":"2","f":["5","7"],"e":"Le week-end a 2 jours : samedi et dimanche.","a":"Nomme ces jours et compte."}
+],
+[
+{"k":"qcm","q":"Aujourd'hui, c'est jeudi. Hier, c'était…","r":"mercredi","f":["vendredi","mardi"],"e":"Le jour avant jeudi est mercredi.","a":"Hier, c'est le jour d'avant."},
+{"k":"qcm","q":"Aujourd'hui, c'est mardi. Demain, ce sera…","r":"mercredi","f":["lundi","jeudi"],"e":"Le jour après mardi est mercredi.","a":"Demain, c'est le jour d'après."},
+{"k":"ordre","q":"Range.","r":["hier","aujourd'hui","demain"],"e":"Hier est passé, aujourd'hui est là, demain arrive.","a":"Commence par ce qui est déjà fini."},
+{"k":"txt","q":"Combien de saisons dans une année ?","r":["4","quatre"],"e":"Il y a 4 saisons.","a":"Printemps, été… continue."},
+{"k":"paires","q":"Relie la saison à l'image.","r":[["hiver","⛄"],["été","🏖️"],["automne","🍂"]],"e":"La neige en hiver, la plage en été, les feuilles en automne.","a":"Quand fait-on un bonhomme de neige ?"},
+{"k":"vf","q":"Hier, c'est le jour qui va venir.","r":false,"e":"Hier est déjà passé. Le jour qui vient, c'est demain.","a":"Tu racontes ce que tu as fait quel jour ?"}
+],
+[
+{"k":"qcm","q":"Hier, c'était samedi. Aujourd'hui, c'est…","r":"dimanche","f":["vendredi","lundi"],"e":"Le jour après samedi est dimanche.","a":"Cherche le jour qui suit."},
+{"k":"txt","q":"Demain, ce sera vendredi. Aujourd'hui, c'est…","r":["jeudi"],"e":"Le jour avant vendredi est jeudi.","a":"Demain est le jour d'après : recule d'un jour."},
+{"k":"ordre","q":"Range les saisons à partir de l'été.","r":["été","automne","hiver","printemps"],"e":"Été, automne, hiver, printemps.","a":"Quelle saison vient après les grandes vacances ?"},
+{"k":"paires","q":"Relie le mot au temps.","r":[["hier","c'est passé"],["aujourd'hui","c'est maintenant"],["demain","ça va venir"]],"e":"Hier est fini, demain n'est pas encore là.","a":"Cherche d’abord « aujourd'hui »."},
+{"k":"vf","q":"Après l'hiver vient le printemps.","r":true,"v":"🌷","e":"Oui : les saisons reviennent toujours dans le même ordre.","a":"Que se passe-t-il quand l'hiver finit ?"},
+{"k":"qcm","q":"En quelle saison tombent les feuilles ?","v":"🍁","r":"en automne","f":["au printemps","en été"],"e":"L'automne est la saison des feuilles qui tombent.","a":"C'est après l'été."}
+],
+[
+{"k":"qcm","q":"Quel est le premier mois de l'année ?","r":"janvier","f":["décembre","septembre"],"e":"L'année commence en janvier.","a":"C'est juste après les fêtes de fin d'année."},
+{"k":"qcm","q":"Quel est le dernier mois de l'année ?","r":"décembre","f":["janvier","juin"],"e":"L'année finit en décembre.","a":"C'est le mois de Noël."},
+{"k":"txt","q":"Combien de mois dans une année ?","r":["12","douze"],"e":"Une année a 12 mois.","a":"C'est plus que 10."},
+{"k":"ordre","q":"Range les mois.","r":["janvier","février","mars","avril"],"e":"Janvier, février, mars, avril.","a":"Commence par le début de l'année."},
+{"k":"vf","q":"Juillet est un mois d'été en France.","r":true,"v":"😎","e":"Oui : en juillet, il fait souvent chaud.","a":"C'est le début des grandes vacances."},
+{"k":"tri","q":"Jour ou mois ?","r":{"Un jour":["jeudi","samedi"],"Un mois":["mars","juin"]},"e":"Les jours font la semaine, les mois font l'année.","a":"Récite les jours : lesquels y sont ?"}
+],
+[
+{"k":"qcm","q":"Quel mois vient après avril ?","r":"mai","f":["mars","juillet"],"e":"Après avril vient mai.","a":"Récite à partir de janvier."},
+{"k":"txt","q":"Quel mois vient après juin ?","r":["juillet"],"e":"Après juin vient juillet.","a":"C'est le mois des grandes vacances qui commencent."},
+{"k":"vf","q":"Le 1er janvier est le premier jour de l'année.","r":true,"v":"🎉","e":"Oui : c'est le jour de l'an.","a":"Quel est le premier mois ?"},
+{"k":"ordre","q":"Range la fin de l’année.","r":["septembre","octobre","novembre","décembre"],"e":"Ce sont les quatre derniers mois de l’année.","a":"Cherche d’abord le mois de la rentrée."},
+{"k":"tri","q":"Saison ou mois ?","r":{"Une saison":["été","automne"],"Un mois":["avril","novembre"]},"e":"Il y a 4 saisons et 12 mois.","a":"Il n'y a que quatre saisons."},
+{"k":"qcm","q":"En général, en quel mois fait-on la rentrée ?","v":"🏫","r":"en septembre","f":["en janvier","en juillet"],"e":"En France, la rentrée est en septembre.","a":"C'est juste après les grandes vacances."}
+],
+[
+{"k":"ordre","q":"Range les mois.","r":["mai","juin","juillet","août"],"e":"Mai, juin, juillet, août.","a":"On va vers les vacances d'été."},
+{"k":"qcm","q":"Quel mois vient après septembre ?","r":"octobre","f":["août","novembre"],"e":"Après septembre vient octobre.","a":"Récite à partir de septembre."},
+{"k":"qcm","q":"En quel mois tombe Noël ?","v":"🎄","r":"en décembre","f":["en juin","en mars"],"e":"Noël est le 25 décembre.","a":"C'est le dernier mois."},
+{"k":"paires","q":"Relie le mois à la saison.","r":[["janvier","hiver"],["avril","printemps"],["octobre","automne"]],"e":"Janvier est en hiver, avril au printemps, octobre en automne.","a":"En quel mois fait-il très froid ?"},
+{"k":"txt","q":"Quel mois vient après février ?","r":["mars"],"e":"Après février vient mars.","a":"Récite depuis janvier."},
+{"k":"vf","q":"Un jour dure 24 heures.","r":true,"e":"Oui : un jour et une nuit font 24 heures.","a":"La petite aiguille fait deux tours."}
+],
+[
+{"k":"qcm","q":"Quel mois vient avant mai ?","r":"avril","f":["juin","mars"],"e":"Juste avant mai, il y a avril.","a":"Récite jusqu'à mai."},
+{"k":"txt","q":"Quel mois vient après juillet ?","r":["août","aout"],"e":"Après juillet vient août.","a":"C'est encore les vacances d'été."},
+{"k":"vf","q":"Février est le mois le plus court.","r":true,"e":"Oui : il a 28 ou 29 jours.","a":"Un des mois a moins de jours que les autres."},
+{"k":"paires","q":"Relie la fête au mois.","t":"En France, la fête nationale est le 14 juillet.","r":[["jour de l'an","janvier"],["fête nationale","juillet"],["Noël","décembre"]],"e":"La fête nationale est le 14 juillet.","a":"Cherche d’abord Noël."},
+{"k":"ordre","q":"Range dans l'année.","r":["mars","juin","septembre","décembre"],"e":"Mars vient avant juin, puis septembre, puis décembre.","a":"Récite tous les mois et repère ceux-là."},
+{"k":"qcm","q":"Combien de fois par an est ton anniversaire ?","v":"🎂","r":"une fois","f":["deux fois","chaque mois"],"e":"Ton anniversaire revient une fois par an.","a":"Attends-tu longtemps le suivant ?"}
+],
+[
+{"k":"qcm","q":"Demain sera dimanche. Aujourd'hui, c'est…","r":"samedi","f":["lundi","vendredi"],"e":"Le jour avant dimanche est samedi.","a":"Cherche le jour d'avant."},
+{"k":"qcm","q":"Hier, c'était lundi. Demain, ce sera…","r":"mercredi","f":["mardi","dimanche"],"e":"Aujourd'hui est mardi, donc demain est mercredi.","a":"Trouve d'abord le jour d'aujourd'hui."},
+{"k":"ordre","q":"Range du plus court au plus long.","r":["une heure","un jour","un mois","un an"],"e":"Une heure est la plus courte et un an le plus long.","a":"Un jour contient beaucoup d'heures."},
+{"k":"qcm","q":"Quel mois vient juste avant décembre ?","r":"novembre","f":["octobre","janvier"],"e":"Avant décembre, il y a novembre.","a":"Récite les derniers mois de l'année."},
+{"k":"tri","q":"Passé ou futur ?","r":{"C'est passé":["hier","l'an dernier"],"Ça va venir":["demain","l'an prochain"]},"e":"Le passé est fini, le futur n'est pas arrivé.","a":"Est-ce déjà fait ?"},
+{"k":"vf","q":"Une semaine est plus longue qu'un mois.","r":false,"e":"Un mois contient environ 4 semaines : il est plus long.","a":"Combien de semaines dans un mois ?"}
+]
+]}
+]}

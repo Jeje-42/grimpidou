@@ -1,0 +1,100 @@
+{"classe":"cp","matiere":"geographie","sections":[
+{"id":"reperes","titre":"Se repérer","icone":"🗺️","lecon":[{"titre":"Les mots de place","texte":"Sur, sous, devant, derrière disent où est une chose.","exemple":"Le chat est sous la table."},{"titre":"Droite et gauche","texte":"Une flèche peut montrer la droite ou la gauche. On lit de gauche à droite.","exemple":"➡️ montre la droite, ⬅️ montre la gauche."},{"titre":"Les lieux","texte":"Il y a des villages, des villes, la mer et la montagne.","exemple":"Au village, il y a peu de maisons."}],"niveaux":[
+[
+{"k":"vf","q":"Le poisson vit dans l'arbre.","r":false,"v":"🐠","e":"Le poisson vit dans l'eau.","a":"Où nage-t-il ?"},
+{"k":"vf","q":"Les étoiles sont dans le ciel.","r":true,"v":"⭐","e":"Oui, elles sont très haut.","a":"Lève la tête la nuit."},
+{"k":"qcm","q":"Touche la flèche vers le bas.","r":"⬇️","f":["⬆️","➡️"],"e":"Sa pointe va vers le sol.","a":"Regarde la pointe."},
+{"k":"qcm","q":"Touche le dessin de la maison.","r":"🏠","f":["🚗","🌳"],"e":"On habite dans une maison.","a":"Elle a un toit."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🏫","école"],["🌊","mer"],["⛰️","montagne"]],"e":"Ce sont des lieux.","a":"Dis le nom de chaque image."},
+{"k":"tri","q":"Dans le ciel ou dans l'eau ?","r":{"Dans le ciel":["✈️","☁️"],"Dans l'eau":["🐟","🐙"]},"e":"L'avion vole, le poisson nage.","a":"Qui est mouillé ?"}
+],
+[
+{"k":"qcm","q":"Où est le chat ?","t":"Le chat est sous la table.","r":"sous la table","f":["sur la table","dans le lit"],"e":"Le texte dit : sous la table.","a":"Relis la phrase."},
+{"k":"qcm","q":"De quel côté va la flèche ?","v":"➡️","r":"à droite","f":["à gauche","en haut"],"e":"Cette flèche montre la droite.","a":"Regarde de quel côté est la pointe."},
+{"k":"vf","q":"Le toit est au-dessus de la maison.","r":true,"v":"🏠","e":"Oui : le toit est tout en haut.","a":"Regarde une maison."},
+{"k":"paires","q":"Relie la flèche au mot.","r":[["⬆️","en haut"],["⬇️","en bas"],["⬅️","à gauche"]],"e":"La flèche pointe vers l'endroit.","a":"Suis la pointe de la flèche."},
+{"k":"qcm","q":"Quel est le contraire de « dessus » ?","r":"dessous","f":["devant","dedans"],"e":"Le contraire de dessus est dessous.","a":"Pense au dessus et au bas d'une table."},
+{"k":"qcm","q":"Où va-t-on pour apprendre à lire ?","r":"à l'école","f":["à la gare","à la piscine"],"e":"À l'école, on apprend à lire et à écrire.","a":"Il y a une maîtresse ou un maître."}
+],
+[
+{"k":"vf","q":"Le ciel est en haut.","r":true,"v":"☁️","e":"Oui, on lève la tête.","a":"Où sont les nuages ?"},
+{"k":"vf","q":"Le sol est sur ta tête.","r":false,"e":"Le sol est sous tes pieds.","a":"Sur quoi marches-tu ?"},
+{"k":"qcm","q":"Où est le livre ?","t":"Le livre est dans le sac.","r":"dans le sac","f":["sous le lit","sur la table"],"e":"Il est dans le sac.","a":"Écoute bien la phrase."},
+{"k":"qcm","q":"Où va la flèche ?","v":"⬆️","r":"en haut","f":["en bas","à gauche"],"e":"Elle va en haut.","a":"Regarde la pointe."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🌳","arbre"],["⛵","bateau"],["🚂","train"]],"e":"Chaque image a son nom.","a":"Lis chaque mot doucement."},
+{"k":"tri","q":"En haut ou en bas ?","r":{"En haut":["les nuages","les étoiles"],"En bas":["l'herbe","les cailloux"]},"e":"L'herbe est par terre.","a":"Faut-il lever la tête ?"}
+],
+[
+{"k":"qcm","q":"Où trouve-t-on des vagues ?","r":"à la mer","f":["au village","dans un bois"],"e":"La mer a des vagues.","a":"Il y a aussi du sable."},
+{"k":"tri","q":"Mer ou montagne ?","r":{"La mer":["les vagues","la plage"],"La montagne":["les sommets","les pentes"]},"e":"La plage est au bord de la mer, les sommets à la montagne.","a":"Où fait-on des châteaux de sable ?"},
+{"k":"vf","q":"Une ville a beaucoup de maisons et de rues.","r":true,"v":"🏙️","e":"Oui : une ville est grande.","a":"Compare avec un village."},
+{"k":"qcm","q":"La balle est sur la chaise. Elle est…","r":"au-dessus de la chaise","f":["sous la chaise","dans la chaise"],"e":"« sur » veut dire au-dessus, en touchant.","a":"Pose un objet sur ta chaise."},
+{"k":"mot","q":"Touche le mot qui dit où est le ballon.","p":"Le ballon est derrière l'arbre.","r":["derrière"],"e":"« derrière » indique la place du ballon.","a":"C'est le contraire de « devant »."},
+{"k":"qcm","q":"Quel est le contraire de « devant » ?","r":"derrière","f":["dessus","dedans"],"e":"Le contraire de devant est derrière.","a":"C'est le côté de ton dos."}
+],
+[
+{"k":"qcm","q":"Quel est le contraire de « dedans » ?","r":"dehors","f":["dessus","devant"],"e":"Le contraire de dedans est dehors.","a":"Pense à quand tu sors de la maison."},
+{"k":"txt","q":"Le contraire de « gauche » est …","r":["droite","la droite","à droite"],"e":"Il y a la gauche et la droite.","a":"Pense à tes deux mains."},
+{"k":"qcm","q":"Où est le chien ?","t":"Le chien dort devant la porte.","r":"devant la porte","f":["derrière la porte","sur le toit"],"e":"La phrase dit : devant la porte.","a":"Écoute le mot avant « la porte »."},
+{"k":"vf","q":"À la plage, on trouve souvent du sable.","r":true,"v":"🏖️","e":"Oui : on peut y faire des châteaux de sable.","a":"Sur quoi poses-tu ta serviette ?"},
+{"k":"paires","q":"Relie le mot à son contraire.","r":[["sur","sous"],["près","loin"],["haut","bas"]],"e":"Ces mots vont par deux et disent le contraire.","a":"Cherche d’abord « haut »."},
+{"k":"qcm","q":"Où voit-on beaucoup d'arbres ?","r":"dans la forêt","f":["dans une gare","dans une piscine"],"e":"Une forêt est un grand lieu plein d'arbres.","a":"C'est là qu'on se promène sous les feuilles."}
+],
+[
+{"k":"qcm","q":"Dans quelle main est le ballon ?","t":"Léo tient son ballon dans la main gauche.","r":"la gauche","f":["la droite","les deux"],"e":"Le texte dit : la main gauche.","a":"Relis le dernier mot."},
+{"k":"vf","q":"En français, on lit de gauche à droite.","r":true,"v":"📖","e":"Oui : on commence à gauche de la ligne.","a":"Suis une ligne avec ton doigt."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["village","ville","pays"],"e":"Un pays contient des villes et des villages.","a":"Le village est le plus petit."},
+{"k":"paires","q":"Relie le lieu à l'image.","r":[["mer","🌊"],["montagne","⛰️"],["école","🏫"]],"e":"Chaque image montre un lieu.","a":"Lis bien chaque mot."},
+{"k":"qcm","q":"Que trouve-t-on à la gare ?","r":"des trains","f":["des bateaux","des vaches"],"e":"Les trains partent de la gare.","a":"Ils roulent sur des rails."},
+{"k":"qcm","q":"Où achète-t-on le pain ?","v":"🥖","r":"à la boulangerie","f":["à la gare","à la piscine"],"e":"Le boulanger vend le pain à la boulangerie.","a":"Pense au métier qui fait le pain."}
+],
+[
+{"k":"qcm","q":"Qui est au milieu ?","t":"Nino est assis entre Sara et Tom.","r":"Nino","f":["Sara","Tom"],"e":"« entre » veut dire au milieu des deux.","a":"Qui a un voisin de chaque côté ?"},
+{"k":"qcm","q":"Où prend-on l'avion ?","v":"✈️","r":"à l'aéroport","f":["à la gare","au port"],"e":"Les avions partent de l'aéroport.","a":"Il faut une longue piste."},
+{"k":"tri","q":"Près ou loin de toi, en classe ?","r":{"Tout près":["ta chaise","ton crayon"],"Très loin":["la Lune","les étoiles"]},"e":"Ta chaise est à côté de toi. La Lune est très loin.","a":"Peux-tu le toucher avec la main ?"},
+{"k":"vf","q":"Un bateau avance sur l'eau.","r":true,"v":"🚢","e":"Oui : il flotte sur la mer ou la rivière.","a":"Où vois-tu des bateaux ?"},
+{"k":"ordre","q":"Range de haut en bas.","r":["les nuages","le toit","la porte"],"e":"Les nuages sont plus hauts que le toit. La porte est en bas.","a":"Qu'est-ce qui est le plus haut ?"},
+{"k":"mot","q":"Touche le mot qui dit où est le vélo.","p":"Le vélo est contre le mur.","r":["contre"],"e":"« contre » veut dire que le vélo touche le mur.","a":"Cherche le petit mot placé avant « le mur »."}
+],
+[
+{"k":"qcm","q":"Qui est devant ?","t":"Dans le rang, Zoé marche devant Hugo.","r":"Zoé","f":["Hugo","personne"],"e":"Zoé est devant Hugo.","a":"Relis qui marche devant qui."},
+{"k":"qcm","q":"Qui est derrière ?","t":"Dans la file, Adam est derrière Lina.","r":"Adam","f":["Lina","le maître"],"e":"C'est Adam qui est derrière.","a":"Relis : qui suit l'autre dans la file ?"},
+{"k":"vf","q":"Au village, il y a plus de monde qu'en ville.","r":false,"e":"En ville, il y a plus de monde.","a":"Lequel est le plus grand ?"},
+{"k":"tri","q":"Dedans ou dehors de la maison ?","r":{"Dedans":["la cuisine","la chambre"],"Dehors":["le trottoir","la route"]},"e":"La cuisine et la chambre sont des pièces.","a":"Où passent les voitures ?"},
+{"k":"ordre","q":"Range de bas en haut.","r":["la cave","le salon","le toit"],"e":"La cave est sous la maison et le toit tout en haut.","a":"Commence par ce qui est sous le sol."},
+{"k":"txt","q":"La flèche ⬅️ montre la …","r":["gauche","la gauche","à gauche"],"e":"Cette flèche montre la gauche.","a":"C'est le côté où commence une ligne."}
+],
+[
+{"k":"qcm","q":"Où achète-t-on des médicaments ?","v":"💊","r":"à la pharmacie","f":["à la boulangerie","à la gare"],"e":"La pharmacie vend les médicaments.","a":"On y voit souvent une croix verte."},
+{"k":"paires","q":"Relie le lieu à ce qu'on y trouve.","r":[["ferme","des vaches"],["bibliothèque","des livres"],["port","des bateaux"]],"e":"Chaque lieu a des choses à lui.","a":"Cherche d’abord la bibliothèque."},
+{"k":"vf","q":"Une rivière est faite d'eau qui coule.","r":true,"v":"🏞️","e":"Oui : l'eau de la rivière avance toujours.","a":"L'eau d'une rivière bouge-t-elle ?"},
+{"k":"txt","q":"Pour passer au-dessus d'une rivière, on prend un …","r":["pont","un pont","le pont"],"e":"Le pont permet de traverser au-dessus de l'eau.","a":"On marche ou on roule dessus."},
+{"k":"tri","q":"Eau ou terre ?","r":{"De l'eau":["un lac","un océan"],"De la terre":["un champ","une colline"]},"e":"Le lac et l'océan sont faits d'eau.","a":"Où peut-on nager ?"},
+{"k":"qcm","q":"La voiture est à côté du garage. Elle est…","r":"près du garage","f":["très loin du garage","sur le toit"],"e":"« à côté » veut dire tout près.","a":"Pense à ton voisin à côté de toi."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui représente la Terre en petit ?","r":"un globe","f":["une horloge","un miroir"],"e":"Le globe est une boule qui représente la Terre.","a":"C'est une boule avec des pays dessinés."},
+{"k":"vf","q":"Sur un globe, le bleu montre souvent l'eau.","r":true,"v":"🌍","e":"Oui : les mers et les océans sont en bleu.","a":"De quelle couleur dessine-t-on la mer ?"},
+{"k":"qcm","q":"Qu'utilise-t-on pour trouver son chemin ?","r":"un plan","f":["une recette","un poème"],"e":"Un plan montre les rues et les lieux.","a":"C'est un dessin vu du dessus."},
+{"k":"paires","q":"Relie le lieu à ce qu'on y fait.","r":[["école","apprendre"],["marché","acheter"],["piscine","nager"]],"e":"Chaque lieu a son usage.","a":"Commence par la piscine."},
+{"k":"mot","q":"Touche les noms de lieux.","p":"Mon école est près du parc et de la mairie.","r":["école","parc","mairie"],"e":"L'école, le parc et la mairie sont des lieux.","a":"Il y en a trois."},
+{"k":"txt","q":"Le pays où l'on trouve Paris est la …","r":["France","la France"],"e":"Paris est la capitale de la France.","a":"C'est le pays dont Paris est la capitale."}
+],
+[
+{"k":"qcm","q":"Que voit-on sur un plan de classe ?","r":"la place des tables","f":["le goût du pain","le bruit du vent"],"e":"Un plan montre où sont les choses, vues du dessus.","a":"Un plan est un dessin."},
+{"k":"vf","q":"Un plan montre les lieux vus du dessus.","r":true,"v":"🗺️","e":"Oui : c'est comme si on regardait d'en haut.","a":"Pense à un oiseau qui regarde en bas."},
+{"k":"txt","q":"On voit des vaches et des tracteurs à la …","v":"🚜","r":["campagne","la campagne","ferme","la ferme"],"e":"Les vaches et les tracteurs sont à la campagne.","a":"C’est loin des grands immeubles."},
+{"k":"paires","q":"Relie le paysage à sa description.","r":[["plage","sable et vagues"],["forêt","beaucoup d'arbres"],["ville","beaucoup d'immeubles"]],"e":"On reconnaît un paysage à ce qu'on y voit.","a":"Cherche d’abord la forêt."},
+{"k":"tri","q":"Fait par les hommes ou par la nature ?","r":{"Par les hommes":["un pont","une route"],"Par la nature":["une montagne","une rivière"]},"e":"Les hommes construisent les ponts et les routes.","a":"Faut-il des ouvriers pour le faire ?"},
+{"k":"mot","q":"Touche les mots qui disent une place.","p":"Le nid est sur la branche, devant la fenêtre.","r":["sur","devant"],"e":"« sur » et « devant » disent où est une chose.","a":"Il y en a deux."}
+],
+[
+{"k":"qcm","q":"Quelle est la capitale de la France ?","v":"🗼","r":"Paris","f":["Lyon","Marseille"],"e":"Paris est la capitale de la France.","a":"On y voit la tour Eiffel."},
+{"k":"qcm","q":"Où est la porte ?","t":"Tu regardes le mur. La fenêtre est à gauche, la porte est de l'autre côté.","r":"à droite","f":["à gauche","au plafond"],"e":"L'autre côté de la gauche, c'est la droite.","a":"Quel est le contraire de gauche ?"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["la chambre","la maison","la rue","la ville"],"e":"La chambre est dans la maison, dans la rue, dans la ville.","a":"Qu'est-ce qui contient les autres ?"},
+{"k":"tri","q":"Campagne ou ville ?","r":{"Campagne":["les champs","les fermes"],"Ville":["les immeubles","le métro"]},"e":"Les champs et les fermes sont à la campagne.","a":"Où voit-on des tracteurs ?"},
+{"k":"vf","q":"La mer est faite d'eau salée.","r":true,"v":"🌊","e":"Oui : l'eau de mer est salée.","a":"Quel goût a-t-elle ?"},
+{"k":"txt","q":"Une terre entourée d'eau est une …","v":"🏝️","r":["île","une île","l'île","ile","une ile"],"e":"Une île a de l'eau tout autour.","a":"Ce mot n'a que trois lettres."}
+]
+]}
+]}

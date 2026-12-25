@@ -1,0 +1,394 @@
+{"classe":"cm1","matiere":"histoire","sections":[
+{"id":"moyen-age","titre":"Vivre au Moyen Âge","icone":"🏰","lecon":[{"titre":"Seigneurs et paysans","texte":"Le seigneur possède des terres et protège ceux qui y vivent. Les paysans les cultivent et lui doivent des redevances.","exemple":"Le paysan paie pour utiliser le moulin du seigneur."},{"titre":"L'Église","texte":"L'Église tient une grande place dans la vie de tous. Ses cloches rythment la journée.","exemple":"On construit des cathédrales dans les villes."},{"titre":"Les villes","texte":"Les villes grandissent grâce au commerce et aux artisans. Elles sont souvent entourées de remparts.","exemple":"Le marché se tient sur la place."}],"niveaux":[
+[
+{"k":"qcm","q":"Qui habite le château fort ?","r":"le seigneur et sa famille","f":["tous les paysans toute l'année","les Romains"],"v":"🏰","e":"Le château est la demeure du seigneur. Les paysans vivent au village et s'y réfugient parfois.","a":"Qui commande le domaine ?"},
+{"k":"vf","q":"La plupart des gens du Moyen Âge étaient des paysans.","r":true,"e":"Environ neuf personnes sur dix vivaient à la campagne et travaillaient la terre.","a":"Qui produisait la nourriture ?"},
+{"k":"paires","q":"Relie chaque personne à son rôle.","r":[["seigneur","protège et commande"],["paysan","cultive la terre"],["moine","prie au monastère"]],"e":"Chacun avait un rôle : protéger, nourrir ou prier.","a":"Le moine vit dans un monastère."},
+{"k":"txt","q":"Comment appelle-t-on le mur épais qui entoure une ville ou un château ?","r":["rempart","remparts","une muraille","muraille"],"e":"Les remparts protégeaient des attaques.","a":"Il commence par « remp » ou par « mur »."},
+{"k":"qcm","q":"Quel bâtiment est le lieu de prière du village ?","r":"l'église","f":["le moulin","le donjon"],"e":"Au village, l'église est au centre de la vie : on s'y rassemble.","a":"Elle a souvent un clocher."},
+{"k":"ordre","q":"Du blé au pain : range les étapes.","r":["semer","moissonner","moudre le grain","cuire le pain"],"e":"On sème, on récolte, on transforme le grain en farine puis on cuit.","a":"On ne peut pas cuire avant d'avoir de la farine."}
+],
+[
+{"k":"qcm","q":"De quoi les châteaux forts des seigneurs sont-ils souvent entourés pour se protéger ?","r":"d'un fossé","f":["d'un parking","d'une piste de ski"],"v":"🏰","e":"Un fossé, parfois rempli d'eau, empêche les attaquants d'approcher des murs.","a":"Qu'est-ce qui gênerait quelqu'un qui veut approcher ?"},
+{"k":"vf","q":"Au Moyen Âge, on s'éclairait le soir avec des ampoules électriques.","r":false,"v":"🕯️","e":"L'électricité n'existait pas : on utilisait des chandelles, des lampes à huile et le feu.","a":"L'électricité existait-elle déjà ?"},
+{"k":"tri","q":"Objet du paysan ou objet du chevalier ?","r":{"Paysan":["faucille","fourche"],"Chevalier":["épée","bouclier"]},"e":"La faucille et la fourche servent aux champs ; l'épée et le bouclier au combat.","a":"Lesquels servent à travailler la terre ?"},
+{"k":"txt","q":"Quel animal le chevalier monte-t-il pour aller au combat ?","r":["cheval","un cheval","le cheval","destrier"],"v":"⚔️","e":"Le chevalier combat à cheval ; son cheval de bataille s'appelle le destrier.","a":"C'est un animal qui galope."},
+{"k":"paires","q":"Relie l'animal à ce qu'il donne au paysan.","r":[["mouton","la laine"],["poule","les œufs"],["vache","le lait"]],"e":"L'élevage fournit de quoi se nourrir et s'habiller.","a":"Avec quoi fait-on un pull ?"},
+{"k":"qcm","q":"Comment les paysans coupaient-ils le blé ?","r":"à la main, avec une faucille","f":["avec une moissonneuse à moteur","avec une tondeuse"],"v":"🌾","e":"Il n'y avait pas de machines à moteur : la moisson se faisait à la main.","a":"Les moteurs existaient-ils ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on la grande tour principale du château ?","r":"le donjon","f":["le beffroi","le lavoir"],"e":"Le donjon est la tour la plus forte, dernier refuge en cas d'attaque.","a":"Son nom commence par « don »."},
+{"k":"vf","q":"Le paysan pouvait utiliser gratuitement le four et le moulin du seigneur.","r":false,"e":"Il devait payer une redevance pour utiliser le four, le moulin ou le pressoir du seigneur.","a":"Le seigneur en tirait des revenus."},
+{"k":"tri","q":"Château ou village ?","r":{"Au château":["donjon","pont-levis"],"Au village":["chaumière","champ de blé"]},"e":"Le donjon et le pont-levis protègent le château. Les paysans vivent dans des chaumières près des champs.","a":"Lesquels servent à se défendre ?"},
+{"k":"qcm","q":"Que mangeaient surtout les paysans ?","r":"du pain et des bouillies","f":["des pommes de terre","du chocolat"],"e":"Les céréales étaient la base du repas. La pomme de terre et le cacao venaient d'Amérique, inconnue alors.","a":"Pense à ce qu'on fait avec les céréales."},
+{"k":"txt","q":"Comment appelle-t-on le travail gratuit que le paysan doit au seigneur ?","r":["corvée","la corvée","corvées"],"e":"La corvée : réparer un chemin ou travailler sur les terres du seigneur sans être payé.","a":"On dit encore ce mot pour une tâche pénible."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["pont-levis","se relève pour fermer"],["douves","fossés autour du château"],["créneaux","creux en haut des murs"]],"e":"Ces éléments servaient à défendre le château.","a":"Le pont-levis se lève."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on l'ouverture étroite d'un mur d'où l'on tirait des flèches ?","r":"une meurtrière","f":["une lucarne de grenier","une cheminée"],"v":"🏹","e":"La meurtrière permet de tirer en restant bien protégé derrière le mur.","a":"Elle est très étroite, pour protéger le tireur."},
+{"k":"vf","q":"La herse est une lourde grille qui peut fermer l'entrée d'un château.","r":true,"e":"On la laissait tomber devant la porte pour bloquer les attaquants.","a":"Pense à tout ce qui protège l'entrée."},
+{"k":"paires","q":"Relie le métier à sa matière.","r":[["maçon","la pierre"],["charpentier","le bois"],["tanneur","les peaux"]],"e":"Chaque artisan transforme une matière précise. Le tanneur prépare le cuir.","a":"Pense aux murs, aux poutres et au cuir."},
+{"k":"txt","q":"De quelle paille sèche couvrait-on souvent le toit des maisons paysannes ?","r":["chaume","le chaume","du chaume"],"v":"🛖","e":"Le chaume est la paille des céréales : il isole bien, mais il brûle facilement.","a":"C'est la tige séchée du blé ou du seigle."},
+{"k":"ordre","q":"De la laine au vêtement : range les étapes.","r":["tondre le mouton","filer la laine","tisser le drap","coudre l'habit"],"v":"🐑","e":"La laine est coupée, transformée en fil, puis en tissu, puis en vêtement.","a":"Il faut un fil avant de pouvoir tisser."},
+{"k":"tri","q":"Partie du château ou outil des champs ?","r":{"Château":["herse","tour de guet"],"Champs":["charrue","fléau"]},"e":"La charrue retourne la terre et le fléau sert à battre le grain.","a":"Lesquels servent à surveiller ou à fermer ?"}
+],
+[
+{"k":"qcm","q":"Quelle redevance les paysans devaient-ils à l'Église ?","r":"la dîme","f":["la corvée","le salaire"],"e":"La dîme était une partie de la récolte, environ un dixième, donnée à l'Église.","a":"Le mot évoque un dixième."},
+{"k":"vf","q":"Les cloches de l'église rythmaient la journée.","r":true,"v":"🔔","e":"Sans montres, les cloches annonçaient les moments de prière, de travail ou le danger.","a":"Les gens n'avaient pas de montre."},
+{"k":"qcm","q":"Quelles activités font surtout vivre une ville au Moyen Âge ?","r":"l'artisanat et le commerce","f":["l'industrie automobile","la pêche spatiale"],"e":"En ville, artisans fabriquent et marchands vendent, surtout les jours de marché.","a":"Pense aux ateliers et aux étals."},
+{"k":"paires","q":"Relie l'artisan à son produit.","r":[["tisserand","du tissu"],["forgeron","des outils en fer"],["boulanger","du pain"],["potier","des pots en terre"]],"e":"Chaque artisan avait son savoir-faire.","a":"Le tisserand travaille les fils."},
+{"k":"txt","q":"Comment appelle-t-on les grandes églises où siège un évêque ?","r":["cathédrale","cathédrales","une cathédrale"],"e":"La cathédrale est l'église de l'évêque, comme Notre-Dame de Paris.","a":"Notre-Dame de Paris en est une."},
+{"k":"ordre","q":"Range du plus petit au plus grand groupe d'habitations.","r":["une chaumière","un village","une grande ville"],"e":"Une chaumière abrite une famille, un village plusieurs, une ville beaucoup plus.","a":"Combien de familles dans chacun ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on une communauté de moines ou de moniales avec son église ?","r":"une abbaye","f":["une échoppe","un beffroi"],"e":"Dans une abbaye, les religieux vivent, prient et travaillent selon une règle.","a":"Des religieux y vivent ensemble."},
+{"k":"vf","q":"Les vitraux des églises racontaient des histoires en images.","r":true,"v":"⛪","e":"Beaucoup de gens ne savaient pas lire : les images les aidaient à connaître la religion.","a":"Que peut-on apprendre en regardant des images ?"},
+{"k":"txt","q":"Comment appelle-t-on les belles petites peintures qui décorent les manuscrits ?","r":["enluminures","enluminure","des enluminures","les enluminures"],"v":"🖌️","e":"Les enluminures ornent les pages avec des couleurs vives et parfois de l'or.","a":"Le mot fait penser à « lumière »."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["parchemin","peau pour écrire"],["cloître","allées d'un monastère"],["abbé","chef des moines"]],"e":"Ces mots décrivent la vie dans les monastères.","a":"Un cloître se trouve à l'intérieur d'une abbaye."},
+{"k":"ordre","q":"La journée d'un paysan : range les moments.","r":["il se lève avec le soleil","il travaille aux champs","il rentre à la tombée du jour"],"e":"Sans électricité, la journée de travail suit la lumière du soleil.","a":"Que fait-on en premier le matin ?"},
+{"k":"qcm","q":"Que font les moines plusieurs fois par jour dans l'église de l'abbaye ?","r":"ils prient ensemble","f":["ils font des tournois","ils vendent du drap"],"e":"La journée des moines est rythmée par les prières, le travail et la lecture.","a":"Quel est le rôle des moines ?"}
+],
+[
+{"k":"qcm","q":"Que jure un vassal à son suzerain ?","r":"la fidélité","f":["de devenir moine","de payer un salaire"],"e":"Lors de l'hommage, le vassal promet fidélité et aide. Il reçoit souvent une terre.","a":"C'est une promesse de loyauté."},
+{"k":"vf","q":"Au Moyen Âge, presque tous les enfants allaient à l'école.","r":false,"e":"Peu d'enfants étudiaient. Les enfants de paysans aidaient très tôt aux travaux.","a":"Que faisaient les enfants de paysans ?"},
+{"k":"tri","q":"Qui fait quoi ?","r":{"Paysan":["laboure","garde les bêtes"],"Seigneur":["rend la justice","fait la guerre"],"Moine":["copie des livres"]},"e":"Les moines recopiaient les livres à la main, car l'imprimerie n'existait pas encore.","a":"La justice du domaine appartient au maître."},
+{"k":"qcm","q":"Qui recopiait les livres à la main dans les monastères ?","r":"les moines","f":["les chevaliers","les imprimantes"],"v":"📜","e":"Les moines copistes recopiaient et décoraient les manuscrits.","a":"Ils vivaient dans les monastères."},
+{"k":"txt","q":"Comment appelle-t-on le guerrier à cheval, en armure ?","r":["chevalier","un chevalier","le chevalier"],"e":"Le chevalier combat à cheval et appartient souvent à la noblesse.","a":"Le mot vient de « cheval »."},
+{"k":"ordre","q":"Devenir chevalier : range les étapes.","r":["page","écuyer","chevalier"],"e":"Le jeune garçon noble est d'abord page, puis écuyer, avant d'être adoubé chevalier.","a":"L'écuyer porte les armes d'un chevalier."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les fêtes où les chevaliers s'affrontent pour s'entraîner ?","r":"des tournois","f":["des foires","des moissons"],"v":"🛡️","e":"Les tournois montrent l'adresse et le courage des chevaliers devant un public.","a":"On emploie encore ce mot en sport."},
+{"k":"vf","q":"Les dessins d'un blason permettaient de reconnaître un chevalier en armure.","r":true,"e":"Le casque cachait le visage : les couleurs et les dessins indiquaient qui il était.","a":"Peut-on voir le visage sous un casque fermé ?"},
+{"k":"txt","q":"Comment appelle-t-on le casque qui couvre toute la tête du chevalier ?","r":["heaume","un heaume","le heaume"],"e":"Le heaume protège la tête et le visage pendant le combat.","a":"On dit « casque » aujourd'hui, mais ce mot-là est ancien."},
+{"k":"tri","q":"Protéger ou attaquer ?","r":{"Protège":["cotte de mailles","écu"],"Attaque":["lance","épée"]},"e":"L'écu est le bouclier du chevalier ; la cotte de mailles couvre son corps.","a":"Qu'est-ce que le chevalier porte pour ne pas être blessé ?"},
+{"k":"paires","q":"Relie le personnage à ce qu'il fait.","r":[["troubadour","compose des chansons"],["jongleur","amuse le public"],["écuyer","sert un chevalier"]],"v":"🎵","e":"Les fêtes et les châteaux accueillaient poètes, musiciens et amuseurs.","a":"Le troubadour est un poète."},
+{"k":"mot","q":"Touche les deux choses qui protègent le corps du chevalier.","p":"Gauvain prend sa lance, puis met ses gantelets et ses jambières.","r":["gantelets","jambières"],"e":"Les gantelets protègent les mains, les jambières protègent les jambes. La lance sert à attaquer.","a":"Qu'est-ce qui se porte pour ne pas être blessé ?"}
+],
+[
+{"k":"qcm","q":"Comment s'appelle la cérémonie qui fait d'un jeune un chevalier ?","r":"l'adoubement","f":["le sacre","le baptême"],"e":"Lors de l'adoubement, on remet au nouveau chevalier ses armes.","a":"Le sacre, lui, concerne les rois."},
+{"k":"vf","q":"Des bourgeois ont obtenu des libertés pour gérer leur ville.","r":true,"e":"Certaines villes obtiennent une charte qui leur donne des droits face au seigneur.","a":"Les villes riches voulaient décider par elles-mêmes."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["bourgeois","habitant d'une ville"],["charte","texte donnant des droits"],["foire","grand marché"],["pèlerin","voyageur religieux"]],"e":"Ces mots décrivent la vie des villes et des routes médiévales.","a":"Le pèlerin marche vers un lieu saint."},
+{"k":"qcm","q":"Quel style d'église a des murs épais et des arcs en demi-cercle ?","r":"le style roman","f":["le style gothique","le style moderne"],"e":"Le roman est massif avec des arcs ronds. Le gothique monte plus haut, avec des arcs brisés.","a":"Le gothique a des arcs pointus."},
+{"k":"txt","q":"Quel style de cathédrale a des arcs brisés et de grands vitraux ?","r":["gothique","le gothique","style gothique"],"e":"L'art gothique permet des voûtes hautes et de grandes fenêtres.","a":"Ce n'est pas le style roman."},
+{"k":"mot","q":"Touche les deux redevances dues par le paysan.","p":"Il verse le cens au seigneur et la dîme à l'Église.","r":["cens","dîme"],"e":"Le cens est payé au seigneur pour la terre, la dîme va à l'Église.","a":"Cherche ce qui est « versé »."}
+],
+[
+{"k":"qcm","q":"Pourquoi laissait-on une partie des champs en jachère ?","r":"pour que la terre se repose","f":["pour construire un donjon","pour faire des tournois"],"e":"Sans assez d'engrais, la terre s'épuisait : une année sans culture l'aidait à se refaire.","a":"Que se passe-t-il si l'on cultive toujours la même terre ?"},
+{"k":"vf","q":"Les moulins du Moyen Âge pouvaient tourner grâce à l'eau ou au vent.","r":true,"e":"La force de la rivière ou du vent faisait tourner la meule qui écrasait le grain.","a":"Quelles forces de la nature peuvent pousser une roue ?"},
+{"k":"txt","q":"Comment appelle-t-on la tour d'une ville dont la cloche appartient aux habitants ?","r":["beffroi","le beffroi","un beffroi"],"v":"🔔","e":"Le beffroi montre que la ville a des droits : sa cloche appelle les habitants.","a":"On en voit beaucoup dans le nord de la France."},
+{"k":"ordre","q":"Devenir maître artisan : range les étapes.","r":["apprenti","compagnon","maître"],"e":"L'apprenti apprend, le compagnon travaille contre un salaire, le maître dirige son atelier.","a":"Qui débute dans le métier ?"},
+{"k":"paires","q":"Relie le lieu de la ville à son usage.","r":[["halles","marché couvert"],["parvis","place devant l'église"],["remparts","défense de la ville"],["atelier","travail de l'artisan"]],"e":"La ville du Moyen Âge a des lieux pour vendre, prier, se défendre et fabriquer.","a":"Pense à ce qui protège la ville des attaques."},
+{"k":"tri","q":"Travail des champs ou métier de la ville ?","r":{"Champs":["labourer","moissonner"],"Ville":["tisser le drap","changer la monnaie"]},"e":"La campagne nourrit ; la ville fabrique et commerce.","a":"Où trouve-t-on les boutiques ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi les villes attirent-elles des gens au Moyen Âge ?","r":"on y commerce et on y trouve des métiers","f":["on n'y travaille jamais","il y a des usines"],"e":"Les marchés, foires et ateliers offrent du travail. Les usines n'existaient pas encore.","a":"Pense aux foires et aux artisans."},
+{"k":"ordre","q":"Range ces personnes selon l'obéissance : de celui qui commande à celui qui obéit.","r":["le roi","le seigneur","le paysan"],"e":"Le seigneur est le vassal d'un plus puissant ; le paysan dépend de son seigneur.","a":"Qui est tout en haut ?"},
+{"k":"vf","q":"Une cathédrale pouvait demander plus d'un siècle de travaux.","r":true,"e":"Sans machines modernes, la construction durait souvent très longtemps.","a":"Tout était fait à la force des bras et avec des machines en bois."},
+{"k":"txt","q":"Comment appelle-t-on l'ensemble des terres gouvernées par un seigneur ?","r":["seigneurie","la seigneurie","une seigneurie"],"e":"La seigneurie comprend les terres du seigneur et celles cultivées par les paysans.","a":"Le mot vient de « seigneur »."},
+{"k":"qcm","q":"Vers quelle ville d'Espagne partaient beaucoup de pèlerins ?","r":"Saint-Jacques-de-Compostelle","f":["Versailles","Amsterdam"],"e":"Saint-Jacques-de-Compostelle était un grand lieu de pèlerinage.","a":"Le symbole de ce chemin est une coquille."},
+{"k":"tri","q":"Campagne ou ville ?","r":{"Campagne":["moisson","troupeau"],"Ville":["échoppes","corporation"]},"e":"Les échoppes sont des boutiques ; la corporation regroupe les gens d'un même métier.","a":"Les métiers organisés sont en ville."}
+],
+[
+{"k":"qcm","q":"Vers l'an mil, comment sont construits beaucoup de châteaux ?","r":"en bois, sur une butte de terre","f":["en béton armé","en verre et en acier"],"e":"Beaucoup sont alors des tours de bois sur une butte appelée motte. La pierre se répand peu à peu.","a":"Quel matériau se trouve et se travaille facilement ?"},
+{"k":"vf","q":"Le roi Louis IX, appelé Saint Louis, voulait rendre une justice équitable.","r":true,"v":"🌳","e":"Un récit célèbre le montre assis sous un chêne à Vincennes, écoutant ses sujets.","a":"Un roi pouvait-il aussi écouter les plaintes et juger ?"},
+{"k":"ordre","q":"Tu entres dans le château : dans quel ordre passes-tu à ces endroits ?","r":["le pont-levis","la porte","la cour","le donjon"],"e":"On franchit le pont, puis la porte, on arrive dans la cour et on atteint enfin le donjon.","a":"Imagine que tu arrives à pied de l'extérieur."},
+{"k":"qcm","q":"Comment appelle-t-on celui qui reçoit la fidélité d'un vassal ?","r":"le suzerain","f":["l'apprenti","le copiste"],"e":"Le suzerain protège son vassal et lui confie souvent une terre, appelée fief.","a":"Il est au-dessus du vassal."},
+{"k":"txt","q":"Comment appelle-t-on la terre qu'un suzerain confie à son vassal ?","r":["fief","un fief","le fief"],"e":"Le fief permet au vassal de vivre et de s'équiper pour servir son suzerain.","a":"Un mot de quatre lettres."},
+{"k":"mot","q":"Touche les deux choses que le vassal promet à son suzerain.","p":"À genoux, le jeune seigneur promet aide et fidélité.","r":["aide","fidélité"],"e":"Lors de l'hommage, le vassal s'engage à aider et à rester loyal.","a":"Cherche ce qui est promis."}
+]
+]},
+{"id":"rois","titre":"Au temps des rois","icone":"⚜️","lecon":[{"titre":"La monarchie","texte":"Dans une monarchie, un roi dirige le royaume. En France, le trône passe de père en fils.","exemple":"Louis XIV succède à son père Louis XIII."},{"titre":"Trois ordres","texte":"La société est divisée en trois ordres. Le clergé et la noblesse ont des privilèges.","exemple":"Le tiers état réunit la grande majorité des Français."}],"niveaux":[
+[
+{"k":"qcm","q":"Comment appelle-t-on un pays dirigé par un roi ?","r":"une monarchie","f":["une république","une mairie"],"e":"Dans une monarchie, le pouvoir appartient à un roi ou à une reine.","a":"Le mot commence par « mon »."},
+{"k":"vf","q":"Louis XIV est surnommé le Roi-Soleil.","r":true,"v":"☀️","e":"Il prend le Soleil pour emblème, pour montrer qu'il est au centre de tout.","a":"Pense à son emblème."},
+{"k":"paires","q":"Relie chaque roi à un souvenir.","r":[["François Ier","Marignan"],["Henri IV","édit de Nantes"],["Louis XIV","Versailles"]],"e":"Marignan (1515), l'édit de Nantes (1598) et Versailles sont trois grands repères.","a":"Versailles va avec le Roi-Soleil."},
+{"k":"qcm","q":"Quels sont les trois ordres ?","r":"clergé, noblesse, tiers état","f":["maires, juges, élèves","Gaulois, Francs, Romains"],"e":"La société d'Ancien Régime distingue ceux qui prient, les nobles et tous les autres.","a":"L'un des ordres réunit les religieux."},
+{"k":"txt","q":"Quel bijou de tête est le symbole du roi ?","r":["couronne","la couronne","une couronne"],"v":"👑","e":"La couronne est un symbole du pouvoir royal.","a":"On la pose sur la tête lors du sacre."},
+{"k":"vf","q":"Les rois de France étaient élus par tous les Français.","r":false,"e":"La couronne se transmettait par la naissance, en général au fils aîné.","a":"Comment devenait-on roi ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on le siège sur lequel le roi est assis pour les cérémonies ?","r":"le trône","f":["le banc d'école","le tabouret de cuisine"],"v":"👑","e":"Le trône est un symbole du pouvoir royal.","a":"On dit aussi qu'un roi y « monte » quand il commence à régner."},
+{"k":"vf","q":"Une reine peut être l'épouse d'un roi.","r":true,"v":"👸","e":"En France, les reines étaient les épouses des rois ; elles ne régnaient pas en leur nom.","a":"Comment appelle-t-on la femme d'un roi ?"},
+{"k":"txt","q":"Comment appelle-t-on le territoire gouverné par un roi ?","r":["royaume","un royaume","le royaume"],"e":"Le royaume de France s'est agrandi au fil des siècles.","a":"Le mot est de la même famille que « roi »."},
+{"k":"paires","q":"Relie le symbole à son nom.","r":[["👑","couronne"],["⚜️","fleur de lys"],["🏰","château"]],"e":"La fleur de lys est l'emblème des rois de France.","a":"La fleur de lys a trois pétales."},
+{"k":"tri","q":"Roi de France ou autre personnage ?","r":{"Roi de France":["François Ier","Louis XIV"],"Pas un roi":["Molière","Colbert"]},"e":"Molière écrivait du théâtre et Colbert était ministre.","a":"Lesquels ont porté la couronne ?"},
+{"k":"qcm","q":"Qui devient roi en général à la mort du roi de France ?","r":"son fils aîné","f":["son jardinier","le plus riche marchand"],"e":"La couronne se transmet dans la famille royale, d'abord au fils aîné.","a":"Le pouvoir reste dans la famille."}
+],
+[
+{"k":"qcm","q":"En quelle année François Ier gagne-t-il la bataille de Marignan ?","r":"1515","f":["1789","800"],"e":"En 1515, l'année où il devient roi, François Ier gagne à Marignan, en Italie.","a":"La date a deux fois le même nombre."},
+{"k":"vf","q":"François Ier a fait venir Léonard de Vinci en France.","r":true,"v":"🎨","e":"Léonard de Vinci arrive en 1516 et termine sa vie à Amboise.","a":"Ce roi aimait les artistes."},
+{"k":"tri","q":"Range selon l'ordre.","r":{"Clergé":["évêque","curé"],"Noblesse":["duc","comte"],"Tiers état":["paysan","marchand"]},"e":"Évêques et curés sont du clergé, ducs et comtes de la noblesse, les autres du tiers état.","a":"Les religieux forment le clergé."},
+{"k":"txt","q":"Comment s'appelle l'ordre des religieux ?","r":["clergé","le clergé"],"e":"Le clergé est l'ordre de ceux qui prient.","a":"Le mot ressemble à « clerc »."},
+{"k":"qcm","q":"Quel grand château de la Loire François Ier a-t-il fait construire ?","r":"Chambord","f":["Versailles","Carcassonne"],"e":"Chambord, commencé en 1519, est célèbre pour son escalier à double hélice.","a":"Ce château est près de la Loire."},
+{"k":"ordre","q":"Range ces rois du plus ancien au plus récent.","r":["François Ier","Henri IV","Louis XIV","Louis XVI"],"e":"François Ier (1515), Henri IV (1589), Louis XIV (1643), Louis XVI (1774).","a":"Le numéro 14 vient avant le numéro 16."}
+],
+[
+{"k":"qcm","q":"Quel titre portait le fils aîné du roi, destiné à lui succéder ?","r":"le dauphin","f":["le vassal","le bourgeois"],"e":"L'héritier du trône de France était appelé le dauphin.","a":"Le vassal sert un seigneur, le bourgeois vit en ville."},
+{"k":"vf","q":"Un roi de France pouvait créer de nouveaux impôts pour payer ses guerres.","r":true,"v":"💰","e":"Les guerres coûtent cher : le roi levait des impôts pour payer les soldats et les armes.","a":"Qui paie les soldats du roi ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["sceptre","bâton de pouvoir"],["cour","entourage du roi"],["carrosse","voiture à chevaux"]],"e":"Le sceptre montre l'autorité, la cour vit près du roi et le carrosse le transporte.","a":"Lequel a des roues ?"},
+{"k":"txt","q":"Quel roi de France avait pour emblème la salamandre ?","r":["François Ier","François 1er","François 1","François"],"v":"🦎","e":"La salamandre de François Ier est sculptée à Chambord et à Fontainebleau.","a":"C'est le roi de la bataille de Marignan."},
+{"k":"tri","q":"Château ou impôt ?","r":{"Château":["Fontainebleau","Versailles"],"Impôt":["la taille","la gabelle"]},"e":"La gabelle est l'impôt sur le sel ; la taille est un impôt sur les personnes ou les terres.","a":"Lesquels sont des lieux où l'on peut entrer ?"},
+{"k":"ordre","q":"Range ces rois du plus ancien au plus récent.","r":["Louis XIII","Louis XIV","Louis XV"],"e":"Louis XIII est le père de Louis XIV, et Louis XV est l'arrière-petit-fils de Louis XIV.","a":"Les numéros donnent l'ordre."}
+],
+[
+{"k":"qcm","q":"Quel texte d'Henri IV permet aux protestants de pratiquer leur religion ?","r":"l'édit de Nantes","f":["le Code civil","l'ordonnance de Moulins"],"e":"L'édit de Nantes (1598) ramène la paix après les guerres de Religion.","a":"Il porte le nom d'une ville de l'Ouest."},
+{"k":"vf","q":"Les guerres de Religion opposaient catholiques et protestants.","r":true,"e":"Au XVIe siècle, ces deux groupes de chrétiens se sont affrontés en France.","a":"Ce sont deux façons d'être chrétien."},
+{"k":"qcm","q":"Quel texte impose le français dans les actes officiels en 1539 ?","r":"l'ordonnance de Villers-Cotterêts","f":["l'édit de Nantes","la Déclaration des droits"],"e":"François Ier décide que les actes de justice seront écrits en français et non en latin.","a":"Son nom est celui d'une petite ville."},
+{"k":"paires","q":"Relie le roi à un de ses choix.","r":[["François Ier","français officiel"],["Henri IV","paix religieuse"],["Louis XIV","cour à Versailles"]],"e":"Chaque règne a marqué le royaume à sa manière.","a":"La paix religieuse vient avec l'édit de Nantes."},
+{"k":"txt","q":"Quel ministre d'Henri IV a encouragé l'agriculture ?","r":["Sully"],"e":"Sully disait que le labourage et le pâturage faisaient la richesse de la France.","a":"Son nom a cinq lettres et commence par S."},
+{"k":"ordre","q":"La vie d'Henri IV : range les moments.","r":["naissance à Pau","il devient roi de France","édit de Nantes","il est assassiné"],"e":"Né en 1553, roi en 1589, édit de Nantes en 1598, assassiné en 1610.","a":"L'édit est signé pendant son règne."}
+],
+[
+{"k":"qcm","q":"Quel produit, utile pour conserver les aliments, était taxé par la gabelle ?","r":"le sel","f":["le miel","le lait"],"v":"🧂","e":"La gabelle était un impôt sur le sel, très mal supporté.","a":"Sans réfrigérateur, comment gardait-on la viande ?"},
+{"k":"vf","q":"Henri IV était roi de Navarre avant de devenir roi de France.","r":true,"e":"La Navarre est un petit royaume proche des Pyrénées.","a":"Il est né à Pau, près des Pyrénées."},
+{"k":"txt","q":"Quel cardinal était le principal ministre de Louis XIII ?","r":["Richelieu","cardinal de Richelieu","de Richelieu"],"e":"Richelieu a aidé Louis XIII à renforcer l'autorité royale.","a":"Une aile du musée du Louvre porte son nom."},
+{"k":"paires","q":"Relie l'artiste à son art sous Louis XIV.","r":[["Le Nôtre","les jardins"],["Lully","la musique"],["Le Brun","la peinture"]],"e":"Le roi s'entourait des meilleurs artistes pour briller à Versailles.","a":"Le Nôtre a dessiné des allées et des bassins."},
+{"k":"qcm","q":"Quel âge avait Louis XIV quand il est devenu roi ?","r":"4 ans","f":["20 ans","35 ans"],"e":"Son père meurt en 1643 : le petit Louis n'a pas encore 5 ans.","a":"Il était trop jeune pour gouverner lui-même."},
+{"k":"tri","q":"Au temps de François Ier ou de Louis XIV ?","r":{"François Ier":["Léonard de Vinci","Marignan"],"Louis XIV":["Molière","Vauban"]},"e":"François Ier règne au XVIe siècle, Louis XIV aux XVIIe et XVIIIe siècles.","a":"Lequel des deux rois a connu la Renaissance ?"}
+],
+[
+{"k":"qcm","q":"Quel ordre payait l'impôt royal appelé la taille ?","r":"le tiers état","f":["la noblesse","le clergé"],"e":"La noblesse et le clergé avaient des privilèges et ne payaient pas la taille.","a":"C'est l'ordre sans privilèges."},
+{"k":"vf","q":"Les nobles avaient des privilèges, c'est-à-dire des avantages réservés.","r":true,"e":"Ils étaient exemptés de certains impôts et avaient des droits particuliers.","a":"Un privilège est un avantage."},
+{"k":"qcm","q":"Comment appelle-t-on la cérémonie religieuse qui couronne un roi ?","r":"le sacre","f":["l'adoubement","l'élection"],"e":"Le sacre, souvent à Reims, montre que le roi tient son pouvoir de Dieu.","a":"Ce mot ressemble à « sacré »."},
+{"k":"txt","q":"Dans quelle ville avait lieu en général le sacre des rois de France ?","r":["Reims","à Reims"],"e":"La plupart des rois de France ont été sacrés à la cathédrale de Reims.","a":"C'est là que Clovis avait été baptisé."},
+{"k":"tri","q":"Qui paie la taille ?","r":{"La paie":["laboureur","artisan"],"Ne la paie pas":["marquis","évêque"]},"e":"Le marquis est noble et l'évêque appartient au clergé : ils sont privilégiés.","a":"Cherche qui est du tiers état."},
+{"k":"mot","q":"Touche le groupe de personnes le plus nombreux.","p":"La noblesse, le clergé et les paysans vivent sous l'autorité royale.","r":["paysans"],"e":"Les paysans, membres du tiers état, formaient la plus grande partie de la population.","a":"Qui travaillait la terre ?"}
+],
+[
+{"k":"qcm","q":"Quelle institution chargée de la langue française est créée en 1635 ?","r":"l'Académie française","f":["l'Assemblée nationale","l'UNICEF"],"e":"Richelieu fonde l'Académie française, qui rédige un dictionnaire.","a":"Ses membres se réunissent pour parler des mots."},
+{"k":"vf","q":"Le règne de Louis XIV a duré plus de 70 ans.","r":true,"e":"Il est roi de 1643 à 1715, soit 72 ans.","a":"Calcule entre 1643 et 1715."},
+{"k":"txt","q":"Quel auteur de contes, comme Le Chat botté, a vécu sous Louis XIV ?","r":["Perrault","Charles Perrault"],"v":"🐱","e":"Charles Perrault publie ses contes en 1697.","a":"Il a aussi écrit une version de Cendrillon."},
+{"k":"paires","q":"Relie le monument à sa description.","r":[["Chambord","château de la Loire"],["Invalides","abri des soldats blessés"],["canal du Midi","voie d'eau du Sud"]],"e":"Les Invalides et le canal du Midi datent du règne de Louis XIV.","a":"« Invalide » désigne quelqu'un qui ne peut plus combattre."},
+{"k":"ordre","q":"La vie de Louis XIV : range les moments.","r":["sa naissance","il devient roi","il gouverne sans premier ministre","il s'installe à Versailles"],"e":"Né en 1638, roi en 1643, il gouverne lui-même à partir de 1661 et s'installe à Versailles en 1682.","a":"Il était encore enfant quand il est devenu roi."},
+{"k":"mot","q":"Touche les deux objets que le nouveau roi reçoit.","p":"Au sacre, le roi reçoit une couronne et un sceptre.","r":["couronne","sceptre"],"e":"La couronne et le sceptre montrent que le roi commande le royaume.","a":"Cherche les objets du pouvoir."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on le pouvoir d'un roi qui décide de tout ?","r":"la monarchie absolue","f":["la démocratie","la république"],"e":"Louis XIV veut concentrer tous les pouvoirs : faire les lois, juger, commander.","a":"« Absolu » veut dire sans partage."},
+{"k":"vf","q":"Louis XIV a supprimé l'édit de Nantes en 1685.","r":true,"e":"Il veut une seule religion dans le royaume : beaucoup de protestants quittent alors la France.","a":"Ce roi voulait l'unité religieuse."},
+{"k":"paires","q":"Relie l'homme à son activité sous Louis XIV.","r":[["Colbert","ministre"],["Molière","théâtre"],["La Fontaine","fables"],["Vauban","fortifications"]],"e":"Le règne de Louis XIV est riche en artistes et en serviteurs de l'État.","a":"La Fontaine a écrit « Le Corbeau et le Renard »."},
+{"k":"qcm","q":"Pourquoi Louis XIV fait-il venir les nobles à Versailles ?","r":"pour mieux les surveiller","f":["pour les faire labourer","pour leur donner le pouvoir"],"e":"À la cour, les nobles dépendent des faveurs du roi et complotent moins facilement.","a":"Près du roi, peut-on lui désobéir facilement ?"},
+{"k":"txt","q":"Comment appelle-t-on l'ensemble des personnes qui vivent autour du roi ?","r":["cour","la cour"],"e":"La cour réunit la famille royale, les nobles et les serviteurs.","a":"Un mot de quatre lettres."},
+{"k":"ordre","q":"Range ces événements.","r":["victoire de Marignan","édit de Nantes","révocation de l'édit"],"e":"Marignan (1515), édit de Nantes (1598), puis sa révocation (1685).","a":"Pour supprimer un texte, il faut d'abord qu'il existe."}
+],
+[
+{"k":"qcm","q":"Qu'a fait Louis XIV à partir de 1661, à la mort de Mazarin ?","r":"il a gouverné sans premier ministre","f":["il a quitté la France","il a organisé une élection"],"e":"Le jeune roi décide de diriger lui-même les affaires du royaume.","a":"C'est le début de son pouvoir personnel."},
+{"k":"vf","q":"Colbert a encouragé la création de manufactures pour moins acheter à l'étranger.","r":true,"v":"🧵","e":"Les manufactures produisaient en France des tapisseries, des glaces ou des draps.","a":"Pourquoi fabriquer soi-même ce qu'on achetait ailleurs ?"},
+{"k":"txt","q":"Comment appelle-t-on la personne qui gouverne tant que le roi est trop jeune ?","r":["régent","régente","un régent","une régente"],"e":"La période où elle gouverne s'appelle la régence.","a":"Le mot est proche de « régner »."},
+{"k":"tri","q":"Pouvoir du roi absolu ou droit d'un citoyen d'aujourd'hui ?","r":{"Roi absolu":["décider seul les lois","déclarer seul la guerre"],"Citoyen d'aujourd'hui":["voter","élire un député"]},"e":"Aujourd'hui, les citoyens choisissent ceux qui les représentent.","a":"Qui décidait sans demander l'avis du peuple ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["régence","roi trop jeune"],["manufacture","grand atelier"],["courtisan","vit près du roi"],["impôt","argent dû à l'État"]],"e":"Pendant une régence, une autre personne gouverne à la place du roi trop jeune.","a":"Dans « courtisan », tu entends « cour »."},
+{"k":"ordre","q":"D'Henri IV à Louis XIII : range ce qui se passe.","r":["Henri IV est assassiné","sa veuve gouverne","Richelieu est ministre"],"e":"À la mort d'Henri IV en 1610, Marie de Médicis gouverne pour le jeune Louis XIII. Richelieu arrive plus tard.","a":"Au début, le nouveau roi est encore un enfant."}
+],
+[
+{"k":"qcm","q":"Qui gouverne au début du règne du très jeune Louis XIV ?","r":"sa mère avec le cardinal Mazarin","f":["Henri IV","Colbert tout seul"],"e":"Anne d'Autriche est régente et Mazarin dirige le gouvernement jusqu'à sa mort en 1661.","a":"Un cardinal joue un grand rôle."},
+{"k":"txt","q":"En quelle année Henri IV signe-t-il l'édit de Nantes ?","r":["1598"],"e":"L'édit de Nantes est signé en 1598.","a":"C'est à la toute fin du XVIe siècle."},
+{"k":"vf","q":"Henri IV était protestant avant de devenir catholique.","r":true,"e":"Il se convertit en 1593 pour être accepté comme roi par la majorité des Français.","a":"Il connaissait les deux religions."},
+{"k":"tri","q":"À quel roi se rapporte chaque élément ?","r":{"François Ier":["Marignan","Chambord"],"Louis XIV":["Roi-Soleil","galerie des Glaces"]},"e":"Chambord est lié à François Ier, la galerie des Glaces au palais de Louis XIV.","a":"La galerie des Glaces est à Versailles."},
+{"k":"qcm","q":"D'après les rois, d'où venait leur pouvoir ?","r":"de Dieu","f":["d'un vote du peuple","d'un concours"],"e":"C'est la monarchie de droit divin : le roi dit tenir son pouvoir de Dieu.","a":"Pense à la cérémonie du sacre."},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1515","Marignan"],["1539","français officiel"],["1610","mort d'Henri IV"],["1715","mort de Louis XIV"]],"e":"Ces dates encadrent la monarchie de François Ier à Louis XIV.","a":"Le règne du Roi-Soleil se termine au XVIIIe siècle."}
+],
+[
+{"k":"qcm","q":"Qui succède à Louis XIV en 1715 ?","r":"son arrière-petit-fils Louis XV","f":["son père Louis XIII","son ministre Colbert"],"e":"Son fils et son petit-fils aîné étant morts avant lui, la couronne passe à Louis XV, âgé de 5 ans.","a":"Le règne très long du roi a vu passer plusieurs générations."},
+{"k":"vf","q":"La société des trois ordres donnait la même place à tous devant l'impôt.","r":false,"e":"Le clergé et la noblesse échappaient à une grande partie des impôts.","a":"Qui avait des privilèges ?"},
+{"k":"txt","q":"Quel ingénieur a fait creuser le canal du Midi ?","r":["Riquet","Pierre-Paul Riquet","Paul Riquet"],"e":"Pierre-Paul Riquet dirige ce grand chantier à partir de 1666.","a":"Son prénom est Pierre-Paul."},
+{"k":"qcm","q":"Comment appelle-t-on la période de renouveau des arts au temps de François Ier ?","r":"la Renaissance","f":["la Préhistoire","l'Antiquité"],"v":"🎨","e":"La Renaissance, venue d'Italie, renouvelle les arts et les savoirs.","a":"Ce mot veut dire « naître de nouveau »."},
+{"k":"ordre","q":"Range ces événements.","r":["Marignan","édit de Nantes","canal du Midi","mort de Louis XIV"],"e":"1515, 1598, travaux du canal à partir de 1666, puis 1715.","a":"Le canal a été creusé sous le Roi-Soleil."},
+{"k":"paires","q":"Relie l'année à l'événement.","r":[["1519","début de Chambord"],["1635","Académie française"],["1685","fin de l'édit de Nantes"],["1682","la cour à Versailles"]],"e":"Ces repères vont de François Ier à Louis XIV.","a":"Chambord appartient au XVIe siècle."}
+]
+]},
+{"id":"explorations","titre":"Les grandes explorations","icone":"🧭","lecon":[{"titre":"De nouveaux outils","texte":"La boussole, la caravelle et de meilleures cartes aident les marins. L'imprimerie diffuse les savoirs.","exemple":"Vers 1450, Gutenberg met au point l'imprimerie en Europe."},{"titre":"Voyages et conquêtes","texte":"Des Européens traversent les océans et conquièrent des terres en Amérique. Les peuples qui y vivaient souffrent beaucoup.","exemple":"En 1492, Christophe Colomb atteint l'Amérique."},{"titre":"La traite","texte":"Des millions d'Africains sont capturés, vendus et réduits en esclavage. C'est un crime contre l'humanité.","exemple":"La France a aboli définitivement l'esclavage en 1848."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel explorateur atteint l'Amérique en 1492 ?","r":"Christophe Colomb","f":["Jules César","Louis Pasteur"],"v":"⛵","e":"Christophe Colomb, parti d'Espagne, atteint des îles d'Amérique en 1492.","a":"Il est parti d'Espagne avec trois navires."},
+{"k":"vf","q":"La boussole indique le nord.","r":true,"v":"🧭","e":"Son aiguille aimantée pointe vers le nord : le marin peut garder son cap.","a":"À quoi sert son aiguille ?"},
+{"k":"paires","q":"Relie l'objet à son utilité.","r":[["boussole","trouver le nord"],["carte","voir les côtes"],["voile","avancer avec le vent"]],"e":"Ces outils permettent de naviguer loin des côtes.","a":"La voile se gonfle."},
+{"k":"qcm","q":"Comment appelle-t-on le navire rapide des explorateurs portugais ?","r":"la caravelle","f":["le paquebot","le sous-marin"],"e":"La caravelle est un bateau à voiles maniable, capable de longs voyages.","a":"Ses voiles lui permettent de remonter contre le vent."},
+{"k":"txt","q":"En quelle année Christophe Colomb atteint-il l'Amérique ?","r":["1492"],"e":"1492 est un grand repère de l'histoire.","a":"C'est à la fin du XVe siècle."},
+{"k":"vf","q":"Personne ne vivait en Amérique avant l'arrivée des Européens.","r":false,"e":"De nombreux peuples y vivaient depuis des milliers d'années, comme les Aztèques et les Incas.","a":"Pense aux Aztèques."}
+],
+[
+{"k":"qcm","q":"Comment les explorateurs traversaient-ils les océans ?","r":"en bateau à voiles","f":["en avion","en train"],"v":"🌊","e":"Au XVe siècle, seuls les navires permettaient de traverser les océans.","a":"Les avions et les trains existaient-ils ?"},
+{"k":"vf","q":"Les voyages en mer pouvaient durer plusieurs mois.","r":true,"e":"Les bateaux avançaient au gré du vent : les traversées étaient longues et difficiles.","a":"Un bateau à voiles est-il très rapide ?"},
+{"k":"txt","q":"Comment appelle-t-on l'ensemble des marins qui travaillent sur un navire ?","r":["équipage","un équipage","l'équipage"],"v":"⚓","e":"L'équipage obéit au capitaine et manœuvre le bateau.","a":"Le mot est proche de « équipe »."},
+{"k":"tri","q":"Sur un navire ou à la ferme ?","r":{"Navire":["ancre","mât"],"Ferme":["charrette","étable"]},"e":"L'ancre retient le bateau et le mât porte les voiles.","a":"Qu'est-ce qui flotte avec le bateau ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["capitaine","chef du navire"],["port","abri des bateaux"],["côte","bord de la terre"]],"e":"Ce vocabulaire sert à raconter les voyages en mer.","a":"Qui donne les ordres à bord ?"},
+{"k":"qcm","q":"Vers quelle direction Colomb a-t-il navigué en quittant l'Europe ?","r":"vers l'ouest","f":["vers le nord","vers l'est"],"e":"Il pensait atteindre l'Asie en faisant le tour de la Terre par l'ouest.","a":"L'Amérique est de quel côté de l'Europe sur la carte ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que Gutenberg a mis au point vers 1450 ?","r":"l'imprimerie à caractères mobiles","f":["la machine à vapeur","le téléphone"],"v":"📖","e":"Grâce à sa presse, on produit des livres bien plus vite qu'en les recopiant.","a":"Cela concerne les livres."},
+{"k":"vf","q":"Colomb pensait avoir atteint les Indes.","r":true,"e":"Il cherchait une route vers l'Asie par l'ouest. C'est pourquoi on a parlé d'« Indiens ».","a":"Quelle région du monde cherchait-il ?"},
+{"k":"qcm","q":"Quel navigateur français explore le Canada en 1534 ?","r":"Jacques Cartier","f":["Vasco de Gama","Louis XIV"],"e":"Envoyé par François Ier, Jacques Cartier explore le golfe du Saint-Laurent.","a":"Il est parti de Saint-Malo."},
+{"k":"paires","q":"Relie le navigateur à son voyage.","r":[["Colomb","vers l'Amérique"],["Vasco de Gama","vers l'Inde"],["Magellan","part autour du monde"],["Cartier","vers le Canada"]],"e":"Ces voyages ont changé la façon de voir le monde.","a":"Magellan est lié au premier tour du monde."},
+{"k":"txt","q":"Quel continent Colomb a-t-il atteint sans le savoir ?","r":["Amérique","l'Amérique"],"e":"Colomb croyait être en Asie, mais il avait atteint l'Amérique.","a":"Il se trouve à l'ouest de l'Europe."},
+{"k":"ordre","q":"Range ces voyages.","r":["Colomb en Amérique","Gama en Inde","Cartier au Canada"],"e":"Colomb (1492), Vasco de Gama (1498), Jacques Cartier (1534).","a":"Colomb ouvre la série."}
+],
+[
+{"k":"qcm","q":"Comment s'appelle le cahier où le capitaine note le voyage jour après jour ?","r":"le journal de bord","f":["le cahier de doléances","le livre de recettes"],"v":"📓","e":"Le journal de bord garde les distances, la météo et les découvertes.","a":"On y écrit chaque jour ce qui se passe sur le bateau."},
+{"k":"vf","q":"La Santa Maria était l'un des navires de Christophe Colomb en 1492.","r":true,"e":"Colomb part avec la Santa Maria, la Niña et la Pinta.","a":"Colomb avait trois navires au nom espagnol."},
+{"k":"txt","q":"Quelles plantes parfumées, comme le poivre, les Européens cherchaient-ils en Asie ?","r":["épices","les épices","des épices"],"e":"Les épices coûtaient très cher : les marchands voulaient une route pour les rapporter.","a":"On en met dans les plats pour donner du goût."},
+{"k":"tri","q":"Épice d'Asie ou métal précieux ?","r":{"Épice":["poivre","cannelle"],"Métal précieux":["or","argent"]},"e":"Ces richesses ont poussé les Européens à prendre la mer.","a":"Lesquels sortent d'une mine ?"},
+{"k":"ordre","q":"Le départ d'un navire : range les actions.","r":["charger les vivres","lever l'ancre","naviguer au large"],"e":"On remplit les cales avant de quitter le port.","a":"Peut-on charger des tonneaux au milieu de l'océan ?"},
+{"k":"qcm","q":"Quel instrument mesurait le temps à bord des navires ?","r":"le sablier","f":["la montre connectée","le thermomètre"],"v":"⏳","e":"On retournait le sablier régulièrement pour compter les heures de service.","a":"Du sable s'écoule à l'intérieur."}
+],
+[
+{"k":"qcm","q":"Qui a mené l'expédition du premier tour du monde commencée en 1519 ?","r":"Magellan","f":["Colomb","Cartier"],"e":"Magellan est mort en route ; Elcano a ramené un bateau en Espagne en 1522.","a":"Un détroit porte son nom."},
+{"k":"vf","q":"Magellan est rentré en Espagne après avoir fait le tour du monde.","r":false,"e":"Il est mort aux Philippines en 1521. Son expédition a été terminée par Elcano.","a":"Le chef a-t-il survécu ?"},
+{"k":"tri","q":"Outil du marin ou de l'imprimeur ?","r":{"Marin":["astrolabe","boussole"],"Imprimeur":["presse","caractères en métal"]},"e":"L'astrolabe aide à se repérer grâce aux astres.","a":"Lesquels servent sur un bateau ?"},
+{"k":"qcm","q":"Quel empire du Mexique est conquis par Cortés ?","r":"l'empire aztèque","f":["l'empire romain","l'empire inca"],"e":"Entre 1519 et 1521, les Espagnols de Cortés détruisent l'empire aztèque.","a":"Sa capitale était Tenochtitlan."},
+{"k":"txt","q":"Quel peuple des montagnes des Andes est conquis par Pizarro ?","r":["Incas","les Incas","inca"],"e":"L'empire inca, au Pérou, est conquis par les Espagnols à partir de 1532.","a":"Son nom a cinq lettres."},
+{"k":"mot","q":"Touche la chose qui a surtout causé la mort de nombreux Amérindiens.","p":"Les Européens apportent des maladies inconnues en Amérique.","r":["maladies"],"e":"La variole et d'autres maladies, ajoutées aux violences, ont fait d'immenses ravages.","a":"Les corps n'y étaient pas habitués."}
+],
+[
+{"k":"qcm","q":"D'après quel navigateur italien l'Amérique a-t-elle été nommée ?","r":"Amerigo Vespucci","f":["Marco Polo","Léonard de Vinci"],"e":"En 1507, des cartographes donnent son prénom à ces terres : ses récits les présentaient comme un monde nouveau pour les Européens.","a":"Il a exploré les côtes d'Amérique du Sud vers 1500."},
+{"k":"vf","q":"Les chevaux existaient déjà chez les Aztèques avant l'arrivée des Espagnols.","r":false,"v":"🐎","e":"Ce sont les Européens qui ont apporté le cheval en Amérique à cette époque.","a":"Les soldats espagnols ont-ils surpris avec leurs montures ?"},
+{"k":"txt","q":"Quel pays actuel occupe les terres de l'ancien empire aztèque ?","r":["Mexique","le Mexique"],"e":"La ville de Mexico est bâtie sur l'ancienne capitale aztèque, Tenochtitlan.","a":"Il se trouve juste au sud des États-Unis."},
+{"k":"paires","q":"Relie le peuple à une réalisation.","r":[["Aztèques","ville sur un lac"],["Incas","routes de montagne"],["Européens","caravelle"]],"e":"Les peuples d'Amérique avaient des villes, des routes et des savoirs avancés.","a":"Les Incas vivaient dans les Andes."},
+{"k":"tri","q":"Venu d'Amérique ou apporté par les Européens ?","r":{"D'Amérique":["haricot","courge"],"Apporté d'Europe":["blé","cheval"]},"e":"Après 1492, plantes et animaux ont voyagé dans les deux sens.","a":"Lesquels les Européens connaissaient-ils déjà ?"},
+{"k":"ordre","q":"Range ces événements.","r":["voyage de Colomb","arrivée de Cortés au Mexique","fondation de Québec"],"e":"1492, puis 1519, puis 1608.","a":"Il faut atteindre l'Amérique avant d'y conquérir ou d'y fonder une ville."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un territoire conquis et dirigé par un pays lointain ?","r":"une colonie","f":["une province romaine libre","une commune"],"e":"Une colonie dépend d'un pays qui l'a conquise et exploite ses richesses.","a":"Le mot commence par « colo »."},
+{"k":"vf","q":"La ville de Québec a été fondée par Champlain en 1608.","r":true,"e":"Samuel de Champlain fonde Québec, au cœur de la Nouvelle-France.","a":"Champlain était un explorateur français."},
+{"k":"paires","q":"Relie le produit venu d'Amérique à son aspect.","r":[["maïs","épi jaune"],["cacao","fève du chocolat"],["pomme de terre","tubercule"],["tomate","fruit rouge"]],"e":"Ces plantes, inconnues en Europe avant 1492, viennent d'Amérique.","a":"Le cacao sert à faire une gourmandise."},
+{"k":"qcm","q":"Quelle plante cultivait-on aux Antilles avec des esclaves ?","r":"la canne à sucre","f":["la betterave","le blé"],"e":"Les plantations de canne à sucre reposaient sur le travail forcé des esclaves.","a":"Elle donne du sucre."},
+{"k":"txt","q":"Comment appelle-t-on une personne privée de liberté, traitée comme une propriété ?","r":["esclave","un esclave"],"e":"Un esclave pouvait être vendu et forcé à travailler sans salaire.","a":"Le mot commence par « es »."},
+{"k":"ordre","q":"Range le commerce dit triangulaire, en partant d'Europe.","r":["départ d'Europe","captifs en Afrique","vente en Amérique","retour avec du sucre"],"e":"Les navires allaient d'Europe en Afrique, puis en Amérique, puis revenaient chargés de produits.","a":"Trois continents forment un triangle."}
+],
+[
+{"k":"qcm","q":"Quelle maladie frappait les marins privés de fruits frais ?","r":"le scorbut","f":["la carie","le rhume des foins"],"v":"🍋","e":"Le scorbut vient d'un manque de vitamine C, présente dans les fruits et légumes frais.","a":"Elle vient d'un manque dans l'alimentation."},
+{"k":"vf","q":"Bartolomeu Dias a contourné le sud de l'Afrique avant le voyage de Colomb.","r":true,"e":"En 1488, il double le cap de Bonne-Espérance et ouvre la voie vers l'Inde.","a":"Compare 1488 et 1492."},
+{"k":"txt","q":"Comment appelle-t-on les Espagnols partis conquérir des terres en Amérique ?","r":["conquistadors","les conquistadors","conquistador","des conquistadors","conquistadores"],"e":"Les conquistadors, comme Cortés et Pizarro, ont conquis de grands empires.","a":"Le mot espagnol ressemble au mot « conquête »."},
+{"k":"paires","q":"Relie le souverain à son peuple ou à son pays.","r":[["Moctezuma","Aztèques"],["Atahualpa","Incas"],["Isabelle","Espagne"]],"e":"Moctezuma et Atahualpa gouvernaient les deux grands empires conquis.","a":"Isabelle a financé Colomb."},
+{"k":"tri","q":"Avant ou après le voyage de 1492 ?","r":{"Avant 1492":["imprimerie de Gutenberg","voyage de Dias"],"Après 1492":["Cartier au Canada","conquête des Incas"]},"e":"L'imprimerie date d'environ 1450 et Dias de 1488.","a":"Cherche les dates les plus anciennes."},
+{"k":"mot","q":"Touche les deux aliments frais qui protègent du scorbut.","p":"Les marins qui mangent des citrons et des oranges guérissent.","r":["citrons","oranges"],"e":"Ces fruits sont riches en vitamine C.","a":"Cherche ce qui se mange."}
+],
+[
+{"k":"qcm","q":"Qu'appelle-t-on la traite atlantique ?","r":"le commerce d'Africains réduits en esclavage","f":["la pêche à la morue","la vente de livres"],"e":"Des millions d'hommes, de femmes et d'enfants ont été déportés d'Afrique vers l'Amérique.","a":"Elle traverse l'océan Atlantique et concerne des êtres humains."},
+{"k":"vf","q":"Des esclaves se sont révoltés contre leur condition.","r":true,"e":"Il y eut des fuites et des révoltes, par exemple à Saint-Domingue en 1791.","a":"Les personnes acceptent-elles d'être privées de liberté ?"},
+{"k":"qcm","q":"Quel texte de 1685 organise l'esclavage dans les colonies françaises ?","r":"le Code noir","f":["l'édit de Nantes","le Code de la route"],"e":"Le Code noir considérait les esclaves comme des biens. Il est aujourd'hui jugé inhumain.","a":"C'est un « code », un recueil de règles."},
+{"k":"txt","q":"En quelle année la France abolit-elle définitivement l'esclavage ?","r":["1848"],"e":"Après une première abolition en 1794, puis un rétablissement en 1802, l'abolition de 1848 est définitive.","a":"C'est au milieu du XIXe siècle."},
+{"k":"tri","q":"Ville de départ de navires négriers ou région d'arrivée ?","r":{"Port français":["Nantes","Bordeaux"],"Antilles":["Martinique","Guadeloupe"]},"e":"Nantes et Bordeaux armaient des navires ; les Antilles recevaient les captifs.","a":"Les Antilles sont des îles d'Amérique."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["traite","commerce de captifs"],["abolition","suppression"],["plantation","grande exploitation"]],"e":"Abolir signifie supprimer par la loi.","a":"Une plantation est un grand domaine agricole."}
+],
+[
+{"k":"qcm","q":"Comment appelait-on les esclaves qui s'enfuyaient des plantations ?","r":"les marrons","f":["les corsaires","les vassaux"],"e":"Certains fugitifs formaient des groupes libres dans les forêts et les montagnes.","a":"Les corsaires sont en mer, les vassaux au Moyen Âge."},
+{"k":"vf","q":"Les esclaves recevaient un salaire pour leur travail dans les plantations.","r":false,"e":"Ils étaient forcés de travailler sans être payés et n'étaient pas libres de partir.","a":"Une personne réduite en esclavage est-elle libre ?"},
+{"k":"txt","q":"Quel ancien esclave est devenu un grand chef de la révolte à Saint-Domingue ? Toussaint...","r":["Louverture","L'Ouverture"],"e":"Toussaint Louverture rejoint la révolte en 1791 et en devient l'un des grands chefs.","a":"Son nom fait penser à une porte que l'on ouvre."},
+{"k":"paires","q":"Relie l'étape du commerce triangulaire à ce qu'elle transporte.","r":[["vers l'Afrique","des marchandises"],["vers l'Amérique","des captifs"],["vers l'Europe","sucre et café"]],"e":"Ce commerce enrichissait les armateurs au prix de la liberté de millions de personnes.","a":"D'Europe partaient des tissus, des armes et des objets."},
+{"k":"tri","q":"Privation de liberté ou liberté retrouvée ?","r":{"Privation":["capture","vente forcée"],"Liberté retrouvée":["abolition","affranchissement"]},"e":"Affranchir un esclave, c'est le rendre libre.","a":"Quels mots mettent fin à l'esclavage ?"},
+{"k":"ordre","q":"Range le destin de nombreux captifs.","r":["capture en Afrique","traversée de l'océan","vente en Amérique","travail forcé"],"e":"Des millions de personnes ont subi cette violence.","a":"La traversée vient après la capture."}
+],
+[
+{"k":"qcm","q":"Qui a fortement œuvré pour l'abolition de 1848 ?","r":"Victor Schœlcher","f":["Christophe Colomb","Jacques Cartier"],"e":"Victor Schœlcher a préparé le décret d'abolition du 27 avril 1848.","a":"Des rues et des lycées portent son nom."},
+{"k":"vf","q":"L'imprimerie a aidé les idées à circuler plus vite.","r":true,"e":"Les livres imprimés sont plus nombreux et moins chers que les manuscrits.","a":"Que se passe-t-il quand on peut copier vite ?"},
+{"k":"ordre","q":"Range ces événements.","r":["imprimerie de Gutenberg","voyage de Colomb","Code noir","abolition définitive"],"e":"Vers 1450, puis 1492, 1685 et 1848.","a":"L'abolition est la plus récente."},
+{"k":"qcm","q":"Quel pays finance le voyage de Christophe Colomb ?","r":"l'Espagne","f":["la France","la Russie"],"e":"Les souverains d'Espagne, Isabelle et Ferdinand, financent son expédition.","a":"On parle encore sa langue dans une grande partie de l'Amérique."},
+{"k":"txt","q":"Quel océan Colomb a-t-il traversé ?","r":["Atlantique","l'Atlantique","océan Atlantique"],"e":"Entre l'Europe et l'Amérique s'étend l'océan Atlantique.","a":"Il borde la côte ouest de la France."},
+{"k":"mot","q":"Touche les deux métaux que les conquérants venaient chercher.","p":"Les Espagnols cherchent de l'or et de l'argent en Amérique.","r":["or","argent"],"e":"La recherche de métaux précieux a motivé de nombreuses conquêtes violentes.","a":"Ce sont des métaux précieux."}
+],
+[
+{"k":"qcm","q":"Quel pays est né en 1804 après la révolte de Saint-Domingue ?","r":"Haïti","f":["le Canada","le Pérou"],"e":"Haïti proclame son indépendance le 1er janvier 1804.","a":"C'est un pays des Antilles."},
+{"k":"vf","q":"Le 10 mai, la France rend hommage aux victimes de l'esclavage.","r":true,"e":"Cette journée rappelle la traite, l'esclavage et leurs abolitions.","a":"Un pays peut-il commémorer les victimes d'un crime du passé ?"},
+{"k":"txt","q":"Quel explorateur italien, envoyé par François Ier, longe l'Amérique du Nord en 1524 ?","r":["Verrazzano","Verrazano","Giovanni da Verrazzano"],"e":"Verrazzano explore la côte, jusqu'à la baie de l'actuelle New York.","a":"Un grand pont de New York porte son nom."},
+{"k":"ordre","q":"L'histoire de l'esclavage dans les colonies françaises : range.","r":["Code noir","première abolition","rétablissement","abolition définitive"],"e":"1685, 1794, 1802 puis 1848.","a":"On rétablit seulement ce qui a été supprimé."},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1488","cap de Bonne-Espérance"],["1498","Gama atteint l'Inde"],["1522","fin du tour du monde"],["1534","Cartier au Canada"]],"e":"En moins de cinquante ans, les Européens découvrent de nouvelles routes.","a":"Il faut doubler l'Afrique avant d'atteindre l'Inde."},
+{"k":"tri","q":"Conséquence pour les peuples d'Amérique ou pour l'Europe ?","r":{"Peuples d'Amérique":["terres confisquées","travail forcé"],"Europe":["nouveaux aliments","arrivée d'or"]},"e":"Les conquêtes ont enrichi l'Europe et fait beaucoup souffrir les Amérindiens.","a":"Qui a perdu ses terres ?"}
+]
+]},
+{"id":"revolution","titre":"La Révolution de 1789","icone":"🇫🇷","lecon":[{"titre":"Des difficultés","texte":"En 1789, le royaume manque d'argent et le pain est cher. Le tiers état demande plus de justice.","exemple":"Les Français écrivent leurs plaintes dans des cahiers de doléances."},{"titre":"De grands changements","texte":"Le peuple prend la Bastille, puis les privilèges sont abolis. Une Déclaration proclame des droits.","exemple":"« Les hommes naissent et demeurent libres et égaux en droits. »"}],"niveaux":[
+[
+{"k":"qcm","q":"Qui est roi de France en 1789 ?","r":"Louis XVI","f":["Louis XIV","François Ier"],"e":"Louis XVI règne depuis 1774. Louis XIV est mort en 1715.","a":"Son numéro est 16."},
+{"k":"vf","q":"La Bastille est prise le 14 juillet 1789.","r":true,"v":"🏰","e":"Des Parisiens s'emparent de cette forteresse qui servait de prison.","a":"Pense à la date de la fête nationale."},
+{"k":"txt","q":"Quelle prison les Parisiens prennent-ils le 14 juillet 1789 ?","r":["Bastille","la Bastille"],"e":"La Bastille était un symbole du pouvoir royal.","a":"Elle donne son nom à une place de Paris."},
+{"k":"paires","q":"Relie chaque couleur ou objet à son sens.","r":[["bleu blanc rouge","drapeau français"],["cocarde","insigne rond"],["Marseillaise","hymne"]],"e":"Ces symboles sont nés pendant la Révolution.","a":"Un hymne se chante."},
+{"k":"qcm","q":"Quel aliment de base manquait et coûtait cher en 1789 ?","r":"le pain","f":["le chocolat","la pizza"],"e":"Après de mauvaises récoltes, le pain devient très cher et les familles ont faim.","a":"Il est fait avec du blé."},
+{"k":"vf","q":"Avant la Révolution de 1789, tous les Français avaient les mêmes droits.","r":false,"e":"Le clergé et la noblesse avaient des privilèges que le tiers état n'avait pas.","a":"Pense aux trois ordres."}
+],
+[
+{"k":"qcm","q":"Quelles sont les trois couleurs du drapeau français ?","r":"bleu, blanc, rouge","f":["vert, blanc, rouge","noir, jaune, rouge"],"v":"🇫🇷","e":"Le drapeau tricolore est né pendant la Révolution.","a":"Pense au drapeau accroché à la mairie."},
+{"k":"vf","q":"En 1789, les Français parlaient de leurs problèmes par des messages sur téléphone.","r":false,"v":"✒️","e":"Le téléphone n'existait pas : on écrivait à la main et on discutait dans des réunions.","a":"Le téléphone existait-il ?"},
+{"k":"paires","q":"Relie le mot à l'image.","r":[["pain","🥖"],["prison","⛓️"],["drapeau","🚩"]],"e":"Le pain cher, la prison de la Bastille et le drapeau marquent la Révolution.","a":"L'aliment est le plus facile à reconnaître."},
+{"k":"txt","q":"Comment appelle-t-on le chant national français, né en 1792 ?","r":["la Marseillaise","Marseillaise"],"v":"🎵","e":"La Marseillaise est aujourd'hui l'hymne national.","a":"On l'entend avant les matchs de l'équipe de France."},
+{"k":"tri","q":"Personne ou lieu ?","r":{"Personne":["Louis XVI","Marie-Antoinette"],"Lieu":["Bastille","Versailles"]},"e":"Le roi et la reine vivaient à Versailles ; la Bastille était à Paris.","a":"Lesquels peut-on visiter ?"},
+{"k":"qcm","q":"Dans quelle ville se trouvait la Bastille ?","r":"à Paris","f":["à Marseille","à Lyon"],"e":"La forteresse se trouvait dans l'est de Paris. Elle a été démolie ensuite.","a":"C'est la capitale."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les cahiers où les Français écrivent leurs plaintes ?","r":"les cahiers de doléances","f":["les cahiers de vacances","les livres d'or"],"e":"Dans tout le royaume, on rédige des demandes et des plaintes pour les envoyer au roi.","a":"« Doléances » veut dire plaintes."},
+{"k":"vf","q":"Les États généraux s'ouvrent à Versailles en mai 1789.","r":true,"e":"Louis XVI réunit les représentants des trois ordres pour résoudre la crise d'argent.","a":"Le roi vivait à Versailles."},
+{"k":"ordre","q":"Range les événements de 1789.","r":["États généraux","serment du Jeu de paume","prise de la Bastille","abolition des privilèges"],"e":"Mai, juin, juillet puis août 1789.","a":"Les États généraux ouvrent tout."},
+{"k":"txt","q":"Dans quelle ville se réunissent les États généraux ?","r":["Versailles","à Versailles"],"e":"Les États généraux se tiennent à Versailles, où réside le roi.","a":"Le château du Roi-Soleil."},
+{"k":"qcm","q":"Que jurent les députés au Jeu de paume ?","r":"de donner une constitution à la France","f":["de rentrer chez eux","de couronner un nouveau roi"],"e":"Ils promettent de ne pas se séparer avant d'avoir rédigé une constitution.","a":"Une constitution fixe les règles du pouvoir."},
+{"k":"tri","q":"Privilégiés ou non ?","r":{"Privilégiés":["noble","évêque"],"Tiers état":["boulanger","paysan"]},"e":"La noblesse et le clergé sont privilégiés ; les autres forment le tiers état.","a":"Qui travaille de ses mains ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on la femme qui représente la République française ?","r":"Marianne","f":["Cléopâtre","Jeanne d'Arc"],"e":"On voit le buste de Marianne dans les mairies.","a":"On la voit sur certains timbres."},
+{"k":"vf","q":"Avant 1789, les derniers États généraux remontaient à 1614.","r":true,"e":"Les rois ne les avaient plus réunis depuis 175 ans.","a":"Les rois absolus aimaient-ils demander des avis ?"},
+{"k":"txt","q":"Comment appelle-t-on le bonnet rouge, symbole de liberté ? Le bonnet...","r":["phrygien"],"e":"Marianne porte souvent le bonnet phrygien.","a":"Son nom vient d'une région de l'Antiquité."},
+{"k":"paires","q":"Relie le symbole à ce qu'il est.","r":[["Marianne","visage de la République"],["14 juillet","fête nationale"],["coq","emblème animal"]],"v":"🐓","e":"Ces symboles sont encore utilisés aujourd'hui.","a":"Un coq est un animal."},
+{"k":"ordre","q":"Range les étapes d'un vote aux États généraux.","r":["on se réunit","on débat","on vote"],"e":"On discute d'abord des questions, puis on décide.","a":"Peut-on voter avant d'avoir discuté ?"},
+{"k":"tri","q":"Demande du tiers état ou privilège des nobles ?","r":{"Demande du tiers état":["impôt juste","vote par tête"],"Privilège":["droit de chasse","exemption d'impôts"]},"e":"Le vote par tête aurait donné plus de poids au tiers état, qui avait le plus de députés.","a":"Qui voulait changer les choses ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui est aboli dans la nuit du 4 août 1789 ?","r":"les privilèges","f":["les écoles","le calcul"],"e":"Les députés suppriment les privilèges : l'égalité devant la loi et l'impôt devient la règle.","a":"Ce sont les avantages des nobles et du clergé."},
+{"k":"vf","q":"La Déclaration des droits de l'homme et du citoyen date d'août 1789.","r":true,"e":"Elle est adoptée le 26 août 1789.","a":"Elle vient peu après la fin des privilèges."},
+{"k":"qcm","q":"Selon l'article 1, les hommes naissent et demeurent...","r":"libres et égaux en droits","f":["riches et puissants","nobles ou paysans"],"e":"C'est la phrase la plus célèbre de la Déclaration de 1789.","a":"Deux mots : liberté et égalité."},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["5 mai","États généraux"],["14 juillet","Bastille"],["4 août","fin des privilèges"],["26 août","Déclaration"]],"e":"Toutes ces dates sont de l'année 1789.","a":"Commence par la Bastille."},
+{"k":"txt","q":"Complète la devise : Liberté, Égalité, ...","r":["Fraternité","la fraternité"],"e":"La devise de la République est « Liberté, Égalité, Fraternité ».","a":"Le mot vient de « frère »."},
+{"k":"mot","q":"Touche les deux droits écrits dans cette phrase.","p":"Chacun doit avoir la liberté et la sûreté.","r":["liberté","sûreté"],"e":"La Déclaration cite la liberté, la propriété, la sûreté et la résistance à l'oppression.","a":"Cherche ce que l'on peut « avoir »."}
+],
+[
+{"k":"qcm","q":"Quel ministre des finances, apprécié, est renvoyé par le roi en juillet 1789 ?","r":"Necker","f":["Colbert","Sully"],"e":"Le renvoi de Necker inquiète les Parisiens, quelques jours avant le 14 juillet.","a":"Les deux autres ministres sont d'une époque plus ancienne."},
+{"k":"vf","q":"À l'été 1789, des paysans s'en sont pris à des châteaux.","r":true,"e":"C'est la Grande Peur : alarmés par des rumeurs de brigands, des paysans s'arment, attaquent des châteaux et brûlent les papiers des droits des seigneurs.","a":"Les paysans étaient-ils contents des droits des seigneurs ?"},
+{"k":"txt","q":"Quel général, ami des Américains, commande la garde nationale en 1789 ?","r":["La Fayette","Lafayette"],"e":"La Fayette avait combattu pour l'indépendance des États-Unis.","a":"Il avait traversé l'océan pour aider les Américains."},
+{"k":"paires","q":"Relie le personnage à son rôle.","r":[["Louis XVI","roi"],["Necker","ministre"],["Rouget de Lisle","auteur d'un chant"]],"e":"Rouget de Lisle a composé en 1792 le chant devenu la Marseillaise.","a":"Le ministre s'occupait des finances."},
+{"k":"tri","q":"Événement de 1789 ou d'après 1789 ?","r":{"1789":["Jeu de paume","Grande Peur"],"Après 1789":["Varennes","première République"]},"e":"Varennes date de 1791 et la République de 1792.","a":"La fuite du roi a lieu deux ans après la Bastille."},
+{"k":"qcm","q":"Comment appelait-on les révolutionnaires parisiens portant un pantalon long ?","r":"les sans-culottes","f":["les mousquetaires","les croisés"],"e":"Les nobles portaient la culotte, arrêtée aux genoux ; le peuple portait le pantalon.","a":"Leur nom dit ce qu'ils ne portaient pas."}
+],
+[
+{"k":"qcm","q":"Qui marche sur Versailles en octobre 1789 pour réclamer du pain ?","r":"des femmes de Paris","f":["des chevaliers","des Romains"],"e":"Elles ramènent le roi et sa famille à Paris.","a":"Ce sont des mères qui ont faim."},
+{"k":"vf","q":"En 1791, le roi tente de fuir et il est arrêté à Varennes.","r":true,"e":"Cette fuite fait perdre à Louis XVI la confiance de beaucoup de Français.","a":"Le nom de la ville commence par V."},
+{"k":"qcm","q":"Quelle fête a lieu le 14 juillet 1790 ?","r":"la fête de la Fédération","f":["le sacre du roi","la fête des mères"],"e":"Un an après la Bastille, les Français célèbrent leur unité à Paris.","a":"Elle rassemble des représentants de tout le pays."},
+{"k":"ordre","q":"Range ces événements.","r":["prise de la Bastille","fuite à Varennes","début de la République"],"e":"1789, 1791 puis septembre 1792.","a":"La République vient quand le roi n'a plus le pouvoir."},
+{"k":"txt","q":"En quelle année commence la première République ?","r":["1792"],"e":"La monarchie est abolie en septembre 1792.","a":"Trois ans après 1789."},
+{"k":"tri","q":"Avant ou après 1789 ?","r":{"Ancien Régime":["trois ordres","privilèges"],"Révolution":["droits de l'homme","citoyens"]},"e":"La Révolution remplace des sujets du roi par des citoyens égaux en droits.","a":"Les privilèges sont anciens."}
+],
+[
+{"k":"qcm","q":"Comment la France est-elle découpée à partir de 1790 ?","r":"en départements","f":["en empires","en colonies"],"v":"🗺️","e":"Les départements remplacent les anciennes provinces pour mieux administrer le pays.","a":"Ce découpage existe toujours et chacun a un numéro."},
+{"k":"vf","q":"Le système métrique est né pendant la Révolution.","r":true,"v":"📏","e":"Avant, les unités changeaient d'une région à l'autre. Le mètre a unifié les mesures.","a":"La Révolution voulait les mêmes règles partout."},
+{"k":"txt","q":"Quelle unité de longueur est créée pour être la même dans tout le pays ?","r":["mètre","le mètre"],"e":"Le mètre est devenu l'unité de longueur officielle.","a":"Ta règle en mesure une petite partie."},
+{"k":"paires","q":"Relie avant la Révolution et ce qui le remplace.","r":[["provinces","départements"],["sujets du roi","citoyens"],["mesures variées","système métrique"]],"e":"La Révolution cherche à donner les mêmes règles à tous.","a":"Le citoyen n'est plus le sujet d'un roi."},
+{"k":"ordre","q":"Range ces événements.","r":["Déclaration des droits","création des départements","fuite à Varennes","première République"],"e":"Août 1789, 1790, juin 1791 puis septembre 1792.","a":"La Déclaration est votée l'été de la prise de la Bastille."},
+{"k":"mot","q":"Touche les deux choses que la Révolution veut rendre égales pour tous.","p":"Désormais, la loi et l'impôt concernent tous les Français.","r":["loi","impôt"],"e":"Plus de privilèges : chacun obéit à la même loi et contribue.","a":"Cherche ce qui « concerne » tout le monde."}
+],
+[
+{"k":"qcm","q":"Qui écrit en 1791 une Déclaration des droits de la femme ?","r":"Olympe de Gouges","f":["Jeanne d'Arc","Marie Curie"],"e":"Olympe de Gouges réclame pour les femmes les mêmes droits que pour les hommes.","a":"C'est une femme de lettres de l'époque de la Révolution."},
+{"k":"vf","q":"Après 1789, les femmes obtiennent le droit de vote.","r":false,"e":"Les femmes françaises n'obtiennent le droit de vote qu'en 1944.","a":"Il faudra attendre le XXe siècle."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["constitution","règles du pouvoir"],["député","représentant élu"],["citoyen","membre de la nation"],["abolir","supprimer"]],"e":"Ces mots sont essentiels pour comprendre la Révolution.","a":"Un député représente les autres."},
+{"k":"qcm","q":"Après 1789, qui doit faire les lois ?","r":"des représentants de la nation","f":["le roi tout seul","les évêques seuls"],"e":"La loi exprime la volonté générale : des députés la votent.","a":"Ce n'est plus la monarchie absolue."},
+{"k":"txt","q":"Quel nom porte l'assemblée que forme le tiers état en juin 1789 ?","r":["Assemblée nationale","l'Assemblée nationale"],"e":"Le 17 juin 1789, les députés du tiers état se proclament Assemblée nationale.","a":"Elle parle au nom de la nation."},
+{"k":"ordre","q":"Range ces rois et régimes.","r":["règne de Louis XIV","règne de Louis XVI","première République"],"e":"Louis XIV puis Louis XVI, et la République en 1792.","a":"14 vient avant 16."}
+],
+[
+{"k":"qcm","q":"Qui tient les registres des naissances et des mariages à partir de 1792 ?","r":"la mairie","f":["le seigneur","la corporation"],"v":"📋","e":"L'état civil est confié aux communes. Avant, les registres étaient tenus par les paroisses.","a":"Où déclare-t-on une naissance aujourd'hui ?"},
+{"k":"vf","q":"La Déclaration de 1789 dit que la loi doit être la même pour tous.","r":true,"e":"C'est le principe d'égalité devant la loi.","a":"Que veut dire « égaux en droits » ?"},
+{"k":"txt","q":"Dans quel palais de Paris le roi est-il installé après octobre 1789 ?","r":["Tuileries","les Tuileries","aux Tuileries"],"e":"La famille royale quitte Versailles pour le palais des Tuileries.","a":"Un jardin près du Louvre porte encore ce nom."},
+{"k":"tri","q":"Liberté de 1789 ou règle de l'Ancien Régime ?","r":{"Liberté de 1789":["dire son opinion","être propriétaire"],"Ancien Régime":["payer la dîme","servir son seigneur"]},"e":"La Déclaration protège la liberté et la propriété.","a":"Lesquels sont des obligations envers un maître ou l'Église ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["hymne","chant d'un pays"],["devise","formule d'un pays"],["emblème","image symbole"],["réforme","changement des règles"]],"e":"Ces mots aident à parler des symboles et des changements.","a":"« Liberté, Égalité, Fraternité » est une formule."},
+{"k":"ordre","q":"Octobre 1789 : range les événements.","r":["le pain manque à Paris","des femmes vont à Versailles","le roi part pour Paris"],"e":"La faim provoque la marche, et le roi doit suivre la foule.","a":"Pourquoi les femmes se mettent-elles en route ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi Louis XVI réunit-il les États généraux ?","r":"le royaume manque d'argent","f":["il veut abdiquer","pour fêter un anniversaire"],"e":"L'État est très endetté et le roi veut faire accepter de nouveaux impôts.","a":"Il s'agit d'un problème d'argent."},
+{"k":"txt","q":"Quelle reine, épouse de Louis XVI, était très critiquée ?","r":["Marie-Antoinette","Marie Antoinette"],"e":"Marie-Antoinette, d'origine autrichienne, était impopulaire.","a":"Son prénom est composé."},
+{"k":"vf","q":"La Déclaration de 1789 protège la liberté d'opinion.","r":true,"e":"Nul ne doit être inquiété pour ses opinions, si elles ne troublent pas l'ordre public.","a":"Peut-on penser ce que l'on veut ?"},
+{"k":"tri","q":"Quel droit ou quel abus de l'Ancien Régime ?","r":{"Droit de 1789":["liberté","égalité"],"Abus supprimé":["corvée seigneuriale","privilèges des nobles"]},"e":"La nuit du 4 août met fin aux droits seigneuriaux et aux privilèges.","a":"Lesquels avantagent le seigneur ou les nobles ?"},
+{"k":"qcm","q":"Que rappelle aujourd'hui le 14 juillet ?","r":"1789 et l'unité de la Fédération de 1790","f":["le sacre de Charlemagne","la fin d'une guerre mondiale"],"e":"La fête nationale fait référence à ces deux événements.","a":"Pense à la Bastille."},
+{"k":"paires","q":"Relie l'événement à son lieu.","r":[["serment","Jeu de paume"],["prise d'une prison","Bastille"],["roi arrêté","Varennes"]],"e":"Le Jeu de paume est une salle de Versailles.","a":"La prison était à Paris."}
+],
+[
+{"k":"qcm","q":"Selon la Déclaration de 1789, qu'est-ce que la liberté ?","r":"faire ce qui ne nuit pas aux autres","f":["faire tout ce qu'on veut","obéir au roi en tout"],"e":"L'article 4 fixe une limite : la liberté de chacun s'arrête là où elle nuit à autrui.","a":"Peut-on faire du mal aux autres au nom de la liberté ?"},
+{"k":"vf","q":"La Déclaration des droits de 1789 fait encore partie des textes de référence en France.","r":true,"e":"La Constitution actuelle, de 1958, s'y réfère dans son préambule.","a":"Les droits de 1789 ont-ils disparu ?"},
+{"k":"txt","q":"Quelle assemblée remplace l'Assemblée constituante en 1791 ? L'Assemblée...","r":["législative","Assemblée législative"],"e":"L'Assemblée législative est chargée de faire les lois à partir d'octobre 1791.","a":"Son rôle principal est de faire les lois."},
+{"k":"ordre","q":"Range les régimes et événements.","r":["monarchie absolue","monarchie constitutionnelle","République"],"e":"Le roi décide d'abord seul, puis partage le pouvoir selon une constitution, puis il n'y a plus de roi.","a":"Le pouvoir du roi diminue peu à peu."},
+{"k":"paires","q":"Relie l'année à l'événement.","r":[["1789","prise de la Bastille"],["1790","fête de la Fédération"],["1791","fuite du roi"],["1792","chute de la monarchie"]],"e":"En quatre ans, la France change profondément.","a":"La Fédération fête le premier anniversaire."},
+{"k":"tri","q":"Dans la monarchie constitutionnelle de 1791, qui fait quoi ?","r":{"Assemblée élue":["voter les lois","voter l'impôt"],"Roi":["nommer les ministres","chef de l'exécutif"]},"e":"La Constitution de 1791 partage les pouvoirs entre l'Assemblée et le roi.","a":"Qui représente la nation et vote ?"}
+]
+]}
+]}

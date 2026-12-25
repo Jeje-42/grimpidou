@@ -1,0 +1,394 @@
+{"classe":"ce2","matiere":"anglais","sections":[
+{"id":"me","titre":"Moi et mes goûts","icone":"🙋","lecon":[{"titre":"Mon nom, mon âge","texte":"« My name is Sam. I’m eight. » Pour l’âge, l’anglais utilise « I am » (je suis), pas « j’ai ».","exemple":"I’m eight years old."},{"titre":"J’aime, je n’aime pas","texte":"« I like » veut dire j’aime. « I don’t like » veut dire je n’aime pas.","exemple":"I like dogs. I don’t like spiders."},{"titre":"Poser la question","texte":"« Do you like…? » veut dire « aimes-tu… ? ». On répond « Yes, I do » ou « No, I don’t ».","exemple":"Do you like milk? Yes, I do."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Ton âge","f":["Ton prénom","Ton adresse"],"e":"« How old are you? » veut dire « quel âge as-tu ? ». « Old » : vieux.","a":"La réponse est un nombre.","en":"How old are you?","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « j’aime » ?","r":"I like","f":["I have","I am"],"e":"« I like » veut dire j’aime. « I have » veut dire j’ai.","a":"C’est le mot des petits cœurs sur internet.","v":"❤️"},
+{"k":"vf","q":"« I don’t like » veut dire « je n’aime pas ».","r":true,"e":"Oui : « don’t » sert à dire « ne… pas ».","a":"Cherche le petit mot de la négation.","en":"I don't like"},
+{"k":"vf","q":"Écoute. Cet enfant a huit ans.","r":true,"e":"« I’m eight » : j’ai huit ans.","a":"Écoute le nombre.","en":"I'm eight.","v":"👂"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["I like","j’aime"],["I don’t like","je n’aime pas"],["I have","j’ai"]],"e":"Like : aimer. Don’t : négation. Have : avoir.","a":"Commence par la phrase la plus longue.","en":"I like, I don't like, I have"},
+{"k":"paires","q":"Relie le visage à la phrase.","r":[["😍","I like it."],["🤢","I don’t like it."],["🙋","My name is Ana."]],"e":"Like : j’aime. Don’t like : je n’aime pas. My name is : je m’appelle.","a":"La main levée sert à se présenter.","en":"I like it. I don't like it. My name is Ana."}
+],
+[
+{"k":"qcm","q":"Écoute. De quel animal parle cet enfant ?","r":"🐶","f":["🐱","🐰"],"e":"« Dogs » veut dire les chiens : « I like dogs » = j’aime les chiens.","a":"Le dernier mot nomme l’animal.","en":"I like dogs.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « Hello! » ?","r":"Bonjour !","f":["Merci !","Au revoir !"],"e":"« Hello » sert à saluer quelqu’un qu’on rencontre.","a":"C’est le premier mot qu’on dit à un nouvel ami.","en":"Hello!","v":"👋"},
+{"k":"vf","q":"« My name is Zoé » veut dire « je m’appelle Zoé ».","r":true,"e":"Oui : « my name is » sert à donner son prénom.","a":"Le mot « name » parle du prénom.","en":"My name is Zoé."},
+{"k":"vf","q":"« Yes » veut dire « non ».","r":false,"e":"« Yes » veut dire oui. Non se dit « no ».","a":"Pense à ce que dit un Anglais quand il est d’accord.","en":"yes"},
+{"k":"paires","q":"Relie l’image à la phrase.","r":[["🐱","I like cats."],["🐴","I like horses."],["🐰","I like rabbits."]],"e":"Cats : chats. Horses : chevaux. Rabbits : lapins.","a":"Un des mots ressemble beaucoup à « chat ».","en":"I like cats. I like horses. I like rabbits."},
+{"k":"tri","q":"Range les mots.","r":{"Un animal":["cat","fish"],"Un nombre":["two","five"]},"e":"Cat (chat) et fish (poisson) sont des animaux. Two (2) et five (5) sont des nombres.","a":"Compte sur tes doigts en anglais.","en":"cat, two, fish, five"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel âge a Ben ?","r":"9 ans","f":["19 ans","5 ans"],"e":"« Ben is nine » : Ben a neuf ans.","a":"Écoute s’il y a « teen » à la fin.","en":"Ben is nine.","v":"👂"},
+{"k":"qcm","q":"Comment répondre « Oui » à « Do you like cats? » ?","r":"Yes, I do.","f":["Yes, I am.","Yes, I like."],"e":"À une question avec « do », on répond « Yes, I do ».","a":"Reprends le premier mot de la question.","en":"Do you like cats?"},
+{"k":"vf","q":"« How old are you? » demande ta taille.","r":false,"e":"« How old » demande l’âge, pas la taille.","a":"« Old » veut dire vieux.","en":"How old are you?"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime les chiens. »","r":["I","like","dogs."],"e":"Sujet, verbe, puis ce qu’on aime.","a":"Commence par « je »."},
+{"k":"ordre","q":"Remets dans l’ordre la question : « Quel âge as-tu ? »","r":["How","old","are","you?"],"e":"How old (quel âge) are you (as-tu).","a":"La question commence par « How »."},
+{"k":"mot","q":"Touche le mot qui veut dire « aime ».","p":"I like apples.","r":["like"],"e":"« Like » : aimer. Il est entre « I » et la chose aimée.","a":"C’est le verbe, au milieu.","en":"I like apples."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel âge a cette fille ?","r":"7 ans","f":["11 ans","6 ans"],"e":"« I’m seven » : j’ai sept ans.","a":"Compte en anglais depuis « one » jusqu’au mot entendu.","en":"Hello, I'm seven.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « I love my bike » ?","r":"J’adore mon vélo","f":["Je n’aime pas mon vélo","J’ai perdu mon vélo"],"e":"« Love » veut dire adorer : c’est plus fort que « like ».","a":"Regarde bien le verbe.","en":"I love my bike.","v":"🚲"},
+{"k":"vf","q":"À la question « Do you like frogs? », on peut répondre « No, I don’t. »","r":true,"e":"Oui : on répond « Yes, I do » ou « No, I don’t ».","a":"Regarde le petit mot qui ouvre la question.","en":"Do you like frogs? No, I don't.","v":"🐸"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime les oiseaux. »","r":["I","like","birds."],"e":"D’abord « I », puis « like », puis ce qu’on aime.","a":"Qui aime ? Que fait-il ? Quoi ?","v":"🐦"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["1","one"],["3","three"],["5","five"],["7","seven"]],"e":"One : 1. Three : 3. Five : 5. Seven : 7.","a":"Compte en anglais dans ta tête.","en":"one, three, five, seven"},
+{"k":"mot","q":"Touche le mot qui veut dire « chevaux ».","p":"My sister likes horses.","r":["horses"],"e":"« Horse » : cheval. Avec un s, il y en a plusieurs.","a":"C’est ce que la sœur aime.","en":"My sister likes horses.","v":"🐴"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que cet enfant n’aime pas ?","r":"les araignées","f":["les chiens","les chevaux"],"e":"« I don’t like spiders » : je n’aime pas les araignées.","a":"Le dernier mot est la chose détestée.","en":"I don't like spiders.","v":"👂"},
+{"k":"qcm","q":"Comment dire « J’ai huit ans » ?","r":"I’m eight.","f":["I have eight.","I like eight."],"e":"En anglais, pour l’âge, on emploie « être » : I’m eight.","a":"Attention : on n’utilise pas « avoir » comme en français.","v":"8️⃣"},
+{"k":"vf","q":"Écoute. Lucy aime le football.","r":true,"e":"« Lucy likes football » : Lucy aime le football.","a":"Écoute le nom du sport.","en":"Lucy likes football.","v":"👂"},
+{"k":"tri","q":"Écoute Max, puis range : ce qu’il aime ou n’aime pas.","r":{"Max aime":["music","cats"],"Max n’aime pas":["soup","rain"]},"e":"Écoute : « I like » pour music et cats, « I don’t like » pour soup et rain.","a":"Écoute bien le mot « don’t ».","en":"I like music and cats. I don't like soup or rain."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas le lait. »","r":["I","don’t","like","milk."],"e":"« Don’t » se place avant « like ».","a":"La négation vient juste après « I »."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["What’s your name?","I’m Tom."],["How old are you?","I’m ten."],["Do you like fish?","No, I don’t."]],"e":"Name : le nom. How old : l’âge. Do you like : aimes-tu.","a":"Une question avec « do » se termine par « do » ou « don’t ».","en":"What's your name? How old are you? Do you like fish?"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que cet enfant adore ?","r":"nager","f":["danser","chanter"],"e":"« I love swimming » : j’adore nager.","a":"Le dernier mot est l’activité.","en":"I love swimming.","v":"👂"},
+{"k":"qcm","q":"Comment demander « Comment t’appelles-tu ? » ?","r":"What’s your name?","f":["How are you?","Where are you?"],"e":"« What’s your name? » demande le prénom. « How are you? » veut dire « comment vas-tu ? ».","a":"Cherche le mot qui parle du prénom.","v":"🙋"},
+{"k":"vf","q":"« I don’t like dancing » veut dire « j’aime danser ».","r":false,"e":"Avec « don’t », la phrase est négative : je n’aime pas danser.","a":"Repère bien le petit mot avant « like ».","en":"I don't like dancing.","v":"💃"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je m’appelle Paul. »","r":["My","name","is","Paul."],"e":"My name (mon nom) is (est) Paul.","a":"Le petit mot « mon » ouvre la phrase."},
+{"k":"tri","q":"Range les mots.","r":{"Une couleur":["red","yellow"],"Un animal":["mouse","frog"]},"e":"Red (rouge) et yellow (jaune) sont des couleurs. Mouse (souris) et frog (grenouille) sont des animaux.","a":"Lesquels peux-tu trouver dans une boîte de crayons ?","en":"red, mouse, yellow, frog"},
+{"k":"paires","q":"Relie l’image à l’activité.","r":[["🏊","swimming"],["🎨","drawing"],["📖","reading"]],"e":"Swimming : nager. Drawing : dessiner. Reading : lire.","a":"Pense d’abord à ce qu’on fait avec des pinceaux, puis avec un livre.","en":"swimming, drawing, reading"}
+],
+[
+{"k":"qcm","q":"Écoute. Aime-t-il le chocolat ?","r":"Oui, il l’adore","f":["Non, pas du tout","Il n’en a jamais mangé"],"e":"« I love chocolate » : j’adore le chocolat. « Love » est plus fort que « like ».","a":"Le verbe est plus fort que « like ».","en":"I love chocolate.","v":"👂"},
+{"k":"qcm","q":"Comment demander « Aimes-tu la pizza ? » ?","r":"Do you like pizza?","f":["You like do pizza?","Are you like pizza?"],"e":"La question commence par « Do you like ».","a":"Le petit mot « do » ouvre la question."},
+{"k":"vf","q":"« No, I don’t » veut dire « oui, j’aime ça ».","r":false,"e":"« No, I don’t » veut dire « non (je n’aime pas) ».","a":"Le premier mot suffit.","en":"No, I don't."},
+{"k":"ordre","q":"Remets dans l’ordre : « Aimes-tu les lapins ? »","r":["Do","you","like","rabbits?"],"e":"Do + you + like + la chose.","a":"Commence par le mot qui ouvre la question."},
+{"k":"mot","q":"Touche le mot qui montre que la phrase est négative.","p":"I am not hungry.","r":["not"],"e":"« Not » veut dire « ne… pas ».","a":"C’est un petit mot de trois lettres, au milieu.","en":"I am not hungry."},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["8","eight"],["9","nine"],["10","ten"],["11","eleven"]],"e":"Eight, nine, ten, eleven : 8, 9, 10, 11.","a":"Compte à partir de seven.","en":"eight, nine, ten, eleven"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle est la couleur préférée de Tim ?","r":"le jaune","f":["le rose","le violet"],"e":"« My favourite colour is yellow » : ma couleur préférée est le jaune.","a":"La couleur est le tout dernier mot.","en":"I'm Tim. My favourite colour is yellow.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Mon animal préféré est le chat » ?","r":"My favourite animal is the cat.","f":["My animal likes the cat.","I am a favourite cat."],"e":"On dit « My favourite animal is… » pour présenter son animal préféré.","a":"Cherche le mot qui veut dire préféré.","v":"🐱"},
+{"k":"vf","q":"Écoute. Emma aime chanter.","r":true,"e":"« Emma likes singing » : Emma aime chanter.","a":"Écoute le nom de l’activité.","en":"Emma likes singing.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas la pluie. »","r":["I","don’t","like","rain."],"e":"I + don’t + like + la chose.","a":"La négation se glisse entre « je » et « aime ».","v":"🌧️"},
+{"k":"mot","q":"Touche le mot qui veut dire « préféré ».","p":"Red is my favourite colour.","r":["favourite"],"e":"« Favourite » veut dire préféré.","a":"Il est juste avant le mot « couleur ».","en":"Red is my favourite colour."},
+{"k":"tri","q":"Range les phrases.","r":{"Une question":["Do you like milk?","How old are you?"],"Une réponse":["Yes, I do.","I’m eight."]},"e":"Les questions se terminent par un point d’interrogation.","a":"Regarde le signe à la fin de chaque phrase."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle est la couleur préférée de Mia ?","r":"le vert","f":["le bleu","le rouge"],"e":"« My favourite colour is green » : ma couleur préférée est le vert.","a":"« Favourite » veut dire préféré.","en":"Hi, I'm Mia. My favourite colour is green.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « mon sport préféré » ?","r":"my favourite sport","f":["my sport like","I favourite sport"],"e":"« Favourite » (préféré) se place avant le nom.","a":"L’adjectif vient avant le nom."},
+{"k":"vf","q":"Écoute. Sam aime les chats mais pas les chiens.","r":true,"e":"« I like cats but I don’t like dogs ». « But » veut dire mais.","a":"Écoute ce qui vient après « don’t ».","en":"Hello, I'm Sam. I like cats but I don't like dogs."},
+{"k":"tri","q":"Range les réponses.","r":{"Pour dire son âge":["I’m nine","I’m ten"],"Pour dire ses goûts":["I like milk","I love dogs"]},"e":"I’m + nombre donne l’âge. I like / I love donnent les goûts.","a":"Cherche les nombres.","en":"I'm nine. I like milk. I'm ten. I love dogs."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma couleur préférée est le bleu. »","r":["My","favourite","colour","is","blue."],"e":"My favourite colour + is + la couleur.","a":"Commence par « ma »."},
+{"k":"mot","q":"Touche le mot qui veut dire « mais ».","p":"I like milk but not soup.","r":["but"],"e":"« But » veut dire mais : il oppose deux idées.","a":"Il est au milieu de la phrase.","en":"I like milk but not soup."}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit-on de Jack ?","r":"Il a 10 ans et aime le tennis","f":["Il a 9 ans et aime le tennis","Il a 10 ans et aime le rugby"],"e":"« Jack is ten and he likes tennis » : 10 ans, et il aime le tennis.","a":"Retiens le nombre, puis le sport.","en":"Jack is ten and he likes tennis.","v":"👂"},
+{"k":"txt","q":"Complète : « ___ name is Lina. » (mon)","r":["My"],"e":"« My » veut dire mon ou ma : « my name is ».","a":"C’est un petit mot de deux lettres."},
+{"k":"txt","q":"Écris 12 en anglais.","r":["twelve"],"e":"12 se dit « twelve » : il commence par « tw », comme « two ».","a":"C’est le nombre qui vient juste après « eleven ».","v":"🔢"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime le bleu et le rose. »","r":["I","like","blue","and","pink."],"e":"« And » veut dire « et » : il relie les deux couleurs.","a":"Le petit mot « et » se place entre les deux couleurs."},
+{"k":"mot","q":"Touche le mot qui veut dire « adore ».","p":"My brother loves drawing.","r":["loves"],"e":"« Loves » : adore. Avec « my brother », le verbe prend un s.","a":"C’est le verbe, après la personne.","en":"My brother loves drawing."},
+{"k":"vf","q":"Écoute. Nina n’aime pas les grenouilles.","r":false,"e":"« Nina likes frogs » : Nina aime les grenouilles.","a":"Cherche s’il y a une négation.","en":"Nina likes frogs.","v":"👂"}
+],
+[
+{"k":"txt","q":"Complète : « I ___ like fish. » (je n’aime pas)","r":["don’t","do not"],"e":"« I don’t like » : la forme courte de « do not ».","a":"C’est le petit mot de la négation, avec une apostrophe.","v":"🐟"},
+{"k":"txt","q":"Écoute et écris le verbe.","r":["like"],"e":"« Like » : aimer. l, i, k, e : le e ne se prononce pas.","a":"Quatre lettres, commence par l.","en":"like"},
+{"k":"txt","q":"Écris 9 en anglais.","r":["nine"],"e":"« Nine » : n, i, n, e.","a":"Quatre lettres, commence par n.","v":"9️⃣"},
+{"k":"qcm","q":"Écoute. Qu’apprend-on sur Leo ?","r":"Il a 8 ans et aime le judo","f":["Il a 18 ans et aime le judo","Il a 8 ans et n’aime pas le judo"],"e":"« I’m Leo, I’m eight and I love judo » : 8 ans, et il adore le judo.","a":"Écoute le nombre puis le verbe.","en":"I'm Leo, I'm eight and I love judo."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai neuf ans. »","r":["I","am","nine","years","old."],"e":"I am + nombre + years old.","a":"« Years old » termine la phrase."},
+{"k":"vf","q":"Écoute. Sara aime la soupe.","r":false,"e":"« Sara doesn’t like soup » : Sara n’aime pas la soupe.","a":"Écoute s’il y a une négation.","en":"Sara doesn't like soup."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que Lily aime et n’aime pas ?","r":"Elle aime lire, pas chanter","f":["Elle aime chanter, pas lire","Elle aime lire et chanter"],"e":"« I like reading but I don’t like singing » : lire oui, chanter non.","a":"Le mot « but » sépare ce qu’elle aime et le reste.","en":"I'm Lily. I like reading but I don't like singing.","v":"👂"},
+{"k":"txt","q":"Complète la question : « Do you ___ horses? » (aimer)","r":["like","love"],"e":"« Do you like…? » veut dire « aimes-tu… ? ».","a":"C’est le verbe qu’on emploie pour parler de ses goûts.","v":"🐴"},
+{"k":"txt","q":"Complète : « I ___ eight. » (pour dire son âge)","r":["am"],"e":"En anglais, pour l’âge, on dit « I am ».","a":"C’est le verbe « être » après « I ».","v":"🎂"},
+{"k":"txt","q":"Écoute et écris le mot : un animal.","r":["horse"],"e":"« Horse » : cheval. h, o, r, s, e.","a":"C’est un grand animal sur lequel on peut monter.","en":"horse"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon sport préféré est le judo. »","r":["My","favourite","sport","is","judo."],"e":"My favourite sport + is + le sport.","a":"Le mot « préféré » se place avant « sport ».","v":"🥋"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["How are you?","I’m fine, thank you."],["How old is Ben?","He is seven."],["Do you like snails?","Yes, I do."]],"e":"How are you : comment vas-tu. How old : quel âge. Do you like : aimes-tu.","a":"Une réponse avec un nombre parle de l’âge.","en":"How are you? How old is Ben? Do you like snails?"}
+]
+]},
+{"id":"food-clothes","titre":"Nourriture et habits","icone":"🍎","lecon":[{"titre":"À table","texte":"Apple : pomme. Bread : pain. Milk : lait. Water : eau. Cheese : fromage. Egg : œuf.","exemple":"I like bread and cheese."},{"titre":"Les habits","texte":"T-shirt, jumper (pull), trousers (pantalon), dress (robe), shoes (chaussures), hat (chapeau).","exemple":"I’m wearing a red hat."},{"titre":"Demander poliment","texte":"« Can I have…, please? » veut dire « puis-je avoir… ? ».","exemple":"Can I have an apple, please?"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel aliment entends-tu ?","r":"🍎","f":["🍌","🍞"],"e":"« Apple » veut dire pomme.","a":"C’est un fruit ou du pain ? Réécoute.","en":"Apple","v":"👂"},
+{"k":"qcm","q":"Quel habit est « a hat » ?","r":"🎩","f":["👟","👗"],"e":"« Hat » veut dire chapeau.","a":"Il se porte sur la tête.","en":"a hat"},
+{"k":"vf","q":"« Milk » veut dire lait.","r":true,"e":"Oui : « milk » est le lait.","a":"C’est une boisson blanche ?","en":"milk"},
+{"k":"vf","q":"Écoute. C’est de l’eau.","r":true,"e":"« Water » veut dire eau. En anglais britannique : « wôteu ».","a":"C’est une boisson.","en":"Water","v":"👂"},
+{"k":"paires","q":"Relie l’aliment à son nom.","r":[["🍌","banana"],["🍞","bread"],["🧀","cheese"]],"e":"Banana : banane. Bread : pain. Cheese : fromage.","a":"Un mot ressemble au français.","en":"banana, bread, cheese"},
+{"k":"paires","q":"Relie l’habit à son nom.","r":[["👗","dress"],["👟","shoes"],["👕","T-shirt"]],"e":"Dress : robe. Shoes : chaussures. T-shirt : tee-shirt.","a":"Un mot se comprend sans traduction.","en":"dress, shoes, T-shirt"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel aliment entends-tu ?","r":"🧀","f":["🍞","🥚"],"e":"« Cheese » veut dire fromage.","a":"Revois les aliments de la leçon « À table », puis réécoute.","en":"cheese","v":"👂"},
+{"k":"qcm","q":"Quelle image montre « an orange » ?","r":"🍊","f":["🍇","🍐"],"e":"« Orange » est le même mot qu’en français.","a":"Ce mot se lit presque comme en français.","en":"an orange"},
+{"k":"vf","q":"« Shoes » veut dire chaussures.","r":true,"e":"Oui : « shoes » sont les chaussures. On dit « chouz ».","a":"Cela se met aux pieds ou sur la tête ?","en":"shoes"},
+{"k":"vf","q":"Écoute. C’est une robe.","r":false,"e":"« A coat » est un manteau. La robe se dit « a dress ».","a":"Est-ce le mot que tu connais pour la robe ?","en":"a coat","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🧥","coat"],["🧦","socks"],["🧢","cap"]],"e":"Coat : manteau. Socks : chaussettes. Cap : casquette.","a":"Trouve d’abord ce qu’on enfile sur les pieds.","en":"coat, socks, cap"},
+{"k":"tri","q":"Range chaque mot.","r":{"À manger":["egg","bread"],"À boire":["water","juice"]},"e":"Egg (œuf) et bread (pain) se mangent. Water (eau) et juice (jus) se boivent.","a":"Qu’est-ce qui remplit un verre ?","en":"egg, water, bread, juice"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce qu’on demande ?","r":"un œuf","f":["une glace","du riz"],"e":"« Egg » veut dire œuf.","a":"La poule le pond ou on le cultive ?","en":"An egg, please.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « un pull » en anglais britannique ?","r":"a jumper","f":["a jacket","a skirt"],"e":"« Jumper » : pull. « Skirt » : jupe.","a":"Le mot ressemble à « jump » (sauter).","v":"🧶"},
+{"k":"vf","q":"« Trousers » veut dire chaussettes.","r":false,"e":"« Trousers » veut dire pantalon. Les chaussettes : « socks ».","a":"On les enfile jambe par jambe.","en":"trousers"},
+{"k":"tri","q":"Range chaque mot.","r":{"Ça se mange":["rice","carrot"],"Ça se porte":["skirt","coat"]},"e":"Rice (riz), carrot (carotte), skirt (jupe), coat (manteau).","a":"Peut-on le mettre dans son assiette ?","en":"rice, skirt, carrot, coat"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime les pommes. »","r":["I","like","apples."],"e":"I like + aliment au pluriel.","a":"Commence par « je »."},
+{"k":"mot","q":"Touche le mot qui désigne une boisson.","p":"I drink orange juice with my cake.","r":["juice"],"e":"« Juice » : jus. « Orange juice » : jus d’orange.","a":"On le boit : il est après « orange ».","en":"I drink orange juice with my cake."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel habit entends-tu ?","r":"des bottes","f":["des gants","des chaussettes"],"e":"« Boots » veut dire bottes.","a":"Le mot ressemble au français.","en":"boots","v":"👂"},
+{"k":"qcm","q":"Que veut dire « a tomato » ?","r":"une tomate","f":["une pomme de terre","une carotte"],"e":"« Tomato » : tomate. « Potato » : pomme de terre.","a":"Le mot ressemble beaucoup au français.","en":"a tomato"},
+{"k":"vf","q":"« Butter » veut dire beurre.","r":true,"e":"Oui : « butter » est le beurre.","a":"On l’étale sur une tartine ?","en":"butter"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime le riz. »","r":["I","like","rice."],"e":"I like + l’aliment. Ici, pas besoin d’article.","a":"En premier vient la personne qui parle.","v":"🍚"},
+{"k":"paires","q":"Relie l’aliment à son nom.","r":[["🍓","strawberry"],["🍋","lemon"],["🍯","honey"],["🥗","salad"]],"e":"Strawberry : fraise. Lemon : citron. Honey : miel. Salad : salade.","a":"Un des mots ressemble beaucoup au français.","en":"strawberry, lemon, honey, salad"},
+{"k":"mot","q":"Touche le mot qui désigne un habit.","p":"Your jumper is very nice.","r":["jumper"],"e":"« Jumper » : pull.","a":"C’est ce qu’on enfile quand il fait frais.","en":"Your jumper is very nice."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut cet enfant ?","r":"du pain et du fromage","f":["du pain et du beurre","un gâteau au fromage"],"e":"« Bread and cheese » : du pain et du fromage.","a":"Écoute les deux aliments reliés par « and ».","en":"Can I have bread and cheese, please?","v":"👂"},
+{"k":"qcm","q":"Comment demander poliment une banane ?","r":"Can I have a banana, please?","f":["I have a banana.","I don’t like bananas."],"e":"« Can I have…, please? » : puis-je avoir… ?","a":"Cherche le mot magique."},
+{"k":"vf","q":"Écoute. La robe est rouge.","r":false,"e":"« The dress is blue » : la robe est bleue.","a":"Écoute le dernier mot.","en":"The dress is blue.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « un manteau noir ».","r":["a","black","coat"],"e":"La couleur avant le nom : a black coat.","a":"« Coat » est le nom : il termine."},
+{"k":"paires","q":"Relie l’anglais à l’image.","r":[["strawberry","🍓"],["chicken","🍗"],["cake","🍰"],["fish","🐟"]],"e":"Strawberry : fraise. Chicken : poulet. Cake : gâteau. Fish : poisson.","a":"« Cake » est aussi utilisé en français.","en":"strawberry, chicken, cake, fish"},
+{"k":"mot","q":"Touche le mot qui désigne un habit.","p":"My new shoes are brown.","r":["shoes"],"e":"« Shoes » : chaussures.","a":"On les met aux pieds.","en":"My new shoes are brown."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande ce garçon ?","r":"une poire","f":["une pêche","une prune"],"e":"« A pear » veut dire une poire.","a":"Écoute bien le mot placé juste avant « please ».","en":"Can I have a pear, please?","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « une jupe » ?","r":"a skirt","f":["a shirt","a scarf"],"e":"« Skirt » : jupe. « Shirt » : chemise. « Scarf » : écharpe.","a":"Trois mots se ressemblent : lis bien chaque lettre.","v":"👧"},
+{"k":"vf","q":"« Chicken » veut dire poisson.","r":false,"e":"« Chicken » veut dire poulet. Le poisson : « fish ».","a":"Pense à l’oiseau de la ferme.","en":"chicken"},
+{"k":"ordre","q":"Remets dans l’ordre : « une robe jaune ».","r":["a","yellow","dress"],"e":"La couleur se place avant le nom : a yellow dress.","a":"En anglais, la couleur vient avant l’habit.","v":"👗"},
+{"k":"tri","q":"Range les habits.","r":{"Pour les pieds":["boots","socks"],"Pour la tête":["cap","hat"]},"e":"Boots (bottes) et socks (chaussettes) vont aux pieds. Cap (casquette) et hat (chapeau) sur la tête.","a":"Où mets-tu chacun de ces habits ?","en":"boots, cap, socks, hat"},
+{"k":"mot","q":"Touche le mot qui veut dire « soupe ».","p":"I eat carrot soup for dinner.","r":["soup"],"e":"« Soup » : soupe. « Dinner » : le dîner.","a":"Il ressemble au français.","en":"I eat carrot soup for dinner."}
+],
+[
+{"k":"qcm","q":"Écoute. Que porte cette fille ?","r":"une jupe verte","f":["une robe verte","une jupe grise"],"e":"« A green skirt » : une jupe verte.","a":"Deux informations : couleur et habit.","en":"She has got a green skirt.","v":"👂"},
+{"k":"qcm","q":"Quel mot veut dire « des légumes » ?","r":"vegetables","f":["fruit","biscuits"],"e":"« Vegetables » : légumes. On dit « vèdj-teu-beulz ».","a":"Ce mot commence comme « végétal ».","en":"fruit, vegetables, biscuits","v":"🥕"},
+{"k":"vf","q":"Écoute. Tom n’aime pas les œufs.","r":true,"e":"« Tom doesn’t like eggs » : Tom n’aime pas les œufs.","a":"Écoute s’il y a une négation.","en":"Tom doesn't like eggs.","v":"👂"},
+{"k":"tri","q":"Range les mots.","r":{"Fruits":["pear","grapes"],"Légumes":["potato","onion"]},"e":"Pear (poire), grapes (raisin), potato (pomme de terre), onion (oignon).","a":"Les fruits sont souvent sucrés.","en":"pear, potato, grapes, onion"},
+{"k":"ordre","q":"Remets dans l’ordre : « Puis-je avoir de l’eau, s’il te plaît ? »","r":["Can","I","have","some","water,","please?"],"e":"Can I have + chose + please.","a":"La question commence par « Can »."},
+{"k":"mot","q":"Touche les deux mots qui désignent des habits.","p":"I put on my socks and my jumper.","r":["socks","jumper"],"e":"« Socks » : chaussettes. « Jumper » : pull.","a":"L’un va aux pieds, l’autre sur le buste.","en":"I put on my socks and my jumper."}
+],
+[
+{"k":"qcm","q":"Écoute. Que porte Ben ?","r":"un manteau bleu","f":["un pull bleu","un manteau vert"],"e":"« A blue coat » : un manteau bleu.","a":"Retiens la couleur et l’habit.","en":"Ben is wearing a blue coat.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « I don’t like carrots » ?","r":"Je n’aime pas les carottes","f":["J’aime les carottes","Je mange des carottes"],"e":"« Don’t like » : je n’aime pas.","a":"Regarde le petit mot avant « like ».","en":"I don't like carrots.","v":"🥕"},
+{"k":"vf","q":"Écoute. Cet enfant aime la glace.","r":true,"e":"« I love ice cream » : j’adore la glace.","a":"Le verbe dit-il qu’il aime ou qu’il n’aime pas ?","en":"I love ice cream.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Puis-je avoir une pomme ? »","r":["Can","I","have","an","apple?"],"e":"Can I have + an apple. On dit « an » devant une voyelle.","a":"En premier vient le mot qui veut dire « puis ».","v":"🍎"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["skirt","jupe"],["shirt","chemise"],["scarf","écharpe"],["gloves","gants"]],"e":"Skirt : jupe. Shirt : chemise. Scarf : écharpe. Gloves : gants.","a":"Trouve d’abord ce qu’on met aux mains.","en":"skirt, shirt, scarf, gloves"},
+{"k":"mot","q":"Touche les deux mots qui désignent des aliments.","p":"I would like bread and jam, please.","r":["bread","jam"],"e":"« Bread » : pain. « Jam » : confiture.","a":"Ils sont reliés par le mot « and ».","en":"I would like bread and jam, please."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que cet enfant boit au petit-déjeuner ?","r":"du lait","f":["de l’eau","du jus de pomme"],"e":"« For breakfast, I drink milk » : au petit-déjeuner, je bois du lait.","a":"La boisson est le dernier mot.","en":"For breakfast, I drink milk.","v":"👂"},
+{"k":"qcm","q":"Comment dire « J’ai faim » ?","r":"I’m hungry.","f":["I’m angry.","I’m happy."],"e":"« Hungry » : affamé. Ne confonds pas avec « angry » (fâché).","a":"Ce mot commence par un h soufflé.","v":"🍽️"},
+{"k":"vf","q":"Écoute. Cet enfant a soif.","r":true,"e":"« I’m thirsty » : j’ai soif.","a":"Quand on est « thirsty », on veut boire.","en":"I'm thirsty.","v":"👂"},
+{"k":"tri","q":"Range les vêtements.","r":{"Quand il fait froid":["scarf","gloves"],"Quand il fait chaud":["shorts","sandals"]},"e":"Scarf (écharpe), gloves (gants), shorts (short), sandals (sandales).","a":"Que mets-tu à la plage ?","en":"scarf, shorts, gloves, sandals"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas le fromage. »","r":["I","don’t","like","cheese."],"e":"I + don’t + like + aliment.","a":"La négation précède « like »."},
+{"k":"mot","q":"Touche l’aliment.","p":"There is some rice on my plate.","r":["rice"],"e":"« Rice » : riz. « Plate » : assiette.","a":"C’est ce qui est dans l’assiette.","en":"There is some rice on my plate."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que Kate n’aime pas ?","r":"le poisson","f":["le poulet","la salade"],"e":"« Kate doesn’t like fish » : Kate n’aime pas le poisson.","a":"La phrase dit d’abord ce qu’elle aime, puis le contraire.","en":"Kate likes chicken but she doesn't like fish.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « pomme » en anglais ?","r":["apple","an apple"],"e":"« Apple » : deux p, puis l, e.","a":"C’est un fruit qu’on croque : revois la leçon « À table ».","v":"🍎"},
+{"k":"txt","q":"Écoute et écris le mot : un habit.","r":["dress"],"e":"« Dress » : robe. Il y a deux s à la fin.","a":"Fais attention à la consonne doublée.","en":"dress"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je porte des chaussures noires. »","r":["I","am","wearing","black","shoes."],"e":"I am wearing + la couleur + l’habit.","a":"La couleur vient juste avant les chaussures.","v":"👞"},
+{"k":"vf","q":"« A sandwich and a glass of water » : il y a à boire et à manger.","r":true,"e":"Oui : un sandwich à manger et un verre d’eau à boire.","a":"Cherche le mot qui désigne une boisson.","en":"A sandwich and a glass of water."},
+{"k":"mot","q":"Touche l’habit que l’on met aux mains.","p":"I have got new gloves and a hat.","r":["gloves"],"e":"« Gloves » : gants.","a":"L’autre habit va sur la tête.","en":"I have got new gloves and a hat."}
+],
+[
+{"k":"txt","q":"Écoute et écris le mot : un aliment.","r":["egg"],"e":"« Egg » : œuf. Deux g !","a":"Trois lettres, commence par e.","en":"Egg"},
+{"k":"txt","q":"Comment dit-on « lait » en anglais ?","r":["milk"],"e":"« Milk » : m, i, l, k.","a":"Il commence par m.","v":"🥛"},
+{"k":"txt","q":"Comment dit-on « chapeau » en anglais ?","r":["hat"],"e":"« Hat » : h, a, t. On souffle le h.","a":"Trois lettres, commence par h.","v":"🎩"},
+{"k":"txt","q":"Écoute et écris le mot : un dessert.","r":["cake"],"e":"« Cake » : on écrit c, a, k, e mais on dit « kéïk ».","a":"Quatre lettres, commence par c.","en":"Cake"},
+{"k":"qcm","q":"Écoute. Qu’y a-t-il dans son déjeuner ?","r":"un sandwich et une pomme","f":["un sandwich et une poire","une salade et une pomme"],"e":"« A sandwich and an apple » : un sandwich et une pomme.","a":"Écoute les deux aliments.","en":"For lunch, I have a sandwich and an apple."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je porte un pantalon bleu. »","r":["I","am","wearing","blue","trousers."],"e":"I am wearing : je porte. La couleur avant le vêtement.","a":"La couleur se place avant « trousers »."}
+],
+[
+{"k":"qcm","q":"Écoute. Que prend-il au petit-déjeuner ?","r":"du pain, du miel et du lait","f":["du pain, du beurre et du lait","un œuf, du miel et du jus"],"e":"« Bread and honey, and a glass of milk » : pain, miel et lait.","a":"Il y a trois choses à retenir.","en":"For breakfast, I have bread and honey, and a glass of milk.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « eau » en anglais ?","r":["water"],"e":"« Water » : w, a, t, e, r.","a":"On le dit quand on a très soif et qu’on ouvre le robinet.","v":"💧"},
+{"k":"txt","q":"Complète : « Can I have some bread, ___? » (s’il te plaît)","r":["please"],"e":"« Please » est le mot magique de la politesse.","a":"C’est le mot qu’on ajoute pour être poli.","v":"🍞"},
+{"k":"txt","q":"Écoute et écris le mot : on le boit.","r":["juice"],"e":"« Juice » : jus. j, u, i, c, e.","a":"Le son « ou » s’écrit ici avec deux voyelles.","en":"juice"},
+{"k":"tri","q":"Range selon la phrase.","t":"I like pears and honey. I don’t like tomatoes or fish.","r":{"J’aime":["pears","honey"],"Je n’aime pas":["tomatoes","fish"]},"e":"« I like » pour les poires et le miel, « I don’t like » pour les tomates et le poisson.","a":"Relis les deux phrases du texte l’une après l’autre."},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle porte un long manteau rouge. »","r":["She","is","wearing","a","long","red","coat."],"e":"La longueur puis la couleur, avant le nom : a long red coat.","a":"« Long » se dit avant la couleur.","v":"🧥"}
+]
+]},
+{"id":"days-weather","titre":"Jours, mois et météo","icone":"🌦️","lecon":[{"titre":"Les jours","texte":"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Ils prennent une majuscule.","exemple":"Today is Monday."},{"titre":"La météo","texte":"It’s sunny (soleil), rainy (pluie), windy (vent), cloudy (nuages), snowy (neige).","exemple":"It’s sunny today."},{"titre":"Les saisons","texte":"Spring : printemps. Summer : été. Autumn : automne. Winter : hiver.","exemple":"It’s cold in winter."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"☀️","f":["🌧️","❄️"],"e":"« It’s sunny » : il y a du soleil. « Sun » veut dire soleil.","a":"Écoute le mot après « It’s ».","en":"It's sunny.","v":"👂"},
+{"k":"qcm","q":"Quel jour est « Monday » ?","r":"lundi","f":["mardi","dimanche"],"e":"« Monday » : lundi, le jour de la lune (moon), comme en français.","a":"C’est le premier jour de la semaine d’école.","en":"Monday","v":"📅"},
+{"k":"vf","q":"« Winter » veut dire été.","r":false,"e":"« Winter » veut dire hiver. L’été : « summer ».","a":"À Noël, c’est « winter » ou « summer » en France ?","en":"winter"},
+{"k":"vf","q":"Écoute. Il pleut.","r":true,"e":"« It’s rainy » : il pleut. « Rain » : la pluie.","a":"Faut-il un parapluie ?","en":"It's rainy.","v":"👂"},
+{"k":"paires","q":"Relie la météo à son image.","r":[["sunny","☀️"],["rainy","🌧️"],["snowy","❄️"]],"e":"Sunny : soleil. Rainy : pluie. Snowy : neige.","a":"« Snow » veut dire neige.","en":"sunny, rainy, snowy"},
+{"k":"paires","q":"Relie le jour au français.","r":[["Monday","lundi"],["Saturday","samedi"],["Sunday","dimanche"]],"e":"Monday : lundi. Saturday : samedi. Sunday : dimanche.","a":"Les deux jours du week-end commencent par S.","en":"Monday, Saturday, Sunday"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"❄️","f":["☀️","☁️"],"e":"« It’s snowy » : il neige.","a":"Écoute le mot après « It’s ».","en":"It's snowy.","v":"👂"},
+{"k":"qcm","q":"Quelle image va avec « It’s cloudy » ?","r":"☁️","f":["☀️","⛄"],"e":"« Cloudy » : nuageux. « Cloud » : un nuage.","a":"Le mot ressemble à « cloud », qu’on voit dans le ciel.","en":"It's cloudy."},
+{"k":"vf","q":"« Sunday » veut dire dimanche.","r":true,"e":"Oui : « Sunday » est le jour du soleil, le dimanche.","a":"C’est un jour du week-end : lequel ?","en":"Sunday"},
+{"k":"vf","q":"« Hot » veut dire froid.","r":false,"e":"« Hot » veut dire chaud. Froid se dit « cold ».","a":"Pense à une boisson qui brûle un peu.","en":"hot"},
+{"k":"paires","q":"Relie le temps à son image.","r":[["windy","💨"],["foggy","🌫️"],["rainy","☔"]],"e":"Windy : venteux. Foggy : brumeux. Rainy : pluvieux.","a":"Un des mots ressemble à « wind », le vent.","en":"windy, foggy, rainy"},
+{"k":"tri","q":"Range chaque mot.","r":{"Jour":["Monday","Friday"],"Saison":["summer","winter"]},"e":"Monday et Friday sont des jours. Summer (été) et winter (hiver) sont des saisons.","a":"Les jours ont la même fin.","en":"Monday, summer, Friday, winter"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour entends-tu ?","r":"mercredi","f":["mardi","jeudi"],"e":"« Wednesday » : mercredi. On dit « wènz-dé » : le d se tait.","a":"Il est au milieu de la semaine d’école.","en":"Wednesday","v":"👂"},
+{"k":"qcm","q":"Comment demande-t-on le temps qu’il fait ?","r":"What’s the weather like?","f":["What’s your name?","How old are you?"],"e":"« Weather » veut dire le temps qu’il fait.","a":"Cherche le mot « weather »."},
+{"k":"vf","q":"Écoute. Il fait froid.","r":true,"e":"« It’s cold » : il fait froid.","a":"Faut-il un manteau ou un maillot de bain ?","en":"It's cold.","v":"👂"},
+{"k":"ordre","q":"Range les jours dans l’ordre, à partir de lundi.","r":["Monday","Tuesday","Wednesday","Thursday"],"e":"Monday (lundi), Tuesday (mardi), Wednesday (mercredi), Thursday (jeudi).","a":"Tuesday et Thursday se ressemblent : mardi d’abord.","en":"Tuesday, Monday, Thursday, Wednesday"},
+{"k":"paires","q":"Relie la saison à l’image.","r":[["spring","🌷"],["summer","🏖️"],["autumn","🍂"],["winter","⛄"]],"e":"Spring : printemps. Summer : été. Autumn : automne. Winter : hiver.","a":"Commence par la neige et la plage.","en":"spring, summer, autumn, winter"},
+{"k":"mot","q":"Touche le mot qui parle du vent.","p":"Today it is very windy.","r":["windy"],"e":"« Windy » : venteux. « Wind » : le vent.","a":"Il ressemble à « wind ».","en":"Today it is very windy."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour entends-tu ?","r":"jeudi","f":["mardi","samedi"],"e":"« Thursday » : jeudi.","a":"Récite la semaine en anglais et repère ce jour.","en":"Thursday","v":"👂"},
+{"k":"qcm","q":"Que veut dire « summer » ?","r":"l’été","f":["l’automne","le printemps"],"e":"« Summer » : l’été, la saison des grandes vacances en France.","a":"Récite les quatre saisons de la leçon et cherche celle-ci.","en":"summer"},
+{"k":"vf","q":"« Tuesday » vient juste après « Monday ».","r":true,"e":"Oui : lundi, puis mardi.","a":"Récite le début de la semaine.","en":"Monday, Tuesday"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a du vent. »","r":["It","is","windy."],"e":"It is + le temps : It is windy.","a":"Le petit mot « it » ouvre la phrase.","v":"🌬️"},
+{"k":"paires","q":"Relie le jour au français.","r":[["Tuesday","mardi"],["Wednesday","mercredi"],["Thursday","jeudi"],["Friday","vendredi"]],"e":"Tuesday, Wednesday, Thursday, Friday : de mardi à vendredi.","a":"Trouve d’abord le jour le plus long à écrire.","en":"Tuesday, Wednesday, Thursday, Friday"},
+{"k":"mot","q":"Touche le mot qui parle des nuages.","p":"The sky is cloudy this morning.","r":["cloudy"],"e":"« Cloudy » : nuageux. « Sky » : le ciel.","a":"Il vient après « is ».","en":"The sky is cloudy this morning."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel mois entends-tu ?","r":"janvier","f":["juin","juillet"],"e":"« January » : janvier. Les mois prennent une majuscule.","a":"C’est le premier mois de l’année.","en":"January","v":"👂"},
+{"k":"qcm","q":"Quel est le mois après « March » ?","r":"April","f":["May","February"],"e":"March (mars), puis April (avril).","a":"Récite les mois en français, puis cherche celui qui suit en anglais.","en":"March"},
+{"k":"vf","q":"« Friday » veut dire vendredi.","r":true,"e":"Oui : « Friday » est vendredi.","a":"C’est le dernier jour d’école de beaucoup d’élèves anglais.","en":"Friday"},
+{"k":"tri","q":"Range chaque mot.","r":{"Jour":["Tuesday","Thursday"],"Mois":["June","August"]},"e":"Tuesday (mardi) et Thursday (jeudi). June (juin) et August (août).","a":"Les jours finissent par « day ».","en":"Tuesday, June, Thursday, August"},
+{"k":"ordre","q":"Remets dans l’ordre : « Aujourd’hui, c’est mardi. »","r":["Today","is","Tuesday."],"e":"Today (aujourd’hui) is (est) Tuesday (mardi).","a":"Commence par « aujourd’hui »."},
+{"k":"mot","q":"Touche le nom de la saison.","p":"I love the flowers in spring.","r":["spring"],"e":"« Spring » : printemps.","a":"C’est la saison des fleurs, à la fin.","en":"I love the flowers in spring."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel mois entends-tu ?","r":"octobre","f":["novembre","août"],"e":"« October » : octobre.","a":"Le mot ressemble au français.","en":"October","v":"👂"},
+{"k":"qcm","q":"Que veut dire « today » ?","r":"aujourd’hui","f":["demain","hier"],"e":"« Today » : aujourd’hui.","a":"Regarde bien : on voit « day » dans ce mot, et « day » veut dire jour.","en":"today","v":"📆"},
+{"k":"vf","q":"« August » est le mois d’avril.","r":false,"e":"« August » veut dire août. Avril se dit « April ».","a":"Regarde les lettres : ce mot ressemble-t-il vraiment à « avril » ?","en":"August"},
+{"k":"ordre","q":"Range les jours dans l’ordre, à partir de jeudi.","r":["Thursday","Friday","Saturday","Sunday"],"e":"Thursday (jeudi), Friday, Saturday, Sunday (dimanche).","a":"Les deux derniers forment le week-end."},
+{"k":"tri","q":"Saison ou météo ? Range les mots.","r":{"Une saison":["autumn","summer"],"La météo":["cloudy","snowy"]},"e":"Autumn (automne) et summer (été) sont des saisons. Cloudy (nuageux) et snowy (neigeux) disent le temps.","a":"Demande-toi si le mot dit un moment de l’année ou l’état du ciel.","en":"autumn, cloudy, summer, snowy"},
+{"k":"mot","q":"Touche le nom du mois.","p":"Her birthday is in February.","r":["February"],"e":"« February » : février. Les mois prennent une majuscule.","a":"Pense aux noms des mois en anglais.","en":"Her birthday is in February."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel temps fait-il aujourd’hui ?","r":"Nuageux et froid","f":["Ensoleillé et chaud","Nuageux et chaud"],"e":"« Cloudy and cold » : nuageux et froid.","a":"Deux mots à retenir.","en":"It's cloudy and cold today.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « décembre » ?","r":"December","f":["September","November"],"e":"December : décembre. Il ressemble au français.","a":"Il commence comme en français.","v":"🎄"},
+{"k":"vf","q":"Écoute. C’est l’été et il fait chaud.","r":true,"e":"« It’s summer and it’s hot » : c’est l’été, il fait chaud.","a":"« Hot » est le contraire de « cold ».","en":"It's summer and it's hot."},
+{"k":"ordre","q":"Range les mois dans l’ordre.","r":["January","February","March","April","May"],"e":"Janvier, février, mars, avril, mai.","a":"Les noms ressemblent beaucoup au français.","en":"May, March, January, April, February"},
+{"k":"paires","q":"Relie le contraire ou le sens.","r":[["hot","chaud"],["cold","froid"],["wet","mouillé"],["dry","sec"]],"e":"Hot : chaud. Cold : froid. Wet : mouillé. Dry : sec.","a":"« Cold » ressemble à un mot que tu dis quand tu frissonnes.","en":"hot, cold, wet, dry"},
+{"k":"mot","q":"Touche le jour de la semaine.","p":"We play football on Thursday.","r":["Thursday"],"e":"« Thursday » : jeudi. « On Thursday » : le jeudi.","a":"Il commence par une majuscule, à la fin.","en":"We play football on Thursday."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"du vent et de la pluie","f":["du vent et de la neige","du soleil et du vent"],"e":"« Windy and rainy » : venteux et pluvieux.","a":"Deux mots sont reliés par « and ».","en":"It's windy and rainy.","v":"👂"},
+{"k":"qcm","q":"Quel mois vient juste après « June » ?","r":"July","f":["May","August"],"e":"June (juin), puis July (juillet).","a":"Récite les mois en français, puis traduis.","v":"📅"},
+{"k":"vf","q":"Écoute. C’est l’automne et les feuilles tombent.","r":true,"e":"« It’s autumn, the leaves are falling » : l’automne, les feuilles tombent.","a":"« Leaves » veut dire feuilles.","en":"It's autumn, the leaves are falling.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il pleut au printemps. »","r":["It","rains","in","spring."],"e":"It rains (il pleut) + in + la saison.","a":"D’abord « il pleut », ensuite la saison.","v":"🌷"},
+{"k":"paires","q":"Relie le mot au français.","r":[["today","aujourd’hui"],["tomorrow","demain"],["yesterday","hier"],["week","semaine"]],"e":"Today : aujourd’hui. Tomorrow : demain. Yesterday : hier. Week : semaine.","a":"Cherche d’abord le mot que tu connais le mieux, puis les autres.","en":"today, tomorrow, yesterday, week"},
+{"k":"mot","q":"Touche le mot qui veut dire « hiver ».","p":"We wear scarves in winter.","r":["winter"],"e":"« Winter » : hiver. « Scarves » : des écharpes.","a":"C’est une saison froide, à la fin.","en":"We wear scarves in winter."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-on en hiver ?","r":"On fait un bonhomme de neige","f":["On nage à la mer","On ramasse des fraises"],"e":"« In winter, we make a snowman » : en hiver, on fait un bonhomme de neige.","a":"« Snow » veut dire neige.","en":"In winter, we make a snowman.","v":"👂"},
+{"k":"qcm","q":"Quel mot veut dire « demain » ?","r":"tomorrow","f":["today","yesterday"],"e":"« Tomorrow » : demain. « Today » : aujourd’hui. « Yesterday » : hier.","a":"Ce n’est pas le mot qui contient « day ».","en":"today, yesterday, tomorrow"},
+{"k":"vf","q":"Écoute. Il y a du brouillard.","r":true,"e":"« It’s foggy » : il y a du brouillard.","a":"On n’y voit pas très loin avec ce temps.","en":"It's foggy.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il fait chaud en été. »","r":["It’s","hot","in","summer."],"e":"It’s hot + in + la saison.","a":"Commence par « il fait »."},
+{"k":"tri","q":"Range les saisons et les mois.","r":{"Saison":["spring","autumn"],"Mois":["April","October"]},"e":"Spring (printemps) et autumn (automne). April (avril) et October (octobre).","a":"Les mois ressemblent au français.","en":"spring, April, autumn, October"},
+{"k":"mot","q":"Touche le mot qui veut dire « week-end ».","p":"I play in the garden at the weekend.","r":["weekend"],"e":"« At the weekend » : le week-end.","a":"Tu connais ce mot en français.","en":"I play in the garden at the weekend."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour sommes-nous et quel temps fait-il ?","r":"vendredi, il fait beau","f":["vendredi, il pleut","mardi, il fait beau"],"e":"« It’s Friday and it’s sunny » : vendredi, avec du soleil.","a":"Retiens le jour, puis le temps.","en":"It's Friday and it's sunny.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « neige » en anglais ?","r":["snow"],"e":"« Snow » : la neige. « Snowy » : neigeux.","a":"C’est ce qui tombe en hiver et sert à faire un bonhomme.","v":"❄️"},
+{"k":"txt","q":"Complète : « It’s ___. » (froid)","r":["cold"],"e":"« Cold » : froid. c, o, l, d.","a":"C’est le contraire de « hot ».","v":"🥶"},
+{"k":"txt","q":"Écoute et écris le mot : il mouille.","r":["rain"],"e":"« Rain » : la pluie. Le son « é » s’écrit ici « ai ».","a":"Le son du milieu s’écrit avec deux lettres.","en":"rain"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon anniversaire est en mars. »","r":["My","birthday","is","in","March."],"e":"My birthday is in + le mois.","a":"Le mois se place après « in ».","v":"🎂"},
+{"k":"vf","q":"« Before Sunday, there is Saturday » : c’est exact.","r":true,"e":"Oui : avant dimanche, il y a samedi.","a":"« Before » veut dire avant.","en":"Before Sunday, there is Saturday."}
+],
+[
+{"k":"qcm","q":"Écoute. Quand est son anniversaire ?","r":"en juillet","f":["en juin","en janvier"],"e":"« My birthday is in July » : mon anniversaire est en juillet.","a":"June et July se ressemblent : écoute la fin.","en":"My birthday is in July.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « mai » en anglais ?","r":["May"],"e":"« May » : mai, avec une majuscule.","a":"Trois lettres, commence par M.","v":"📅"},
+{"k":"txt","q":"Écoute et écris le mot : il parle du soleil.","r":["sun"],"e":"« Sun » : soleil. On dit « seun ».","a":"Trois lettres, commence par s.","en":"sun"},
+{"k":"txt","q":"Complète : « It’s ___ . » (chaud)","r":["hot","warm"],"e":"« Hot » : chaud. h, o, t.","a":"Trois lettres, commence par h.","v":"🔥"},
+{"k":"ordre","q":"Range les jours qui se suivent, en commençant par vendredi.","r":["Friday","Saturday","Sunday","Monday"],"e":"Vendredi, samedi, dimanche, lundi.","a":"Commence par le dernier jour d’école.","en":"Monday, Saturday, Friday, Sunday"},
+{"k":"vf","q":"Écoute. Aujourd’hui, il neige.","r":false,"e":"« It isn’t snowy, it’s rainy » : il ne neige pas, il pleut.","a":"Écoute s’il y a une négation.","en":"It isn't snowy, it's rainy."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel temps annonce-t-on pour demain ?","r":"de la neige","f":["de la pluie","du brouillard"],"e":"« Tomorrow it will be snowy » : demain, il neigera.","a":"La phrase parle d’abord d’aujourd’hui, puis de demain : écoute la fin.","en":"Today it's cloudy. Tomorrow it will be snowy.","v":"👂"},
+{"k":"txt","q":"Complète : « Today is Monday, tomorrow is ___. »","r":["Tuesday"],"e":"Après lundi vient mardi : « Tuesday ».","a":"Pense au jour qui suit lundi, puis écris-le en anglais.","v":"📅"},
+{"k":"txt","q":"Comment dit-on « vent » en anglais ?","r":["wind"],"e":"« Wind » : le vent. « Windy » : venteux.","a":"C’est ce qui fait voler un cerf-volant.","v":"🪁"},
+{"k":"txt","q":"Écris en anglais le mois de juin.","r":["June"],"e":"« June » : juin, avec une majuscule.","a":"Il ressemble un peu au français et prend une majuscule.","v":"📆"},
+{"k":"ordre","q":"Remets dans l’ordre : « Quel temps fait-il aujourd’hui ? »","r":["What’s","the","weather","like","today?"],"e":"What’s the weather like + today.","a":"Le mot « aujourd’hui » se place à la fin."},
+{"k":"tri","q":"Range les mois selon la saison.","r":{"En hiver":["January","February"],"En été":["July","August"]},"e":"January (janvier) et February (février) sont en hiver. July (juillet) et August (août) en été.","a":"Traduis chaque mois, puis place-le dans l’année."}
+]
+]},
+{"id":"home-town","titre":"La maison","icone":"🏠","lecon":[{"titre":"Les pièces","texte":"Kitchen : cuisine. Bedroom : chambre. Bathroom : salle de bains. Living room : salon.","exemple":"I’m in the kitchen."},{"titre":"Les meubles","texte":"Bed : lit. Table, chair, sofa (canapé), wardrobe (armoire).","exemple":"My bed is big."},{"titre":"Où est-ce ?","texte":"In : dans. On : sur. Under : sous. « Where is…? » veut dire « où est… ? ».","exemple":"The cat is under the bed."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"la maison","f":["le jardin","l’école"],"e":"« House » veut dire maison. On dit « haouss ».","a":"On y habite.","en":"house","v":"👂"},
+{"k":"qcm","q":"Quel meuble est « a bed » ?","r":"🛏️","f":["🪑","🛋️"],"e":"« Bed » veut dire lit.","a":"On y dort.","en":"a bed"},
+{"k":"vf","q":"« Under » veut dire sous.","r":true,"e":"Oui : « under » : sous, en dessous.","a":"Pense au métro « underground », sous la terre.","en":"under"},
+{"k":"vf","q":"Écoute. C’est la cuisine.","r":true,"e":"« Kitchen » veut dire cuisine.","a":"On y prépare les repas.","en":"Kitchen","v":"👂"},
+{"k":"paires","q":"Relie le mot au français.","r":[["in","dans"],["on","sur"],["under","sous"]],"e":"In : dans. On : sur. Under : sous.","a":"Un des mots est le plus long : il veut dire sous.","en":"in, on, under"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🛏️","bedroom"],["🛁","bathroom"],["🛋️","living room"]],"e":"Bedroom : chambre. Bathroom : salle de bains. Living room : salon.","a":"« Bed » veut dire lit, « bath » veut dire bain.","en":"bedroom, bathroom, living room"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel objet entends-tu ?","r":"🚪","f":["🪟","🛏️"],"e":"« Door » veut dire porte.","a":"On l’ouvre pour entrer ou pour regarder dehors ?","en":"a door","v":"👂"},
+{"k":"qcm","q":"Quelle image montre « a chair » ?","r":"🪑","f":["🛁","🛏️"],"e":"« Chair » veut dire chaise.","a":"Revois les meubles de la leçon, puis dis le mot tout bas.","en":"a chair"},
+{"k":"vf","q":"« Window » veut dire fenêtre.","r":true,"e":"Oui : « window » est la fenêtre.","a":"Repense aux mots anglais des différentes parties de la maison.","en":"window"},
+{"k":"vf","q":"Écoute. C’est le jardin.","r":false,"e":"« Bathroom » veut dire salle de bains. Le jardin : « garden ».","a":"Repense au mot anglais pour « jardin ».","en":"bathroom","v":"👂"},
+{"k":"paires","q":"Relie l’image au meuble.","r":[["🛏️","bed"],["🛁","bath"],["🛋️","sofa"]],"e":"Bed : lit. Bath : baignoire. Sofa : canapé.","a":"Un mot s’utilise aussi en français.","en":"bed, bath, sofa"},
+{"k":"tri","q":"Range les mots.","r":{"Une pièce":["living room","bathroom"],"Un objet":["key","lamp"]},"e":"Living room (salon) et bathroom sont des pièces. Key (clé) et lamp (lampe) sont des objets.","a":"Lesquels peux-tu tenir dans la main ?","en":"living room, key, bathroom, lamp"}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le chat ?","r":"sous la table","f":["sur la table","dans la boîte"],"e":"« The cat is under the table » : le chat est sous la table.","a":"Écoute le petit mot avant « the table ».","en":"The cat is under the table.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la salle de bains » ?","r":"bathroom","f":["bedroom","kitchen"],"e":"« Bath » : bain. « Room » : pièce.","a":"Le début veut dire « bain ».","v":"🛁"},
+{"k":"vf","q":"« Garden » veut dire garage.","r":false,"e":"« Garden » veut dire jardin.","a":"Des fleurs y poussent.","en":"garden"},
+{"k":"tri","q":"Range chaque mot.","r":{"Une pièce":["kitchen","bedroom"],"Un meuble":["sofa","wardrobe"]},"e":"Kitchen et bedroom sont des pièces. Sofa et wardrobe sont des meubles.","a":"Peut-on entrer dedans pour y vivre ?","en":"kitchen, sofa, bedroom, wardrobe"},
+{"k":"ordre","q":"Remets dans l’ordre : « Où est le chien ? »","r":["Where","is","the","dog?"],"e":"Where (où) is (est) the dog (le chien).","a":"La question commence par « où »."},
+{"k":"mot","q":"Touche le mot qui veut dire « sur ».","p":"The book is on the chair.","r":["on"],"e":"« On » : sur.","a":"Deux lettres, avant « the chair ».","en":"The book is on the chair."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle pièce entends-tu ?","r":"la chambre","f":["la cuisine","le salon"],"e":"« Bedroom » : la chambre, la pièce du lit.","a":"Entends-tu le mot « bed » ?","en":"bedroom","v":"👂"},
+{"k":"qcm","q":"Que veut dire « a table » ?","r":"une table","f":["un tableau","une étagère"],"e":"« Table » s’écrit comme en français, mais on dit « téï-beul ».","a":"Lis bien le mot : à quel mot français ressemble-t-il ?","en":"a table"},
+{"k":"vf","q":"« In » veut dire dehors.","r":false,"e":"« In » veut dire dans, à l’intérieur.","a":"Pense à « in the box ».","en":"in","v":"📦"},
+{"k":"ordre","q":"Remets dans l’ordre : « dans le jardin ».","r":["in","the","garden"],"e":"In (dans) + the (le) + garden (jardin).","a":"Le petit mot de lieu vient en tête.","v":"🌻"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["mirror","🪞"],["clock","🕰️"],["toilet","🚽"],["shower","🚿"]],"e":"Mirror : miroir. Clock : pendule. Toilet : toilettes. Shower : douche.","a":"Un des mots ressemble à « toilettes ».","en":"mirror, clock, toilet, shower"},
+{"k":"mot","q":"Touche le meuble.","p":"Sit on the sofa, please.","r":["sofa"],"e":"« Sofa » : canapé. « Sit » : assieds-toi.","a":"On peut s’asseoir à plusieurs dessus.","en":"Sit on the sofa, please."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le ballon ?","r":"dans la boîte","f":["sur la boîte","sous la boîte"],"e":"« The ball is in the box » : le ballon est dans la boîte.","a":"Écoute le petit mot avant « the box ».","en":"The ball is in the box.","v":"👂"},
+{"k":"qcm","q":"Où dort-on ?","r":"in the bedroom","f":["in the kitchen","in the bathroom"],"e":"« Bedroom » : la chambre, la pièce du lit.","a":"Pense au meuble sur lequel on dort.","en":"in the kitchen, in the bedroom, in the bathroom","v":"😴"},
+{"k":"vf","q":"Écoute. Les chaussures sont sous le lit.","r":true,"e":"« The shoes are under the bed » : sous le lit.","a":"Écoute le petit mot de lieu.","en":"The shoes are under the bed."},
+{"k":"ordre","q":"Remets dans l’ordre : « Le chat est sur le canapé. »","r":["The","cat","is","on","the","sofa."],"e":"Sujet + is + on + the sofa.","a":"Commence par celui dont on parle : le chat."},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["door","🚪"],["window","🪟"],["key","🔑"],["lamp","💡"]],"e":"Door : porte. Window : fenêtre. Key : clé. Lamp : lampe.","a":"« Lamp » ressemble au français.","en":"door, window, key, lamp"},
+{"k":"mot","q":"Touche le nom de la pièce.","p":"My mum is cooking in the kitchen.","r":["kitchen"],"e":"« Kitchen » : cuisine.","a":"C’est là qu’on prépare à manger.","en":"My mum is cooking in the kitchen."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le livre ?","r":"sur le lit","f":["sous le lit","dans le lit"],"e":"« The book is on the bed » : sur le lit.","a":"Repère le petit mot avant « the bed ».","en":"The book is on the bed.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la cuisine » (la pièce) ?","r":"the kitchen","f":["the garden","the bathroom"],"e":"« Kitchen » : cuisine.","a":"C’est là qu’on fait des gâteaux.","v":"🍳"},
+{"k":"vf","q":"« Behind » veut dire derrière.","r":true,"e":"Oui : « behind » veut dire derrière.","a":"C’est un petit mot de lieu, comme « in » ou « under ».","en":"behind"},
+{"k":"ordre","q":"Remets dans l’ordre : « sous la chaise ».","r":["under","the","chair"],"e":"Under (sous) + the chair (la chaise).","a":"Le petit mot de lieu vient en premier.","v":"🪑"},
+{"k":"tri","q":"Où trouve-t-on ces objets ?","r":{"In the bedroom":["bed","wardrobe"],"In the kitchen":["fridge","cooker"]},"e":"Bed (lit) et wardrobe (armoire) vont dans la chambre. Fridge (frigo) et cooker (cuisinière) dans la cuisine.","a":"Sépare ce qui sert à dormir de ce qui sert à préparer les repas.","v":"🛏️🍳","en":"bed, fridge, wardrobe, cooker"},
+{"k":"mot","q":"Touche le mot qui veut dire « porte ».","p":"Please close the door.","r":["door"],"e":"« Door » : porte. « Close » : ferme.","a":"C’est la chose que l’on ferme, à la fin.","en":"Please close the door."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien de chambres y a-t-il ?","r":"trois","f":["deux","quatre"],"e":"« There are three bedrooms » : il y a trois chambres.","a":"Le nombre vient avant « bedrooms ».","en":"In my house there are three bedrooms.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « une armoire » ?","r":"a wardrobe","f":["a window","a shower"],"e":"« Wardrobe » : armoire. « Shower » : douche.","a":"C’est là qu’on range les habits.","v":"👕"},
+{"k":"vf","q":"Écoute. Le livre est dans le sac.","r":false,"e":"« The book is on the bag » : le livre est sur le sac.","a":"Écoute bien : « in » ou « on » ?","en":"The book is on the bag."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma chambre est petite. »","r":["My","bedroom","is","small."],"e":"My bedroom + is + small.","a":"L’adjectif vient après « is »."},
+{"k":"tri","q":"Range les objets.","r":{"Dans la salle de bains":["bath","shower"],"Dans la cuisine":["fridge","cooker"]},"e":"Bath (baignoire), shower (douche), fridge (frigo), cooker (cuisinière).","a":"Où se lave-t-on ?","en":"bath, fridge, shower, cooker"},
+{"k":"mot","q":"Touche le mot qui veut dire « sous ».","p":"The dog sleeps under the stairs.","r":["under"],"e":"« Under » : sous. « Stairs » : escalier.","a":"C’est le mot avant « the stairs ».","en":"The dog sleeps under the stairs."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’y a-t-il dans le salon ?","r":"un grand canapé","f":["un petit canapé","une grande table"],"e":"« A big sofa » : un grand canapé.","a":"Retiens la taille et le meuble.","en":"There is a big sofa in the living room.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « downstairs » ?","r":"en bas","f":["à l’étage","dehors"],"e":"« Down » veut dire en bas et « stairs » l’escalier.","a":"« Down » est le contraire de « up ».","en":"downstairs","v":"🪜"},
+{"k":"vf","q":"Écoute. La lampe est sur le bureau.","r":true,"e":"« The lamp is on the desk » : la lampe est sur le bureau.","a":"Repère l’objet, le petit mot de lieu, puis le meuble.","en":"The lamp is on the desk.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « La clé est dans le sac. »","r":["The","key","is","in","the","bag."],"e":"The key + is + in + the bag.","a":"En premier vient l’objet que l’on cherche.","v":"🔑"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["wardrobe","armoire"],["shelf","étagère"],["carpet","tapis"],["desk","bureau"]],"e":"Wardrobe : armoire. Shelf : étagère. Carpet : tapis. Desk : bureau.","a":"Trouve d’abord le meuble où l’on range les habits.","en":"wardrobe, shelf, carpet, desk"},
+{"k":"mot","q":"Touche le mot qui veut dire « jardin ».","p":"Our garden has got a big tree.","r":["garden"],"e":"« Garden » : jardin. « Tree » : arbre.","a":"C’est l’endroit où pousse l’arbre.","en":"Our garden has got a big tree."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le papa ?","r":"dans le jardin","f":["dans la cuisine","dans la chambre"],"e":"« Dad is in the garden » : papa est dans le jardin.","a":"La pièce ou le lieu est le dernier mot.","en":"Dad is in the garden.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « un escalier » ?","r":"stairs","f":["chairs","shoes"],"e":"« Stairs » : escalier. « Chairs » : des chaises.","a":"« Chairs » désigne des chaises : ce n’est pas ce que l’on monte.","v":"🪜"},
+{"k":"vf","q":"Écoute. Il y a deux fenêtres dans la chambre.","r":true,"e":"« There are two windows in my bedroom » : deux fenêtres.","a":"« Window » veut dire fenêtre.","en":"There are two windows in my bedroom.","v":"👂"},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["The cat is on the bed.","🐈🛏️"],["The dog is in the bath.","🐕🛁"],["A bird is on a chair.","🐦🪑"]],"e":"Bed : lit. Bath : baignoire. Chair : chaise.","a":"Le dernier mot suffit.","en":"The cat is on the bed. The dog is in the bath. A bird is on a chair."},
+{"k":"tri","q":"Range les mots.","r":{"Pour dire où":["in","under"],"Une pièce":["kitchen","bathroom"]},"e":"In (dans) et under (sous) disent où. Kitchen et bathroom sont des pièces.","a":"Les petits mots indiquent la place.","en":"in, kitchen, under, bathroom"},
+{"k":"mot","q":"Touche le mot qui veut dire « derrière ».","p":"The ball is behind the sofa.","r":["behind"],"e":"« Behind » : derrière.","a":"C’est le mot avant « the sofa ».","en":"The ball is behind the sofa."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le chat de Lucy ?","r":"sous son bureau","f":["sur son bureau","sous son lit"],"e":"« Under her desk » : sous son bureau.","a":"Écoute le petit mot de lieu, puis le meuble.","en":"Lucy's cat is under her desk.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « porte » en anglais ?","r":["door"],"e":"« Door » : deux o au milieu.","a":"La voyelle du milieu est doublée.","v":"🚪"},
+{"k":"txt","q":"Complète : « The dog is ___ the table. » (sous)","r":["under"],"e":"« Under » : sous.","a":"C’est le contraire de « on » quand on parle d’une table.","v":"🐕"},
+{"k":"txt","q":"Écoute et écris le mot : un meuble.","r":["chair"],"e":"« Chair » : chaise. Le son « tch » s’écrit « ch ».","a":"Deux lettres font le premier son.","en":"chair"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a une lampe dans ma chambre. »","r":["There","is","a","lamp","in","my","bedroom."],"e":"There is + objet + in + la pièce.","a":"« Il y a » se dit en deux mots, au début.","v":"💡"},
+{"k":"vf","q":"« On the shelf » veut dire « sous l’étagère ».","r":false,"e":"« On » veut dire sur : « on the shelf », c’est sur l’étagère.","a":"Revois les petits mots de la leçon « Où est-ce ? ».","en":"on the shelf"}
+],
+[
+{"k":"qcm","q":"Écoute. Où est la clé ?","r":"sur la table de la cuisine","f":["sous la table de la cuisine","sur la table du salon"],"e":"« On the kitchen table » : sur la table de la cuisine.","a":"Deux indices : le petit mot et la pièce.","en":"The key is on the kitchen table.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « lit » en anglais ?","r":["bed"],"e":"« Bed » : b, e, d.","a":"Trois lettres, commence par b.","v":"🛏️"},
+{"k":"txt","q":"Complète : « The cat is ___ the box. » (dans)","r":["in"],"e":"« In » : dans.","a":"Deux lettres, commence par i.","v":"📦"},
+{"k":"txt","q":"Écoute et écris le mot : une boîte.","r":["box"],"e":"« Box » : b, o, x.","a":"Il finit par la lettre x.","en":"box"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a un chat dans le jardin. »","r":["There","is","a","cat","in","the","garden."],"e":"There is (il y a) + chose + lieu.","a":"Commence par « il y a »."},
+{"k":"vf","q":"Écoute. Sa chambre est à l’étage.","r":true,"e":"« My bedroom is upstairs » : à l’étage. « Up » : en haut.","a":"Écoute le début du dernier mot : « up » veut dire en haut.","en":"My bedroom is upstairs."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est maman et que fait-elle ?","r":"au salon, elle lit","f":["à la cuisine, elle lit","au salon, elle dort"],"e":"« Mum is in the living room, she is reading » : au salon, elle lit.","a":"Il y a un lieu et une action.","en":"Mum is in the living room. She is reading.","v":"👂"},
+{"k":"txt","q":"Comment dit-on « jardin » en anglais ?","r":["garden"],"e":"« Garden » : g, a, r, d, e, n.","a":"C’est l’endroit dehors, près de la maison, où poussent les fleurs.","v":"🌳"},
+{"k":"txt","q":"Complète la question : « ___ is my bag? » (où)","r":["Where"],"e":"« Where » veut dire où : « Where is…? ».","a":"C’est le mot de la question sur le lieu.","v":"🎒"},
+{"k":"txt","q":"Écoute et écris le mot : une pièce.","r":["bathroom"],"e":"« Bathroom » : bath (bain) + room (pièce).","a":"Ce sont deux petits mots collés.","en":"bathroom"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a trois chaises dans la cuisine. »","r":["There","are","three","chairs","in","the","kitchen."],"e":"Au pluriel, « il y a » se dit « there are ».","a":"Le nombre se place avant les chaises.","v":"🪑"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Where is the cat?","On the sofa."],["Is your bed big?","Yes, it is."],["Who is in the garden?","My dad."]],"e":"Where : où. Is it…? : oui ou non. Who : qui.","a":"Cherche d’abord la question qui demande un lieu."}
+]
+]}
+]}

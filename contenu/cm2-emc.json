@@ -1,0 +1,198 @@
+{"classe":"cm2","matiere":"emc","sections":[
+{"id":"republique","titre":"Les institutions","icone":"🏛️","lecon":[{"titre":"Qui fait quoi","texte":"Le Parlement vote les lois, le gouvernement les applique et la justice juge. C'est la séparation des pouvoirs.","exemple":"Les députés votent une loi."},{"titre":"Voter","texte":"À partir de 18 ans, les citoyens français votent. Ils élisent le Président pour 5 ans et les députés.","exemple":"Chaque électeur a une voix."},{"titre":"L'Europe","texte":"La France fait partie de l'Union européenne, qui réunit 27 pays. Son drapeau a 12 étoiles.","exemple":"Beaucoup de pays utilisent l'euro."}],"niveaux":[
+[
+{"k":"qcm","q":"Qui est élu au suffrage direct pour diriger la France ?","r":"le Président de la République","f":["le boulanger","le directeur d'école"],"e":"Les Français élisent le Président directement.","a":"Il habite à l'Élysée."},
+{"k":"vf","q":"En France, on vote à partir de 18 ans.","r":true,"e":"Il faut aussi être inscrit sur les listes électorales.","a":"C'est la majorité."},
+{"k":"qcm","q":"De quel grand groupe de pays européens la France fait-elle partie ?","r":"l'Union européenne","f":["l'Union africaine","les États-Unis"],"e":"La France est membre de l'Union européenne.","a":"Son drapeau est bleu avec des étoiles.","v":"🇪🇺"},
+{"k":"vf","q":"Le drapeau européen a des étoiles.","r":true,"e":"Il porte 12 étoiles jaunes sur fond bleu.","a":"Quelle forme voit-on ?"},
+{"k":"paires","q":"Relie le rôle à la personne.","r":[["vote les lois","les députés"],["rend la justice","le juge"],["dirige la mairie","le maire"]],"e":"Chacun a une fonction précise.","a":"Le maire est à la mairie."},
+{"k":"txt","q":"La monnaie commune à de nombreux pays européens :","r":["euro","l'euro","euros"],"e":"L'euro est utilisé par une vingtaine de pays de l'Union.","a":"On la compte en centimes."}
+],
+[
+{"k":"qcm","q":"Qui dirige la commune ?","r":"le maire","f":["le facteur","le boulanger"],"e":"Le maire est élu par le conseil municipal pour diriger la commune.","a":"On vote aux élections municipales avant de le désigner.","v":"🏘️"},
+{"k":"vf","q":"Lors d'une élection, chaque électeur choisit librement son vote.","r":true,"e":"Le vote est libre et secret : personne ne peut imposer un choix.","a":"A-t-on le droit de forcer quelqu'un à voter comme soi ?","v":"🗳️"},
+{"k":"qcm","q":"Quelle est la devise de la République ?","r":"Liberté, Égalité, Fraternité","f":["Travail, Sport, Musique","Calme, Ordre, Silence"],"e":"Cette devise est inscrite sur de nombreux bâtiments publics.","a":"On la lit souvent sur les écoles."},
+{"k":"paires","q":"Relie le symbole à sa description.","r":[["la Marseillaise","l'hymne national"],["le 14 juillet","la fête nationale"],["Marianne","une figure de femme"]],"e":"Ces symboles représentent la République française.","a":"L'une de ces choses se chante."},
+{"k":"mot","q":"Touche le lieu où l'on trouve les services de la commune.","p":"Maman demande un papier à la mairie ce matin.","r":["mairie"],"e":"La mairie s'occupe de nombreux services de la commune.","a":"Le maire y travaille."},
+{"k":"txt","q":"La capitale de la France :","r":["Paris"],"e":"Paris accueille les grandes institutions de la République.","a":"La tour Eiffel s'y trouve.","v":"🗼"}
+],
+[
+{"k":"qcm","q":"Pour combien d'années le Président est-il élu ?","r":"5 ans","f":["2 ans","20 ans"],"e":"Le mandat présidentiel est de 5 ans.","a":"C'est plus long qu'une année, moins que dix."},
+{"k":"tri","q":"Quel pouvoir ?","r":{"Faire la loi":["les députés","les sénateurs"],"Juger":["les juges","le tribunal"]},"e":"Le Parlement fait la loi ; les juges rendent la justice.","a":"Qui siège dans les tribunaux ?"},
+{"k":"vf","q":"Les députés siègent à l'Assemblée nationale.","r":true,"e":"Ils y débattent et votent les lois.","a":"Comment s'appelle leur lieu ?"},
+{"k":"qcm","q":"Où siègent les sénateurs ?","r":"au Sénat","f":["à la mairie","à la gare"],"e":"Le Parlement comprend l'Assemblée nationale et le Sénat.","a":"Le nom ressemble à leur titre."},
+{"k":"ordre","q":"Du vote à la loi (simplifié).","r":["les électeurs votent","les députés sont élus","ils débattent","ils votent la loi"],"e":"Les citoyens élisent des représentants qui font la loi.","a":"On élit avant de débattre."},
+{"k":"txt","q":"Le lieu de travail du Président : le palais de l'...","r":["Élysée","elysee","l'Élysée","Elysée","Elysee"],"e":"Le Président travaille au palais de l'Élysée, à Paris.","a":"Le mot commence par « Ély »."}
+],
+[
+{"k":"qcm","q":"Quel numéro appelle les pompiers ?","r":"le 18","f":["le 15","le 17"],"e":"Le 18 joint les pompiers ; le 112 fonctionne aussi dans toute l'Union européenne.","a":"Le 17 est pour la police.","v":"🚒"},
+{"k":"vf","q":"En France, l'instruction est obligatoire pour les enfants.","r":true,"e":"Elle est obligatoire de 3 à 16 ans.","a":"Est-ce un droit et aussi un devoir ?"},
+{"k":"tri","q":"Droit ou devoir d'un élève ?","r":{"Droit":["apprendre","être protégé"],"Devoir":["respecter les autres","respecter le matériel"]},"e":"Les droits protègent ; les devoirs permettent de vivre ensemble.","a":"Qu'est-ce qu'on te demande de faire ?"},
+{"k":"qcm","q":"Par qui les conseillers municipaux sont-ils élus ?","r":"par les électeurs de la commune","f":["par les élèves de l'école","par le seul préfet"],"e":"Les électeurs choisissent le conseil municipal, qui élit ensuite le maire.","a":"Qui vote lors des élections locales ?"},
+{"k":"ordre","q":"Devenir maire.","r":["les électeurs votent","le conseil est élu","le conseil se réunit","le maire est élu"],"e":"Le maire est choisi par les conseillers municipaux.","a":"Le maire est désigné en dernier."},
+{"k":"txt","q":"Le numéro d'urgence européen, à trois chiffres :","r":["112"],"e":"Le 112 fonctionne dans tous les pays de l'Union européenne.","a":"Il a un chiffre de plus que le 18."}
+],
+[
+{"k":"qcm","q":"Qui dirige le gouvernement ?","r":"le Premier ministre","f":["le maire de Lyon","le juge"],"e":"Le Premier ministre dirige l'action du gouvernement.","a":"C'est le « premier » d'une équipe."},
+{"k":"vf","q":"Le gouvernement fait appliquer les lois.","r":true,"e":"Il exerce le pouvoir exécutif.","a":"Exécuter la loi."},
+{"k":"paires","q":"Relie le pouvoir à sa fonction.","r":[["législatif","faire les lois"],["exécutif","appliquer les lois"],["judiciaire","juger"]],"e":"Trois pouvoirs séparés évitent qu'une personne décide de tout.","a":"Légis vient de la loi."},
+{"k":"qcm","q":"Pourquoi séparer les pouvoirs ?","r":"pour éviter les abus","f":["pour ralentir les écoles","pour supprimer les lois"],"e":"Aucun pouvoir ne peut tout faire seul.","a":"Si une seule personne décidait tout ?"},
+{"k":"tri","q":"Élu directement ou pas par les citoyens ?","r":{"Élu directement":["le Président","les députés"],"Pas élu directement":["les sénateurs","le Premier ministre"]},"e":"Les sénateurs sont élus par des élus ; le Premier ministre est nommé.","a":"Qui est nommé ?"},
+{"k":"txt","q":"Combien d'étoiles sur le drapeau européen ?","r":["12","douze"],"e":"Les 12 étoiles symbolisent l'union, pas le nombre de pays.","a":"Comme les mois de l'année."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les personnes qui ont le droit de voter ?","r":"les électeurs","f":["les candidats","les ministres"],"e":"Les électeurs votent ; les candidats sont les personnes qui se présentent.","a":"Le mot ressemble à « élection »."},
+{"k":"vf","q":"Les femmes et les hommes ont le droit de voter en France.","r":true,"e":"Les Françaises votent depuis 1945 ; tous les citoyens majeurs inscrits peuvent voter.","a":"Le suffrage est-il réservé à certains ?"},
+{"k":"paires","q":"Relie le numéro au service.","r":[["15","urgence médicale"],["17","police secours"],["18","pompiers"],["119","enfance en danger"]],"e":"Le 15 est le SAMU ; le 119 protège les enfants en danger.","a":"Place d'abord les numéros que tu connais."},
+{"k":"mot","q":"Touche les deux mots qui décrivent le vote.","p":"Dans l'isoloir, le vote est secret et libre.","r":["secret","libre"],"e":"Personne ne doit savoir ni imposer ton choix.","a":"Comment protège-t-on le choix de chacun ?"},
+{"k":"qcm","q":"Combien de chambres compte le Parlement français ?","r":"2","f":["1","5"],"e":"Le Parlement réunit l'Assemblée nationale et le Sénat.","a":"Pense aux députés et aux sénateurs."},
+{"k":"txt","q":"La boîte transparente où l'on glisse son enveloppe de vote : l'...","r":["urne","l'urne","une urne"],"e":"L'urne est transparente pour que chacun puisse surveiller le vote.","a":"On l'ouvre à la fin pour compter.","v":"🗳️"}
+],
+[
+{"k":"qcm","q":"Combien de pays compte l'Union européenne ?","r":"27","f":["10","50"],"e":"Depuis le départ du Royaume-Uni, l'UE compte 27 pays.","a":"Entre 25 et 30."},
+{"k":"vf","q":"Le nombre d'étoiles du drapeau européen change quand un pays entre.","r":false,"e":"Il reste toujours à 12 : elles symbolisent l'unité.","a":"Le drapeau compte-t-il 27 étoiles ?"},
+{"k":"ordre","q":"Du plus proche au plus large.","r":["ma commune","mon département","la France","l'Union européenne"],"e":"Chaque niveau englobe le précédent.","a":"Commence par là où tu habites."},
+{"k":"qcm","q":"Qui nomme le Premier ministre ?","r":"le Président de la République","f":["le maire","les élèves"],"e":"C'est une des compétences du Président.","a":"Il est élu par tous."},
+{"k":"paires","q":"Relie le symbole à l'Europe.","r":[["drapeau","12 étoiles"],["hymne","Ode à la joie"],["journée","9 mai"]],"e":"La journée de l'Europe est le 9 mai.","a":"L'hymne vient d'une œuvre de Beethoven."},
+{"k":"txt","q":"Celui qui représente les citoyens à l'Assemblée nationale : le...","r":["député","depute","un député","le député","députée"],"e":"Les députés représentent la nation.","a":"Le mot commence par « dép »."}
+],
+[
+{"k":"qcm","q":"Lequel de ces pays est membre de l'Union européenne ?","r":"l'Italie","f":["la Suisse","le Brésil"],"e":"L'Italie est membre ; la Suisse est en Europe mais hors de l'Union.","a":"Être en Europe ne suffit pas."},
+{"k":"vf","q":"Le Royaume-Uni fait aujourd'hui partie de l'Union européenne.","r":false,"e":"Il a quitté l'Union en 2020.","a":"As-tu entendu parler d'un départ ?"},
+{"k":"tri","q":"Qui est élu et qui est nommé ?","r":{"Élu":["le maire","un député","un eurodéputé"],"Nommé":["un préfet","un ministre"]},"e":"Les élus sont choisis par un vote ; préfets et ministres sont nommés.","a":"Qui passe par les urnes ?"},
+{"k":"qcm","q":"Quel pays voisin de la France fait partie de l'Union européenne ?","r":"l'Espagne","f":["la Suisse","le Royaume-Uni"],"e":"L'Espagne est membre de l'Union ; la Suisse n'en fait pas partie et le Royaume-Uni l'a quittée.","a":"Être un voisin ne suffit pas : il faut être membre.","v":"🇪🇺"},
+{"k":"ordre","q":"Du plus petit territoire au plus grand.","r":["commune","département","région","pays"],"e":"Des communes forment un département, et des départements une région.","a":"Ta ville est le plus petit."},
+{"k":"txt","q":"Au quotidien, la personne qui représente l'État dans un département : le ...","r":["préfet","le préfet","préfète","la préfète"],"e":"Le préfet représente le gouvernement dans le département.","a":"Son bureau s'appelle la préfecture."}
+],
+[
+{"k":"vf","q":"Les sénateurs sont élus au suffrage direct par tous les citoyens.","r":false,"e":"Ils sont élus par des grands électeurs, surtout des élus locaux.","a":"Qui vote pour eux ?"},
+{"k":"qcm","q":"Pourquoi le vote est-il un droit important ?","r":"il permet de choisir ses élus","f":["il remplace l'école","il supprime les lois"],"e":"Voter donne une voix à chaque citoyen.","a":"Qui choisit les représentants ?"},
+{"k":"tri","q":"République démocratique ou non ?","r":{"Démocratie":["élections libres","liberté d'expression","plusieurs partis"],"Pas démocratie":["un chef à vie imposé","journaux interdits"]},"e":"Dans une démocratie, le peuple choisit et peut critiquer.","a":"Peut-on changer de dirigeant ?"},
+{"k":"ordre","q":"Comment vote-t-on au bureau de vote ?","r":["on prend des bulletins","on va dans l'isoloir","on glisse l'enveloppe","on signe la liste"],"e":"Le vote est secret puis on signe la liste d'émargement.","a":"L'isoloir vient avant l'urne."},
+{"k":"qcm","q":"Comment s'appelle le texte le plus important de la République ?","r":"la Constitution","f":["le dictionnaire","le menu"],"e":"La Constitution de 1958 organise les pouvoirs.","a":"Il commence par « Consti »."},
+{"k":"txt","q":"La Constitution actuelle de la France date de :","r":["1958"],"e":"La Ve République a été fondée en 1958.","a":"Fin des années 1950."}
+],
+[
+{"k":"qcm","q":"Combien d'années dure le mandat d'un maire et de son conseil ?","r":"6 ans","f":["1 an","12 ans"],"e":"Les élections municipales ont lieu en général tous les 6 ans.","a":"C'est un peu plus long que le mandat du Président."},
+{"k":"vf","q":"Une personne accusée devant un tribunal a le droit de se défendre.","r":true,"e":"Chacun peut s'expliquer et se faire aider d'un avocat.","a":"La justice écoute-t-elle un seul côté ?"},
+{"k":"paires","q":"Relie le lieu à ce qu'on y fait.","r":[["tribunal","rendre la justice"],["Sénat","voter les lois"],["mairie","célébrer un mariage"]],"e":"Chaque institution a des missions précises.","a":"Où se marie-t-on ?"},
+{"k":"mot","q":"Touche les deux métiers liés à la justice.","p":"Au tribunal, le juge écoute aussi l'avocat et le boulanger témoin.","r":["juge","avocat"],"e":"Le juge décide et l'avocat défend ; le boulanger est ici témoin.","a":"Qui travaille chaque jour pour la justice ?"},
+{"k":"tri","q":"Compétence de la commune ou de l'État ?","r":{"Commune":["l'état civil","les écoles (bâtiments)"],"État":["l'armée","la monnaie avec l'Europe"]},"e":"La commune gère le quotidien local ; l'État les missions nationales.","a":"Qu'est-ce qui concerne tout le pays ?"},
+{"k":"txt","q":"La présomption qui protège une personne non jugée : présomption d'...","r":["innocence","d'innocence","l'innocence"],"e":"Toute personne est considérée comme innocente tant qu'elle n'est pas jugée coupable.","a":"C'est le contraire de la culpabilité."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que la Ve République ?","r":"le régime actuel de la France","f":["une ancienne monarchie","un club sportif"],"e":"La Ve République commence en 1958.","a":"C'est la cinquième."},
+{"k":"vf","q":"En France, la justice est indépendante du gouvernement pour juger.","r":true,"e":"Les juges ne doivent pas recevoir d'ordre pour rendre un jugement.","a":"Que protège la séparation ?"},
+{"k":"tri","q":"Rôle de qui ?","r":{"Parlement":["voter le budget","voter les lois"],"Gouvernement":["préparer des projets","mettre en œuvre"],"Justice":["juger un conflit"]},"e":"Chaque pouvoir a son domaine.","a":"Qui applique ?"},
+{"k":"paires","q":"Relie au lieu.","r":[["députés","Assemblée nationale"],["sénateurs","Sénat"],["Président","Élysée"],["maire","mairie"]],"e":"Chaque institution a son siège.","a":"L'Élysée est pour le Président."},
+{"k":"qcm","q":"Quel organe européen est élu par les citoyens ?","r":"le Parlement européen","f":["l'ONU","la Croix-Rouge"],"e":"Les députés européens sont élus tous les 5 ans.","a":"C'est un « Parlement »."},
+{"k":"txt","q":"Le nombre d'années entre deux élections européennes :","r":["5","cinq","5 ans"],"e":"Les élections au Parlement européen ont lieu tous les 5 ans.","a":"Comme le mandat présidentiel."}
+],
+[
+{"k":"qcm","q":"Quel texte international de 1989 protège les droits des enfants ?","r":"la Convention des droits de l'enfant","f":["le code de la route","le traité de Versailles"],"e":"La Convention internationale des droits de l'enfant a été adoptée par l'ONU en 1989.","a":"Son titre parle des plus jeunes."},
+{"k":"vf","q":"Le Parlement peut voter un texte qui modifie une loi ancienne.","r":true,"e":"Les lois peuvent évoluer par un nouveau vote du Parlement.","a":"Une loi est-elle figée pour toujours ?"},
+{"k":"ordre","q":"Le parcours d'un projet de loi (simplifié).","r":["le gouvernement propose","le Parlement débat","le Parlement vote","le Président promulgue"],"e":"Promulguer, c'est signer la loi pour qu'elle puisse s'appliquer.","a":"La signature arrive à la fin."},
+{"k":"tri","q":"Mandat de 5 ans ou de 6 ans ?","r":{"5 ans":["le Président","les députés","les eurodéputés"],"6 ans":["les sénateurs","le maire"]},"e":"Les mandats locaux et sénatoriaux durent 6 ans.","a":"Pars de la durée du mandat présidentiel, puis compare."},
+{"k":"qcm","q":"Qui peut juger qu'une loi respecte la Constitution ?","r":"le Conseil constitutionnel","f":["le conseil de classe","le conseil municipal"],"e":"Le Conseil constitutionnel vérifie que les lois respectent la Constitution.","a":"Il veille sur le texte le plus important de la République."},
+{"k":"txt","q":"Le jour de novembre consacré aux droits de l'enfant : le ... novembre","r":["20","vingt"],"e":"Le 20 novembre rappelle l'adoption de la Convention en 1989.","a":"C'est dans la seconde moitié du mois."}
+]
+]},
+{"id":"ensemble","titre":"S'engager ensemble","icone":"🌍","lecon":[{"titre":"Discrimination","texte":"Discriminer, c'est traiter quelqu'un moins bien à cause de ce qu'il est. C'est injuste et interdit par la loi.","exemple":"Refuser un jeu à cause de l'origine."},{"titre":"Agir","texte":"S'engager, c'est donner du temps ou des efforts pour les autres. La solidarité aide ceux qui en ont besoin.","exemple":"Aider une collecte alimentaire."},{"titre":"Esprit critique","texte":"Avant de croire, on se demande qui le dit et quelles sont les preuves. On accepte de changer d'avis.","exemple":"Comparer deux sources."}],"niveaux":[
+[
+{"k":"qcm","q":"Lequel est un geste de solidarité ?","r":"donner des jouets à une collecte","f":["casser un banc","se moquer d'un voisin"],"e":"La solidarité, c'est aider les autres.","a":"Qui profite de ce geste ?"},
+{"k":"vf","q":"Se moquer d'un enfant handicapé est acceptable.","r":false,"e":"C'est blessant et c'est une discrimination.","a":"Est-ce respectueux ?"},
+{"k":"tri","q":"Solidaire ou égoïste ?","r":{"Solidaire":["partager","aider"],"Égoïste":["tout garder","ignorer"]},"e":"La solidarité pense aux autres.","a":"Qui pense aux autres ?"},
+{"k":"qcm","q":"Que signifie « développement durable » ?","r":"répondre aux besoins sans abîmer l'avenir","f":["tout consommer vite","ne jamais rien faire"],"e":"On satisfait les besoins d'aujourd'hui sans priver ceux de demain.","a":"Pense aux générations futures.","v":"♻️"},
+{"k":"vf","q":"Trier ses déchets aide à protéger la planète.","r":true,"e":"Le tri permet de recycler.","a":"Que devient un papier trié ?"},
+{"k":"txt","q":"Aider les autres sans rien attendre : la...","r":["solidarité","la solidarité","solidarite","générosité","la générosité"],"e":"La solidarité unit les personnes.","a":"Le mot commence par « soli »."}
+],
+[
+{"k":"qcm","q":"Un camarade tombe dans la cour. Que fais-tu ?","r":"je préviens un adulte","f":["je ris fort","je le laisse seul"],"e":"Prévenir un adulte permet de le soigner vite.","a":"Qui sait soigner ?","v":"🩹"},
+{"k":"vf","q":"Dire bonjour et merci aide à bien vivre ensemble.","r":true,"e":"La politesse montre du respect.","a":"Comment te sens-tu quand on te remercie ?"},
+{"k":"qcm","q":"À vélo, que porte-t-on pour protéger sa tête ?","r":"un casque","f":["une casquette","un bonnet"],"e":"Le casque est obligatoire à vélo pour les enfants de moins de 12 ans.","a":"Lequel résiste aux chocs ?","v":"🚲"},
+{"k":"paires","q":"Relie la situation à la bonne action.","r":[["feu rouge piéton","j'attends"],["passage piéton","je regarde bien"],["trottoir","je marche dessus"]],"e":"Ces règles protègent les piétons.","a":"Que fait-on quand le petit bonhomme est rouge ?"},
+{"k":"mot","q":"Touche la personne à prévenir en cas de danger.","p":"Je vais vite chercher un adulte.","r":["adulte"],"e":"Un adulte peut agir et appeler les secours.","a":"Qui est plus grand et plus expérimenté ?"},
+{"k":"txt","q":"Code secret qui protège un compte : le mot de ...","r":["passe","mot de passe"],"e":"Un mot de passe se garde secret.","a":"On ne le prête pas aux copains.","v":"🔒"}
+],
+[
+{"k":"qcm","q":"Refuser l'entrée à un jeu à cause de la couleur de peau, c'est...","r":"une discrimination","f":["une règle juste","une politesse"],"e":"C'est du racisme, interdit par la loi.","a":"Est-ce une règle équitable ?"},
+{"k":"vf","q":"Tout le monde a la même dignité.","r":true,"e":"C'est la base des droits humains.","a":"La dignité dépend-elle de l'apparence ?"},
+{"k":"paires","q":"Relie l'engagement à un exemple.","r":[["pour la nature","ramasser des déchets"],["pour les seniors","écrire une carte"],["pour la classe","être délégué"]],"e":"On peut s'engager de plusieurs façons.","a":"Le délégué représente ses camarades."},
+{"k":"tri","q":"Geste pour la planète ou pas ?","r":{"Oui":["éteindre les lampes","prendre le vélo","réparer"],"Non":["gaspiller l'eau","jeter au sol"]},"e":"Ces gestes économisent des ressources.","a":"Qu'est-ce qui pollue ?"},
+{"k":"qcm","q":"Que fait un délégué de classe ?","r":"il porte la parole des élèves","f":["il commande les autres","il corrige les cahiers"],"e":"Le délégué représente la classe.","a":"Il représente qui ?"},
+{"k":"txt","q":"L'élève élu pour représenter la classe : le...","r":["délégué","délégue","delegue","le délégué","déléguée","la déléguée"],"e":"Le délégué est élu par les élèves.","a":"Le mot commence par « dél »."}
+],
+[
+{"k":"qcm","q":"Quel mot de passe est le plus sûr ?","r":"un long mélange de lettres et chiffres","f":["123456","ton prénom seul"],"e":"Un mot de passe long et varié est plus difficile à deviner.","a":"Lequel est le plus difficile à deviner ?"},
+{"k":"vf","q":"On peut donner son adresse à un inconnu rencontré sur Internet.","r":false,"e":"Les informations personnelles restent privées.","a":"Sais-tu qui est vraiment derrière l'écran ?"},
+{"k":"tri","q":"Information à garder privée ou non ?","r":{"Privé":["mon adresse","mon mot de passe"],"Sans risque":["ma couleur préférée","un livre que j'aime"]},"e":"Ce qui permet de te retrouver ou d'accéder à tes comptes reste privé.","a":"Qu'est-ce qui permettrait de te trouver ?"},
+{"k":"qcm","q":"Sur une photo, que faut-il avant de la publier ?","r":"l'accord des personnes dessus","f":["rien du tout","un cadre doré"],"e":"Chacun a un droit sur son image ; pour un enfant, les parents doivent donner leur accord.","a":"Aimerais-tu être affiché sans le savoir ?","v":"📷"},
+{"k":"ordre","q":"Traverser la rue prudemment.","r":["je m'arrête au bord","je regarde des deux côtés","je traverse en marchant"],"e":"On s'arrête, on observe puis on traverse sans courir.","a":"Que fait-on avant de poser le pied sur la route ?"},
+{"k":"txt","q":"Le numéro contre le harcèlement, à quatre chiffres :","r":["3018"],"e":"Le 3018 est gratuit et aide les enfants et les familles face au harcèlement.","a":"On le voit sur les affiches contre le cyberharcèlement."}
+],
+[
+{"k":"qcm","q":"Un camarade dit une chose étonnante. Que fais-tu ?","r":"je lui demande sa preuve","f":["je la crois aussitôt","je l'insulte"],"e":"L'esprit critique réclame des preuves, sans se moquer.","a":"Qu'est-ce qui rend une idée solide ?"},
+{"k":"vf","q":"Changer d'avis face à une bonne preuve est une qualité.","r":true,"e":"Un esprit critique écoute les arguments.","a":"Est-ce honteux d'apprendre ?"},
+{"k":"tri","q":"Fait ou opinion ?","r":{"Fait":["la Terre est ronde","Lyon est en France"],"Opinion":["les maths, c'est drôle","l'été est le mieux"]},"e":"Un fait se vérifie ; une opinion est un avis.","a":"Peut-on le prouver ?"},
+{"k":"ordre","q":"Vérifier une rumeur.","r":["je ne la répète pas","je cherche l'origine","je compare les sources","je conclus"],"e":"On évite de propager avant d'avoir vérifié.","a":"Ne pas répéter d'abord."},
+{"k":"qcm","q":"Qu'est-ce qu'un préjugé ?","r":"une idée faite avant de connaître","f":["une preuve solide","une loi votée"],"e":"Le préjugé juge sans savoir.","a":"« Pré » veut dire avant."},
+{"k":"txt","q":"Une idée toute faite sur un groupe, sans preuve : un...","r":["préjugé","un préjugé","stéréotype","un stéréotype"],"e":"Les préjugés peuvent mener aux discriminations.","a":"Le mot commence par « pré » ou « stér »."}
+],
+[
+{"k":"qcm","q":"Un élève est rejeté et moqué chaque jour. Comment appelle-t-on cela ?","r":"du harcèlement","f":["une dispute d'un instant","un jeu"],"e":"Le harcèlement, ce sont des violences répétées : il faut en parler.","a":"Cela se répète dans le temps."},
+{"k":"vf","q":"Raconter à un adulte qu'on est harcelé, c'est « moucharder ».","r":false,"e":"C'est demander de l'aide, et c'est courageux.","a":"Qui peut arrêter la violence ?"},
+{"k":"paires","q":"Relie le numéro à son usage.","r":[["3018","harcèlement"],["119","enfant maltraité"],["15","personne très malade"]],"e":"Ces numéros sont gratuits et utiles en cas de danger.","a":"Le SAMU s'occupe de la santé."},
+{"k":"tri","q":"Témoin : ce qui aide ou ce qui aggrave.","r":{"Aide":["prévenir un adulte","soutenir la victime"],"Aggrave":["filmer la scène","rire avec les autres"]},"e":"Un témoin peut beaucoup aider en parlant et en soutenant.","a":"La victime se sent-elle moins seule ?"},
+{"k":"mot","q":"Touche les deux actions qui aident une victime.","p":"Sam écoute Nina puis alerte sans se moquer.","r":["écoute","alerte"],"e":"Écouter et alerter un adulte, c'est protéger.","a":"Que fait Sam pour son amie ?"},
+{"k":"txt","q":"Le principe qui protège à l'école la liberté de croire ou de ne pas croire : la ...","r":["laïcité","la laïcité","laicité","laicite"],"e":"Grâce à la laïcité, chacun est libre et l'école publique reste neutre.","a":"C'est un grand principe de la République."}
+],
+[
+{"k":"qcm","q":"« Les filles sont nulles en maths » est...","r":"un stéréotype faux","f":["une vérité scientifique","une règle de loi"],"e":"Les capacités ne dépendent pas du sexe.","a":"Les filles peuvent-elles réussir en maths ?"},
+{"k":"vf","q":"Un préjugé peut mener à une discrimination.","r":true,"e":"Croire à une idée toute faite peut pousser à mal traiter quelqu'un.","a":"Qu'arrive-t-il si on juge sans connaître ?"},
+{"k":"paires","q":"Relie à la discrimination.","r":[["origine","racisme"],["sexe","sexisme"],["handicap","handiphobie"]],"e":"Toutes ces discriminations sont interdites.","a":"« Sexe » donne « sexisme »."},
+{"k":"ordre","q":"Mener un projet solidaire.","r":["repérer un besoin","chercher des idées","agir ensemble","faire le bilan"],"e":"On comprend, on prépare, on agit, puis on évalue.","a":"Le bilan vient à la fin."},
+{"k":"tri","q":"Pilier du développement durable.","r":{"Environnement":["protéger les forêts","trier les déchets"],"Social":["aider les démunis","école pour tous"],"Économie":["acheter à un artisan","créer des entreprises"]},"e":"Le développement durable concerne la nature, les gens et l'économie.","a":"Qu'est-ce qui concerne la nature ?"},
+{"k":"txt","q":"Les personnes qui aident bénévolement sont des...","r":["bénévoles","benevoles","bénévole","des bénévoles","les bénévoles"],"e":"Le bénévole donne du temps sans salaire.","a":"Le mot commence par « béné »."}
+],
+[
+{"k":"qcm","q":"La laïcité à l'école garantit surtout...","r":"la liberté de conscience de chacun","f":["une religion unique pour tous","l'interdiction d'avoir des idées"],"e":"Chacun peut croire ou non ; l'école publique reste neutre.","a":"Qui doit être respecté ?"},
+{"k":"vf","q":"Un message méchant envoyé en ligne peut être puni par la loi.","r":true,"e":"Les injures et le harcèlement sont interdits, aussi sur Internet.","a":"La loi s'arrête-t-elle devant un écran ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["respect","traiter avec égards"],["égalité","mêmes droits"],["fraternité","entraide entre tous"],["liberté","agir sans nuire"]],"e":"La liberté s'arrête là où elle fait du tort aux autres.","a":"Regarde les trois mots de la devise."},
+{"k":"ordre","q":"Que faire face à un message inquiétant reçu en ligne.","r":["je ne réponds pas","je garde une preuve","j'en parle à un adulte","l'adulte signale"],"e":"Garder la preuve aide l'adulte à faire un signalement.","a":"On ne supprime rien avant de montrer."},
+{"k":"qcm","q":"Comment s'appelle une fausse information diffusée exprès ?","r":"une infox","f":["une notice","un sondage"],"e":"Une infox cherche à tromper ; on vérifie avant de la partager.","a":"Elle cherche à intoxiquer les esprits."},
+{"k":"txt","q":"Argent ou objets que l'on offre pour aider une association : un ...","r":["don","un don"],"e":"Un don est offert sans rien attendre en retour.","a":"C'est comme un cadeau pour soutenir une cause."}
+],
+[
+{"k":"qcm","q":"Une publicité dit « 100 % des gens adorent ». Que faire ?","r":"demander qui a été interrogé","f":["le croire sans réfléchir","l'apprendre par cœur"],"e":"Il faut savoir d'où vient un chiffre.","a":"D'où vient ce chiffre ?"},
+{"k":"vf","q":"Deux choses qui arrivent ensemble prouvent que l'une cause l'autre.","r":false,"e":"Elles peuvent avoir une autre cause commune ou être un hasard.","a":"Glaces et coups de soleil : qui cause quoi ?"},
+{"k":"tri","q":"Argument solide ou faible ?","r":{"Solide":["des mesures vérifiées","plusieurs sources"],"Faible":["tout le monde le dit","c'est écrit en gros"]},"e":"La popularité ou la taille d'un titre ne prouvent rien.","a":"Qu'est-ce qui se vérifie ?"},
+{"k":"qcm","q":"Comment agir contre une injustice ?","r":"en parler et soutenir la victime","f":["se venger en cachette","faire comme si de rien"],"e":"L'entraide et la parole permettent d'agir.","a":"Qui peut aider ?"},
+{"k":"paires","q":"Relie le problème à l'action.","r":[["gaspillage","mesurer les restes"],["isolement","inviter au jeu"],["déchets","organiser le tri"]],"e":"Chaque problème appelle une action adaptée.","a":"Isolement : quelqu'un est seul."},
+{"k":"txt","q":"Savoir questionner et vérifier les informations : l'esprit...","r":["critique"],"e":"L'esprit critique aide à décider librement.","a":"Le mot commence par « cri »."}
+],
+[
+{"k":"qcm","q":"Tu veux vérifier une nouvelle étonnante. Que fais-tu d'abord ?","r":"je cherche qui l'a écrite","f":["je l'envoie à mes amis","je regarde si elle est en couleur"],"e":"Connaître la source aide à juger si l'on peut s'y fier.","a":"Qui parle, et comment le sait-il ?"},
+{"k":"vf","q":"Une image vue en ligne peut avoir été truquée ou fabriquée.","r":true,"e":"Des logiciels et l'intelligence artificielle peuvent créer des images trompeuses.","a":"Voir suffit-il toujours à croire ?"},
+{"k":"tri","q":"Source plutôt fiable ou à vérifier ?","r":{"Plutôt fiable":["une encyclopédie","un site officiel"],"À vérifier":["un message anonyme","une rumeur de couloir"]},"e":"Une source identifiée et reconnue est plus sûre.","a":"Sait-on qui en est l'auteur ?"},
+{"k":"mot","q":"Touche les deux mots qui montrent que ce n'est pas vérifié.","p":"On raconte que Tom aurait tout cassé.","r":["raconte","aurait"],"e":"« On raconte » et « aurait » signalent une information incertaine.","a":"Quels mots montrent un doute ?"},
+{"k":"qcm","q":"Pourquoi des règles de vie de classe votées ensemble sont-elles utiles ?","r":"chacun les connaît et s'engage","f":["elles remplacent toutes les lois","elles interdisent de parler"],"e":"Les élaborer ensemble aide à les comprendre et à les respecter.","a":"Que ressent-on quand on a participé ?"},
+{"k":"txt","q":"Un texte qui réunit des engagements pour bien vivre ensemble : une ...","r":["charte","une charte","la charte"],"e":"Une charte rassemble des engagements communs.","a":"Celle de la laïcité est affichée à l'école."}
+],
+[
+{"k":"qcm","q":"Une assiette de cantine pleine finit à la poubelle. Que proposer ?","r":"se servir selon sa faim","f":["jeter deux fois plus","cacher les restes"],"e":"Adapter les portions réduit le gaspillage.","a":"Comment éviter les restes ?"},
+{"k":"vf","q":"Une inégalité entre élèves peut venir d'un handicap non pris en compte.","r":true,"e":"Aménager la classe donne à chacun les mêmes chances.","a":"Une rampe aide qui ?"},
+{"k":"tri","q":"Égalité des chances ou non ?","r":{"Aide":["une rampe d'accès","des lunettes prêtées"],"N'aide pas":["escaliers seuls","écrire trop petit"]},"e":"Adapter le lieu permet à chacun de participer.","a":"Qui est bloqué ?"},
+{"k":"ordre","q":"Débattre en classe.","r":["écouter la question","réfléchir à son avis","débattre à tour de rôle","faire le bilan"],"e":"On comprend la question, on réfléchit, on échange avec respect, puis on fait le bilan.","a":"On commence par comprendre la question."},
+{"k":"qcm","q":"Une information choquante sur une personne circule. Que faire ?","r":"ne pas la partager, vérifier","f":["la partager à tous","l'embellir"],"e":"Elle peut être fausse et blesser gravement.","a":"Et si c'était faux ?"},
+{"k":"txt","q":"Le mot qui veut dire « traiter différemment et moins bien » :","r":["discriminer","la discrimination","une discrimination"],"e":"Discriminer est interdit par la loi.","a":"Commence par « discri »."}
+],
+[
+{"k":"qcm","q":"Un ami te demande de garder secret qu'on le frappe chez lui. Que fais-tu ?","r":"j'en parle à un adulte de confiance","f":["je garde le secret pour toujours","je le répète à toute la classe"],"e":"Quand quelqu'un est en danger, on doit prévenir un adulte ou appeler le 119.","a":"Un secret dangereux doit-il rester caché ?"},
+{"k":"vf","q":"Porter secours ou appeler les secours quand quelqu'un est en danger est un devoir.","r":true,"e":"La loi oblige à aider, au moins en alertant, sans se mettre en danger.","a":"Peut-on rester sans rien faire ?"},
+{"k":"ordre","q":"Appeler les secours.","r":["je me mets en sécurité","je compose le numéro","je dis où je suis","je raccroche quand on le dit"],"e":"On ne raccroche que lorsque l'opérateur le demande.","a":"Il faut être à l'abri avant de téléphoner."},
+{"k":"tri","q":"Liberté respectée ou abus ?","r":{"Respectée":["donner son avis poliment","choisir ses loisirs"],"Abus":["insulter un voisin","publier un secret volé"]},"e":"Notre liberté a pour limite le respect des droits des autres.","a":"Qui subit un tort ?"},
+{"k":"paires","q":"Relie l'enjeu à une action citoyenne.","r":[["santé","donner son sang"],["démocratie","aller voter"],["environnement","nettoyer un sentier"]],"e":"Il existe des façons de s'engager à tout âge ou une fois adulte.","a":"Que fait-on dans un bureau de vote ?"},
+{"k":"txt","q":"Règle votée par le Parlement qui s'impose à tous : une ...","r":["loi","une loi","la loi"],"e":"La loi vaut pour tous, sans exception.","a":"Les députés la votent."}
+]
+]}
+]}

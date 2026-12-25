@@ -1,0 +1,296 @@
+{"classe":"cm2","matiere":"histoire","sections":[
+{"id":"republique","titre":"Le temps de la République","icone":"🏛️","lecon":[{"titre":"L'école de Jules Ferry","texte":"Les lois de 1881 et 1882 rendent l'école primaire gratuite, puis obligatoire et laïque. Laïque veut dire sans enseignement religieux.","exemple":"Filles et garçons doivent être instruits de 6 à 13 ans."},{"titre":"Des symboles","texte":"La République s'incarne dans des symboles. On les voit sur les bâtiments publics.","exemple":"Marianne, le drapeau tricolore, la devise."},{"titre":"Des libertés","texte":"De grandes lois donnent de nouveaux droits. Les femmes ne votent pas encore.","exemple":"La loi de 1901 permet de créer une association."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle figure de femme représente la République ?","r":"Marianne","f":["Jeanne d'Arc","Cléopâtre"],"e":"Marianne, souvent coiffée d'un bonnet phrygien, est le visage de la République.","a":"Son buste est dans les mairies."},
+{"k":"vf","q":"Le drapeau français est bleu, blanc et rouge.","r":true,"v":"🇫🇷","e":"Ces trois couleurs viennent de la Révolution.","a":"Regarde le fronton d'une mairie."},
+{"k":"txt","q":"Comment s'appelle l'hymne national français ?","r":["Marseillaise","la Marseillaise"],"v":"🎵","e":"La Marseillaise, composée en 1792, redevient l'hymne national en 1879, sous la IIIe République.","a":"Son nom vient d'une ville du Sud."},
+{"k":"paires","q":"Relie le symbole à sa description.","r":[["Marianne","une femme"],["drapeau","trois couleurs"],["devise","trois mots"]],"e":"La devise est « Liberté, Égalité, Fraternité ».","a":"Compte les mots de la devise."},
+{"k":"qcm","q":"Quel jour est la fête nationale ?","r":"le 14 juillet","f":["le 1er mai","le 25 décembre"],"e":"Le 14 juillet est fête nationale depuis 1880.","a":"C'est en été, avec des feux d'artifice."},
+{"k":"vf","q":"En 1900, la France est dirigée par un roi.","r":false,"e":"La France est alors une République : la IIIe République.","a":"Pense au nom de cette période."}
+],
+[
+{"k":"qcm","q":"Que voit-on souvent flotter sur la façade d'une mairie ?","r":"le drapeau tricolore","f":["un drapeau de pirate","une voile de bateau"],"e":"Le drapeau bleu, blanc, rouge est l'un des symboles de la République.","a":"Pense aux couleurs du pays.","v":"🏛️"},
+{"k":"vf","q":"La Marseillaise est une chanson qui sert d'hymne à la France.","r":true,"e":"Un hymne est le chant officiel d'un pays.","a":"On l'entend avant certains matchs.","v":"🎶"},
+{"k":"txt","q":"Comment appelle-t-on la personne élue qui dirige la commune ?","r":["maire","le maire"],"e":"Le maire et le conseil municipal s'occupent de la commune.","a":"Son bureau est à l'hôtel de ville."},
+{"k":"paires","q":"Relie le mot à ce qu'il désigne.","r":[["mairie","maison de la commune"],["école","lieu pour apprendre"],["hymne","chant d'un pays"]],"e":"La mairie et l'école sont des lieux importants de la République.","a":"L'un des trois se chante."},
+{"k":"qcm","q":"Quel bonnet porte souvent Marianne ?","r":"le bonnet phrygien","f":["le bonnet de nuit","le bonnet de bain"],"e":"Le bonnet phrygien est un symbole de liberté.","a":"C'est un bonnet rouge venu de l'Antiquité."},
+{"k":"vf","q":"La devise de la République contient le mot « Richesse ».","r":false,"e":"La devise est « Liberté, Égalité, Fraternité ».","a":"Récite les trois mots de la devise."}
+],
+[
+{"k":"qcm","q":"Quel ministre a fait voter les grandes lois sur l'école ?","r":"Jules Ferry","f":["Louis Pasteur","Napoléon"],"e":"Jules Ferry porte les lois de 1881 et 1882.","a":"Ses initiales sont J. F."},
+{"k":"vf","q":"La loi de 1881 rend l'école primaire publique gratuite.","r":true,"e":"Les familles n'ont plus à payer pour l'école primaire publique.","a":"Gratuit veut dire sans payer."},
+{"k":"tri","q":"École vers 1900 ou école d'aujourd'hui ?","r":{"Vers 1900":["encrier","blouse et plume"],"Aujourd'hui":["tableau numérique","ordinateur"]},"e":"Les écoliers de 1900 écrivaient à la plume.","a":"Lesquels ont besoin d'électricité ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["gratuite","sans payer"],["obligatoire","on doit y aller"],["laïque","sans religion"]],"e":"Ce sont les trois grands principes de l'école de Ferry.","a":"« Obligatoire » vient de « obliger »."},
+{"k":"txt","q":"À partir de quel âge l'instruction est-elle obligatoire avec la loi de 1882 ?","r":["6","6 ans","six ans","six"],"e":"La loi de 1882 impose l'instruction de 6 à 13 ans.","a":"C'est l'âge d'entrer au CP."},
+{"k":"qcm","q":"Que lit-on souvent au fronton des mairies ?","r":"Liberté, Égalité, Fraternité","f":["Travail et richesse","Vive le roi"],"e":"La devise républicaine est inscrite sur de nombreux bâtiments publics.","a":"C'est la devise de la République."}
+],
+[
+{"k":"qcm","q":"Vers 1880, avec quoi les écoliers écrivaient-ils à l'encre ?","r":"une plume trempée dans l'encrier","f":["un feutre","un stylet sur écran"],"e":"On trempait la plume dans un petit pot d'encre posé sur le pupitre.","a":"Le stylo à bille n'existait pas encore."},
+{"k":"vf","q":"Avant les lois Ferry, tous les enfants de France allaient à l'école.","r":false,"e":"Certains enfants travaillaient ou n'étaient pas envoyés à l'école, surtout à la campagne.","a":"Pourquoi aurait-on fait une loi ?"},
+{"k":"txt","q":"Comment appelle-t-on la personne qui fait la classe à l'école primaire en 1900 ?","r":["instituteur","institutrice","un instituteur","une institutrice","l'instituteur","le maître","la maîtresse"],"e":"L'instituteur ou l'institutrice enseigne à l'école primaire.","a":"On dit aujourd'hui professeur des écoles."},
+{"k":"tri","q":"Matière de l'école vers 1900 ou matière plus récente ?","r":{"Vers 1900":["calcul","écriture","morale"],"Plus récente":["informatique","programmation"]},"e":"Lire, écrire, compter et la morale étaient au cœur de l'école de Ferry.","a":"Lesquelles demandent un ordinateur ?"},
+{"k":"paires","q":"Relie l'objet de la classe à son usage.","r":[["ardoise","écrire et effacer"],["encrier","contenir l'encre"],["boulier","apprendre à compter"]],"e":"Ces objets se trouvaient dans les classes d'autrefois.","a":"Le boulier a des boules qu'on déplace."},
+{"k":"qcm","q":"Que signifie une école « publique » ?","r":"une école gérée par l'État et les communes","f":["une école réservée aux riches","une école sans maître"],"e":"L'école publique est ouverte à tous les enfants.","a":"Pense à qui la finance."}
+],
+[
+{"k":"qcm","q":"Quel surnom l'écrivain Charles Péguy a-t-il donné aux jeunes instituteurs ?","r":"les hussards noirs","f":["les poilus","les mousquetaires"],"e":"L'écrivain Charles Péguy les a surnommés les « hussards noirs » de la République.","a":"Leur habit était sombre."},
+{"k":"vf","q":"La loi de 1905 sépare les Églises et l'État.","r":true,"e":"L'État garantit la liberté de croire ou non, et ne finance aucun culte en règle générale.","a":"C'est une grande loi de la laïcité."},
+{"k":"ordre","q":"Range ces lois.","r":["école gratuite","école obligatoire","liberté d'association","séparation Églises-État"],"e":"1881, 1882, 1901 puis 1905.","a":"Les lois sur l'école viennent d'abord."},
+{"k":"txt","q":"Comment appelle-t-on le principe qui sépare la religion et l'État ?","r":["laïcité","la laïcité"],"e":"La laïcité protège la liberté de conscience de chacun.","a":"Le mot vient de « laïque »."},
+{"k":"qcm","q":"Que permet la loi de 1881 sur la presse ?","r":"publier des journaux librement","f":["interdire tous les journaux","voter à 10 ans"],"e":"La liberté de la presse permet d'informer et de critiquer, dans le respect de la loi.","a":"La presse, ce sont les journaux."},
+{"k":"tri","q":"Qui peut voter en France en 1900 ?","r":{"Peut voter":["ouvrier de 30 ans","paysan de 50 ans"],"Ne peut pas":["femme de 40 ans","garçon de 12 ans"]},"e":"Le suffrage « universel » est alors réservé aux hommes adultes.","a":"Les femmes votaient-elles ?"}
+],
+[
+{"k":"txt","q":"Comment appelle-t-on l'école qui formait les instituteurs ? L'école...","r":["normale","école normale","l'école normale"],"e":"Les écoles normales préparaient les futurs maîtres et maîtresses.","a":"Les futurs maîtres y apprenaient tous les mêmes règles du métier."},
+{"k":"vf","q":"La loi de 1880, portée par Camille Sée, crée des lycées publics pour les jeunes filles.","r":true,"e":"Jusque-là, les filles avaient bien moins accès aux études après le primaire.","a":"La République veut aussi instruire les filles."},
+{"k":"qcm","q":"Que permet la loi de 1901 sur les associations ?","r":"se regrouper librement pour un projet","f":["voter sans avoir l'âge","ouvrir une école sans élèves"],"e":"Une association réunit des personnes autour d'un but commun, sans chercher à faire des bénéfices.","a":"Pense à un club de sport.","v":"🤝"},
+{"k":"paires","q":"Relie la liberté à un exemple.","r":[["liberté de la presse","publier un journal"],["liberté de réunion","organiser une assemblée"],["liberté d'association","fonder un club"]],"e":"Ces libertés ont été garanties par de grandes lois de la IIIe République.","a":"La presse, ce sont les journaux."},
+{"k":"tri","q":"Permis ou interdit avec la laïcité ?","r":{"Permis":["croire en un dieu","ne pas croire"],"Interdit":["obliger à croire","interdire de croire"]},"e":"La laïcité protège le droit de croire ou de ne pas croire.","a":"La liberté de chacun doit être respectée."},
+{"k":"mot","q":"Touche les deux mots qui nomment des symboles de la République.","p":"La mairie montre un drapeau près de Marianne.","r":["drapeau","Marianne"],"e":"Le drapeau tricolore et Marianne représentent la République.","a":"La mairie est un bâtiment, pas un symbole."}
+],
+[
+{"k":"qcm","q":"En quelle année les Françaises obtiennent-elles le droit de vote ?","r":"1944","f":["1848","1901"],"e":"Une ordonnance de 1944 leur donne ce droit ; elles votent pour la première fois en 1945.","a":"C'est à la fin de la Seconde Guerre mondiale."},
+{"k":"vf","q":"Depuis 1848, les hommes adultes votent au suffrage universel.","r":true,"e":"En 1848, le droit de vote cesse de dépendre de la richesse, pour les hommes.","a":"Les femmes ne sont pas concernées."},
+{"k":"paires","q":"Relie la date à la loi.","r":[["1884","syndicats autorisés"],["1901","associations"],["1905","Églises et État"],["1906","repos hebdomadaire"]],"e":"La IIIe République accorde peu à peu des libertés et des droits.","a":"1905 est la loi de séparation."},
+{"k":"qcm","q":"Que garantit la loi de 1906 aux salariés ?","r":"un jour de repos par semaine","f":["des vacances de six mois","la retraite à 30 ans"],"e":"Le repos hebdomadaire est fixé le plus souvent au dimanche.","a":"Il revient chaque semaine."},
+{"k":"txt","q":"Comment appelle-t-on un groupement de travailleurs qui défend leurs droits ?","r":["syndicat","un syndicat","le syndicat"],"e":"La loi de 1884 autorise les syndicats.","a":"Le mot commence par « syn »."},
+{"k":"mot","q":"Touche les trois mots qui décrivent l'école publique de Ferry.","p":"Elle devient gratuite, puis obligatoire et laïque.","r":["gratuite","obligatoire","laïque"],"e":"Gratuité en 1881, obligation d'instruction et laïcité en 1882.","a":"Cherche les adjectifs."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que le suffrage universel masculin ?","r":"tous les hommes adultes peuvent voter","f":["seuls les hommes riches votent","tous les enfants peuvent voter"],"e":"Depuis 1848, la fortune ne décide plus du droit de vote des hommes.","a":"« Universel » veut dire pour tous ; « masculin » précise qui."},
+{"k":"vf","q":"Vers 1900, il fallait avoir au moins 21 ans pour voter en France.","r":true,"e":"La majorité électorale était alors à 21 ans ; elle est passée à 18 ans en 1974.","a":"On votait plus tard qu'aujourd'hui."},
+{"k":"txt","q":"Dans quelle boîte dépose-t-on son bulletin le jour du vote ?","r":["urne","l'urne","une urne"],"e":"L'urne recueille les bulletins, qui sont ensuite comptés.","a":"Elle est souvent transparente.","v":"🗳️"},
+{"k":"ordre","q":"Range les gestes d'un électeur.","r":["prendre les bulletins","aller dans l'isoloir","glisser dans l'urne","signer la liste"],"e":"On choisit à l'abri des regards, puis on vote et on signe.","a":"Le choix se fait avant le dépôt."},
+{"k":"qcm","q":"À quoi sert l'isoloir ?","r":"à garder son vote secret","f":["à compter les bulletins","à se reposer"],"e":"Le secret du vote permet de choisir librement, sans pression.","a":"Il est fermé par un rideau."},
+{"k":"paires","q":"Relie l'élu à ce qu'il fait.","r":[["député","vote les lois"],["maire","dirige la commune"],["président","est le chef de l'État"]],"e":"Dans une république, les responsables sont élus, directement ou non.","a":"Le maire s'occupe d'un territoire proche."}
+],
+[
+{"k":"qcm","q":"Comment s'appelle le régime qui dure de 1870 à 1940 ?","r":"la IIIe République","f":["la Ve République","le Premier Empire"],"e":"La IIIe République est proclamée en 1870. Nous vivons aujourd'hui sous la Ve.","a":"C'est la troisième."},
+{"k":"vf","q":"Avec Jules Ferry, les filles sont aussi concernées par l'instruction obligatoire.","r":true,"e":"La loi de 1882 concerne les enfants des deux sexes.","a":"La loi parle des enfants."},
+{"k":"qcm","q":"Qu'enseignait-on à la place du catéchisme à l'école publique ?","r":"la morale et l'instruction civique","f":["la conduite automobile","l'informatique"],"e":"La morale et l'instruction civique formaient de futurs citoyens.","a":"Cela parle de la vie en société."},
+{"k":"txt","q":"Quel diplôme passaient les élèves à la fin de l'école primaire ? Le certificat...","r":["d'études","certificat d'études","études"],"e":"Le certificat d'études primaires attestait des connaissances de base.","a":"Il porte sur ce qu'on a étudié."},
+{"k":"tri","q":"Liberté ou symbole ?","r":{"Liberté":["presse libre","droit d'association"],"Symbole":["Marianne","drapeau tricolore"]},"e":"Les libertés sont des droits ; les symboles représentent la République.","a":"Peut-on le dessiner ?"},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["suffrage universel masculin","école obligatoire","vote des femmes"],"e":"1848, 1882 puis 1944.","a":"Les femmes votent en dernier."}
+],
+[
+{"k":"vf","q":"Sous la IIIe République, le président est élu par les députés et les sénateurs.","r":true,"e":"Les citoyens élisent les députés ; le président est choisi par le Parlement.","a":"À cette époque, le peuple ne le désigne pas directement."},
+{"k":"qcm","q":"Qui écrit les paroles et la musique de la Marseillaise en 1792 ?","r":"Rouget de Lisle","f":["Victor Hugo","Jules Ferry"],"e":"Rouget de Lisle, un officier, compose ce chant à Strasbourg.","a":"C'était un militaire qui faisait aussi de la musique."},
+{"k":"txt","q":"Comment appelle-t-on les deux assemblées qui votent les lois ? Le...","r":["Parlement","le Parlement"],"e":"Le Parlement réunit la Chambre des députés et le Sénat.","a":"On y parle avant de décider."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["la Marseillaise est composée","suffrage universel masculin","le 14 juillet devient fête","liberté d'association"],"e":"1792, 1848, 1880 puis 1901.","a":"Le chant date de la Révolution."},
+{"k":"tri","q":"Sous la IIIe République ou avant elle ?","r":{"IIIe République":["lois Ferry","loi de 1905"],"Avant 1870":["prise de la Bastille","sacre de Napoléon"]},"e":"La IIIe République commence en 1870 ; la Révolution et Napoléon sont plus anciens.","a":"Pense à la date de chaque événement."},
+{"k":"mot","q":"Touche les deux mots qui disent comment est le maître.","p":"En classe, le maître reste neutre et laïque.","r":["neutre","laïque"],"e":"À l'école publique, le maître n'impose ni religion ni opinion.","a":"Cherche les deux adjectifs."}
+],
+[
+{"k":"qcm","q":"Quel officier juif, condamné à tort en 1894, divise la France ?","r":"Alfred Dreyfus","f":["Jean Moulin","Victor Schœlcher"],"e":"Dreyfus était innocent. Il est réhabilité en 1906.","a":"On parle de « l'affaire » qui porte son nom."},
+{"k":"vf","q":"Émile Zola a défendu Dreyfus dans un texte intitulé « J'accuse ».","r":true,"e":"Publié en 1898, ce texte dénonce l'injustice.","a":"Zola était un écrivain engagé."},
+{"k":"paires","q":"Relie la personne à son action.","r":[["Jules Ferry","lois sur l'école"],["Émile Zola","« J'accuse »"],["Jean Jaurès","défend les ouvriers"]],"e":"Ces personnes ont marqué la IIIe République.","a":"Zola écrit."},
+{"k":"qcm","q":"Pourquoi la République veut-elle instruire tous les enfants ?","r":"pour former des citoyens éclairés","f":["pour les envoyer à la mine","pour rétablir la royauté"],"e":"Un citoyen qui sait lire peut s'informer et voter en comprenant.","a":"Il faut comprendre pour voter."},
+{"k":"txt","q":"En quelle année est votée la loi de séparation des Églises et de l'État ?","r":["1905"],"e":"La loi de 1905 est un texte fondateur de la laïcité.","a":"Au tout début du XXe siècle."},
+{"k":"ordre","q":"Range ces événements.","r":["début de la IIIe République","lois Ferry","affaire Dreyfus","Première Guerre mondiale"],"e":"1870, 1881-1882, 1894 puis 1914.","a":"La guerre est la plus récente."}
+],
+[
+{"k":"qcm","q":"De quoi le capitaine Dreyfus était-il accusé à tort ?","r":"d'avoir livré des secrets à l'Allemagne","f":["d'avoir volé la couronne","d'avoir incendié une mairie"],"e":"Il a été condamné pour trahison, alors qu'il était innocent.","a":"C'était un officier de l'armée."},
+{"k":"vf","q":"Dreyfus a été envoyé au bagne, loin de la métropole, en Guyane.","r":true,"e":"Il a été enfermé sur l'île du Diable, au large de la Guyane.","a":"Le bagne était un lieu de détention très éloigné."},
+{"k":"txt","q":"Dans quel journal paraît « J'accuse » en 1898 ? L'...","r":["Aurore","L'Aurore"],"e":"Zola publie sa lettre ouverte au président dans L'Aurore.","a":"Georges Clemenceau écrivait dans ce journal."},
+{"k":"ordre","q":"Range les étapes de l'affaire Dreyfus.","r":["condamnation de Dreyfus","publication de « J'accuse »","second procès à Rennes","Dreyfus est innocenté"],"e":"1894, 1898, 1899 puis 1906.","a":"La fin rend justice au capitaine."},
+{"k":"qcm","q":"Quel journal Jean Jaurès fonde-t-il en 1904 ?","r":"L'Humanité","f":["L'Aurore","Le Figaro"],"e":"Jaurès, député et défenseur des ouvriers, fonde L'Humanité.","a":"Jaurès voulait un journal pour défendre les travailleurs et la paix."},
+{"k":"tri","q":"Dreyfusard (pour lui) ou antidreyfusard (contre lui) ?","r":{"Pour Dreyfus":["réclamer justice","écrire « J'accuse »"],"Contre Dreyfus":["refuser de réviser","le croire traître"]},"e":"Les dreyfusards voulaient que le procès soit revu.","a":"Qui veut réexaminer le jugement ?"}
+]
+]},
+{"id":"industrie","titre":"L'âge industriel","icone":"🏭","lecon":[{"titre":"Machines et usines","texte":"Au XIXe siècle, des machines à vapeur font tourner des usines. Elles brûlent du charbon.","exemple":"Des mines fournissent la houille."},{"titre":"Une société qui change","texte":"Beaucoup de paysans partent travailler en ville. Les ouvriers ont des journées longues et pénibles.","exemple":"Le train relie les villes entre elles."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel combustible fait marcher les machines à vapeur ?","r":"le charbon","f":["le sable","la neige"],"v":"⚫","e":"Le charbon chauffe l'eau, la vapeur pousse les pièces de la machine.","a":"On l'extrait des mines."},
+{"k":"vf","q":"Une usine rassemble des ouvriers et des machines.","r":true,"v":"🏭","e":"L'usine permet de produire beaucoup et vite.","a":"Où fabrique-t-on en grande quantité ?"},
+{"k":"txt","q":"Où les mineurs vont-ils chercher le charbon ? Dans une...","r":["mine","une mine"],"v":"⛏️","e":"La mine est un réseau de galeries souterraines.","a":"C'est sous la terre."},
+{"k":"paires","q":"Relie le travailleur à son lieu.","r":[["mineur","la mine"],["ouvrier textile","la filature"],["cheminot","le chemin de fer"]],"e":"Une filature fabrique du fil.","a":"Le cheminot travaille avec les trains."},
+{"k":"qcm","q":"Quel moyen de transport se développe beaucoup au XIXe siècle ?","r":"le train","f":["la fusée","l'hélicoptère"],"v":"🚂","e":"Les lignes de chemin de fer couvrent peu à peu la France.","a":"Il roule sur des rails."},
+{"k":"vf","q":"Au XIXe siècle, on travaille dans les usines avec des robots.","r":false,"e":"Les robots sont bien plus récents. Les ouvriers faisaient les gestes à la main auprès des machines.","a":"Les robots sont-ils anciens ?"}
+],
+[
+{"k":"qcm","q":"Que dégage l'eau qui bout, et qui fait marcher la machine ?","r":"de la vapeur","f":["de la neige","du sable"],"e":"La vapeur d'eau pousse les pièces de la machine.","a":"Observe une casserole sur le feu."},
+{"k":"vf","q":"Une locomotive à vapeur a besoin de charbon et d'eau.","r":true,"e":"Le charbon chauffe l'eau, qui devient de la vapeur.","a":"Pense à la chaudière.","v":"🚂"},
+{"k":"txt","q":"Sur quoi roulent les trains ?","r":["rails","des rails","les rails","sur des rails"],"e":"Les rails guident les roues du train.","a":"Ce sont deux longues barres de métal."},
+{"k":"tri","q":"Se trouve à la mine ou à la filature ?","r":{"À la mine":["pioche","galerie"],"À la filature":["bobine de fil","coton"]},"e":"La mine fournit le charbon ; la filature fabrique le fil.","a":"Le coton sert à faire des vêtements."},
+{"k":"qcm","q":"Qui descend sous terre pour extraire le charbon ?","r":"le mineur","f":["le boulanger","le marin"],"e":"Le mineur travaille dans les galeries.","a":"Il porte une lampe."},
+{"k":"paires","q":"Relie l'objet à son utilité.","r":[["lampe de mineur","voir au fond"],["wagonnet","transporter le charbon"],["pelle","charger la chaudière"]],"e":"Ces outils servaient à la mine et dans les machines.","a":"Le wagonnet roule."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on le départ des habitants des campagnes vers les villes ?","r":"l'exode rural","f":["la croisade","la traite"],"e":"Beaucoup partent chercher du travail dans les usines.","a":"« Rural » veut dire de la campagne."},
+{"k":"vf","q":"Des enfants travaillaient dans les mines et les usines.","r":true,"e":"Ils étaient peu payés et passaient parfois dans des endroits étroits.","a":"Les lois ont protégé les enfants peu à peu."},
+{"k":"ordre","q":"La vapeur : range ce qui se passe.","r":["on brûle du charbon","l'eau bout","la vapeur pousse","la roue tourne"],"e":"La chaleur transforme l'eau en vapeur, qui met la machine en mouvement.","a":"Tout commence par le feu."},
+{"k":"qcm","q":"Comment étaient souvent les journées des ouvriers ?","r":"très longues, souvent plus de 10 heures","f":["très courtes, 2 heures","libres et sans horaires"],"e":"Au XIXe siècle, on pouvait travailler 12 heures par jour, six jours sur sept.","a":"Le travail était éprouvant."},
+{"k":"txt","q":"Comment appelle-t-on les personnes qui travaillent de leurs mains à l'usine ?","r":["ouvriers","les ouvriers","ouvrier","des ouvriers"],"e":"Les ouvriers forment une partie de plus en plus grande de la population.","a":"Le mot commence par « ouv »."},
+{"k":"tri","q":"Énergie ou produit fabriqué ?","r":{"Énergie":["charbon","vapeur"],"Produit":["tissu","rail en acier"]},"e":"L'énergie fait marcher les machines, qui fabriquent des produits.","a":"Qu'est-ce qui fait avancer les machines ?"}
+],
+[
+{"k":"vf","q":"Au XIXe siècle, les villes industrielles grandissent beaucoup.","r":true,"e":"Les usines attirent de nombreux habitants venus chercher du travail.","a":"Où les nouveaux ouvriers logent-ils ?"},
+{"k":"qcm","q":"Pourquoi des paysans quittent-ils leur village ?","r":"pour trouver du travail en ville","f":["pour chercher la neige","pour ne plus jamais travailler"],"e":"Les usines des villes emploient beaucoup de monde.","a":"Pense aux nouvelles usines."},
+{"k":"txt","q":"Comment appelle-t-on le haut tuyau par où sort la fumée d'une usine ?","r":["cheminée","une cheminée","la cheminée"],"e":"Les hautes cheminées évacuaient la fumée du charbon brûlé.","a":"Certaines maisons en ont une aussi, en plus petit."},
+{"k":"ordre","q":"Du champ à la ville : range le parcours d'une famille.","r":["vivre à la ferme","partir pour la ville","être embauché à l'usine","recevoir la première paie"],"e":"C'est le chemin suivi par de nombreuses familles pendant l'exode rural.","a":"On est payé après avoir travaillé."},
+{"k":"tri","q":"Métier de la campagne ou de l'usine ?","r":{"Campagne":["laboureur","berger"],"Usine":["fondeur","tisserand en filature"]},"e":"Le fondeur travaille le métal ; le berger garde les moutons.","a":"Lesquels travaillent dehors ?"},
+{"k":"paires","q":"Relie la machine ou l'outil à son travail.","r":[["faux","couper les blés"],["marteau-pilon","frapper le métal"],["machine à coudre","assembler du tissu"]],"e":"Les machines ont changé le travail du métal et du tissu.","a":"Le pilon écrase avec force."}
+],
+[
+{"k":"qcm","q":"Quel métal sert à fabriquer les rails et les ponts ?","r":"l'acier","f":["l'or","le plomb"],"e":"L'acier, fait à partir du fer, est solide.","a":"Il est produit dans les aciéries."},
+{"k":"vf","q":"Une loi de 1841 commence à limiter le travail des jeunes enfants.","r":true,"e":"Elle interdit d'embaucher des enfants de moins de 8 ans dans les grandes fabriques.","a":"Les premières protections sont timides."},
+{"k":"paires","q":"Relie l'invention à son usage.","r":[["locomotive","tirer des wagons"],["métier à tisser","faire du tissu"],["ampoule","éclairer"],["téléphone","parler à distance"]],"e":"Ces inventions ont transformé le travail et la vie quotidienne.","a":"La locomotive roule sur des rails."},
+{"k":"qcm","q":"Quelle région du nord de la France extrayait beaucoup de charbon ?","r":"le Nord-Pas-de-Calais","f":["la Corse","la Provence"],"e":"Le bassin minier du Nord-Pas-de-Calais a fourni du charbon pendant plus de deux siècles.","a":"C'est près de la Belgique."},
+{"k":"txt","q":"Comment appelle-t-on l'arrêt volontaire du travail pour réclamer des droits ?","r":["grève","la grève","une grève"],"e":"Le droit de grève est reconnu en 1864.","a":"Les ouvriers cessent le travail ensemble."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["travail à la main chez soi","machine à vapeur en usine","moteur électrique"],"e":"L'artisanat précède la vapeur, puis vient l'électricité.","a":"L'électricité est la plus récente."}
+],
+[
+{"k":"qcm","q":"Où fond-on le minerai de fer pour obtenir de la fonte ?","r":"dans un haut-fourneau","f":["dans un moulin","dans un four à pain"],"e":"Le haut-fourneau chauffe très fort le minerai avec du coke, tiré du charbon.","a":"C'est une très haute construction brûlante."},
+{"k":"vf","q":"La loi de 1874 interdit en principe d'employer des enfants à l'usine avant 12 ans.","r":true,"e":"Elle renforce la loi de 1841, avec encore quelques exceptions.","a":"La protection des enfants progresse peu à peu."},
+{"k":"txt","q":"Quel ingénieur a donné son nom à la grande tour de fer de Paris ? Gustave...","r":["Eiffel","Gustave Eiffel"],"e":"L'entreprise de Gustave Eiffel a construit la tour et de nombreux ponts métalliques.","a":"Le monument porte encore son nom."},
+{"k":"paires","q":"Relie la ville à son activité au XIXe siècle.","r":[["Lyon","tissage de la soie"],["Le Creusot","fer et acier"],["Lens","mines de charbon"]],"e":"Chaque région industrielle avait ses spécialités.","a":"La soie vient d'un grand centre au confluent de deux cours d'eau."},
+{"k":"qcm","q":"Comment appelle-t-on les ouvriers de la soie de Lyon ?","r":"les canuts","f":["les poilus","les hussards"],"e":"Les canuts se sont révoltés en 1831 pour défendre leurs revenus.","a":"Ce mot désigne les tisseurs lyonnais."},
+{"k":"tri","q":"Matière première ou produit fini ?","r":{"Matière première":["minerai de fer","coton brut","houille"],"Produit fini":["locomotive","chemise"]},"e":"La matière première est transformée à l'usine en produit fini.","a":"Qu'est-ce qui sort de la terre ou des champs ?"}
+],
+[
+{"k":"qcm","q":"Quel monument en fer est construit à Paris pour l'Exposition de 1889 ?","r":"la tour Eiffel","f":["l'Arc de Triomphe","Notre-Dame"],"v":"🗼","e":"La tour montre le savoir-faire des ingénieurs.","a":"Elle porte le nom de son constructeur."},
+{"k":"vf","q":"Les frères Lumière ont présenté le cinématographe en 1895.","r":true,"v":"🎬","e":"Les premières séances payantes ont lieu à Paris en 1895.","a":"Ils sont liés au cinéma."},
+{"k":"tri","q":"Ville ou campagne au XIXe siècle ?","r":{"Ville industrielle":["cheminées d'usines","cités ouvrières"],"Campagne":["moissons","fermes"]},"e":"Les cités ouvrières logent les familles près des usines ou des mines.","a":"Où y a-t-il des usines ?"},
+{"k":"qcm","q":"Comment appelle-t-on les logements construits près des mines ?","r":"les corons","f":["les châteaux","les chalets"],"e":"Les corons sont des maisons alignées pour les familles de mineurs.","a":"Le mot est utilisé dans le Nord."},
+{"k":"txt","q":"Quel écrivain a raconté la vie des mineurs dans « Germinal » ?","r":["Zola","Émile Zola"],"e":"Émile Zola publie Germinal en 1885.","a":"Il a aussi écrit « J'accuse »."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["salaire","argent du travail"],["patron","dirige l'entreprise"],["apprenti","apprend un métier"]],"e":"Ces mots décrivent le monde du travail.","a":"Le patron commande."}
+],
+[
+{"k":"vf","q":"La première ligne du métro de Paris ouvre en 1900.","r":true,"e":"Elle est mise en service l'année d'une grande Exposition universelle.","a":"C'est au tournant du siècle.","v":"🚇"},
+{"k":"qcm","q":"Qu'est-ce qu'une Exposition universelle ?","r":"une foire où des pays montrent leurs progrès","f":["un examen pour les ouvriers","un musée réservé aux rois"],"e":"On y présentait les machines et les inventions les plus récentes.","a":"« Universelle » veut dire du monde entier."},
+{"k":"txt","q":"Quel métier à tisser porte le nom de son inventeur lyonnais ? Le métier...","r":["Jacquard","à Jacquard"],"e":"Le métier Jacquard utilise des cartes perforées pour dessiner des motifs.","a":"Son inventeur l'a mis au point à Lyon vers 1800."},
+{"k":"paires","q":"Relie l'inventeur à son invention.","r":[["Graham Bell","le téléphone"],["Thomas Edison","une ampoule durable"],["James Watt","vapeur améliorée"],["frères Lumière","le cinématographe"]],"e":"Ces inventions ont marqué l'âge industriel.","a":"L'une de ces inventions montre des images qui bougent."},
+{"k":"ordre","q":"Range ces étapes de fabrication d'un tissu de coton.","r":["récolter le coton","filer le coton","tisser le fil","coudre le vêtement"],"e":"La filature fait le fil, le tissage fait l'étoffe.","a":"Il faut un fil avant un tissu."},
+{"k":"mot","q":"Touche les deux énergies citées.","p":"La vapeur puis l'électricité ont fait tourner des machines.","r":["vapeur","électricité"],"e":"La vapeur domine d'abord, l'électricité se répand ensuite.","a":"Cherche ce qui donne de la force aux machines."}
+],
+[
+{"k":"qcm","q":"En 1827, de quelle ville part la première ligne de chemin de fer en France ?","r":"Saint-Étienne","f":["Nice","Brest"],"e":"La ligne Saint-Étienne - Andrézieux transportait du charbon. Au début, des chevaux tiraient les wagons.","a":"C'est une ville minière de la Loire."},
+{"k":"vf","q":"Les premiers trains ont permis de transporter plus vite les marchandises.","r":true,"e":"Le train porte de lourdes charges bien plus vite que les charrettes.","a":"Compare avec un cheval."},
+{"k":"ordre","q":"Range ces événements.","r":["premier chemin de fer","loi sur le travail des enfants","tour Eiffel","première séance de cinéma"],"e":"1827, 1841, 1889 puis 1895.","a":"Le cinéma arrive à la toute fin du siècle."},
+{"k":"qcm","q":"Qu'est-ce qu'un grand magasin du XIXe siècle ?","r":"un commerce réunissant de nombreux rayons","f":["une usine de voitures","une ferme"],"e":"Les grands magasins proposent beaucoup d'articles à prix affichés.","a":"On y achète."},
+{"k":"txt","q":"Quelle énergie, à la fin du XIXe siècle, permet d'éclairer avec des ampoules ?","r":["électricité","l'électricité"],"e":"L'électricité transforme peu à peu les villes puis les campagnes.","a":"Elle passe dans des fils."},
+{"k":"tri","q":"Avant ou pendant l'âge industriel ?","r":{"Avant":["tisser à la main","voyager en diligence"],"Âge industriel":["filature mécanique","voyager en train"]},"e":"L'âge industriel remplace beaucoup de gestes manuels par des machines.","a":"Où y a-t-il des machines ?"}
+],
+[
+{"k":"qcm","q":"En 1837, quelle ligne de train pour voyageurs part de Paris ?","r":"celle de Saint-Germain","f":["celle d'Ajaccio","celle de Londres"],"e":"Cette ligne a fait découvrir le train à beaucoup de Parisiens.","a":"La destination est toute proche de la capitale."},
+{"k":"vf","q":"Le canal de Suez, ouvert en 1869, raccourcit le trajet entre l'Europe et l'Asie.","r":true,"e":"Les navires n'ont plus à contourner toute l'Afrique.","a":"Regarde une carte entre la Méditerranée et la mer Rouge.","v":"🚢"},
+{"k":"txt","q":"Quelle famille d'industriels dirigeait les forges du Creusot ?","r":["Schneider","les Schneider"],"e":"Les Schneider ont développé au Creusot une grande industrie métallurgique.","a":"Ils ont aussi fait construire des logements pour leurs ouvriers."},
+{"k":"tri","q":"Loi qui protège les enfants ou droit des adultes au travail ?","r":{"Enfants":["loi de 1841","loi de 1874"],"Adultes":["droit de grève","droit aux syndicats"]},"e":"Ces lois ont peu à peu amélioré la vie des travailleurs.","a":"1841 et 1874 fixent des âges minimum."},
+{"k":"qcm","q":"Pourquoi les machines permettent-elles de baisser certains prix ?","r":"elles produisent beaucoup plus vite","f":["elles sont toutes gratuites","elles n'ont besoin d'aucune énergie"],"e":"Produire en grande quantité réduit le coût de chaque objet.","a":"Compare le travail d'une heure avec ou sans machine."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["droit de grève","le téléphone de Bell","la tour Eiffel","le métro de Paris"],"e":"1864, 1876, 1889 puis 1900.","a":"Pense au droit, puis aux inventions et aux grands chantiers."}
+],
+[
+{"k":"qcm","q":"Qui a fortement amélioré la machine à vapeur au XVIIIe siècle ?","r":"James Watt","f":["Louis Braille","Jules Ferry"],"e":"Le Britannique James Watt rend la machine à vapeur bien plus efficace.","a":"Une unité de puissance porte son nom."},
+{"k":"vf","q":"La révolution industrielle a commencé en Angleterre avant la France.","r":true,"e":"Le Royaume-Uni s'industrialise à partir du XVIIIe siècle.","a":"James Watt était britannique."},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1841","travail des enfants"],["1864","droit de grève"],["1889","tour Eiffel"],["1895","cinématographe"]],"e":"Ces dates jalonnent l'âge industriel en France.","a":"La tour date du centenaire de la Révolution."},
+{"k":"qcm","q":"Pourquoi les usines s'installent-elles souvent près des mines ?","r":"pour avoir du charbon tout près","f":["pour voir la mer","pour éviter les ouvriers"],"e":"Le charbon est lourd et coûteux à transporter.","a":"De quoi les machines ont-elles besoin ?"},
+{"k":"txt","q":"Comment appelle-t-on les usines qui produisent le fer et l'acier ? La sidé...","r":["sidérurgie","la sidérurgie"],"e":"La sidérurgie produit fonte et acier, par exemple au Creusot.","a":"Complète le début du mot."},
+{"k":"mot","q":"Touche les deux choses qui rendent le travail de la mine dangereux.","p":"Au fond, les mineurs craignent les éboulements et les explosions.","r":["éboulements","explosions"],"e":"Le travail de la mine exposait à de graves accidents et à des maladies.","a":"Cherche les dangers."}
+],
+[
+{"k":"qcm","q":"Qui met au point la locomotive « la Fusée » en 1829 ?","r":"George Stephenson","f":["James Watt","Graham Bell"],"e":"Stephenson est l'un des grands pionniers du chemin de fer.","a":"Cet ingénieur anglais a consacré sa vie au chemin de fer."},
+{"k":"vf","q":"Au XIXe siècle, les mines employaient des chevaux au fond des galeries.","r":true,"e":"Les chevaux tiraient les wagonnets chargés de charbon.","a":"Les moteurs n'étaient pas encore présents au fond."},
+{"k":"txt","q":"Quel combustible, tiré du charbon, alimente les hauts-fourneaux ?","r":["coke","le coke","du coke"],"e":"Le coke brûle à très haute température et aide à obtenir la fonte.","a":"Ce mot de quatre lettres vient de l'anglais."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["artisan","fabrique à la main"],["industriel","possède des usines"],["grève","arrêt du travail"],["capital","argent investi"]],"e":"Ces mots aident à comprendre la société industrielle.","a":"L'industriel est à la tête d'entreprises."},
+{"k":"tri","q":"Conséquence heureuse ou difficile de l'industrie ?","r":{"Heureuse":["voyages plus rapides","objets moins chers"],"Difficile":["fumées dans l'air","accidents de travail"]},"e":"Le progrès technique a aussi eu un coût pour la santé et l'environnement.","a":"Qu'est-ce qui améliore la vie, qu'est-ce qui la menace ?"},
+{"k":"mot","q":"Touche les deux mots qui nomment des travailleurs.","p":"Dans la rue, le mineur salue le forgeron près de la mairie.","r":["mineur","forgeron"],"e":"Le mineur extrait le charbon, le forgeron travaille le métal.","a":"Cherche deux métiers."}
+]
+]},
+{"id":"guerres","titre":"Guerres et Europe","icone":"🕊️","lecon":[{"titre":"1914-1918","texte":"La Première Guerre mondiale oppose plusieurs grands pays. En France, les soldats combattent dans des tranchées.","exemple":"L'armistice est signé le 11 novembre 1918."},{"titre":"1939-1945","texte":"Pendant la Seconde Guerre mondiale, les nazis exterminent environ six millions de Juifs : c'est la Shoah. Des résistants refusent l'occupation.","exemple":"Le 8 mai 1945, l'Allemagne nazie capitule."},{"titre":"Construire la paix","texte":"Après la guerre, des pays européens choisissent de coopérer. Cela mène à l'Union européenne.","exemple":"En 1957, six pays signent le traité de Rome."}],"niveaux":[
+[
+{"k":"qcm","q":"Quand a commencé la Première Guerre mondiale ?","r":"en 1914","f":["en 1789","en 1969"],"e":"La guerre éclate à l'été 1914.","a":"C'est au début du XXe siècle."},
+{"k":"vf","q":"Le 11 novembre rappelle l'armistice de 1918.","r":true,"e":"L'armistice arrête les combats. Le 11 novembre, on rend hommage aux morts.","a":"C'est un jour férié en automne."},
+{"k":"txt","q":"Comment surnommait-on les soldats français de 1914-1918 ?","r":["poilus","les poilus","poilu"],"e":"On les appelait les « poilus ». Ils vivaient dans des conditions très dures.","a":"Au front, il était difficile de se raser."},
+{"k":"qcm","q":"Comment appelle-t-on les fossés où s'abritaient les soldats ?","r":"les tranchées","f":["les douves","les canaux"],"e":"Les soldats vivaient et combattaient dans les tranchées.","a":"Le mot vient de « trancher » la terre."},
+{"k":"vf","q":"La Seconde Guerre mondiale a lieu avant la Première.","r":false,"e":"La Première va de 1914 à 1918, la Seconde de 1939 à 1945.","a":"« Seconde » veut dire la deuxième."},
+{"k":"ordre","q":"Range ces événements.","r":["Première Guerre mondiale","Seconde Guerre mondiale","Union européenne"],"e":"1914-1918, 1939-1945, puis la construction européenne.","a":"L'Union vient pour préserver la paix."}
+],
+[
+{"k":"qcm","q":"Qu'ont reçu les soldats de la guerre de 1914-1918 pour protéger leur tête ?","r":"un casque","f":["un chapeau de paille","une couronne"],"e":"Le casque en métal a été distribué aux soldats français à partir de 1915.","a":"Il devait arrêter les éclats."},
+{"k":"vf","q":"La Première Guerre mondiale a duré environ quatre ans.","r":true,"e":"Elle commence en 1914 et les combats s'arrêtent en 1918.","a":"Compte de 1914 à 1918."},
+{"k":"txt","q":"Quel mot désigne le contraire de la guerre ?","r":["paix","la paix"],"e":"Après les guerres, on cherche à construire une paix durable.","a":"Après un conflit, les pays signent un traité pour la retrouver."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["soldat","combat dans l'armée"],["allié","combat à nos côtés"],["front","zone des combats"]],"e":"Ces mots servent à raconter les guerres.","a":"Un allié est un partenaire."},
+{"k":"tri","q":"Objet de 1914 ou d'aujourd'hui ?","r":{"1914":["casque de poilu","lettre à la plume"],"Aujourd'hui":["smartphone","tablette"]},"e":"Les soldats écrivaient des lettres à leurs familles.","a":"Lesquels ont un écran ?"},
+{"k":"qcm","q":"Comment les soldats du front donnaient-ils des nouvelles à leur famille ?","r":"en écrivant des lettres","f":["en envoyant des courriels","en faisant des appels vidéo"],"e":"Le courrier était très important pour garder le lien.","a":"Internet n'existait pas."}
+],
+[
+{"k":"qcm","q":"Quel pays la France affronte-t-elle pendant les deux guerres mondiales ?","r":"l'Allemagne","f":["le Royaume-Uni","les États-Unis"],"e":"Le Royaume-Uni et les États-Unis étaient du côté de la France.","a":"C'est un pays voisin à l'est."},
+{"k":"vf","q":"Pendant la guerre de 1914-1918, beaucoup de femmes travaillent aux champs et dans les usines.","r":true,"e":"Les hommes étant au front, les femmes ont assuré de nombreux travaux.","a":"Où étaient les hommes ?"},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1914","début 1re Guerre"],["1918","armistice"],["1939","début 2de Guerre"],["1945","capitulation allemande"]],"e":"Deux guerres mondiales en un peu plus de trente ans.","a":"La Première Guerre dure quatre ans."},
+{"k":"qcm","q":"Quelle grande bataille de 1916 est restée un symbole ?","r":"Verdun","f":["Marignan","Alésia"],"e":"La bataille de Verdun a duré dix mois et fait d'immenses pertes.","a":"C'est une ville de l'est de la France."},
+{"k":"txt","q":"Que construit-on dans les villages en souvenir des soldats morts ? Un monument aux...","r":["morts","monument aux morts"],"e":"Le monument aux morts porte les noms des disparus.","a":"Il rend hommage à ceux qui ne sont pas revenus."},
+{"k":"tri","q":"Quelle guerre ?","r":{"1914-1918":["tranchées","bataille de Verdun"],"1939-1945":["appel du 18 juin","débarquement de 1944"]},"e":"L'appel du général de Gaulle et le débarquement appartiennent à la Seconde Guerre.","a":"De Gaulle agit en 1940."}
+],
+[
+{"k":"qcm","q":"Quels pays sont, avec la France, alliés dès 1914 ?","r":"le Royaume-Uni et la Russie","f":["l'Allemagne et l'Autriche-Hongrie","l'Italie et les États-Unis"],"e":"La France, le Royaume-Uni et la Russie forment alors la Triple-Entente.","a":"L'Allemagne est dans le camp adverse."},
+{"k":"vf","q":"Les États-Unis entrent dans la Première Guerre mondiale en 1917.","r":true,"e":"Leur arrivée apporte un renfort important aux Alliés.","a":"C'est plus tard que le début de la guerre."},
+{"k":"txt","q":"Qui dirige le gouvernement français à la fin de la guerre, en 1918 ? Georges...","r":["Clemenceau","Georges Clemenceau"],"e":"Clemenceau, surnommé « le Tigre », mène le pays vers la victoire.","a":"On le surnommait « le Tigre »."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["mobilisation","appel des soldats"],["armistice","arrêt des combats"],["permission","congé du soldat"]],"e":"Les soldats en permission pouvaient rentrer quelques jours chez eux.","a":"Mobiliser, c'est appeler."},
+{"k":"tri","q":"À l'avant (le front) ou à l'arrière ?","r":{"Au front":["les tranchées","les combats"],"À l'arrière":["les usines","les fermes"]},"e":"À l'arrière, on produit la nourriture et le matériel pour les soldats.","a":"Où vivaient les familles ?"},
+{"k":"ordre","q":"Range ces événements de la Grande Guerre.","r":["début de la guerre","bataille de Verdun","entrée des États-Unis","armistice"],"e":"1914, 1916, 1917 puis 1918.","a":"L'armistice termine les combats."}
+],
+[
+{"k":"qcm","q":"Qui lance un appel à continuer le combat le 18 juin 1940 ?","r":"le général de Gaulle","f":["le maréchal Pétain","Jules Ferry"],"v":"📻","e":"Depuis Londres, de Gaulle appelle à poursuivre la lutte.","a":"Il parle à la radio de Londres."},
+{"k":"vf","q":"À partir de 1940, une grande partie de la France est occupée par l'armée allemande.","r":true,"e":"Après la défaite, l'occupant contrôle d'abord le nord et l'ouest, puis tout le pays en 1942.","a":"Pense au mot « Occupation »."},
+{"k":"qcm","q":"Comment appelle-t-on ceux qui luttent en secret contre l'occupant ?","r":"les résistants","f":["les poilus","les privilégiés"],"e":"Les résistants cachent des personnes, transmettent des informations, combattent.","a":"Ils refusent de se soumettre."},
+{"k":"txt","q":"Quel chef de la Résistance a uni les mouvements avant d'être arrêté en 1943 ?","r":["Jean Moulin","Moulin"],"e":"Jean Moulin, envoyé par de Gaulle, a uni la Résistance. Il est mort après son arrestation.","a":"Son prénom est Jean."},
+{"k":"qcm","q":"Qui dirige le régime de Vichy, qui collabore avec l'occupant ?","r":"le maréchal Pétain","f":["le général de Gaulle","Jean Moulin"],"e":"Pétain dirige le gouvernement de Vichy, qui a collaboré avec l'Allemagne nazie.","a":"Il portait le titre de maréchal."},
+{"k":"ordre","q":"Range ces événements.","r":["défaite de la France","débarquement en Normandie","libération de Paris","capitulation allemande"],"e":"Juin 1940, 6 juin 1944, août 1944 puis mai 1945.","a":"On débarque avant de libérer Paris."}
+],
+[
+{"k":"qcm","q":"Quelle fleur en tissu rappelle en France le souvenir des combattants ?","r":"le bleuet","f":["la tulipe","le tournesol"],"e":"Le Bleuet de France aide à soutenir les anciens combattants et les victimes.","a":"C'est une petite fleur des champs."},
+{"k":"vf","q":"L'armistice de 1918 est signé dans un wagon, près de Compiègne.","r":true,"e":"La signature a lieu dans la clairière de Rethondes.","a":"Le maréchal Foch y a reçu les Allemands."},
+{"k":"txt","q":"Sous quel monument de Paris repose le Soldat inconnu ? L'Arc de...","r":["Triomphe","de Triomphe"],"e":"La flamme qui y brûle honore les soldats morts.","a":"Il se trouve en haut des Champs-Élysées."},
+{"k":"ordre","q":"Range les moments de 1939 à 1945.","r":["la guerre éclate","la France est occupée","les Alliés débarquent","l'Allemagne capitule"],"e":"1939, 1940, 1944 puis 1945.","a":"La capitulation met fin à la guerre en Europe."},
+{"k":"paires","q":"Relie le pays à sa situation en 1940.","r":[["Royaume-Uni","continue le combat"],["France","est vaincue"],["Allemagne","occupe la France"]],"e":"Après la défaite, de Gaulle poursuit la lutte depuis Londres.","a":"Où de Gaulle s'installe-t-il ?"},
+{"k":"tri","q":"Action de résistance ou de collaboration ?","r":{"Résistance":["cacher un enfant juif","imprimer un tract"],"Collaboration":["aider la police nazie","dénoncer un voisin"]},"e":"Résister, c'est refuser d'obéir à l'occupant et aider ceux qu'il persécute.","a":"Qui aide les personnes pourchassées ?"}
+],
+[
+{"k":"qcm","q":"Qu'appelle-t-on la Shoah ?","r":"l'extermination des Juifs par les nazis","f":["un traité de paix","une bataille navale"],"e":"Environ six millions de Juifs ont été assassinés. On s'en souvient pour que cela ne recommence pas.","a":"C'est un crime contre un peuple, organisé par les nazis."},
+{"k":"vf","q":"Pendant l'Occupation, les enfants juifs ont été persécutés comme les adultes.","r":true,"e":"Des enfants ont été arrêtés et déportés. Certaines personnes en ont caché et sauvé.","a":"La persécution épargnait-elle les enfants ?"},
+{"k":"qcm","q":"Comment appelle-t-on les personnes non juives qui ont sauvé des Juifs ?","r":"les Justes","f":["les collaborateurs","les occupants"],"e":"Les « Justes parmi les nations » ont pris de grands risques pour sauver des vies.","a":"Ce mot évoque la justice."},
+{"k":"txt","q":"En quelle année se termine la Seconde Guerre mondiale ?","r":["1945"],"e":"La guerre se termine en 1945, en mai en Europe et en septembre en Asie.","a":"Pense au 8 mai."},
+{"k":"qcm","q":"Que rappelle le 8 mai en France ?","r":"la victoire de 1945","f":["l'armistice de 1918","la prise de la Bastille"],"e":"Le 8 mai 1945, l'Allemagne nazie capitule.","a":"Il concerne la Seconde Guerre mondiale."},
+{"k":"vf","q":"En 1942, les Juifs de zone occupée ont été obligés de porter une étoile jaune.","r":true,"e":"Cette mesure imposée par les nazis servait à les désigner et à les persécuter.","a":"C'était une mesure de persécution."}
+],
+[
+{"k":"qcm","q":"Quel pays l'Allemagne envahit-elle en septembre 1939, déclenchant la guerre ?","r":"la Pologne","f":["le Portugal","la Suisse"],"e":"Après cette attaque, la France et le Royaume-Uni déclarent la guerre à l'Allemagne.","a":"C'est un voisin de l'est de l'Allemagne."},
+{"k":"txt","q":"Quelle jeune fille juive a écrit son journal cachée à Amsterdam ? Anne...","r":["Frank","Anne Frank"],"e":"Son journal est lu dans le monde entier. Elle est morte en déportation.","a":"Le titre du livre porte son nom."},
+{"k":"vf","q":"Pendant l'Occupation, on achetait certains aliments avec des tickets.","r":true,"e":"La nourriture manquait, elle était rationnée.","a":"Pense au mot rationnement."},
+{"k":"paires","q":"Relie la résistante ou le symbole à son rôle.","r":[["Lucie Aubrac","résistante"],["croix de Lorraine","la France libre"],["Chant des partisans","chant des résistants"]],"e":"Des personnes, des signes et des chants ont soutenu la Résistance.","a":"L'un des trois est une personne."},
+{"k":"mot","q":"Touche les deux actions des résistants.","p":"La nuit, ils cachent des familles et transmettent des messages.","r":["cachent","transmettent"],"e":"Résister pouvait prendre des formes très variées.","a":"Cherche les verbes."},
+{"k":"ordre","q":"Range ces dates du plus ancien au plus récent.","r":["appel du 18 juin","mort de Jean Moulin","libération de Paris","victoire du 8 mai"],"e":"1940, 1943, août 1944 puis mai 1945.","a":"Jean Moulin n'a pas vu la Libération."}
+],
+[
+{"k":"qcm","q":"Où les Alliés débarquent-ils le 6 juin 1944 ?","r":"en Normandie","f":["en Bretagne","en Alsace"],"e":"Le débarquement de Normandie ouvre la libération de la France.","a":"Ce sont des plages de la Manche."},
+{"k":"vf","q":"Après 1945, des pays d'Europe veulent coopérer pour éviter une nouvelle guerre.","r":true,"e":"Unir leurs économies rend la guerre entre eux très difficile.","a":"Que veut-on après tant de destructions ?"},
+{"k":"paires","q":"Relie la personne à son rôle.","r":[["de Gaulle","appel du 18 juin"],["Jean Moulin","unit la Résistance"],["Robert Schuman","projet européen"]],"e":"Robert Schuman propose en 1950 une coopération sur le charbon et l'acier.","a":"Schuman pense à l'Europe."},
+{"k":"qcm","q":"En 1951, quelles productions six pays décident-ils de mettre en commun ?","r":"le charbon et l'acier","f":["le lait et le pain","les jouets et les livres"],"e":"La CECA met en commun le charbon et l'acier, nécessaires pour fabriquer des armes.","a":"Ils servaient à fabriquer des armes."},
+{"k":"txt","q":"Dans quelle ville est signé le traité de 1957 qui crée la CEE ?","r":["Rome","à Rome"],"e":"Le traité de Rome crée la Communauté économique européenne.","a":"C'est la capitale de l'Italie."},
+{"k":"tri","q":"Pays fondateur en 1957 ou entré plus tard ?","r":{"Fondateur":["France","Italie","Belgique"],"Entré plus tard":["Espagne","Pologne"]},"e":"Les six fondateurs : France, RFA, Italie, Belgique, Pays-Bas, Luxembourg.","a":"Les fondateurs sont six, plutôt à l'ouest."}
+],
+[
+{"k":"qcm","q":"Quelle organisation mondiale est créée en 1945 pour préserver la paix ?","r":"l'ONU","f":["la SNCF","la CNIL"],"e":"L'Organisation des Nations unies réunit la plupart des pays du monde.","a":"Son sigle parle de nations unies."},
+{"k":"vf","q":"Le drapeau européen porte des étoiles dorées sur un fond bleu.","r":true,"e":"Il compte douze étoiles en cercle, quel que soit le nombre de pays.","a":"Il flotte souvent à côté du drapeau français.","v":"🇪🇺"},
+{"k":"txt","q":"Quel compositeur a écrit la musique de l'hymne européen ?","r":["Beethoven","Ludwig van Beethoven"],"e":"L'hymne reprend l'« Ode à la joie » de sa Neuvième Symphonie.","a":"Ce musicien allemand est devenu sourd."},
+{"k":"tri","q":"Membre fondateur de 1957 ou pays entré ensuite ?","r":{"Fondateur":["Pays-Bas","Luxembourg"],"Entré ensuite":["Portugal","Suède","Grèce"]},"e":"Les six fondateurs ont été rejoints peu à peu par d'autres pays.","a":"Les fondateurs sont six."},
+{"k":"qcm","q":"Quel mur, ouvert en 1989, séparait une ville allemande en deux ?","r":"le mur de Berlin","f":["la Grande Muraille","le mur de Lyon"],"e":"Sa chute annonce la réunification de l'Allemagne en 1990.","a":"La ville était coupée entre l'Est et l'Ouest."},
+{"k":"paires","q":"Relie la date à l'événement européen.","r":[["1963","traité de l'Élysée"],["1979","élection des députés"],["1989","chute du mur"],["1990","Allemagne réunie"]],"e":"En 1979, les Européens élisent pour la première fois leurs députés ; en 1963, France et RFA signent un traité d'amitié.","a":"Le mur tombe avant la réunification."}
+],
+[
+{"k":"qcm","q":"Quel traité de 1992 crée l'Union européenne ?","r":"le traité de Maastricht","f":["le traité de Versailles","l'édit de Nantes"],"e":"Le traité de Maastricht crée l'Union européenne et prépare la monnaie commune.","a":"C'est une ville des Pays-Bas."},
+{"k":"txt","q":"Quelle monnaie circule en pièces et billets depuis 2002 en France ?","r":["euro","l'euro"],"v":"💶","e":"L'euro remplace le franc en 2002.","a":"Elle est commune à de nombreux pays d'Europe."},
+{"k":"vf","q":"Le traité de Versailles de 1919 met officiellement fin à la guerre avec l'Allemagne.","r":true,"e":"L'armistice de 1918 arrête les combats ; le traité de 1919 fixe les conditions de paix.","a":"Il est signé près de Paris."},
+{"k":"ordre","q":"Range la construction de l'Europe.","r":["CECA","traité de Rome","traité de Maastricht","euro en billets"],"e":"1951, 1957, 1992 puis 2002.","a":"On commence par le charbon et l'acier."},
+{"k":"qcm","q":"Qu'est-ce qu'un armistice ?","r":"un accord qui arrête les combats","f":["une grande bataille","un impôt de guerre"],"e":"Un armistice suspend les combats avant la signature de la paix.","a":"Il est suivi d'un traité de paix."},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["18 juin 1940","appel de Londres"],["6 juin 1944","débarquement"],["8 mai 1945","victoire en Europe"],["9 mai 1950","projet Schuman"]],"e":"Le 9 mai est devenu la journée de l'Europe.","a":"Le débarquement précède la victoire."}
+],
+[
+{"k":"qcm","q":"Quelle femme, rescapée de la déportation, préside le Parlement européen en 1979 ?","r":"Simone Veil","f":["Marie Curie","Jeanne d'Arc"],"e":"Simone Veil a survécu à la Shoah et s'est engagée pour la construction européenne.","a":"Elle a aussi été ministre de la Santé."},
+{"k":"vf","q":"En 1963, de Gaulle et le chancelier Adenauer signent un traité d'amitié franco-allemand.","r":true,"e":"Les anciens ennemis choisissent de coopérer.","a":"Les deux pays voulaient-ils se rapprocher ?"},
+{"k":"txt","q":"Dans quelle ville l'héritier d'Autriche-Hongrie est-il assassiné en 1914 ?","r":["Sarajevo","à Sarajevo"],"e":"L'attentat de Sarajevo, le 28 juin 1914, précède de peu la guerre.","a":"C'est aujourd'hui la capitale de la Bosnie-Herzégovine."},
+{"k":"ordre","q":"Range ces traités et accords.","r":["traité de Versailles","traité de Rome","traité de l'Élysée","traité de Maastricht"],"e":"1919, 1957, 1963 puis 1992.","a":"Le premier suit la guerre de 1914-1918."},
+{"k":"tri","q":"Cause de guerre ou moyen de paix ?","r":{"Cause de guerre":["rivalités entre pays","envahir un voisin"],"Moyen de paix":["négocier","coopérer"]},"e":"Discuter et travailler ensemble aide à éviter les conflits.","a":"Qu'est-ce qui rapproche les pays ?"},
+{"k":"mot","q":"Touche les deux pays fondateurs de la CEE, créée en 1957.","p":"La Pologne, l'Italie, l'Espagne et la Belgique sont européennes.","r":["Italie","Belgique"],"e":"L'Italie et la Belgique signent le traité de Rome en 1957.","a":"Le traité de Rome a été signé par six pays seulement."}
+]
+]}
+]}

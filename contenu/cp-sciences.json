@@ -1,0 +1,296 @@
+{"classe":"cp","matiere":"sciences","sections":[
+{"id":"animaux","titre":"Les animaux","icone":"🐾","lecon":[{"titre":"Se déplacer","texte":"Les animaux marchent, volent, nagent ou rampent. Leur corps les aide.","exemple":"Le poisson nage avec ses nageoires."},{"titre":"Les petits","texte":"Chaque petit a un nom. Certains sortent d'un œuf.","exemple":"Le poussin sort d'un œuf."},{"titre":"Se nourrir","texte":"Certains mangent des plantes, d'autres des animaux.","exemple":"La vache mange de l'herbe."}],"niveaux":[
+[
+{"k":"vf","q":"Le cheval sait voler.","r":false,"v":"🐴","e":"Le cheval marche et court.","a":"A-t-il des ailes ?"},
+{"k":"vf","q":"Le canard sait nager.","r":true,"v":"🦆","e":"Oui, il nage sur la mare.","a":"Où vois-tu les canards ?"},
+{"k":"qcm","q":"Qui fait « bêê » ?","r":"🐑","f":["🐷","🐴"],"e":"C’est le mouton qui fait bêê.","a":"Il est couvert de laine."},
+{"k":"qcm","q":"Qui a une longue trompe ?","r":"🐘","f":["🐰","🐸"],"e":"C'est l'éléphant.","a":"C'est un très gros animal."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🐱","chat"],["🐶","chien"],["🐭","souris"]],"e":"Chaque animal a son nom.","a":"Dis le nom de chaque image."},
+{"k":"tri","q":"Petit ou gros ?","r":{"Petit":["🐜","🐞"],"Gros":["🐘","🐳"]},"e":"La fourmi et la coccinelle sont petites.","a":"Qui tient sur ton doigt ?"}
+],
+[
+{"k":"qcm","q":"Quel animal vole ?","r":"l'hirondelle","f":["la vache","le lapin"],"e":"L'hirondelle a des ailes et vole.","a":"Cherche un animal avec des ailes."},
+{"k":"vf","q":"Le poisson vit dans l'eau.","r":true,"v":"🐟","e":"Oui : il nage et respire dans l'eau.","a":"Où vois-tu des poissons ?"},
+{"k":"paires","q":"Relie l'animal à son cri.","r":[["🐶","ouaf"],["🐱","miaou"],["🐮","meuh"]],"e":"Chien : ouaf. Chat : miaou. Vache : meuh.","a":"Imite chaque animal."},
+{"k":"qcm","q":"Quel animal donne du lait à la ferme ?","r":"la vache","f":["la poule","le canard"],"e":"La vache donne du lait.","a":"Elle fait « meuh »."},
+{"k":"tri","q":"Range les animaux.","r":{"Ont des plumes":["poule","canard"],"Ont des poils":["chien","lapin"]},"e":"Les oiseaux ont des plumes. Le chien et le lapin ont des poils.","a":"Imagine que tu les caresses."},
+{"k":"txt","q":"La maman du poussin est la …","v":"🐔","r":["poule","la poule","une poule"],"e":"La maman du poussin est la poule.","a":"Elle vit à la ferme et pond des œufs."}
+],
+[
+{"k":"vf","q":"La pie peut voler.","r":true,"v":"🐦","e":"Oui, elle a des ailes.","a":"A-t-elle des ailes ?"},
+{"k":"vf","q":"Le chien pond des œufs.","r":false,"v":"🐶","e":"Le chiot sort du ventre.","a":"Comment naît un chiot ?"},
+{"k":"qcm","q":"Quel animal nage ?","r":"le dauphin","f":["le mouton","la poule"],"e":"Le dauphin vit dans la mer.","a":"Qui vit dans l'eau ?"},
+{"k":"qcm","q":"Qui fait « coin-coin » ?","r":"le canard","f":["le cheval","le chat"],"e":"Le canard fait coin-coin.","a":"Imite chaque animal."},
+{"k":"paires","q":"Relie l'image au nom.","r":[["🐸","grenouille"],["🐢","tortue"],["🐝","abeille"]],"e":"Ce sont trois animaux.","a":"Lis chaque mot doucement."},
+{"k":"tri","q":"Il vole ou il ne vole pas ?","r":{"Il vole":["🦉","🦋"],"Il ne vole pas":["🐄","🐑"]},"e":"La chouette et le papillon ont des ailes.","a":"Qui a des ailes ?"}
+],
+[
+{"k":"paires","q":"Relie l'animal à son petit.","r":[["poule","poussin"],["vache","veau"],["chien","chiot"]],"e":"La poule a des poussins, la vache un veau, le chien des chiots.","a":"Commence par le petit que tu connais."},
+{"k":"qcm","q":"Comment se déplace le serpent ?","v":"🐍","r":"il rampe","f":["il vole","il marche"],"e":"Le serpent n'a pas de pattes : il rampe.","a":"A-t-il des pattes ?"},
+{"k":"vf","q":"Le chat a quatre pattes.","r":true,"v":"🐱","e":"Oui : deux devant et deux derrière.","a":"Compte-les dans ta tête."},
+{"k":"tri","q":"Comment se déplacent-ils ?","r":{"Il vole":["aigle","abeille"],"Il nage":["requin","truite"]},"e":"L'aigle et l'abeille ont des ailes, le requin et la truite des nageoires.","a":"Ailes ou nageoires ?"},
+{"k":"txt","q":"Le petit du chat est le …","r":["chaton","le chaton","un chaton"],"e":"Le petit du chat est le chaton.","a":"Il commence comme « chat »."},
+{"k":"qcm","q":"Qui sort d'un œuf ?","r":"le poussin","f":["le veau","le chiot"],"e":"Le poussin sort d'un œuf. Le veau et le chiot sortent du ventre de leur mère.","a":"Qui a une mère qui pond ?"}
+],
+[
+{"k":"qcm","q":"Comment avance le kangourou ?","v":"🦘","r":"il saute","f":["il rampe","il vole"],"e":"Le kangourou saute avec ses grandes pattes arrière.","a":"Regarde ses grandes pattes."},
+{"k":"paires","q":"Relie l'animal à son petit.","r":[["canard","caneton"],["lapin","lapereau"],["ours","ourson"]],"e":"Caneton, lapereau et ourson sont des petits.","a":"Regarde le début des mots."},
+{"k":"txt","q":"La maman kangourou porte son bébé dans sa …","v":"🦘","r":["poche","la poche","une poche"],"e":"La maman kangourou a une poche sur le ventre.","a":"C’est sur le ventre de la maman."},
+{"k":"vf","q":"Le ver de terre n'a pas de pattes.","r":true,"e":"Oui : il avance en rampant.","a":"Comment avance-t-il dans la terre ?"},
+{"k":"tri","q":"Plumes ou écailles ?","r":{"Des plumes":["le perroquet","la mouette"],"Des écailles":["la sardine","le lézard"]},"e":"Les oiseaux ont des plumes. Les poissons et les lézards ont des écailles.","a":"Lesquels sont des oiseaux ?"},
+{"k":"qcm","q":"Quel oiseau dit « cocorico » ?","r":"le coq","f":["le hibou","le pigeon"],"e":"Le coq chante cocorico.","a":"Il vit à la ferme et chante tôt."}
+],
+[
+{"k":"qcm","q":"Que mange surtout la vache ?","v":"🐄","r":"de l'herbe","f":["de la viande","du poisson"],"e":"La vache broute l'herbe.","a":"Que vois-tu dans un pré ?"},
+{"k":"paires","q":"Relie l'animal à son abri.","r":[["oiseau","nid"],["abeille","ruche"],["chien","niche"]],"e":"L'oiseau a un nid, l'abeille une ruche, le chien une niche.","a":"Où y a-t-il du miel ?"},
+{"k":"vf","q":"Le lion mange de la viande.","r":true,"v":"🦁","e":"Oui : il chasse d'autres animaux.","a":"Le lion est-il un chasseur ?"},
+{"k":"tri","q":"Ferme ou savane ?","r":{"À la ferme":["cochon","mouton"],"Dans la savane":["girafe","zèbre"]},"e":"La girafe et le zèbre vivent dans la savane en Afrique.","a":"Lesquels vois-tu chez un fermier ?"},
+{"k":"qcm","q":"Qui fait du miel ?","r":"l'abeille","f":["la mouche","la fourmi"],"e":"L'abeille fabrique le miel dans la ruche.","a":"Elle visite les fleurs."},
+{"k":"txt","q":"La laine vient du …","v":"🧶","r":["mouton","le mouton","un mouton","du mouton"],"e":"On tond le mouton pour avoir sa laine.","a":"Il fait « bêê »."}
+],
+[
+{"k":"qcm","q":"Où dort le cheval à la ferme ?","v":"🐴","r":"à l'écurie","f":["dans une ruche","dans un nid"],"e":"La maison du cheval s'appelle l'écurie.","a":"Il lui faut une grande place."},
+{"k":"paires","q":"Relie l'animal à son abri.","r":[["poule","poulailler"],["lapin sauvage","terrier"],["araignée","toile"]],"e":"La poule a un poulailler, le lapin un terrier, l'araignée une toile.","a":"Cherche d’abord la poule."},
+{"k":"vf","q":"Le mouton mange de l'herbe.","r":true,"v":"🐑","e":"Oui : il broute dans les prés.","a":"Que fait le mouton dans le pré ?"},
+{"k":"qcm","q":"Que mange surtout le panda ?","v":"🐼","r":"du bambou","f":["du poisson","du fromage"],"e":"Le panda mange beaucoup de bambou.","a":"C'est une plante."},
+{"k":"tri","q":"Mange-t-il surtout de l'herbe ?","r":{"Oui":["la vache","le cheval"],"Non":["le loup","le crocodile"]},"e":"Le loup et le crocodile mangent de la viande.","a":"Lesquels sont des chasseurs ?"},
+{"k":"txt","q":"Le chien a des poils. La poule a des …","v":"🐔","r":["plumes","des plumes","plume"],"e":"Les oiseaux, comme la poule, ont des plumes.","a":"Qu’est-ce qui couvre le corps des oiseaux ?"}
+],
+[
+{"k":"qcm","q":"Combien de pattes a une araignée ?","v":"🕷️","r":"8","f":["6","4"],"e":"L'araignée a 8 pattes.","a":"Elle en a plus qu'une fourmi."},
+{"k":"qcm","q":"Combien de pattes a une fourmi ?","v":"🐜","r":"6","f":["4","8"],"e":"La fourmi est un insecte : elle a 6 pattes.","a":"Trois de chaque côté."},
+{"k":"vf","q":"Un poisson respire avec des branchies.","r":true,"e":"Les branchies lui permettent de respirer dans l'eau.","a":"Le poisson reste sous l'eau."},
+{"k":"tri","q":"Combien de pattes ?","r":{"2 pattes":["pigeon","coq"],"4 pattes":["cheval","souris"]},"e":"Les oiseaux ont 2 pattes. Le cheval et la souris en ont 4.","a":"Pense aux oiseaux."},
+{"k":"ordre","q":"Range la vie de la grenouille.","r":["œuf","têtard","grenouille"],"e":"Le têtard sort de l'œuf, puis devient grenouille.","a":"Tout commence par un œuf."},
+{"k":"paires","q":"Relie l'animal à son petit.","r":[["mouton","agneau"],["cheval","poulain"],["cochon","porcelet"]],"e":"Agneau, poulain et porcelet sont des petits de la ferme.","a":"« porcelet » ressemble à « porc »."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on le petit de la chèvre ?","r":"le chevreau","f":["l'agneau","le veau"],"e":"Le petit de la chèvre est le chevreau.","a":"Retire les petits de la brebis et de la vache."},
+{"k":"paires","q":"Relie l'animal à son petit.","r":[["âne","ânon"],["loup","louveteau"],["éléphant","éléphanteau"]],"e":"Ânon, louveteau et éléphanteau.","a":"Le nom du petit ressemble à celui du parent."},
+{"k":"vf","q":"Une poule a quatre pattes.","r":false,"v":"🐔","e":"La poule a deux pattes, comme tous les oiseaux.","a":"Compte les pattes d'un oiseau."},
+{"k":"ordre","q":"Range la vie de la poule.","r":["œuf","poussin","poule"],"e":"Le poussin sort de l'œuf, puis il grandit.","a":"Qu'est-ce qui vient en tout premier ?"},
+{"k":"tri","q":"Combien de pattes ?","r":{"6 pattes":["la mouche","le criquet"],"8 pattes":["la tarentule","le scorpion"]},"e":"Les insectes ont 6 pattes. L'araignée et le scorpion en ont 8.","a":"La mouche est un insecte."},
+{"k":"txt","q":"Combien de pattes a un mouton ?","r":["4","quatre"],"e":"Le mouton a 4 pattes.","a":"Deux devant, et combien derrière ?"}
+],
+[
+{"k":"qcm","q":"Qui a une coquille sur le dos ?","r":"l'escargot","f":["la limace","le ver"],"e":"L'escargot porte sa coquille. La limace n'en a pas sur le dos.","a":"Il peut se cacher dedans."},
+{"k":"tri","q":"Œuf ou ventre ?","r":{"Naît d'un œuf":["tortue","moineau"],"Naît du ventre":["chat","cheval"]},"e":"La tortue et le moineau pondent des œufs.","a":"Qui pond des œufs ?"},
+{"k":"vf","q":"La chenille devient un papillon.","r":true,"v":"🐛","e":"Oui : elle se transforme en chrysalide, puis en papillon.","a":"Pense à une métamorphose."},
+{"k":"ordre","q":"Range la vie du papillon.","r":["œuf","chenille","chrysalide","papillon"],"e":"Œuf, chenille, chrysalide, puis papillon.","a":"La chenille mange beaucoup avant de se cacher."},
+{"k":"qcm","q":"Que fait l'écureuil avant l'hiver ?","v":"🐿️","r":"des réserves","f":["un barrage","du miel"],"e":"Il cache des noisettes pour l'hiver.","a":"Il aime les noisettes."},
+{"k":"txt","q":"Le petit du lion est le lion…","r":["ceau","lionceau"],"e":"C'est le lionceau.","a":"Il commence comme « lion »."}
+],
+[
+{"k":"qcm","q":"Quel oiseau ne peut pas voler ?","r":"l'autruche","f":["le pigeon","l'hirondelle"],"e":"L'autruche est trop lourde pour voler, mais elle court très vite.","a":"C'est un très grand oiseau."},
+{"k":"vf","q":"Le manchot sait nager.","r":true,"v":"🐧","e":"Oui : il nage très bien, mais il ne vole pas.","a":"Il attrape des poissons."},
+{"k":"tri","q":"Naît-il d'un œuf ?","r":{"Oui":["le crocodile","le canard"],"Non":["le lapin","la vache"]},"e":"Le crocodile et le canard pondent des œufs.","a":"Qui pond des œufs ?"},
+{"k":"qcm","q":"Quel animal a une carapace ?","r":"la tortue","f":["la grenouille","la souris"],"e":"La carapace protège la tortue.","a":"Elle peut y rentrer la tête."},
+{"k":"paires","q":"Relie l’animal à sa façon d’avancer.","r":[["l’escargot","il rampe"],["le lièvre","il bondit"],["le saumon","il nage"],["l’aigle","il vole"]],"e":"Chaque animal avance à sa façon : son corps l’aide.","a":"Cherche d’abord celui qui a des ailes."},
+{"k":"mot","q":"Touche les animaux.","p":"Le renard regarde le hibou dans le bois.","r":["renard","hibou"],"e":"Le renard et le hibou sont des animaux.","a":"Il y en a deux."}
+],
+[
+{"k":"qcm","q":"Quel animal est un insecte ?","r":"la coccinelle","f":["l'araignée","l'escargot"],"e":"La coccinelle a 6 pattes : c'est un insecte.","a":"Un insecte a 6 pattes."},
+{"k":"vf","q":"La chauve-souris est un oiseau.","r":false,"v":"🦇","e":"Elle vole, mais elle a des poils et ses bébés tètent : ce n'est pas un oiseau.","a":"A-t-elle des plumes ?"},
+{"k":"tri","q":"Que mangent-ils ?","r":{"Des plantes":["lapin","girafe"],"Des animaux":["requin","tigre"]},"e":"Le lapin et la girafe mangent des végétaux.","a":"Lesquels sont des chasseurs ?"},
+{"k":"paires","q":"Relie l'animal à sa partie du corps.","r":[["éléphant","trompe"],["oiseau","bec"],["poisson","nageoires"]],"e":"L'éléphant a une trompe, l'oiseau un bec.","a":"Commence par l'éléphant."},
+{"k":"qcm","q":"Quel animal dort une bonne partie de l'hiver ?","r":"la marmotte","f":["le moineau","le cheval"],"e":"La marmotte hiberne dans son terrier.","a":"Elle vit à la montagne."},
+{"k":"txt","q":"La grenouille naît d'abord sous forme de …","r":["têtard","un têtard","le têtard","tetard"],"e":"Le bébé grenouille est le têtard.","a":"Il a une grosse tête et une queue."}
+]
+]},
+{"id":"corps","titre":"Mon corps","icone":"🧒","lecon":[{"titre":"Les cinq sens","texte":"On voit, on entend, on sent, on goûte et on touche. Chaque sens a son organe.","exemple":"J'entends avec mes oreilles."},{"titre":"Être propre","texte":"On se lave les mains avec du savon. Cela enlève les microbes.","exemple":"Avant de manger, je me lave les mains."},{"titre":"Les dents","texte":"Il faut les brosser matin et soir. Les dents de lait tombent et d'autres poussent.","exemple":"Je brosse mes dents pendant 2 minutes."}],"niveaux":[
+[
+{"k":"vf","q":"On voit avec les pieds.","r":false,"v":"🦶","e":"On voit avec les yeux.","a":"Où sont tes yeux ?"},
+{"k":"vf","q":"On court avec ses jambes.","r":true,"v":"🏃","e":"Oui, les jambes servent à courir.","a":"Que bouges-tu très vite pour courir ?"},
+{"k":"qcm","q":"Touche le dessin du nez.","r":"👃","f":["👂","👄"],"e":"Le nez est au milieu du visage.","a":"Il sert à sentir."},
+{"k":"qcm","q":"Touche le dessin de la main.","r":"✋","f":["🦶","👁️"],"e":"La main a cinq doigts.","a":"Elle sert à prendre."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["👄","bouche"],["🦵","jambe"],["💪","bras"]],"e":"Ce sont des parties du corps.","a":"Montre-les sur toi."},
+{"k":"tri","q":"La tête ou le bas ?","r":{"Sur la tête":["👂","👃"],"Tout en bas":["🦶","🦵"]},"e":"Les jambes et les pieds sont en bas.","a":"Touche ta tête, puis tes pieds."}
+],
+[
+{"k":"qcm","q":"Avec quoi voit-on ?","r":"les yeux","f":["les oreilles","le nez"],"e":"On voit avec les yeux.","a":"Ferme-les : que se passe-t-il ?"},
+{"k":"qcm","q":"Avec quoi entend-on ?","r":"les oreilles","f":["les yeux","les pieds"],"e":"On entend avec les oreilles.","a":"Bouche-les pour voir."},
+{"k":"paires","q":"Relie.","r":[["👃","sentir"],["👅","goûter"],["✋","toucher"]],"e":"Le nez sent, la langue goûte, la main touche.","a":"Que fais-tu avec ta langue ?"},
+{"k":"vf","q":"On sent les odeurs avec le nez.","r":true,"e":"Oui : c'est l'odorat.","a":"Pense à une fleur."},
+{"k":"txt","q":"Combien avons-nous de sens ?","r":["5","cinq"],"e":"Nous avons 5 sens : vue, ouïe, odorat, goût et toucher.","a":"Compte sur une main."},
+{"k":"tri","q":"Quel organe ?","r":{"Les yeux":["une image","une couleur"],"Les oreilles":["une chanson","un bruit"]},"e":"On voit les images, on entend les sons.","a":"Est-ce qu'on le voit ou qu'on l'entend ?"}
+],
+[
+{"k":"vf","q":"On a deux mains.","r":true,"v":"🙌","e":"Oui, une droite et une gauche.","a":"Compte tes mains."},
+{"k":"vf","q":"On écoute avec les yeux.","r":false,"v":"🎵","e":"On écoute avec les oreilles.","a":"Ferme les yeux et écoute."},
+{"k":"qcm","q":"Avec quoi sent-on une rose ?","v":"🌹","r":"le nez","f":["le pied","le coude"],"e":"On sent avec le nez.","a":"Il est sur le visage."},
+{"k":"qcm","q":"Où sont les orteils ?","r":"aux pieds","f":["sur la tête","sur le dos"],"e":"Les orteils sont aux pieds.","a":"Regarde tes pieds nus."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["👁️","œil"],["👂","oreille"],["🦶","pied"]],"e":"Ce sont des parties du corps.","a":"Lis chaque mot doucement."},
+{"k":"tri","q":"On voit ou on entend ?","r":{"On voit":["🌈","🖼️"],"On entend":["🔔","🎺"]},"e":"Les yeux voient, les oreilles entendent.","a":"Faut-il les yeux ou les oreilles ?"}
+],
+[
+{"k":"paires","q":"Relie le sens à l'organe.","r":[["la vue","les yeux"],["l'ouïe","les oreilles"],["l'odorat","le nez"]],"e":"Chaque sens a un organe.","a":"« odorat » ressemble à « odeur »."},
+{"k":"qcm","q":"Quand se laver les mains ?","r":"avant de manger","f":["jamais","une fois par mois"],"e":"Des mains propres avant le repas évitent les microbes.","a":"Pense aux repas."},
+{"k":"vf","q":"Le savon aide à enlever les microbes.","r":true,"v":"🧼","e":"Oui : il faut frotter puis rincer.","a":"Pourquoi utilise-t-on du savon ?"},
+{"k":"qcm","q":"Avec quoi se brosse-t-on les dents ?","r":"une brosse à dents","f":["un peigne","une éponge"],"e":"La brosse à dents nettoie les dents.","a":"Elle a de petits poils."},
+{"k":"ordre","q":"Range : je me lave les mains.","r":["Mouiller","Savonner","Rincer","Sécher"],"e":"On mouille, on savonne, on rince, puis on sèche.","a":"Le savon ne vient pas en dernier."},
+{"k":"txt","q":"On goûte avec la …","v":"😋","r":["langue","la langue","ma langue"],"e":"C'est la langue qui sent le goût.","a":"Elle est dans la bouche."}
+],
+[
+{"k":"qcm","q":"Que faut-il faire après les toilettes ?","r":"se laver les mains","f":["manger tout de suite","se frotter les yeux"],"e":"On se lave les mains pour enlever les microbes.","a":"Les mains peuvent être sales."},
+{"k":"qcm","q":"Avec quoi se mouche-t-on ?","v":"🤧","r":"un mouchoir","f":["une fourchette","un crayon"],"e":"On se mouche dans un mouchoir, puis on le jette.","a":"Il est souvent en papier."},
+{"k":"txt","q":"Avec le peigne, je coiffe mes …","r":["cheveux","les cheveux"],"e":"Le peigne démêle les cheveux.","a":"Ils poussent sur la tête."},
+{"k":"vf","q":"La douche aide à rester propre.","r":true,"v":"🚿","e":"Oui : l'eau et le savon lavent la peau.","a":"Pourquoi se lave-t-on ?"},
+{"k":"paires","q":"Relie l'objet à son usage.","r":[["brosse à dents","les dents"],["brosse à cheveux","les cheveux"],["coupe-ongles","les ongles"]],"e":"Chaque objet sert à prendre soin d’une partie du corps.","a":"Où utilise-t-on chaque objet ?"},
+{"k":"ordre","q":"Range : je me brosse les dents.","r":["Mettre du dentifrice","Brosser","Rincer la bouche"],"e":"On met le dentifrice, on brosse, puis on rince.","a":"Que mets-tu d'abord sur la brosse ?"}
+],
+[
+{"k":"qcm","q":"Combien de fois brosser ses dents par jour ?","r":"au moins 2 fois","f":["jamais","1 fois par semaine"],"e":"On se brosse les dents au moins matin et soir.","a":"Pense au matin et au soir."},
+{"k":"vf","q":"Trop de bonbons abîme les dents.","r":true,"v":"🍬","e":"Le sucre favorise les caries.","a":"Que dit le dentiste ?"},
+{"k":"tri","q":"Bon ou pas bon pour les dents ?","r":{"Bon":["se brosser","boire de l'eau"],"Pas bon":["trop de bonbons","trop de soda"]},"e":"Le sucre abîme les dents, le brossage les protège.","a":"Où y a-t-il beaucoup de sucre ?"},
+{"k":"qcm","q":"Qui soigne les dents ?","r":"le dentiste","f":["le boulanger","le facteur"],"e":"Le dentiste vérifie et soigne les dents.","a":"Son nom ressemble à « dent »."},
+{"k":"mot","q":"Touche les parties du corps.","p":"Je lève la main et je plie le genou.","r":["main","genou"],"e":"La main et le genou sont des parties du corps.","a":"Il y en a deux."},
+{"k":"txt","q":"Le bras se plie au …","r":["coude","le coude","mon coude"],"e":"C'est le coude qui plie le bras.","a":"C'est au milieu du bras."}
+],
+[
+{"k":"qcm","q":"Quel doigt est le plus gros ?","r":"le pouce","f":["le petit doigt","le majeur"],"e":"Le pouce est le doigt le plus gros.","a":"Regarde ta main."},
+{"k":"txt","q":"Combien de doigts sur les deux mains ?","r":["10","dix"],"e":"5 doigts et encore 5 doigts font 10.","a":"Ajoute les deux mains."},
+{"k":"vf","q":"Il faut se brosser les dents avant de dormir.","r":true,"v":"🌙","e":"Oui : les dents restent propres toute la nuit.","a":"Que dit-on de faire le soir ?"},
+{"k":"tri","q":"Les dents aiment ou n'aiment pas ?","r":{"Elles aiment":["une pomme","de l'eau"],"Elles n'aiment pas":["des sucettes","des caramels"]},"e":"Les sucreries abîment les dents.","a":"Qu'est-ce qui est très sucré et collant ?"},
+{"k":"mot","q":"Touche les parties du visage.","p":"J'ai une miette sur la joue et sur le menton.","r":["joue","menton"],"e":"La joue et le menton sont sur le visage.","a":"Il y en a deux."},
+{"k":"qcm","q":"Que protègent les paupières ?","r":"les yeux","f":["les oreilles","les genoux"],"e":"Les paupières se ferment et protègent les yeux.","a":"Elles bougent quand tu clignes."}
+],
+[
+{"k":"qcm","q":"Quand on éternue, on met son nez…","r":"dans son coude","f":["vers son ami","sur la table"],"e":"Le coude arrête les microbes.","a":"Il ne faut pas envoyer les microbes aux autres."},
+{"k":"paires","q":"Relie la partie au mouvement.","r":[["genou","plier la jambe"],["cou","tourner la tête"],["poignet","bouger la main"]],"e":"Ce sont des articulations.","a":"Bouge-les pour vérifier."},
+{"k":"vf","q":"Les dents de lait restent toute la vie.","r":false,"v":"🦷","e":"Elles tombent et d'autres dents les remplacent.","a":"Que se passe-t-il vers 6 ans ?"},
+{"k":"tri","q":"Haut ou bas du corps ?","r":{"Haut":["épaule","menton"],"Bas":["cheville","orteil"]},"e":"La cheville et l'orteil sont près du sol.","a":"Montre-les sur ton corps."},
+{"k":"qcm","q":"Qu'est-ce qui protège le cerveau ?","r":"le crâne","f":["le genou","le ventre"],"e":"Le crâne est un os solide autour du cerveau.","a":"Il est dans la tête."},
+{"k":"txt","q":"Au bout de la main, il y a les …","r":["doigts","les doigts","des doigts","doigt"],"e":"Chaque main a 5 doigts.","a":"On compte avec eux."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui permet de plier le bras ?","r":"le coude","f":["le nombril","le talon"],"e":"Le coude est une articulation : il permet de plier le bras.","a":"Plie ton bras et regarde."},
+{"k":"paires","q":"Relie la partie à sa place.","r":[["talon","au pied"],["front","sur le visage"],["poignet","près de la main"]],"e":"Chaque partie a sa place sur le corps.","a":"Touche-les sur toi."},
+{"k":"vf","q":"Quand j'ai soif, je bois de l'eau.","r":true,"v":"🥤","e":"Oui : le corps a besoin d'eau.","a":"Que demande ton corps quand il a soif ?"},
+{"k":"txt","q":"Au milieu de la jambe, il y a le …","r":["genou","le genou","un genou"],"e":"Le genou permet de plier la jambe.","a":"On tombe parfois dessus en courant."},
+{"k":"tri","q":"Au bras ou à la jambe ?","r":{"Au bras":["le coude","le poignet"],"À la jambe":["la cuisse","le mollet"]},"e":"La cuisse et le mollet font partie de la jambe.","a":"Touche chaque partie."},
+{"k":"qcm","q":"Que se met-on sur la tête au grand soleil ?","v":"☀️","r":"une casquette","f":["des gants","des chaussettes"],"e":"La casquette protège la tête du soleil.","a":"Elle a une visière."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui donne la forme au corps ?","r":"le squelette","f":["les cheveux","les ongles"],"e":"Le squelette, fait d'os, soutient le corps.","a":"Il est fait d'os."},
+{"k":"vf","q":"Le sommeil aide à grandir et à apprendre.","r":true,"v":"😴","e":"Oui : un enfant a besoin de beaucoup dormir.","a":"Comment es-tu après une bonne nuit ?"},
+{"k":"paires","q":"Relie.","r":[["la peau","toucher"],["la langue","goût"],["les yeux","vue"]],"e":"La peau permet de sentir ce que l'on touche.","a":"Commence par les yeux."},
+{"k":"tri","q":"Bon pour la santé ?","r":{"Oui":["faire du sport","manger des fruits"],"Non":["veiller très tard","regarder le soleil"]},"e":"Le soleil abîme les yeux, et la nuit sert à dormir.","a":"Qu'est-ce qui peut faire mal ?"},
+{"k":"qcm","q":"Que sent-on avec la peau ?","r":"le chaud et le froid","f":["les couleurs","les chansons"],"e":"La peau sent le chaud, le froid et le doux.","a":"C'est le sens du toucher."},
+{"k":"txt","q":"Combien de dents de lait a un enfant ?","r":["20","vingt"],"e":"Un enfant a en tout 20 dents de lait.","a":"C'est 10 en haut et 10 en bas."}
+],
+[
+{"k":"qcm","q":"De quoi est fait le squelette ?","r":"d'os","f":["de cheveux","de sang"],"e":"Le squelette est fait de nombreux os.","a":"C'est dur, à l'intérieur du corps."},
+{"k":"vf","q":"Les muscles nous aident à bouger.","r":true,"v":"💪","e":"Oui : ils font bouger les os.","a":"Que sens-tu quand tu plies le bras ?"},
+{"k":"ordre","q":"Range : de la tête aux pieds.","r":["le front","le menton","le ventre","les genoux"],"e":"On descend du front jusqu'aux genoux.","a":"Commence tout en haut."},
+{"k":"tri","q":"Bon pour le corps ou non ?","r":{"Bon":["dormir assez","bouger dehors"],"Pas bon":["sauter les repas","crier à l'oreille"]},"e":"Le corps a besoin de repos, de mouvement et de repas. Les cris abîment l'oreille.","a":"Qu'est-ce qui fait du bien ?"},
+{"k":"txt","q":"On a cinq sens : l'odorat se fait avec le …","r":["nez","le nez","mon nez"],"e":"L'odorat est le sens des odeurs, avec le nez.","a":"L'odorat sert aux odeurs."},
+{"k":"qcm","q":"Quand une dent de lait tombe, qu’est-ce qui pousse à sa place ?","r":"une dent définitive","f":["un ongle","une autre dent de lait"],"e":"La dent définitive prend la place de la dent de lait, et on la garde.","a":"Pense aux dents des grandes personnes."}
+],
+[
+{"k":"qcm","q":"Quel muscle bat dans la poitrine ?","r":"le cœur","f":["le genou","l'estomac"],"e":"Le cœur bat et envoie le sang dans le corps.","a":"Pose la main sur ta poitrine."},
+{"k":"qcm","q":"Avec quoi respire-t-on l'air ?","r":"les poumons","f":["les os","les cheveux"],"e":"L'air va dans les poumons.","a":"Ils se gonflent quand tu inspires."},
+{"k":"vf","q":"Quand je cours, mon cœur bat plus vite.","r":true,"v":"🏃","e":"Oui : le corps a besoin de plus d'énergie.","a":"Sens ton cœur après avoir couru."},
+{"k":"ordre","q":"Où va la nourriture ?","r":["bouche","gorge","estomac"],"e":"On mâche dans la bouche, on avale, puis ça arrive dans l'estomac.","a":"Tout commence quand on croque."},
+{"k":"tri","q":"Os ou sens ?","r":{"Un os":["crâne","côte"],"Un sens":["vue","odorat"]},"e":"Le crâne et les côtes sont des os.","a":"Est-ce dur, à l'intérieur du corps ?"},
+{"k":"mot","q":"Touche les organes des sens.","p":"Mon nez et mes oreilles sont sur ma tête.","r":["nez","oreilles"],"e":"Le nez sert à sentir et les oreilles à entendre.","a":"Il y en a deux."}
+]
+]},
+{"id":"plantes","titre":"Les plantes","icone":"🌱","lecon":[{"titre":"La graine","texte":"Une graine peut donner une plante. On la sème dans la terre.","exemple":"Un haricot planté donne un pied de haricot."},{"titre":"Les besoins","texte":"Une plante a besoin d'eau, de lumière et d'air.","exemple":"J'arrose ma plante et je la mets près de la fenêtre."},{"titre":"Les saisons","texte":"Il y a quatre saisons. La nature change avec elles.","exemple":"Au printemps, les fleurs s'ouvrent."}],"niveaux":[
+[
+{"k":"vf","q":"La fleur a besoin d'eau.","r":true,"v":"🌷","e":"Oui, sans eau elle sèche.","a":"Faut-il arroser les fleurs ?"},
+{"k":"vf","q":"La banane est un animal.","r":false,"v":"🍌","e":"La banane est un fruit.","a":"Est-ce qu'elle marche ?"},
+{"k":"qcm","q":"Touche le dessin de l’arbre.","r":"🌳","f":["🚗","🐟"],"e":"L'arbre a un tronc et des feuilles.","a":"Il est très grand."},
+{"k":"qcm","q":"Touche le dessin de la fleur.","r":"🌻","f":["⚽","🔑"],"e":"C'est un tournesol, une grande fleur.","a":"Cherche ce qui pousse."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🍎","pomme"],["🥕","carotte"],["🍓","fraise"]],"e":"Les plantes nous donnent à manger.","a":"Dis le nom de chaque image."},
+{"k":"tri","q":"Ça pousse ou non ?","r":{"Ça pousse":["🌵","🌿"],"Non":["🚲","📕"]},"e":"Les plantes poussent, pas les objets.","a":"Qu'est-ce qui grandit ?"}
+],
+[
+{"k":"qcm","q":"Que donne-t-on à boire à une plante ?","r":"de l'eau","f":["du soda","du sirop"],"e":"Les plantes ont besoin d'eau.","a":"C'est ce qui tombe quand il pleut."},
+{"k":"vf","q":"Une plante a besoin de lumière.","r":true,"v":"🪴","e":"Oui : sans lumière, elle s'abîme.","a":"Où pose-t-on les pots ?"},
+{"k":"qcm","q":"Qu'est-ce qui est une fleur ?","r":"la tulipe","f":["le caillou","le sable"],"e":"La tulipe est une fleur.","a":"Cherche ce qui pousse."},
+{"k":"paires","q":"Relie.","r":[["🌳","arbre"],["🌷","fleur"],["🍄","champignon"]],"e":"Le champignon n'est pas une plante, mais il pousse aussi.","a":"Lis chaque mot."},
+{"k":"txt","q":"On sème une … pour avoir une plante.","r":["graine","une graine","la graine"],"e":"La graine donne naissance à la plante.","a":"C'est tout petit, comme un pépin."},
+{"k":"tri","q":"Fruit ou légume ?","r":{"Fruit":["pomme","cerise"],"Légume":["carotte","poireau"]},"e":"La pomme et la cerise sont des fruits.","a":"Lesquels manges-tu au dessert ?"}
+],
+[
+{"k":"vf","q":"La marguerite est une fleur.","r":true,"v":"🌼","e":"Oui, elle a des pétales blancs.","a":"Regarde ses pétales."},
+{"k":"vf","q":"Un caillou peut grandir.","r":false,"e":"Un caillou n'est pas vivant.","a":"Est-il vivant ?"},
+{"k":"qcm","q":"Lequel est un arbre ?","r":"le chêne","f":["la marguerite","l'herbe"],"e":"Le chêne est un grand arbre.","a":"Qui a un tronc ?"},
+{"k":"qcm","q":"Avec quoi arroser les fleurs ?","r":"un arrosoir","f":["un marteau","une raquette"],"e":"L'arrosoir verse l'eau doucement.","a":"On le remplit d'eau."},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🌹","rose"],["🌵","cactus"],["🍇","raisin"]],"e":"La rose, le cactus et le raisin poussent tous.","a":"Lis chaque mot doucement."},
+{"k":"tri","q":"Fruit ou fleur ?","r":{"Fruit":["🍌","🍒"],"Fleur":["🌹","🌷"]},"e":"La banane et la cerise se mangent.","a":"Lesquels manges-tu ?"}
+],
+[
+{"k":"ordre","q":"Range la vie de la plante.","r":["graine","petite pousse","plante avec fleur"],"e":"La graine germe, pousse, puis fleurit.","a":"On commence par ce qu'on sème."},
+{"k":"qcm","q":"Où sont les racines ?","r":"dans la terre","f":["au sommet","dans les fleurs"],"e":"Les racines sont sous la terre.","a":"On ne les voit pas souvent."},
+{"k":"vf","q":"Les racines boivent l'eau de la terre.","r":true,"v":"🌿","e":"Oui : l'eau monte ensuite dans la plante.","a":"À quoi servent les racines ?"},
+{"k":"paires","q":"Relie la partie à son rôle.","r":[["racines","boire l'eau"],["tige","tenir la plante"],["graine","faire pousser"]],"e":"Chaque partie a un rôle.","a":"La tige est comme un poteau."},
+{"k":"qcm","q":"Quelle saison vient après l'hiver ?","r":"le printemps","f":["l'été","l'automne"],"e":"Après l'hiver vient le printemps.","a":"Les fleurs reviennent."},
+{"k":"qcm","q":"Quand beaucoup de feuilles tombent-elles ?","v":"🍂","r":"en automne","f":["au printemps","en été"],"e":"En automne, les feuilles jaunissent et tombent.","a":"C'est la saison de la rentrée."}
+],
+[
+{"k":"qcm","q":"Comment s’appelle la grosse tige en bois d’un arbre ?","r":"le tronc","f":["la feuille","le pépin"],"e":"Le tronc porte les branches.","a":"Il est épais et dur."},
+{"k":"vf","q":"Les feuilles poussent sur les branches.","r":true,"v":"🌳","e":"Oui : les branches portent les feuilles.","a":"Regarde un arbre en été."},
+{"k":"paires","q":"Relie la partie à sa place.","r":[["racines","sous la terre"],["tronc","au milieu"],["feuilles","sur les branches"]],"e":"L'arbre a des racines, un tronc et des feuilles.","a":"Pense d’abord à ce qui est caché."},
+{"k":"txt","q":"L'arbre tient dans la terre grâce aux …","r":["racines","les racines","ses racines","racine"],"e":"Les racines tiennent l'arbre et boivent l'eau.","a":"Elles sont cachées sous le sol."},
+{"k":"qcm","q":"Quelle saison vient après l'été ?","r":"l'automne","f":["le printemps","l'hiver"],"e":"Après l'été vient l'automne.","a":"C'est le moment des feuilles qui jaunissent."},
+{"k":"ordre","q":"Range de bas en haut.","r":["racines","tronc","branches"],"e":"Les racines sont en bas, puis le tronc, puis les branches.","a":"Commence sous la terre."}
+],
+[
+{"k":"ordre","q":"Range les saisons à partir du printemps.","r":["printemps","été","automne","hiver"],"e":"Printemps, été, automne, hiver, puis on recommence.","a":"On commence par la saison des fleurs qui reviennent."},
+{"k":"qcm","q":"En quelle saison fait-il le plus froid ?","r":"l'hiver","f":["l'été","le printemps"],"e":"L'hiver est la saison la plus froide.","a":"On met de gros manteaux."},
+{"k":"vf","q":"Le sapin perd toutes ses aiguilles en hiver.","r":false,"v":"🌲","e":"Le sapin reste vert toute l'année.","a":"Comment est le sapin à Noël ?"},
+{"k":"tri","q":"La plante a-t-elle besoin de cela ?","r":{"Besoin":["eau","lumière","air"],"Pas besoin":["bonbons","télévision"]},"e":"Eau, lumière et air suffisent avec la terre.","a":"Qu'y a-t-il dehors dans un jardin ?"},
+{"k":"txt","q":"La pomme pousse sur un …","v":"🍎","r":["arbre","pommier"],"e":"La pomme pousse sur le pommier.","a":"C'est grand, avec un tronc et des branches."},
+{"k":"paires","q":"Relie le fruit à sa plante.","r":[["poire","poirier"],["cerise","cerisier"],["fraise","fraisier"]],"e":"Le nom de la plante ressemble au nom du fruit.","a":"Regarde le début des mots."}
+],
+[
+{"k":"qcm","q":"Sur quel arbre pousse la prune ?","v":"🌳","r":"le prunier","f":["le poirier","le sapin"],"e":"La prune pousse sur le prunier.","a":"Le nom de l'arbre ressemble au nom du fruit."},
+{"k":"paires","q":"Relie le fruit à son arbre.","r":[["abricot","abricotier"],["citron","citronnier"],["noisette","noisetier"]],"e":"Le nom de l'arbre ressemble au nom du fruit.","a":"Regarde le début des mots."},
+{"k":"vf","q":"Au printemps, beaucoup d'arbres ont des fleurs.","r":true,"v":"🌸","e":"Oui : le printemps est la saison des fleurs.","a":"Pense au retour des beaux jours."},
+{"k":"txt","q":"Le raisin pousse sur la …","v":"🍇","r":["vigne","la vigne","une vigne"],"e":"La plante du raisin s'appelle la vigne.","a":"On la voit en longues rangées."},
+{"k":"tri","q":"Arbre ou petite plante ?","r":{"Arbre":["sapin","pommier"],"Petite plante":["pâquerette","trèfle"]},"e":"Un arbre a un tronc. La pâquerette est toute petite.","a":"Qu'est-ce qui est plus haut que toi ?"},
+{"k":"qcm","q":"De quelle couleur sont souvent les feuilles en été ?","r":"vertes","f":["bleues","violettes"],"e":"En été, les feuilles sont souvent vertes.","a":"Regarde un arbre quand il fait chaud."}
+],
+[
+{"k":"qcm","q":"Qu'y a-t-il au milieu d'une pomme ?","r":"des pépins","f":["un noyau","des racines"],"e":"La pomme a des pépins : ce sont ses graines.","a":"Ils sont petits et bruns."},
+{"k":"tri","q":"Pépins ou noyau ?","r":{"Pépins":["pomme","poire"],"Noyau":["pêche","cerise"]},"e":"La pêche et la cerise ont un gros noyau.","a":"Pense à ce que tu recraches."},
+{"k":"vf","q":"Une plante sans eau finit par sécher.","r":true,"v":"🥀","e":"Oui : elle a besoin d'eau pour vivre.","a":"Que se passe-t-il si on oublie d'arroser ?"},
+{"k":"ordre","q":"Range : je plante une graine.","r":["Mettre de la terre","Poser la graine","Recouvrir","Arroser"],"e":"La terre, la graine, un peu de terre, puis l'eau.","a":"Il faut un lit de terre avant la graine."},
+{"k":"qcm","q":"Que devient souvent la fleur du pommier ?","r":"un fruit","f":["une racine","une feuille"],"e":"La fleur se transforme en pomme.","a":"Que récolte-t-on en automne ?"},
+{"k":"txt","q":"Le pain vient souvent du …","v":"🌾","r":["blé","le blé","du blé"],"e":"On écrase le blé pour faire de la farine.","a":"C'est une céréale dorée."}
+],
+[
+{"k":"qcm","q":"Quel fruit a un gros noyau ?","r":"l'abricot","f":["la pomme","la poire"],"e":"L'abricot a un noyau. La pomme et la poire ont des pépins.","a":"Ouvre le fruit dans ta tête."},
+{"k":"tri","q":"Pépins ou noyau ?","r":{"Pépins":["raisin","melon"],"Noyau":["prune","avocat"]},"e":"La prune et l'avocat ont un gros noyau.","a":"Y a-t-il une seule grosse boule dure ?"},
+{"k":"vf","q":"Un noyau planté peut donner un arbre.","r":true,"e":"Oui : le noyau contient une graine.","a":"Qu'y a-t-il à l'intérieur d'un noyau ?"},
+{"k":"ordre","q":"Range : la fleur et le fruit.","r":["bourgeon","fleur","petit fruit","fruit mûr"],"e":"Le bourgeon s'ouvre, la fleur devient un fruit qui mûrit.","a":"Cherche d’abord la petite boule sur la branche."},
+{"k":"txt","q":"Une graine bien arrosée se met à …","v":"🌱","r":["germer","pousser"],"e":"L’eau réveille la graine : elle germe, puis pousse.","a":"Que fait la graine quand elle se réveille ?"},
+{"k":"qcm","q":"Quelle plante vit avec très peu d'eau ?","r":"le cactus","f":["le nénuphar","la salade"],"e":"Le cactus garde l'eau en lui.","a":"Il pousse dans le désert."}
+],
+[
+{"k":"qcm","q":"Quelle partie de la carotte mange-t-on ?","r":"la racine","f":["la fleur","la graine"],"e":"La carotte que l'on mange est une racine.","a":"Elle pousse sous la terre."},
+{"k":"tri","q":"Quelle partie mange-t-on ?","r":{"Une feuille":["salade","épinard"],"Une racine":["radis","navet"]},"e":"La salade est faite de feuilles, le radis pousse dans la terre.","a":"Qu'est-ce qui pousse sous la terre ?"},
+{"k":"vf","q":"Une graine a besoin d'eau pour germer.","r":true,"v":"💧","e":"Oui : l'eau réveille la graine.","a":"Pourquoi arrose-t-on après avoir semé ?"},
+{"k":"paires","q":"Relie la saison au jardin.","r":[["printemps","les bourgeons"],["été","les fruits mûrs"],["hiver","les arbres nus"]],"e":"La nature change à chaque saison.","a":"Les bourgeons annoncent le retour des feuilles."},
+{"k":"mot","q":"Touche les parties d'une plante.","p":"La tige porte une feuille et une fleur.","r":["tige","feuille","fleur"],"e":"Tige, feuille et fleur sont des parties de la plante.","a":"Il y en a trois."},
+{"k":"qcm","q":"Au printemps, que voit-on sur les branches ?","r":"des bourgeons","f":["des glaçons","des racines"],"e":"Les bourgeons s'ouvrent en feuilles et en fleurs.","a":"Ce sont de petites boules."}
+],
+[
+{"k":"qcm","q":"Que mange-t-on dans le chou-fleur ?","r":"les fleurs","f":["les racines","l'écorce"],"e":"La partie blanche est faite de petites fleurs serrées.","a":"La partie blanche ressemble à un bouquet."},
+{"k":"vf","q":"La pomme de terre pousse sous la terre.","r":true,"v":"🥔","e":"Oui : on creuse pour la ramasser.","a":"Où le jardinier va-t-il la chercher ?"},
+{"k":"tri","q":"Sous la terre ou en l'air ?","r":{"Sous la terre":["carotte","radis"],"En l'air":["cerise","pomme"]},"e":"La carotte et le radis poussent dans la terre.","a":"Que faut-il tirer du sol ?"},
+{"k":"paires","q":"Relie la plante à ce qu'elle donne.","r":[["blé","la farine"],["olivier","l'huile d'olive"],["vigne","le raisin"]],"e":"Les plantes nous donnent beaucoup de choses à manger.","a":"Le nom de l'huile t'aide."},
+{"k":"mot","q":"Touche les noms d'arbres.","p":"Le sapin pousse près du chêne et du rocher.","r":["sapin","chêne"],"e":"Le sapin et le chêne sont des arbres. Le rocher est une pierre.","a":"Il y en a deux."},
+{"k":"txt","q":"La saison la plus chaude de l’année est l’…","v":"🥵","r":["été","l’été","l'été","ete"],"e":"L’été est la saison la plus chaude.","a":"C’est la saison des grandes vacances."}
+],
+[
+{"k":"qcm","q":"Qui aide les fleurs à donner des fruits ?","r":"les abeilles","f":["les poissons","les taupes"],"e":"Les abeilles transportent le pollen de fleur en fleur.","a":"Elles font aussi du miel."},
+{"k":"vf","q":"La tomate vient d'une fleur.","r":true,"v":"🍅","e":"Oui : la fleur devient la tomate, qui contient des graines.","a":"Y a-t-il des graines dans la tomate ?"},
+{"k":"ordre","q":"Range la vie du pommier.","r":["pépin","jeune arbre","fleurs","pommes"],"e":"Le pépin germe, l'arbre grandit, fleurit puis donne des pommes.","a":"Les fleurs viennent avant les fruits."},
+{"k":"tri","q":"Vivant ou pas vivant ?","r":{"Vivant":["herbe","chêne"],"Pas vivant":["caillou","seau"]},"e":"Une plante naît, grandit et meurt : elle est vivante.","a":"Est-ce que ça grandit ?"},
+{"k":"qcm","q":"De quoi a besoin une graine pour germer ?","r":"eau, air et chaleur","f":["sel et sucre","bruit et vent"],"e":"La graine germe avec de l'eau, de l'air et une bonne chaleur.","a":"Pense au printemps."},
+{"k":"txt","q":"Le gland est la graine du …","v":"🌰","r":["chêne","le chêne","un chêne"],"e":"Le gland donne un chêne.","a":"C'est un grand arbre des forêts."}
+]
+]}
+]}

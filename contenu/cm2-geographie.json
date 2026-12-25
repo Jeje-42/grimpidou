@@ -1,0 +1,394 @@
+{"classe":"cm2","matiere":"geographie","sections":[
+{"id":"deplacer","titre":"Transports en Europe","icone":"🚄","lecon":[{"titre":"Les réseaux","texte":"Routes, voies ferrées, ports et aéroports forment des réseaux. Ils relient les villes de France et d'Europe.","exemple":"Le TGV relie Paris à Lyon depuis 1981."},{"titre":"Des choix","texte":"Chaque transport a des avantages et des limites. Le train émet bien moins de gaz à effet de serre que l'avion en France.","exemple":"Un tunnel permet d'aller en train à Londres."}],"niveaux":[
+[
+{"k":"qcm","q":"Que signifie TGV ?","r":"train à grande vitesse","f":["très grand véhicule","transport gratuit en ville"],"v":"🚄","e":"Le TGV roule très vite sur des lignes spéciales.","a":"T comme train."},
+{"k":"vf","q":"Un aéroport accueille des avions.","r":true,"v":"✈️","e":"Les avions y décollent et y atterrissent.","a":"Le mot commence par « aéro », l'air."},
+{"k":"paires","q":"Relie l'infrastructure au véhicule.","r":[["autoroute","camion"],["voie ferrée","train"],["canal","péniche"]],"e":"Une infrastructure est une installation qui permet de circuler.","a":"La péniche flotte."},
+{"k":"txt","q":"Comment appelle-t-on la route rapide à plusieurs voies, souvent payante ?","r":["autoroute","une autoroute","l'autoroute"],"e":"L'autoroute permet de longs trajets sans carrefours.","a":"Le mot contient « route »."},
+{"k":"qcm","q":"Où accostent les grands bateaux de marchandises ?","r":"dans un port","f":["dans une gare","sur une piste"],"v":"⚓","e":"Le port permet de charger et décharger les navires.","a":"C'est au bord de l'eau."},
+{"k":"tri","q":"Transport de voyageurs ou de marchandises ?","r":{"Voyageurs":["autocar","TGV"],"Marchandises":["pétrolier","train de fret"]},"e":"Un pétrolier transporte du pétrole, le fret désigne les marchandises.","a":"Monte-t-on dedans pour voyager ?"}
+],
+[
+{"k":"qcm","q":"Quel véhicule circule sur des rails ?","r":"le train","f":["le bateau","l'avion"],"e":"Le train suit la voie ferrée.","a":"Il s'arrête dans les gares."},
+{"k":"vf","q":"Un bateau circule sur l'eau.","r":true,"e":"Les bateaux naviguent sur les mers, les fleuves et les canaux.","a":"Pense à un port.","v":"🚢"},
+{"k":"txt","q":"Sur quoi un avion se pose-t-il à l'aéroport ? Sur une...","r":["piste","une piste"],"e":"La piste est une longue bande plate pour décoller et atterrir.","a":"Elle est longue et bien droite."},
+{"k":"paires","q":"Relie le véhicule à son lieu d'arrêt.","r":[["train","gare"],["avion","aéroport"],["ferry","port"]],"e":"Chaque transport a ses lieux pour monter et descendre.","a":"Le ferry est un bateau."},
+{"k":"tri","q":"Sur la route ou sur l'eau ?","r":{"Route":["voiture","autocar"],"Eau":["voilier","péniche"]},"e":"Routes et voies d'eau sont deux réseaux différents.","a":"La péniche flotte."},
+{"k":"qcm","q":"Quel transport est le plus adapté pour aller à l'école tout près ?","r":"à pied","f":["en avion","en paquebot"],"e":"Pour un court trajet, marcher est simple et ne pollue pas.","a":"Pense à la distance.","v":"🚶"}
+],
+[
+{"k":"qcm","q":"Quel tunnel relie la France au Royaume-Uni ?","r":"le tunnel sous la Manche","f":["le tunnel du Mont-Blanc","le tunnel du métro de Lyon"],"e":"Il est ouvert depuis 1994. Les trains y passent sous la mer.","a":"Il passe sous une mer."},
+{"k":"vf","q":"En France, beaucoup de grandes lignes de TGV partent de Paris.","r":true,"e":"Le réseau est organisé en étoile autour de la capitale.","a":"Regarde la forme du réseau sur une carte."},
+{"k":"paires","q":"Relie le port ou l'aéroport à sa ville.","r":[["Roissy-Charles-de-Gaulle","près de Paris"],["grand port du Sud","Marseille"],["grand port normand","Le Havre"]],"e":"Ce sont des portes d'entrée importantes de la France.","a":"La Normandie est au nord-ouest."},
+{"k":"qcm","q":"Quelle grande ville française fabrique des avions Airbus ?","r":"Toulouse","f":["Dijon","Limoges"],"e":"Toulouse est un grand centre européen de l'aéronautique.","a":"C'est la « ville rose »."},
+{"k":"txt","q":"Comment appelle-t-on l'endroit où l'on prend le train ?","r":["gare","la gare","une gare"],"e":"Les grandes gares sont des carrefours de transports.","a":"Quatre lettres."},
+{"k":"ordre","q":"Range du plus lent au plus rapide.","r":["péniche","camion sur autoroute","TGV","avion de ligne"],"e":"La péniche est lente mais transporte beaucoup.","a":"Le bateau de rivière avance doucement."}
+],
+[
+{"k":"vf","q":"Un tramway roule sur des rails dans les rues d'une ville.","r":true,"e":"Le tramway suit des rails posés dans les rues.","a":"As-tu déjà vu des rails en ville ?"},
+{"k":"qcm","q":"Comment appelle-t-on un bateau qui transporte des passagers et des voitures ?","r":"un ferry","f":["une péniche","un voilier de course"],"e":"Le ferry permet par exemple de rejoindre la Corse depuis le continent.","a":"Il fait la traversée en transportant des véhicules."},
+{"k":"txt","q":"Quel train souterrain circule dans les grandes villes ?","r":["métro","le métro"],"e":"Le métro transporte beaucoup de voyageurs sans gêner la circulation.","a":"Il passe souvent sous les rues."},
+{"k":"tri","q":"Transport collectif ou individuel ?","r":{"Collectif":["métro","autocar","tramway"],"Individuel":["trottinette","vélo"]},"e":"Les transports collectifs emmènent beaucoup de personnes à la fois.","a":"Combien de gens montent à bord ?"},
+{"k":"paires","q":"Relie l'ouvrage à ce qu'il permet.","r":[["pont","passer sur une rivière"],["tunnel","passer sous la montagne"],["écluse","changer de niveau d'eau"]],"e":"Ces ouvrages aident à franchir les obstacles.","a":"Une écluse sert aux bateaux."},
+{"k":"ordre","q":"Range les étapes d'un voyage en train.","r":["aller à la gare","monter dans le train","rouler vers la ville","descendre à l'arrivée"],"e":"On monte, on roule, puis on descend une fois arrivé.","a":"On descend tout à la fin."}
+],
+[
+{"k":"qcm","q":"Quel est le plus grand port maritime d'Europe ?","r":"Rotterdam","f":["Paris","Madrid"],"e":"Rotterdam, aux Pays-Bas, est le premier port européen.","a":"C'est une ville du nord de l'Europe, reliée à la mer."},
+{"k":"vf","q":"Le viaduc de Millau permet à une autoroute de franchir la vallée du Tarn.","r":true,"v":"🌉","e":"Ce très haut pont, ouvert en 2004, facilite la traversée du sud du Massif central.","a":"Un viaduc est un grand pont."},
+{"k":"tri","q":"Quel transport émet plutôt moins ou plus de CO2 par voyageur ?","r":{"Moins":["TGV","tramway"],"Plus":["avion","voiture seul à bord"]},"e":"Les trains électriques émettent peu en France.","a":"L'électricité ou le carburant ?"},
+{"k":"qcm","q":"Qu'est-ce qu'un hub aérien ?","r":"un aéroport où l'on change d'avion","f":["une petite gare","un parking à vélos"],"e":"Le hub concentre les vols et permet les correspondances.","a":"C'est un carrefour du ciel."},
+{"k":"txt","q":"Quelle mer le tunnel franchit-il entre Calais et l'Angleterre ?","r":["Manche","la Manche"],"e":"La Manche sépare la France et la Grande-Bretagne.","a":"Elle a le nom d'une partie d'un vêtement."},
+{"k":"paires","q":"Relie le train à son trajet.","r":[["Eurostar","Paris-Londres"],["TGV de 1981","Paris-Lyon"],["métro","dans la ville"]],"e":"La première ligne à grande vitesse de France reliait Paris à Lyon.","a":"Eurostar passe sous la mer."}
+],
+[
+{"k":"qcm","q":"Quel grand pont franchit l'estuaire de la Seine près du Havre ?","r":"le pont de Normandie","f":["le viaduc de Millau","le pont du Gard"],"e":"Le pont de Normandie relie Le Havre à la région de Honfleur.","a":"Cherche dans quelle région se trouve Le Havre."},
+{"k":"vf","q":"Une péniche peut transporter en une fois autant que de nombreux camions.","r":true,"e":"Le transport fluvial déplace de lourdes charges et désencombre les routes.","a":"Compare la taille de la péniche à celle d'un camion."},
+{"k":"txt","q":"Comment appelle-t-on la somme payée pour utiliser certaines autoroutes ?","r":["péage","le péage","un péage"],"e":"Le péage aide à financer l'entretien et la construction des autoroutes.","a":"On s'arrête à une barrière pour le payer."},
+{"k":"tri","q":"Infrastructure ou véhicule ?","r":{"Infrastructure":["viaduc","piste cyclable","tunnel"],"Véhicule":["camion","hélicoptère"]},"e":"Les infrastructures sont fixes ; les véhicules se déplacent dessus ou dans les airs.","a":"Qu'est-ce qui reste en place ?"},
+{"k":"paires","q":"Relie la distance au transport souvent choisi.","r":[["500 mètres","la marche"],["Paris à New York","l'avion"],["traverser une ville","le tramway"]],"e":"On choisit son transport selon la distance et le trajet.","a":"Un océan sépare Paris et New York."},
+{"k":"ordre","q":"Range du plus petit au plus grand nombre de places.","r":["voiture","autobus","rame de TGV"],"e":"Un TGV peut transporter plusieurs centaines de voyageurs.","a":"Imagine combien de sièges contient chacun."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on l'ensemble des routes, rails et lignes qui relient les villes ?","r":"un réseau de transport","f":["un continent","une saison"],"e":"Les routes, rails et lignes aériennes s'organisent en réseaux.","a":"Comme un filet de lignes."},
+{"k":"vf","q":"Toutes les régions de France sont desservies de la même façon par le TGV.","r":false,"e":"Certaines zones, surtout rurales ou montagneuses, sont loin d'une gare TGV.","a":"Y a-t-il une gare TGV dans chaque village ?"},
+{"k":"ordre","q":"Un colis venu d'Asie : range les étapes.","r":["départ d'un port d'Asie","traversée en porte-conteneurs","déchargement au Havre","livraison par camion"],"e":"Plusieurs transports se relaient pour une marchandise.","a":"Le camion fait la fin du trajet."},
+{"k":"qcm","q":"Pourquoi le transport par camion est-il très utilisé ?","r":"il livre de porte à porte","f":["il ne pollue pas du tout","il traverse les océans"],"e":"Le camion peut aller presque partout, mais il pollue et encombre les routes.","a":"Peut-il aller jusqu'au magasin ?"},
+{"k":"txt","q":"Comment appelle-t-on les grandes caisses métalliques que portent les navires ?","r":["conteneurs","conteneur","les conteneurs","containers"],"e":"Les conteneurs passent facilement du bateau au train ou au camion.","a":"Le mot vient de « contenir »."},
+{"k":"tri","q":"Avantage ou inconvénient de la voiture ?","r":{"Avantage":["départ libre","porte à porte"],"Inconvénient":["embouteillages","pollution"]},"e":"La voiture est pratique mais pose des problèmes quand elle est trop nombreuse.","a":"Qu'est-ce qui gêne ?"}
+],
+[
+{"k":"qcm","q":"Quel canal historique relie Toulouse à la Méditerranée ?","r":"le canal du Midi","f":["le canal de Suez","le canal de Panama"],"e":"Creusé au XVIIe siècle, il est aujourd'hui surtout utilisé pour le tourisme.","a":"Il se trouve dans le sud de la France."},
+{"k":"vf","q":"Le transport maritime achemine la majorité des marchandises échangées dans le monde.","r":true,"e":"Les navires transportent d'énormes quantités pour de longues distances.","a":"Pense aux porte-conteneurs."},
+{"k":"txt","q":"Quel navire transporte du pétrole dans ses cuves ?","r":["pétrolier","un pétrolier","le pétrolier"],"e":"Les pétroliers sont parmi les plus grands navires.","a":"Son nom vient de sa cargaison."},
+{"k":"tri","q":"Avantage du train ou de l'avion ?","r":{"Train":["arrive en centre-ville","peu de CO2 en France"],"Avion":["traverse les océans","rapide sur très loin"]},"e":"Chaque transport est utile dans certaines situations.","a":"Les gares sont souvent au cœur des villes."},
+{"k":"qcm","q":"Qu'est-ce qu'une heure de pointe ?","r":"un moment où la circulation est très chargée","f":["l'heure où les trains s'arrêtent","le moment de changer d'heure"],"e":"Beaucoup de gens se déplacent en même temps, matin et soir.","a":"Pense au départ à l'école et au travail."},
+{"k":"mot","q":"Touche les deux lieux où l'on embarque.","p":"La gare et le port sont près de la mairie.","r":["gare","port"],"e":"On monte dans un train à la gare et dans un bateau au port.","a":"La mairie ne sert pas à voyager."}
+],
+[
+{"k":"qcm","q":"Quelle ville française est un grand carrefour au bord du Rhône et de la Saône ?","r":"Lyon","f":["Brest","Perpignan"],"e":"Lyon est à la croisée d'axes importants entre le nord et le sud.","a":"Deux cours d'eau s'y rejoignent."},
+{"k":"vf","q":"Les pays de l'Union européenne coopèrent pour construire des liaisons entre eux.","r":true,"e":"Des projets européens financent des lignes de train et des routes transfrontalières.","a":"L'Europe facilite les échanges."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["fret","marchandises"],["correspondance","changement de ligne"],["desservir","relier un lieu"],["frontalier","près d'une frontière"]],"e":"Ce vocabulaire est utile pour étudier les transports.","a":"Une correspondance fait changer de train."},
+{"k":"qcm","q":"Que désigne l'espace Schengen ?","r":"des pays sans contrôles réguliers entre eux","f":["un grand aéroport","une ligne de métro"],"e":"Dans cet espace, on passe en général les frontières sans contrôle.","a":"Cela concerne les frontières."},
+{"k":"txt","q":"Quel tunnel routier des Alpes relie Chamonix à l'Italie ? Le tunnel du...","r":["Mont-Blanc","mont Blanc"],"e":"Le tunnel routier du Mont-Blanc relie Chamonix à l'Italie.","a":"C'est le nom du plus haut sommet des Alpes."},
+{"k":"ordre","q":"Range ces mises en service.","r":["TGV Paris-Lyon","tunnel sous la Manche","viaduc de Millau"],"e":"1981, 1994 puis 2004.","a":"Le TGV est le plus ancien."}
+],
+[
+{"k":"qcm","q":"Quel pont relie le Danemark et la Suède ?","r":"le pont de l'Öresund","f":["le pont de Normandie","le viaduc de Millau"],"e":"Ce pont, prolongé par un tunnel, relie Copenhague à Malmö.","a":"Il porte le nom d'un bras de mer du nord."},
+{"k":"vf","q":"On conduit soi-même sa voiture dans le tunnel sous la Manche.","r":false,"e":"Les voitures montent dans un train navette qui les transporte sous la mer.","a":"C'est un tunnel fait pour les trains."},
+{"k":"txt","q":"Comment appelle-t-on le trajet fait chaque jour entre domicile et école ou travail ? Un trajet...","r":["quotidien","journalier"],"e":"Les trajets quotidiens remplissent les transports aux mêmes heures.","a":"Cet adjectif veut dire de tous les jours."},
+{"k":"paires","q":"Relie le transport à son énergie habituelle.","r":[["vélo","muscles"],["TGV","électricité"],["avion de ligne","kérosène"],["voilier","vent"]],"e":"L'énergie utilisée change la pollution produite.","a":"Le voilier a des voiles."},
+{"k":"ordre","q":"Une valise prend l'avion : range les étapes.","r":["on l'enregistre","on la charge en soute","l'avion vole","on la récupère"],"e":"On confie la valise avant le départ et on la retrouve à l'arrivée.","a":"La soute est sous les passagers."},
+{"k":"tri","q":"Fret ou voyageurs ?","r":{"Fret":["wagons de céréales","camion-citerne"],"Voyageurs":["Eurostar","autocar scolaire","navette d'aéroport"]},"e":"Le fret désigne les marchandises transportées.","a":"Qui transporte des personnes ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi développe-t-on le transport fluvial et ferroviaire ?","r":"pour réduire les camions et la pollution","f":["pour allonger les embouteillages","pour fermer les ports"],"e":"Un train ou une péniche remplace de nombreux camions.","a":"Que gagne-t-on en utilisant moins de camions ?"},
+{"k":"vf","q":"Un aéroport peut gêner les habitants voisins à cause du bruit.","r":true,"e":"Les infrastructures rendent service mais ont aussi des nuisances.","a":"Entend-on les avions décoller ?"},
+{"k":"tri","q":"Transport terrestre, maritime ou aérien ?","r":{"Terrestre":["tramway","autoroute"],"Maritime":["ferry","pétrolier"],"Aérien":["hélicoptère","long-courrier"]},"e":"Un long-courrier est un avion pour les grandes distances.","a":"Où circulent-ils ?"},
+{"k":"qcm","q":"Qu'est-ce qui permet de passer facilement du métro au TGV ?","r":"un pôle d'échanges","f":["un barrage","un phare"],"e":"Un pôle d'échanges réunit plusieurs transports au même endroit.","a":"On y « échange » de transport."},
+{"k":"mot","q":"Touche les deux transports qui circulent sur des rails.","p":"Il prend le tramway, puis le train, puis un taxi.","r":["tramway","train"],"e":"Le tramway et le train roulent sur des rails.","a":"Le taxi roule sur la route."},
+{"k":"paires","q":"Ces capitales sont reliées à Paris par le train. Relie-les à leur pays.","r":[["Londres","Royaume-Uni"],["Bruxelles","Belgique"],["Berlin","Allemagne"]],"e":"Le train relie Paris à plusieurs capitales voisines.","a":"Bruxelles est tout près."}
+],
+[
+{"k":"qcm","q":"Qu'appelle-t-on l'intermodalité ?","r":"combiner plusieurs transports","f":["interdire les voitures","rouler sans s'arrêter"],"e":"Par exemple vélo, puis train, puis métro, pour un même trajet.","a":"« Inter » veut dire entre, « mode » désigne un moyen."},
+{"k":"vf","q":"Un covoiturage réduit le nombre de voitures sur la route.","r":true,"e":"Plusieurs personnes partagent le même véhicule.","a":"Imagine quatre personnes dans une seule voiture."},
+{"k":"txt","q":"Comment appelle-t-on un parking près d'une gare ou d'un tram, en bordure de ville ? Un parc...","r":["relais","parc relais"],"e":"On y laisse la voiture pour continuer en transport collectif.","a":"Comme dans une course où l'on se passe le témoin."},
+{"k":"ordre","q":"Range ces inventions de la plus ancienne à la plus récente.","r":["bateau à voiles","locomotive à vapeur","avion","TGV"],"e":"La voile est antique, la vapeur date du XIXe siècle, l'avion de 1900 environ et le TGV de 1981.","a":"Lequel avance sans moteur ?"},
+{"k":"tri","q":"Aide ou gêne les déplacements en montagne ?","r":{"Aide":["tunnel","viaduc","route en lacets"],"Gêne":["avalanche","neige sur la route"]},"e":"Le relief oblige à construire des ouvrages pour passer.","a":"Qu'est-ce qui bloque le passage ?"},
+{"k":"qcm","q":"Pourquoi les grands aéroports sont-ils loin du centre des villes ?","r":"à cause du bruit et de la place nécessaire","f":["pour que personne ne les trouve","parce que les avions détestent les villes"],"e":"Les pistes demandent de grands terrains et les avions sont bruyants.","a":"Une piste mesure plusieurs kilomètres."}
+]
+]},
+{"id":"communiquer","titre":"Communiquer","icone":"📡","lecon":[{"titre":"Les réseaux","texte":"Internet fonctionne grâce à des câbles, des antennes, des satellites et des serveurs. La fibre transporte les données très vite.","exemple":"Un courriel passe par plusieurs machines."},{"titre":"Prudence","texte":"On protège ses informations personnelles. On vérifie une information avant de la partager.","exemple":"Je ne donne pas mon mot de passe."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'est-ce qu'une antenne-relais ?","r":"elle transmet les signaux des téléphones","f":["elle pompe l'eau","elle fait avancer les trains"],"v":"📶","e":"Les téléphones mobiles communiquent avec des antennes-relais.","a":"Elle « relaie » le signal."},
+{"k":"vf","q":"Un courriel peut arriver en quelques secondes.","r":true,"v":"📧","e":"Il circule sur le réseau à très grande vitesse.","a":"Compare avec une lettre papier."},
+{"k":"paires","q":"Relie l'outil à sa fonction.","r":[["téléphone","appeler"],["webcam","filmer"],["micro","capter la voix"]],"e":"Ces outils servent à communiquer à distance.","a":"La webcam est une petite caméra."},
+{"k":"txt","q":"Comment appelle-t-on un appel où l'on se voit à l'écran ?","r":["visio","visioconférence","appel vidéo"],"e":"La visio permet de se voir et se parler à distance.","a":"Le mot commence par « vis »."},
+{"k":"qcm","q":"Que désigne la « zone blanche » ?","r":"un endroit sans réseau mobile","f":["un champ de neige","une page blanche"],"e":"Dans une zone blanche, le téléphone ne capte pas.","a":"Le téléphone n'y marche pas."},
+{"k":"tri","q":"Moyen ancien ou récent ?","r":{"Ancien":["lettre postale","télégramme"],"Récent":["courriel","visio"]},"e":"Internet a apporté des moyens très rapides.","a":"Lesquels ont besoin d'Internet ?"}
+],
+[
+{"k":"qcm","q":"Avec quel objet peut-on parler à quelqu'un loin d'ici ?","r":"un téléphone","f":["une règle","une gomme"],"e":"Le téléphone transmet la voix à distance.","a":"On le porte souvent à l'oreille."},
+{"k":"vf","q":"Pour envoyer une carte postale par la Poste, on colle un timbre.","r":true,"e":"Le timbre montre que l'envoi est payé.","a":"Pense à ce qu'on achète au bureau de poste."},
+{"k":"txt","q":"Sur quoi tape-t-on les lettres d'un ordinateur ?","r":["clavier","le clavier","un clavier"],"e":"Le clavier permet de saisir du texte.","a":"Il porte des touches."},
+{"k":"paires","q":"Relie l'objet à ce qu'il fait.","r":[["écran","montre les images"],["haut-parleur","donne le son"],["souris","sert à cliquer"]],"e":"Chaque partie de l'appareil a son rôle.","a":"Le son sort d'un des objets."},
+{"k":"tri","q":"Pour voir ou pour écouter ?","r":{"Voir":["photo","dessin"],"Écouter":["chanson","radio"]},"e":"Les messages peuvent passer par les yeux ou les oreilles.","a":"La radio n'a pas d'image."},
+{"k":"vf","q":"Il faut donner son mot de passe à tous ses camarades.","r":false,"e":"Un mot de passe reste secret, sauf pour les parents qui nous aident.","a":"À quoi sert un mot de passe ?"}
+],
+[
+{"k":"qcm","q":"Quel support transporte les données à la vitesse de la lumière dans du verre ?","r":"la fibre optique","f":["le fil de laine","le tuyau de gaz"],"e":"La fibre optique est un fil de verre très fin.","a":"« Optique » évoque la lumière."},
+{"k":"vf","q":"Des câbles au fond des océans relient les continents.","r":true,"e":"Les câbles sous-marins portent la grande majorité des échanges intercontinentaux.","a":"Comment relier l'Europe à l'Amérique ?"},
+{"k":"paires","q":"Relie le terme à sa définition.","r":[["serveur","fournit des données"],["routeur","dirige les données"],["navigateur","affiche les pages"]],"e":"Chacun a un rôle dans le réseau.","a":"La « route » aide pour l'un des mots."},
+{"k":"ordre","q":"Consulter un site : range les étapes.","r":["je tape l'adresse","la demande part au serveur","le serveur répond","la page s'affiche"],"e":"Ton appareil demande, le serveur répond.","a":"Tout commence par ta demande."},
+{"k":"qcm","q":"Que faut-il pour avoir un bon mot de passe ?","r":"long et difficile à deviner","f":["son prénom seul","les chiffres 1234"],"v":"🔑","e":"Un mot de passe long, mêlant lettres et chiffres, résiste mieux.","a":"Un inconnu pourrait-il le trouver ?"},
+{"k":"txt","q":"Comment appelle-t-on l'ensemble des pages reliées que l'on visite ? Le...","r":["Web","le Web","toile"],"e":"Le Web est un service d'Internet.","a":"Trois lettres en anglais."}
+],
+[
+{"k":"qcm","q":"Comment se nomme le signe @ d'une adresse électronique ?","r":"arobase","f":["astérisque","apostrophe"],"e":"On lit « arobase » ; il sépare le nom et le service de la messagerie.","a":"Ce signe est un a entouré d'une boucle."},
+{"k":"txt","q":"Comment appelle-t-on le boîtier qui apporte Internet à la maison ? La...","r":["box","la box","box internet"],"e":"La box relie les appareils de la maison au réseau.","a":"On lui donne un nom anglais très court."},
+{"k":"vf","q":"Le wifi permet de se connecter sans câble.","r":true,"e":"Les données passent par des ondes radio sur une courte distance.","a":"Regarde les tablettes à la maison."},
+{"k":"paires","q":"Relie l'outil du téléphone à son usage.","r":[["sonnerie","prévenir d'un appel"],["SMS","message court écrit"],["répondeur","laisser un message"]],"e":"Ces outils servent à communiquer avec le téléphone.","a":"SMS s'écrit."},
+{"k":"tri","q":"Objet du réseau ou objet de la cuisine ?","r":{"Réseau":["câble","antenne","box"],"Cuisine":["casserole","louche"]},"e":"Le réseau a besoin de matériel pour transporter les messages.","a":"Qu'est-ce qui sert à cuire ?"},
+{"k":"ordre","q":"Envoyer un courriel : range les étapes.","r":["allumer l'ordinateur","ouvrir la messagerie","rédiger le courriel","cliquer sur envoyer","il arrive au destinataire"],"e":"On écrit le courriel, on l'envoie, puis il arrive.","a":"Le destinataire le reçoit à la toute fin."}
+],
+[
+{"k":"qcm","q":"Qui est l'auteur d'une photo trouvée en ligne ?","r":"il faut le chercher avant de la réutiliser","f":["personne, elle est toujours libre","celui qui la regarde"],"e":"Les images sont souvent protégées par le droit d'auteur.","a":"Quelqu'un a pris cette photo."},
+{"k":"vf","q":"On peut publier la photo d'un camarade sans lui demander.","r":false,"e":"Chacun a un droit à l'image : il faut son accord et celui de ses parents.","a":"Aimerais-tu qu'on le fasse avec ta photo ?"},
+{"k":"tri","q":"Bon ou mauvais réflexe ?","r":{"Bon":["vérifier la source","prévenir un adulte"],"Mauvais":["insulter en ligne","cliquer sur tout"]},"e":"Respect et prudence valent aussi sur Internet.","a":"Que ferais-tu en face à face ?"},
+{"k":"qcm","q":"Comment appelle-t-on le harcèlement par messages ou réseaux ?","r":"le cyberharcèlement","f":["le covoiturage","l'irrigation"],"e":"Il est puni par la loi. Il faut en parler à un adulte.","a":"Le mot commence par « cyber »."},
+{"k":"txt","q":"Quel numéro court d'aide contre le harcèlement peut-on appeler en France ?","r":["3018","le 3018"],"e":"Le 3018 aide les jeunes victimes de violences numériques et de harcèlement.","a":"Il a quatre chiffres et commence par 30."},
+{"k":"paires","q":"Relie la situation au réflexe.","r":[["message d'un inconnu","ne pas répondre"],["info douteuse","comparer"],["image d'un ami","demander l'accord"]],"e":"Ces réflexes protègent soi-même et les autres.","a":"Pense au droit à l'image."}
+],
+[
+{"k":"qcm","q":"Que faire si un message en ligne te met mal à l'aise ?","r":"en parler à un adulte de confiance","f":["le garder pour soi","répondre par des insultes"],"e":"Un adulte peut t'aider et signaler le message.","a":"Qui peut t'aider à la maison ou à l'école ?"},
+{"k":"vf","q":"Une image trouvée en ligne ne peut jamais être truquée.","r":false,"e":"Une image peut être retouchée ou inventée : on vérifie d'où elle vient.","a":"Peut-on modifier une photo avec un logiciel ?"},
+{"k":"txt","q":"Quel outil permet de trouver des pages sur le Web ? Un moteur de...","r":["recherche","moteur de recherche"],"e":"Un moteur de recherche classe des pages selon les mots saisis.","a":"Que fais-tu quand tu ne trouves pas quelque chose ?"},
+{"k":"paires","q":"Relie le danger au bon réflexe.","r":[["pub qui promet un cadeau","ne pas cliquer"],["appareil prêté","se déconnecter"],["photo gênante reçue","prévenir un adulte"]],"e":"Quelques gestes simples protègent ta vie privée.","a":"Après avoir prêté, on ferme son compte."},
+{"k":"tri","q":"À partager ou à garder secret ?","r":{"À garder secret":["mot de passe","numéro de carte","code du téléphone"],"Partageable":["recette de gâteau","titre d'un livre"]},"e":"Certaines informations donnent accès à nos comptes ou à notre argent.","a":"Quelles informations ouvrent quelque chose ?"},
+{"k":"mot","q":"Touche les deux mots qui désignent des outils pour se connecter.","p":"Elle allume sa tablette puis sa montre connectée.","r":["tablette","montre"],"e":"Une montre connectée peut aussi échanger des données.","a":"Cherche les objets."}
+],
+[
+{"k":"qcm","q":"Où sont stockées les données du « nuage » ?","r":"sur des serveurs dans des bâtiments","f":["dans de vrais nuages","dans les câbles seulement"],"e":"Les centres de données abritent des milliers de serveurs.","a":"« Nuage » est une image."},
+{"k":"vf","q":"Les centres de données ont besoin d'être refroidis.","r":true,"e":"Les machines chauffent et consomment de l'énergie.","a":"Un ordinateur chauffe-t-il ?"},
+{"k":"ordre","q":"Range ces inventions.","r":["télégraphe","téléphone","Internet","smartphone"],"e":"Le télégraphe et le téléphone datent du XIXe siècle, puis viennent Internet et le smartphone.","a":"Le smartphone est le plus récent."},
+{"k":"qcm","q":"Comment réduire un peu la dépense d'énergie du numérique ?","r":"garder ses appareils plus longtemps","f":["changer de téléphone chaque mois","laisser tout allumé"],"e":"La fabrication des appareils consomme beaucoup de ressources.","a":"Que coûte un appareil neuf à la planète ?"},
+{"k":"txt","q":"Comment appelle-t-on les informations qui permettent de t'identifier ? Des données...","r":["personnelles","données personnelles"],"e":"Nom, adresse ou photo sont des données personnelles à protéger.","a":"Elles te concernent, toi."},
+{"k":"tri","q":"Donnée personnelle ou non ?","r":{"Personnelle":["mon adresse","ma date de naissance"],"Non":["capitale de l'Italie","nombre de saisons"]},"e":"Une donnée personnelle concerne une personne précise.","a":"Est-ce à propos de toi ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'un serveur informatique ?","r":"un ordinateur qui garde et envoie des données","f":["une personne qui sert au restaurant","un câble qui sert à charger"],"e":"Des milliers de serveurs fournissent les pages et les vidéos demandées.","a":"Ce mot a un autre sens au restaurant, mais ici c'est une machine."},
+{"k":"vf","q":"Un satellite peut relayer des signaux de télévision.","r":true,"e":"Le signal monte vers le satellite puis redescend vers les antennes.","a":"Pense aux antennes paraboliques."},
+{"k":"txt","q":"Quelle antenne ronde capte la télévision par satellite ? Une...","r":["parabole","une parabole"],"e":"La parabole concentre le signal venu de l'espace.","a":"Elle a la forme d'une assiette creuse."},
+{"k":"ordre","q":"Range les moyens du plus ancien au plus récent.","r":["messager à cheval","télégraphe","télévision","smartphone"],"e":"Les messages ont été portés à pied ou à cheval, puis par des fils et des ondes.","a":"Le cheval vient avant l'électricité."},
+{"k":"tri","q":"Communication en direct ou différée ?","r":{"En direct":["appel téléphonique","visioconférence"],"Différée":["lettre","courriel","message vocal"]},"e":"En direct, les deux personnes sont présentes en même temps.","a":"Faut-il que l'autre soit là au même instant ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["télécharger","recevoir un fichier"],["sauvegarder","garder une copie"],["mettre à jour","installer les nouveautés"]],"e":"Ces gestes aident à bien utiliser les outils numériques.","a":"Sauvegarder, c'est protéger ses fichiers."}
+],
+[
+{"k":"qcm","q":"Quelle institution française veille à la protection des données ?","r":"la CNIL","f":["la SNCF","la RATP"],"e":"La CNIL fait respecter les règles sur les données personnelles.","a":"Ses lettres : C, N, I, L."},
+{"k":"vf","q":"Une information très partagée est forcément vraie.","r":false,"e":"Une fausse nouvelle peut se répandre très vite.","a":"Le nombre de partages prouve-t-il quelque chose ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["infox","fausse information"],["source","origine de l'info"],["pseudo","nom d'emprunt"],["pirate","vole des accès"]],"e":"Ces mots aident à rester vigilant.","a":"Un pseudo remplace le vrai nom."},
+{"k":"qcm","q":"Que peut permettre Internet dans un village éloigné ?","r":"travailler ou étudier à distance","f":["supprimer la pluie","raccourcir les routes"],"e":"Une bonne connexion rend certains services accessibles sans se déplacer.","a":"Que peut-on faire sans voyager ?"},
+{"k":"txt","q":"Comment appelle-t-on le travail fait depuis chez soi grâce au numérique ?","r":["télétravail","le télétravail"],"e":"« Télé » veut dire à distance.","a":"Commence par « télé »."},
+{"k":"mot","q":"Touche les deux éléments matériels du réseau.","p":"Le courriel voyage grâce à des câbles et des serveurs.","r":["câbles","serveurs"],"e":"Câbles et serveurs sont des objets réels qui font fonctionner Internet.","a":"Lesquels peut-on toucher ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que l'hameçonnage ?","r":"un faux message pour voler des informations","f":["une pêche organisée en ligne","un jeu pour apprendre à pêcher"],"e":"Le message imite un organisme connu pour obtenir un mot de passe ou de l'argent.","a":"On cherche à attraper la victime comme un poisson."},
+{"k":"txt","q":"Comment appelle-t-on les règles de politesse sur Internet ? La néti...","r":["nétiquette","la nétiquette","netiquette"],"e":"La nétiquette invite à rester poli et respectueux en ligne.","a":"Le mot est proche d'« étiquette »."},
+{"k":"vf","q":"Un message supprimé sur son écran disparaît toujours partout.","r":false,"e":"Il peut avoir été copié ou enregistré par d'autres.","a":"Pense aux captures d'écran."},
+{"k":"paires","q":"Relie l'acteur à son rôle.","r":[["opérateur","fournit la connexion"],["modérateur","surveille les règles"],["internaute","navigue en ligne"]],"e":"Chacun a un rôle sur les réseaux.","a":"L'opérateur vend l'abonnement."},
+{"k":"tri","q":"Comportement responsable ou à éviter ?","r":{"Responsable":["demander l'accord","citer l'auteur"],"À éviter":["répandre une rumeur","usurper une identité"]},"e":"Les lois s'appliquent aussi en ligne.","a":"Que ferais-tu en face à face ?"},
+{"k":"mot","q":"Touche les deux mots qui sont des supports de transmission.","p":"Les données passent par la fibre ou le satellite jusqu'au bureau.","r":["fibre","satellite"],"e":"La fibre est un câble ; le satellite tourne autour de la Terre.","a":"Le bureau est le lieu d'arrivée."}
+],
+[
+{"k":"qcm","q":"Pourquoi l'accès à Internet est-il inégal dans le monde ?","r":"coût, électricité et équipements","f":["la couleur des écrans","la longueur des mots de passe"],"e":"Sans électricité, réseau ou argent, on ne peut pas se connecter.","a":"De quoi a-t-on besoin pour se connecter ?"},
+{"k":"vf","q":"En France, certaines zones ont encore une connexion faible.","r":true,"e":"Des programmes installent la fibre et des antennes, mais pas partout au même rythme.","a":"Capte-t-on aussi bien en montagne ?"},
+{"k":"ordre","q":"Vérifier une information : range les étapes.","r":["lire en entier","chercher l'auteur","comparer des sources","décider de partager"],"e":"On ne partage qu'après avoir vérifié.","a":"Le partage vient en dernier."},
+{"k":"tri","q":"Matériel, service ou règle ?","r":{"Matériel":["antenne","fibre"],"Service":["messagerie","visio"],"Règle":["droit à l'image","respect"]},"e":"Le numérique a ses objets, ses services et ses règles.","a":"Peut-on le toucher, l'utiliser ou le respecter ?"},
+{"k":"qcm","q":"Que signifie « hyperconnecté » pour une région ?","r":"très bien reliée aux réseaux","f":["sans électricité","coupée du monde"],"e":"Les grandes villes riches concentrent souvent les réseaux les plus performants.","a":"« Hyper » veut dire beaucoup."},
+{"k":"txt","q":"Quel appareil dans l'espace permet de communiquer depuis une zone très isolée ?","r":["satellite","un satellite","le satellite"],"v":"🛰️","e":"Les satellites couvrent des zones sans câbles.","a":"Il tourne autour de la Terre."}
+],
+[
+{"k":"qcm","q":"Quel système utilise des satellites pour savoir où l'on se trouve ?","r":"le GPS","f":["la fibre optique","le télégraphe"],"e":"Le GPS calcule une position grâce aux signaux de plusieurs satellites.","a":"On s'en sert souvent en voiture pour trouver sa route."},
+{"k":"vf","q":"Regarder des vidéos en ligne consomme de l'électricité, même loin de chez soi.","r":true,"e":"Les serveurs et les réseaux qui envoient la vidéo ont besoin d'énergie.","a":"D'où vient la vidéo ?"},
+{"k":"txt","q":"Comment appelle-t-on la trace qu'on laisse en ligne ? L'empreinte...","r":["numérique","empreinte numérique"],"e":"Messages, photos et recherches laissent des traces qui peuvent durer.","a":"L'adjectif concerne les appareils et Internet."},
+{"k":"ordre","q":"Un appel entre mobiles : range le trajet du signal.","r":["la voix entre au micro","le signal va à l'antenne","le réseau l'achemine","le correspondant entend"],"e":"Le signal passe d'antenne en réseau avant d'arriver.","a":"La personne qui parle ouvre la marche."},
+{"k":"tri","q":"Information, opinion ou publicité ?","r":{"Information":["la Seine passe à Paris"],"Opinion":["le bleu est le plus beau"],"Publicité":["achetez ce jouet !","promotion à saisir"]},"e":"Une information se vérifie, une opinion exprime un goût, la publicité veut faire acheter.","a":"Que veut chaque phrase : informer, juger ou vendre ?"},
+{"k":"qcm","q":"Pourquoi certains villages isolés reçoivent-ils la fibre plus tard ?","r":"poser des câbles loin coûte cher","f":["Internet y est interdit","les ordinateurs y tombent en panne"],"e":"Il faut tirer de longs câbles pour peu de maisons : cela coûte cher et prend du temps.","a":"Pense à la longueur de câble à poser pour quelques maisons."}
+]
+]},
+{"id":"mieux-habiter","titre":"Mieux habiter","icone":"🌳","lecon":[{"titre":"La nature en ville","texte":"Les arbres et les parcs apportent de l'ombre et de la fraîcheur. Ils abritent des animaux.","exemple":"Un toit peut être couvert de plantes."},{"titre":"Déchets et écoquartiers","texte":"On peut réduire, réutiliser et recycler les déchets. Un écoquartier cherche à préserver l'environnement et à bien vivre ensemble.","exemple":"On y trouve des vélos, des jardins et des logements économes."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'apportent les arbres en ville l'été ?","r":"de l'ombre et de la fraîcheur","f":["plus de bruit","plus de fumée"],"v":"🌳","e":"Les arbres font de l'ombre et rafraîchissent l'air.","a":"Où te mets-tu quand il fait chaud ?"},
+{"k":"vf","q":"Recycler, c'est fabriquer à nouveau avec de la matière usagée.","r":true,"v":"♻️","e":"Le verre ou le papier usagés peuvent redevenir des objets.","a":"Que devient une bouteille en verre triée ?"},
+{"k":"tri","q":"Dans quelle poubelle : verre ou restes de repas ?","r":{"Verre":["bocal vide","bouteille en verre"],"Compost":["épluchures","trognon de pomme"]},"e":"Le verre se recycle ; les restes végétaux peuvent devenir du compost.","a":"Qu'est-ce qui peut pourrir et nourrir la terre ?"},
+{"k":"paires","q":"Relie le lieu à son intérêt.","r":[["parc","se promener"],["jardin partagé","cultiver ensemble"],["déchèterie","déposer des déchets"]],"e":"Ces lieux améliorent la vie en ville.","a":"Partagé veut dire à plusieurs."},
+{"k":"txt","q":"Comment appelle-t-on l'engrais naturel fait avec des déchets végétaux ?","r":["compost","le compost","un compost"],"e":"Le compost nourrit la terre.","a":"Le mot commence par « com »."},
+{"k":"vf","q":"Jeter ses déchets dans la nature ne pose aucun problème.","r":false,"e":"Ils polluent l'eau et les sols et blessent parfois les animaux.","a":"Que devient un plastique dans la forêt ?"}
+],
+[
+{"k":"qcm","q":"Que peut-on prendre pour faire les courses sans jeter de sac ?","r":"un panier","f":["un sac jetable","un gobelet en carton"],"e":"Un panier sert des centaines de fois.","a":"Lequel pourra resservir la semaine prochaine ?"},
+{"k":"vf","q":"Éteindre la lumière en sortant économise de l'énergie.","r":true,"e":"Une lampe éteinte ne consomme plus.","a":"Que fait une lampe allumée ?","v":"💡"},
+{"k":"txt","q":"Quel insecte, qui fait du miel, butine les fleurs ?","r":["abeille","une abeille","l'abeille"],"e":"L'abeille transporte du pollen de fleur en fleur.","a":"Elle vit dans une ruche.","v":"🍯"},
+{"k":"tri","q":"À jeter à la poubelle ou à donner ?","r":{"Poubelle":["mouchoir usagé","emballage gras"],"Donner":["jouet en bon état","livre lu"]},"e":"Donner évite de fabriquer du neuf.","a":"Qu'est-ce qui peut encore servir ?"},
+{"k":"paires","q":"Relie l'objet à sa matière.","r":[["journal","papier"],["canette","métal"],["bocal","verre"]],"e":"Connaître la matière aide à bien trier.","a":"Un journal se déchire."},
+{"k":"qcm","q":"Comment économiser l'eau en se brossant les dents ?","r":"fermer le robinet","f":["ouvrir très fort","remplir la baignoire"],"e":"Fermer le robinet évite de laisser couler de l'eau pour rien.","a":"Quand a-t-on vraiment besoin d'eau ?","v":"🪥"}
+],
+[
+{"k":"qcm","q":"Quel déchet va dans le bac de tri des emballages ?","r":"une boîte en carton vide","f":["une peau de banane","une pile usée"],"v":"📦","e":"Le carton se recycle. Les piles se rapportent dans des bacs spéciaux.","a":"C'est un emballage."},
+{"k":"vf","q":"Les piles usées se rapportent dans un point de collecte.","r":true,"v":"🔋","e":"Elles contiennent des produits polluants qu'il faut traiter.","a":"Peut-on les jeter n'importe où ?"},
+{"k":"ordre","q":"La bouteille en verre : range le recyclage.","r":["on la trie","on la collecte","on la broie et la fond","on fabrique une bouteille"],"e":"Le verre peut se recycler de nombreuses fois.","a":"Il faut d'abord la mettre au tri."},
+{"k":"qcm","q":"Qu'est-ce qu'un écoquartier ?","r":"un quartier pensé pour l'environnement","f":["un quartier sans habitants","une usine à pétrole"],"e":"Il vise à économiser l'énergie, protéger la nature et bien vivre ensemble.","a":"« Éco » évoque l'écologie."},
+{"k":"paires","q":"Relie le geste à son nom.","r":[["acheter moins","réduire"],["réparer","réutiliser"],["trier le papier","recycler"]],"e":"Réduire, réutiliser, recycler : dans cet ordre de priorité.","a":"Réparer permet de servir encore."},
+{"k":"txt","q":"Comment appelle-t-on les animaux et plantes d'un lieu, dans toute leur variété ? La bio...","r":["biodiversité","la biodiversité"],"e":"La biodiversité est la diversité du vivant.","a":"Complète : bio + diversité."}
+],
+[
+{"k":"vf","q":"Prendre une douche courte consomme moins d'eau qu'un bain plein.","r":true,"e":"Un bain demande souvent beaucoup plus d'eau.","a":"Compare la quantité d'eau."},
+{"k":"qcm","q":"Où apporte-t-on un vieux réfrigérateur ?","r":"à la déchèterie","f":["dans le bac à verre","dans le compost"],"e":"Les gros appareils contiennent des matières à traiter à part.","a":"C'est trop gros pour les bacs."},
+{"k":"txt","q":"Comment appelle-t-on le bord surélevé de la rue réservé aux piétons ?","r":["trottoir","le trottoir","un trottoir"],"e":"Le trottoir sépare les piétons des véhicules.","a":"On marche dessus pour ne pas être sur la chaussée."},
+{"k":"ordre","q":"Des épluchures au potager : range les étapes.","r":["peler les légumes","jeter au composteur","attendre la décomposition","enrichir la terre"],"e":"Le compost transforme les déchets en engrais.","a":"La terre profite du résultat à la fin."},
+{"k":"paires","q":"Relie l'aménagement à son usage.","r":[["banc","se reposer"],["aire de jeux","s'amuser"],["arceau","attacher un vélo"],["fontaine","boire de l'eau"]],"e":"Ces aménagements rendent la ville plus agréable.","a":"L'arceau concerne le vélo."},
+{"k":"tri","q":"Se recycle ou se composte ?","r":{"Recyclage":["canette","bouteille en verre"],"Compost":["feuilles mortes","coquilles d'œuf"]},"e":"Le compost reçoit les déchets naturels.","a":"Qu'est-ce qui vient des plantes ou des animaux ?"}
+],
+[
+{"k":"qcm","q":"Comment économiser le chauffage dans un logement ?","r":"en l'isolant bien","f":["en ouvrant les fenêtres tout l'hiver","en chauffant dehors"],"e":"Une bonne isolation garde la chaleur à l'intérieur.","a":"Comment garder la chaleur ?"},
+{"k":"vf","q":"Des panneaux solaires peuvent produire de l'électricité sur un toit.","r":true,"v":"☀️","e":"Ils transforment la lumière du Soleil en électricité.","a":"Quelle énergie vient du ciel ?"},
+{"k":"tri","q":"Énergie renouvelable ou non ?","r":{"Renouvelable":["soleil","vent"],"Non renouvelable":["pétrole","charbon"]},"e":"Le soleil et le vent ne s'épuisent pas à notre échelle ; pétrole et charbon oui.","a":"Peut-on en manquer un jour ?"},
+{"k":"qcm","q":"À quoi sert une toiture végétalisée ?","r":"rafraîchir et retenir l'eau de pluie","f":["faire rouler les voitures","chasser les oiseaux"],"e":"Les plantes isolent le toit et absorbent une partie de la pluie.","a":"Que font les plantes avec l'eau ?"},
+{"k":"txt","q":"Comment appelle-t-on la machine qui produit de l'électricité avec le vent ?","r":["éolienne","une éolienne","l'éolienne"],"e":"Le vent fait tourner les pales de l'éolienne.","a":"Elle a de grandes pales."},
+{"k":"paires","q":"Relie le problème à une solution en ville.","r":[["trop de chaleur","planter des arbres"],["trop de voitures","pistes cyclables"],["pluie qui ruisselle","sols perméables"]],"e":"Un sol perméable laisse l'eau s'infiltrer.","a":"Perméable laisse passer l'eau."}
+],
+[
+{"k":"qcm","q":"Quelle ampoule consomme le moins d'électricité ?","r":"l'ampoule à LED","f":["l'ampoule à filament","l'ampoule halogène"],"e":"Les LED éclairent autant avec beaucoup moins d'énergie.","a":"C'est la technique la plus récente des trois."},
+{"k":"vf","q":"Le double vitrage aide à garder la chaleur dans une maison.","r":true,"e":"La couche entre les deux vitres limite les pertes de chaleur.","a":"Compare avec une seule vitre."},
+{"k":"txt","q":"Comment appelle-t-on les panneaux qui fabriquent de l'électricité avec le soleil ? Des panneaux...","r":["photovoltaïques","solaires","photovoltaïque","solaire"],"e":"Ces panneaux transforment la lumière du soleil en électricité.","a":"On les voit souvent sur les toits."},
+{"k":"tri","q":"Sol qui absorbe la pluie ou qui la laisse ruisseler ?","r":{"Absorbe":["pelouse","terre de jardin"],"Ruisselle":["béton","toit en tuiles"]},"e":"Les sols naturels laissent l'eau s'infiltrer.","a":"Qu'est-ce qui est dur et lisse ?"},
+{"k":"paires","q":"Relie l'animal au refuge qu'on peut lui offrir.","r":[["mésange","nichoir"],["abeille sauvage","hôtel à insectes"],["grenouille","mare"]],"e":"Ces refuges aident la biodiversité en ville.","a":"La grenouille aime l'eau."},
+{"k":"qcm","q":"Pourquoi installer des pistes cyclables ?","r":"pour rouler à vélo plus en sécurité","f":["pour garer les camions","pour faire couler l'eau"],"e":"Des voies réservées encouragent l'usage du vélo.","a":"Qui roule sur ces pistes ?"}
+],
+[
+{"k":"qcm","q":"Que se passe-t-il quand le sol est entièrement couvert de béton ?","r":"l'eau de pluie ne s'infiltre plus","f":["les arbres poussent mieux","il fait plus frais"],"e":"L'eau ruisselle alors et peut provoquer des inondations.","a":"Où va l'eau ?"},
+{"k":"vf","q":"Le déchet le plus facile à gérer est celui qu'on ne produit pas.","r":true,"e":"Réduire les déchets évite de les collecter et de les traiter.","a":"Faut-il traiter ce qui n'existe pas ?"},
+{"k":"ordre","q":"Range de la meilleure solution à la moins bonne pour un jouet cassé.","r":["le réparer","le donner au recyclage","le jeter dans la nature"],"e":"Réparer évite un déchet ; jeter dans la nature pollue.","a":"Qu'est-ce qui évite un déchet ?"},
+{"k":"qcm","q":"Qu'est-ce qu'un îlot de chaleur urbain ?","r":"la ville plus chaude que la campagne","f":["une île tropicale","un radiateur géant"],"e":"Le béton et le goudron accumulent la chaleur.","a":"Pense à une rue en plein été."},
+{"k":"tri","q":"Quel geste aide la biodiversité en ville ?","r":{"Aide":["nichoir","prairie fleurie"],"Abîme":["bétonner un jardin","jeter des plastiques"]},"e":"Offrir des abris et des fleurs aide oiseaux et insectes.","a":"Les animaux peuvent-ils y vivre ?"},
+{"k":"txt","q":"Comment appelle-t-on les insectes, comme l'abeille, qui transportent le pollen ?","r":["pollinisateurs","les pollinisateurs"],"e":"Les pollinisateurs permettent à beaucoup de plantes de donner des fruits.","a":"Le mot vient de « pollen »."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'un circuit court ?","r":"acheter près du producteur","f":["faire le tour de la ville","recevoir un colis de très loin"],"e":"Il y a peu d'intermédiaires entre le producteur et l'acheteur.","a":"Pense au marché et à la ferme voisine."},
+{"k":"vf","q":"Des produits achetés près de chez soi voyagent sur de moins longues distances.","r":true,"e":"Moins de kilomètres à parcourir, c'est souvent moins de carburant pour les transporter.","a":"Compare une ferme voisine et un pays lointain."},
+{"k":"txt","q":"Comment appelle-t-on l'électricité produite grâce à la force de l'eau ? L'énergie...","r":["hydraulique","hydroélectrique","hydro-électrique"],"e":"Les barrages utilisent l'eau pour faire tourner des turbines.","a":"L'adjectif vient du grec pour « eau »."},
+{"k":"tri","q":"Problème ou solution en ville ?","r":{"Problème":["bruit","air pollué","îlot de chaleur"],"Solution":["mur antibruit","zone piétonne"]},"e":"On aménage la ville pour réduire les nuisances.","a":"Qu'est-ce qui gêne les habitants ?"},
+{"k":"ordre","q":"Range les étapes d'un projet de quartier.","r":["repérer un problème","proposer des idées","choisir une solution","réaliser les travaux"],"e":"On consulte et on choisit avant de construire.","a":"Les travaux arrivent à la fin."},
+{"k":"mot","q":"Touche les deux aménagements qui favorisent la nature.","p":"La mairie crée une mare et une haie près du parking.","r":["mare","haie"],"e":"Une mare et une haie accueillent de nombreux animaux.","a":"Le parking est fait pour les voitures."}
+],
+[
+{"k":"qcm","q":"Que trouve-t-on dans un écoquartier pour les déplacements ?","r":"des chemins piétons et des vélos","f":["des autoroutes au milieu","uniquement des avions"],"e":"On y favorise les déplacements peu polluants.","a":"Quels déplacements polluent peu ?"},
+{"k":"vf","q":"Mélanger les logements, commerces et écoles limite certains trajets.","r":true,"e":"Quand tout est proche, on peut y aller à pied.","a":"Si l'école est à côté, faut-il la voiture ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["mixité","mélange des gens"],["isolation","garde la chaleur"],["ruissellement","eau qui coule au sol"],["compostage","déchets en engrais"]],"e":"Ces notions servent à penser un quartier agréable.","a":"Mixité vient de « mélanger »."},
+{"k":"qcm","q":"Pourquoi récupérer l'eau de pluie ?","r":"pour arroser sans utiliser d'eau potable","f":["pour chauffer la maison","pour remplacer le courant"],"e":"L'eau de pluie convient pour arroser les plantes.","a":"Les plantes ont-elles besoin d'eau potable ?"},
+{"k":"txt","q":"Comment appelle-t-on l'eau que l'on rejette après s'être lavé ? L'eau...","r":["usée","eaux usées","sale"],"e":"Les eaux usées sont nettoyées dans une station d'épuration.","a":"Elle a déjà servi."},
+{"k":"mot","q":"Touche les deux sources d'énergie renouvelable.","p":"Le quartier utilise le vent et le soleil, pas le charbon.","r":["vent","soleil"],"e":"Le vent et le soleil se renouvellent sans cesse.","a":"Elles ne s'épuisent pas."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'une trame verte ?","r":"des espaces naturels reliés entre eux","f":["un tissu teint en vert","des poubelles vertes alignées"],"e":"Elle permet aux animaux de circuler d'un espace naturel à l'autre.","a":"« Trame » évoque un réseau qui relie."},
+{"k":"vf","q":"Réparer un appareil permet souvent d'éviter de fabriquer un appareil neuf.","r":true,"e":"Cela économise des matières premières et de l'énergie.","a":"Que faudrait-il pour en fabriquer un autre ?"},
+{"k":"txt","q":"Comment appelle-t-on une boutique qui répare et revend des objets donnés ? Une res...","r":["ressourcerie","une ressourcerie","recyclerie"],"e":"Elle donne une seconde vie aux objets.","a":"Elle évite de gâcher des matières précieuses."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["déchet","chose qu'on jette"],["matière première","ressource à transformer"],["emballage","protège un produit"],["gaspillage","perte inutile"]],"e":"Comprendre ces mots aide à réduire ses déchets.","a":"Gaspiller, c'est perdre."},
+{"k":"tri","q":"Réduit ou augmente les déchets ?","r":{"Réduit":["gourde","sac réutilisable","acheter en vrac"],"Augmente":["gobelet jetable","portion emballée"]},"e":"Les objets réutilisables évitent de nombreux emballages.","a":"Qu'est-ce qui sert plusieurs fois ?"},
+{"k":"qcm","q":"Pourquoi garder des zones naturelles près d'une ville ?","r":"elles abritent des espèces et absorbent l'eau","f":["elles augmentent les bouchons","elles rendent l'eau salée"],"e":"Ces espaces protègent la biodiversité et limitent les inondations.","a":"Pense aux animaux et à la pluie."}
+],
+[
+{"k":"qcm","q":"Que veut dire développement durable ?","r":"répondre aux besoins sans priver demain","f":["construire des objets très durs","tout utiliser tout de suite"],"e":"Il faut penser aux habitants d'aujourd'hui et à ceux du futur.","a":"Pense aux générations futures."},
+{"k":"tri","q":"Quel pilier du développement durable ?","r":{"Environnement":["protéger l'eau","planter des arbres"],"Vivre ensemble":["logements pour tous","lieux de rencontre"],"Économie":["emplois locaux","commerces proches"]},"e":"Le développement durable associe nature, société et économie.","a":"Cela concerne-t-il la nature, les gens ou le travail ?"},
+{"k":"vf","q":"Le compost peut se faire avec des bouteilles en plastique.","r":false,"e":"Le plastique ne se décompose pas comme les végétaux.","a":"Le plastique pourrit-il vite ?"},
+{"k":"ordre","q":"Créer un jardin partagé : range les étapes.","r":["trouver un terrain","préparer le sol","semer","récolter"],"e":"On ne récolte qu'après avoir préparé et semé.","a":"Il faut d'abord un lieu."},
+{"k":"qcm","q":"Comment appelle-t-on l'usine qui nettoie les eaux usées ?","r":"la station d'épuration","f":["la déchèterie","la centrale électrique"],"e":"L'eau y est nettoyée avant de retourner dans la nature.","a":"Épurer veut dire rendre plus propre."},
+{"k":"txt","q":"Comment appelle-t-on le lieu où l'on dépose les gros objets et déchets spéciaux ?","r":["déchèterie","la déchèterie","déchetterie"],"e":"La déchèterie permet de trier et valoriser ces déchets.","a":"Le mot vient de « déchet »."}
+],
+[
+{"k":"qcm","q":"Lequel de ces choix relève du développement durable ?","r":"rénover un bâtiment pour moins chauffer","f":["jeter ses appareils chaque année","bétonner toutes les prairies"],"e":"On répond aux besoins tout en préservant les ressources.","a":"Que restera-t-il pour les générations suivantes ?"},
+{"k":"vf","q":"Un écoquartier s'occupe seulement des plantes et jamais des habitants.","r":false,"e":"Il vise aussi à bien vivre ensemble : commerces, écoles, lieux de rencontre.","a":"Qui habite le quartier ?"},
+{"k":"txt","q":"Quel gaz, rejeté en brûlant du pétrole, réchauffe le climat ? Le dioxyde de...","r":["carbone","de carbone"],"e":"Le dioxyde de carbone est un gaz à effet de serre : il retient la chaleur.","a":"Nous en rejetons aussi un peu en respirant."},
+{"k":"tri","q":"Énergie qui se renouvelle ou réserve limitée ?","r":{"Se renouvelle":["vent","soleil","eau des rivières"],"Réserve limitée":["gaz naturel","uranium"]},"e":"Ce qui se trouve dans le sous-sol en quantité finie peut s'épuiser.","a":"Qu'est-ce qui revient naturellement ?"},
+{"k":"ordre","q":"Range la façon de traiter un vêtement trop petit, du mieux au moins bien.","r":["le donner à quelqu'un","le transformer en chiffon","le jeter à la poubelle"],"e":"Réutiliser vaut mieux que jeter.","a":"Le premier choix garde le vêtement intact."},
+{"k":"mot","q":"Touche les deux gestes qui économisent des ressources.","p":"Lina répare son vélo, trie ses papiers et achète une télé.","r":["répare","trie"],"e":"Réparer et trier préservent les ressources.","a":"Acheter du neuf utilise de nouvelles matières."}
+]
+]},
+{"id":"france-europe","titre":"France et Europe","icone":"🇪🇺","lecon":[{"titre":"Les régions","texte":"La France compte 13 régions en métropole et 5 outre-mer. Chaque région a un chef-lieu.","exemple":"Rennes est le chef-lieu de la Bretagne."},{"titre":"L'Union européenne","texte":"L'Union européenne réunit 27 pays. Beaucoup utilisent la même monnaie, l'euro.","exemple":"Berlin est la capitale de l'Allemagne."},{"titre":"Fleuves et massifs","texte":"La France a de grands fleuves et des massifs montagneux. Ils aident à se repérer.","exemple":"La Loire, la Seine, les Alpes."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle est la capitale de l'Espagne ?","r":"Madrid","f":["Lisbonne","Rome"],"e":"Madrid est au centre de l'Espagne.","a":"Elle commence par M."},
+{"k":"vf","q":"La France fait partie de l'Union européenne.","r":true,"v":"🇪🇺","e":"La France est l'un des pays fondateurs.","a":"Utilise-t-on l'euro en France ?"},
+{"k":"paires","q":"Relie le pays à sa capitale.","r":[["Italie","Rome"],["Allemagne","Berlin"],["Belgique","Bruxelles"]],"e":"Ces capitales sont chez nos voisins.","a":"Rome a un Colisée."},
+{"k":"txt","q":"Quelle région a pour chef-lieu Rennes ?","r":["Bretagne","la Bretagne"],"e":"La Bretagne est à la pointe ouest de la France.","a":"C'est la région des crêpes et des phares."},
+{"k":"qcm","q":"Quelle chaîne de montagnes a le mont Blanc ?","r":"les Alpes","f":["les Pyrénées","les Vosges"],"e":"Le mont Blanc est dans les Alpes.","a":"Elles sont au sud-est."},
+{"k":"tri","q":"Fleuve ou massif ?","r":{"Fleuve":["Seine","Rhône"],"Massif":["Jura","Vosges"]},"e":"La Seine et le Rhône coulent ; le Jura et les Vosges sont des montagnes.","a":"Lesquels coulent ?"}
+],
+[
+{"k":"qcm","q":"Quelle est la capitale du Royaume-Uni ?","r":"Londres","f":["Dublin","Manchester"],"e":"Londres est la capitale du Royaume-Uni ; Dublin est celle de l’Irlande.","a":"On y trouve la célèbre horloge Big Ben.","v":"🇬🇧"},
+{"k":"vf","q":"La Seine traverse Paris.","r":true,"e":"La Seine passe au cœur de la capitale puis rejoint la Manche.","a":"Pense aux ponts de la capitale."},
+{"k":"txt","q":"Quelle mer borde le sud de la France ? La mer...","r":["Méditerranée","méditerranée"],"e":"La Méditerranée baigne Marseille, Nice et la Corse.","a":"Son nom évoque le milieu des terres."},
+{"k":"paires","q":"Relie le mot à un exemple.","r":[["fleuve","la Seine"],["montagnes","les Alpes"],["mer","la Manche"]],"e":"La Seine, les Alpes et la Manche aident à se repérer en France.","a":"La Seine coule à Paris."},
+{"k":"tri","q":"Pays ou ville ?","r":{"Pays":["Italie","Belgique"],"Ville":["Rome","Marseille"]},"e":"Rome est une ville d'Italie, Marseille une ville de France.","a":"Une ville est dans un pays."},
+{"k":"qcm","q":"Sur quel continent se trouve la France métropolitaine ?","r":"en Europe","f":["en Asie","en Afrique"],"e":"La métropole est à l'ouest de l'Europe.","a":"Ses voisins sont l'Espagne et l'Italie.","v":"🌍"}
+],
+[
+{"k":"qcm","q":"Combien y a-t-il de régions en France métropolitaine ?","r":"13","f":["5","101"],"e":"Depuis 2016, la métropole compte 13 régions.","a":"C'est plus de 10 et moins de 20."},
+{"k":"vf","q":"La Suisse est membre de l'Union européenne.","r":false,"e":"La Suisse est en Europe mais n'est pas membre de l'Union.","a":"Elle garde sa propre monnaie, le franc suisse."},
+{"k":"paires","q":"Relie la région à son chef-lieu.","r":[["Occitanie","Toulouse"],["Normandie","Rouen"],["Hauts-de-France","Lille"],["Grand Est","Strasbourg"]],"e":"Chaque région a sa grande ville de référence.","a":"Lille est tout au nord."},
+{"k":"qcm","q":"Quelle est la capitale du Portugal ?","r":"Lisbonne","f":["Porto Rico","Séville"],"e":"Lisbonne est au bord de l'Atlantique.","a":"Elle commence par L."},
+{"k":"txt","q":"Combien de pays compte l'Union européenne ?","r":["27","vingt-sept","27 pays"],"e":"Depuis le départ du Royaume-Uni en 2020, l'Union compte 27 pays.","a":"Entre 25 et 30."},
+{"k":"ordre","q":"Range ces chefs-lieux du nord au sud.","r":["Lille","Orléans","Toulouse"],"e":"Lille est près de la Belgique, Toulouse près des Pyrénées.","a":"Toulouse est au sud."}
+],
+[
+{"k":"vf","q":"La Corse est une île.","r":true,"e":"La Corse est entourée par la mer Méditerranée.","a":"Pour y aller, on prend le bateau ou l'avion."},
+{"k":"qcm","q":"Quelle ville du sud-ouest surnomme-t-on « la ville rose » ?","r":"Toulouse","f":["Nice","Brest"],"e":"Toulouse doit ce surnom à la couleur de ses briques.","a":"La Garonne la traverse."},
+{"k":"txt","q":"Quel océan borde l'ouest de la France ? L'océan...","r":["Atlantique","l'Atlantique"],"e":"L'océan Atlantique borde la Bretagne et la côte aquitaine.","a":"Il sépare l'Europe de l'Amérique."},
+{"k":"paires","q":"Relie le monument à sa ville.","r":[["tour Eiffel","Paris"],["Big Ben","Londres"],["Colisée","Rome"]],"e":"Ces monuments célèbres se trouvent dans des capitales.","a":"Le Colisée date des Romains."},
+{"k":"tri","q":"Voisin de la France ou non ?","r":{"Voisin":["Espagne","Italie","Allemagne"],"Pas voisin":["Pologne","Suède"]},"e":"Un pays voisin a une frontière avec la France.","a":"Regarde la carte autour de la France."},
+{"k":"ordre","q":"Range ces villes du nord au sud.","r":["Lille","Nantes","Bordeaux","Toulouse"],"e":"Lille est tout au nord, puis viennent Nantes, Bordeaux et enfin Toulouse.","a":"Imagine la carte : Toulouse est assez près des Pyrénées."}
+],
+[
+{"k":"qcm","q":"Quel pays a pour capitale Athènes ?","r":"la Grèce","f":["la Croatie","la Bulgarie"],"e":"Athènes est la capitale de la Grèce.","a":"Pays des Jeux olympiques antiques."},
+{"k":"vf","q":"Le Royaume-Uni a quitté l'Union européenne.","r":true,"e":"Il l'a quittée en 2020 : c'est le « Brexit ».","a":"On a parlé de Brexit."},
+{"k":"paires","q":"Relie le pays à sa capitale.","r":[["Pologne","Varsovie"],["Autriche","Vienne"],["Irlande","Dublin"],["Suède","Stockholm"]],"e":"Ce sont quatre capitales de l'Union européenne.","a":"Dublin est sur une île."},
+{"k":"qcm","q":"Quelle région a pour chef-lieu Lyon ?","r":"Auvergne-Rhône-Alpes","f":["Nouvelle-Aquitaine","Occitanie"],"e":"Lyon est le chef-lieu d'Auvergne-Rhône-Alpes.","a":"Le nom de la région cite un fleuve."},
+{"k":"txt","q":"Quel est le chef-lieu de la Nouvelle-Aquitaine ?","r":["Bordeaux"],"e":"Bordeaux, sur la Garonne, est le chef-lieu.","a":"La Garonne la traverse."},
+{"k":"tri","q":"Membre de l'Union européenne ou non ?","r":{"Membre":["Espagne","Pologne","Grèce"],"Non membre":["Suisse","Norvège"]},"e":"La Suisse et la Norvège sont en Europe mais hors de l'Union.","a":"Deux pays ont choisi de rester à part."}
+],
+[
+{"k":"qcm","q":"Quel fleuve est le plus long de France ?","r":"la Loire","f":["la Seine","le Var"],"e":"La Loire parcourt environ mille kilomètres avant de rejoindre l'Atlantique.","a":"Elle passe près de nombreux châteaux."},
+{"k":"vf","q":"La Loire prend sa source dans le Massif central.","r":true,"e":"La Loire naît au mont Gerbier-de-Jonc, en Ardèche.","a":"Elle coule d'abord vers le nord depuis des montagnes du centre."},
+{"k":"txt","q":"Quelle est la capitale de la Norvège ?","r":["Oslo"],"e":"Oslo est la capitale de la Norvège, un pays du nord de l'Europe.","a":"Cette ville est au fond d'un long bras de mer, un fjord."},
+{"k":"paires","q":"Relie la région à une de ses villes.","r":[["Bretagne","Brest"],["Occitanie","Montpellier"],["Grand Est","Reims"],["Nouvelle-Aquitaine","Limoges"]],"e":"Une région compte plusieurs grandes villes, pas seulement son chef-lieu.","a":"Brest est à la pointe ouest."},
+{"k":"tri","q":"Région ou pays ?","r":{"Région française":["Bretagne","Normandie"],"Pays européen":["Autriche","Irlande","Danemark"]},"e":"Les régions sont des parties d'un pays.","a":"Vienne est la capitale d'un de ces pays."},
+{"k":"ordre","q":"Range ces villes d’ouest en est.","r":["Nantes","Tours","Dijon","Besançon"],"e":"En suivant la carte vers l’est : Nantes, Tours, Dijon puis Besançon.","a":"Nantes est près de l’Atlantique, Besançon près de la Suisse."}
+],
+[
+{"k":"qcm","q":"Quel est le chef-lieu de la région Pays de la Loire ?","r":"Nantes","f":["Tours","Angers"],"e":"Nantes, près de l'embouchure de la Loire, est le chef-lieu.","a":"La ville est proche de l'océan."},
+{"k":"vf","q":"La Guyane est une région française située en Amérique du Sud.","r":true,"e":"Elle partage une frontière avec le Brésil et le Suriname.","a":"C'est un territoire d'outre-mer couvert de forêt."},
+{"k":"qcm","q":"Quelle île d'outre-mer française est dans l'océan Indien ?","r":"la Réunion","f":["la Martinique","la Guadeloupe"],"e":"La Martinique et la Guadeloupe sont dans les Antilles.","a":"Elle a un volcan actif, le piton de la Fournaise."},
+{"k":"paires","q":"Relie le fleuve à la mer où il se jette.","r":[["Seine","Manche"],["Loire","Atlantique"],["Rhône","Méditerranée"]],"e":"Chaque fleuve coule vers sa mer.","a":"Le Rhône descend vers le sud."},
+{"k":"txt","q":"Quelle est la capitale des Pays-Bas ?","r":["Amsterdam"],"e":"Amsterdam est la capitale, célèbre pour ses canaux.","a":"Elle commence par A."},
+{"k":"ordre","q":"Range ces villes d'ouest en est.","r":["Lisbonne","Madrid","Rome","Athènes"],"e":"Du Portugal à la Grèce, on traverse le sud de l'Europe.","a":"Lisbonne est au bord de l'Atlantique."}
+],
+[
+{"k":"qcm","q":"Quelle île française se trouve au nord-ouest de Madagascar ?","r":"Mayotte","f":["la Martinique","la Guadeloupe"],"e":"Mayotte est située entre l'Afrique et Madagascar.","a":"Regarde entre l'Afrique et la grande île de Madagascar."},
+{"k":"vf","q":"La Martinique est une île des Antilles.","r":true,"e":"La Martinique se trouve dans la mer des Caraïbes.","a":"Les Antilles sont près de l'Amérique."},
+{"k":"txt","q":"Quelle est la capitale de la Tchéquie ?","r":["Prague"],"e":"Prague est connue pour ses ponts et son château.","a":"La rivière Vltava la traverse."},
+{"k":"paires","q":"Relie le fleuve à une ville qu'il traverse.","r":[["Garonne","Bordeaux"],["Loire","Nantes"],["Rhône","Avignon"],["Seine","Rouen"]],"e":"Les fleuves ont aidé les villes à se développer.","a":"Avignon est célèbre pour son pont."},
+{"k":"tri","q":"Membre de l'euro ou non ?","r":{"Utilise l'euro":["Italie","Espagne","Allemagne"],"Autre monnaie":["Suisse","Danemark"]},"e":"Certains pays gardent leur monnaie nationale.","a":"La Suisse a son franc."},
+{"k":"mot","q":"Touche les deux massifs montagneux.","p":"Ils randonnent dans le Jura puis les Vosges près du Rhin.","r":["Jura","Vosges"],"e":"Le Jura et les Vosges sont des massifs de l'est de la France.","a":"Le Rhin est un fleuve."}
+],
+[
+{"k":"qcm","q":"Quel est le chef-lieu de la région Bourgogne-Franche-Comté ?","r":"Dijon","f":["Besançon","Nevers"],"e":"Dijon est le chef-lieu de la région.","a":"Ville connue pour sa moutarde."},
+{"k":"vf","q":"Tous les pays de l'Union européenne utilisent l'euro.","r":false,"e":"Certains, comme la Pologne ou la Suède, gardent leur monnaie.","a":"Y a-t-il des exceptions ?"},
+{"k":"qcm","q":"Dans quelle ville française siège le Parlement européen ?","r":"Strasbourg","f":["Marseille","Lille"],"e":"Le Parlement européen a son siège à Strasbourg et travaille aussi à Bruxelles.","a":"Elle est au bord du Rhin."},
+{"k":"tri","q":"Région métropolitaine ou d'outre-mer ?","r":{"Métropole":["Normandie","Occitanie"],"Outre-mer":["Mayotte","Martinique","Guyane"]},"e":"Les 5 régions d'outre-mer sont Guadeloupe, Martinique, Guyane, Réunion et Mayotte.","a":"Lesquelles sont loin de l'Europe ?"},
+{"k":"txt","q":"Quel est le chef-lieu de la région Centre-Val de Loire ?","r":["Orléans"],"e":"Orléans, sur la Loire, est le chef-lieu.","a":"Jeanne d'Arc l'a délivrée."},
+{"k":"paires","q":"Relie le massif à une frontière ou région.","r":[["Pyrénées","Espagne"],["Jura","Suisse"],["Massif central","Auvergne"]],"e":"Les massifs sont de bons repères sur la carte.","a":"Les Pyrénées sont au sud-ouest."}
+],
+[
+{"k":"qcm","q":"Quel est le point culminant des Alpes ?","r":"le mont Blanc","f":["le puy de Sancy","le mont Ventoux"],"e":"Le mont Blanc dépasse 4 800 mètres.","a":"Il est aussi le plus haut sommet de France."},
+{"k":"vf","q":"Le Danube passe par Vienne et Budapest.","r":true,"e":"Ce grand fleuve traverse ou borde de nombreux pays jusqu'à la mer Noire.","a":"C'est le grand fleuve d'Europe centrale."},
+{"k":"txt","q":"Dans quelle ville de Belgique siègent de grandes institutions européennes ?","r":["Bruxelles"],"e":"La Commission européenne siège à Bruxelles.","a":"C'est aussi la capitale du pays."},
+{"k":"paires","q":"Relie le pays à sa capitale.","r":[["Finlande","Helsinki"],["Roumanie","Bucarest"],["Bulgarie","Sofia"],["Croatie","Zagreb"]],"e":"Ces quatre pays sont membres de l'Union européenne.","a":"Helsinki est au bord de la mer Baltique."},
+{"k":"ordre","q":"Range ces capitales d'ouest en est.","r":["Dublin","Londres","Berlin","Varsovie"],"e":"Dublin est en Irlande, Varsovie en Pologne.","a":"L'Irlande est à l'ouest du continent."},
+{"k":"tri","q":"Alpes, Pyrénées ou Massif central ?","r":{"Alpes":["mont Blanc","Chamonix"],"Pyrénées":["frontière espagnole"],"Massif central":["puy de Sancy","volcans d'Auvergne"]},"e":"Chaque massif a ses sommets et ses paysages.","a":"Les volcans éteints sont au centre du pays."}
+],
+[
+{"k":"qcm","q":"Quelle est la capitale du Danemark ?","r":"Copenhague","f":["Oslo","Helsinki"],"e":"Oslo est la capitale de la Norvège et Helsinki celle de la Finlande.","a":"Sa statue de la petite sirène est célèbre."},
+{"k":"vf","q":"Le Rhin traverse ou borde plusieurs pays d'Europe.","r":true,"e":"Il part de Suisse, longe la France et l'Allemagne et finit aux Pays-Bas.","a":"Il part des Alpes vers la mer du Nord."},
+{"k":"paires","q":"Relie la région à son chef-lieu.","r":[["Corse","Ajaccio"],["Provence-Alpes","Marseille"],["Île-de-France","Paris"],["Bretagne","Rennes"]],"e":"La région Provence-Alpes-Côte d'Azur a Marseille pour chef-lieu.","a":"Ajaccio est sur une île."},
+{"k":"ordre","q":"Range le trajet du Rhin.","r":["Alpes suisses","Strasbourg","Cologne","mer du Nord"],"e":"Le Rhin naît en Suisse, passe à Strasbourg puis à Cologne, et se jette dans la mer du Nord.","a":"Un fleuve finit dans la mer."},
+{"k":"mot","q":"Touche les deux capitales de pays.","p":"Il a visité Vienne et Varsovie, puis Munich.","r":["Vienne","Varsovie"],"e":"Vienne est la capitale de l'Autriche, Varsovie de la Pologne. Munich n'est pas une capitale.","a":"Une des villes est seulement une grande ville allemande."},
+{"k":"txt","q":"Quel pays de l'Union a pour capitale Budapest ?","r":["Hongrie","la Hongrie"],"e":"Budapest, sur le Danube, est la capitale de la Hongrie.","a":"Ce pays d'Europe centrale commence par H."}
+],
+[
+{"k":"qcm","q":"Quel est le chef-lieu de la région d'outre-mer de Guyane ?","r":"Cayenne","f":["Fort-de-France","Mamoudzou"],"e":"Cayenne est la préfecture de la Guyane.","a":"Elle est au bord de l'océan Atlantique, en Amérique du Sud."},
+{"k":"vf","q":"La Croatie utilise l'euro depuis 2023.","r":true,"e":"Elle a remplacé la kuna par l'euro au 1er janvier 2023.","a":"La monnaie commune compte de nouveaux utilisateurs au fil du temps."},
+{"k":"txt","q":"Quelle est la capitale de la Slovaquie ?","r":["Bratislava"],"e":"Bratislava est au bord du Danube, tout près de l'Autriche.","a":"Elle se trouve au bord du Danube."},
+{"k":"paires","q":"Relie l'île d'outre-mer à son chef-lieu.","r":[["La Réunion","Saint-Denis"],["Martinique","Fort-de-France"],["Guadeloupe","Basse-Terre"]],"e":"Chaque région d'outre-mer a son chef-lieu.","a":"La Martinique et la Guadeloupe sont des Antilles."},
+{"k":"mot","q":"Touche les deux pays membres de l'Union européenne.","p":"Il rêve de voir la Suisse, la Finlande, la Norvège et Malte.","r":["Finlande","Malte"],"e":"La Finlande et Malte sont membres ; la Suisse et la Norvège ne le sont pas.","a":"Deux pays cités ne sont pas dans l'Union."},
+{"k":"ordre","q":"Range ces capitales du nord au sud.","r":["Stockholm","Berlin","Rome"],"e":"La Suède est au nord de l'Allemagne, elle-même au nord de l'Italie.","a":"La Suède est en Scandinavie."}
+]
+]}
+]}

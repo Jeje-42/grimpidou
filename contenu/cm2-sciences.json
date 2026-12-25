@@ -1,0 +1,394 @@
+{"classe":"cm2","matiere":"sciences","sections":[
+{"id":"ciel","titre":"Le ciel","icone":"🪐","lecon":[{"titre":"Système solaire","texte":"Le Soleil est une étoile. Huit planètes tournent autour de lui, dont la Terre, la troisième.","exemple":"Mercure, Vénus, Terre, Mars..."},{"titre":"Jour et saisons","texte":"La Terre tourne sur elle-même en 24 heures : c'est le jour et la nuit. Les saisons viennent de l'inclinaison de son axe.","exemple":"Ce n'est pas la distance au Soleil qui fait l'été."},{"titre":"La Lune","texte":"La Lune tourne autour de la Terre. Elle ne produit pas de lumière : elle renvoie celle du Soleil.","exemple":"Nouvelle lune, premier quartier, pleine lune..."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'est-ce que le Soleil ?","r":"une étoile","f":["une planète","une lune"],"e":"Le Soleil produit sa propre lumière : c'est une étoile.","a":"Il brille par lui-même.","v":"☀️"},
+{"k":"vf","q":"La Terre tourne autour du Soleil.","r":true,"e":"La Terre fait un tour en environ un an.","a":"Qui est le plus gros ?","v":"🌍"},
+{"k":"qcm","q":"En combien de temps la Terre tourne-t-elle sur elle-même ?","r":"24 heures","f":["1 heure","1 an"],"e":"Un tour sur elle-même dure environ 24 heures.","a":"La durée d'un jour et d'une nuit."},
+{"k":"vf","q":"La Lune produit sa propre lumière.","r":false,"e":"La Lune réfléchit la lumière du Soleil.","a":"Est-elle une étoile ?","v":"🌙"},
+{"k":"paires","q":"Relie au mot.","r":[["Soleil","étoile"],["Terre","planète"],["Lune","satellite naturel"]],"e":"La Lune est un satellite naturel de la Terre.","a":"La Lune tourne autour de la Terre."},
+{"k":"txt","q":"La planète sur laquelle nous vivons :","r":["Terre","la Terre"],"e":"La Terre est la troisième planète à partir du Soleil.","a":"On l'appelle aussi la planète bleue."}
+],
+[
+{"k":"qcm","q":"Quel astre nous éclaire pendant la journée ?","r":"le Soleil","f":["la Lune","Mars"],"e":"Le Soleil est l'étoile qui éclaire et réchauffe la Terre.","a":"C'est le seul qui chauffe ta peau.","v":"🌤️"},
+{"k":"vf","q":"La Terre est une planète.","r":true,"e":"La Terre tourne autour du Soleil et ne produit pas sa propre lumière : c'est une planète.","a":"Produit-elle sa propre lumière ?","v":"🌎"},
+{"k":"qcm","q":"Un bateau s’éloigne : sa coque disparaît avant son mât. Pourquoi ?","r":"la Terre est arrondie","f":["la mer monte devant lui","le bateau rétrécit"],"e":"La surface arrondie de la Terre cache d’abord le bas du bateau.","a":"Pense à la forme de la surface sur laquelle il navigue.","v":"⛵"},
+{"k":"paires","q":"Relie le moment à ce qu'on observe.","r":[["le matin","le Soleil se lève"],["le soir","le Soleil se couche"],["à midi","il est haut dans le ciel"]],"e":"Le Soleil semble monter le matin puis redescendre le soir.","a":"Quand le Soleil est-il au plus haut ?"},
+{"k":"mot","q":"Touche le nom de l'astre qui tourne autour de la Terre.","p":"La nuit, la Lune brille près des étoiles.","r":["Lune"],"e":"La Lune tourne autour de la Terre : c'est son satellite naturel.","a":"C'est notre plus proche voisine dans l'espace."},
+{"k":"txt","q":"Les points qui brillent la nuit, très loin, comme le Soleil : des ...","r":["étoiles","étoile","des étoiles","les étoiles"],"e":"Les étoiles sont des soleils très éloignés.","a":"Le Soleil en fait partie."}
+],
+[
+{"k":"qcm","q":"Combien de planètes y a-t-il dans le système solaire ?","r":"8","f":["7","12"],"e":"Depuis 2006, on compte 8 planètes ; Pluton est une planète naine.","a":"Pluton n'en fait plus partie."},
+{"k":"ordre","q":"Range à partir du Soleil.","r":["Mercure","Vénus","Terre","Mars"],"e":"Mercure est la plus proche, puis Vénus, la Terre et Mars.","a":"La Terre est la troisième."},
+{"k":"vf","q":"Quand il fait jour en France, il fait nuit dans une autre partie du monde.","r":true,"e":"Le Soleil n'éclaire qu'une moitié de la Terre à la fois.","a":"La Terre est ronde."},
+{"k":"qcm","q":"Le jour, quel est le côté de la Terre éclairé ?","r":"celui tourné vers le Soleil","f":["celui tourné à l'opposé","les deux à la fois"],"e":"Seule la face vers le Soleil reçoit la lumière.","a":"Pense à une lampe et une balle."},
+{"k":"tri","q":"Étoile ou planète ?","r":{"Étoile":["le Soleil","Sirius"],"Planète":["Jupiter","Saturne"]},"e":"Les étoiles brillent par elles-mêmes, pas les planètes.","a":"Qui est très loin et brille seul ?"},
+{"k":"txt","q":"La planète avec de grands anneaux bien visibles : ...","r":["Saturne","saturne","la planète Saturne"],"e":"Saturne est célèbre pour ses anneaux.","a":"Le mot commence par « Sat »."}
+],
+[
+{"k":"qcm","q":"Quelle planète est la troisième à partir du Soleil ?","r":"la Terre","f":["Mars","Mercure"],"e":"L'ordre est Mercure, Vénus, puis la Terre.","a":"Récite les planètes dans l'ordre depuis le Soleil."},
+{"k":"vf","q":"Le Soleil se lève du côté de l'est.","r":true,"e":"Il se lève vers l'est et se couche vers l'ouest.","a":"Pense à la direction du matin sur une boussole."},
+{"k":"ordre","q":"Une journée, à partir du lever du Soleil.","r":["lever du Soleil","midi","coucher du Soleil","nuit"],"e":"La rotation de la Terre fait se succéder ces moments.","a":"Pense à ce que fait le Soleil du matin au soir."},
+{"k":"tri","q":"Visible grâce à sa propre lumière ou non ?","r":{"Produit sa lumière":["le Soleil","l'étoile Polaire"],"Renvoie la lumière":["la Lune","Vénus"]},"e":"Une étoile brille seule ; une planète ou la Lune renvoie la lumière du Soleil.","a":"Qui est une étoile dans cette liste ?"},
+{"k":"qcm","q":"Comment s'appelle l'ensemble formé par le Soleil et ce qui tourne autour ?","r":"le système solaire","f":["la Voie lactée entière","le système lunaire"],"e":"Le Soleil, les planètes et les autres astres qui tournent autour forment le système solaire.","a":"Le nom vient de l'étoile au centre."},
+{"k":"txt","q":"La planète surnommée la planète rouge : ...","r":["Mars","la planète Mars"],"e":"Son sol contient des oxydes de fer, proches de la rouille.","a":"Elle vient juste après la Terre."}
+],
+[
+{"k":"qcm","q":"Quelle est la plus grosse planète du système solaire ?","r":"Jupiter","f":["Mars","la Terre"],"e":"Jupiter est la plus grosse de toutes.","a":"C'est la cinquième planète à partir du Soleil."},
+{"k":"vf","q":"Les saisons sont dues à la distance Terre-Soleil.","r":false,"e":"C'est l'inclinaison de l'axe de la Terre. La Terre est même un peu plus près du Soleil en janvier.","a":"L'hémisphère Sud a-t-il l'été en même temps que nous ?"},
+{"k":"qcm","q":"Quand c'est l'été en France, c'est la saison en Australie...","r":"l'hiver","f":["l'été","le printemps"],"e":"Les saisons sont inversées entre les deux hémisphères.","a":"L'Australie est de l'autre côté de l'équateur."},
+{"k":"ordre","q":"Les phases de la Lune, à partir de la nouvelle lune.","r":["nouvelle lune","premier quartier","pleine lune","dernier quartier"],"e":"La Lune croît jusqu'à la pleine lune puis décroît.","a":"La pleine lune est au milieu."},
+{"k":"paires","q":"Relie la durée à l'événement.","r":[["24 heures","un tour sur elle-même"],["365 jours","un tour du Soleil"],["29 jours environ","cycle des phases"]],"e":"Le jour, l'année et le mois lunaire sont liés à des mouvements.","a":"L'année est la plus longue."},
+{"k":"txt","q":"La Lune toute ronde et éclairée : c'est la ... lune.","r":["pleine","la pleine"],"e":"La pleine lune montre toute sa face éclairée.","a":"Elle ressemble à un disque entier."}
+],
+[
+{"k":"qcm","q":"Pourquoi fait-il nuit chez nous ?","r":"notre côté tourne à l'opposé du Soleil","f":["le Soleil s'éteint le soir","la Lune cache le Soleil chaque soir"],"e":"La Terre tourne : notre côté ne reçoit plus la lumière du Soleil.","a":"Que fait la Terre en 24 heures ?"},
+{"k":"vf","q":"Vénus est plus proche du Soleil que la Terre.","r":true,"e":"Vénus est la deuxième planète, la Terre la troisième.","a":"Range les quatre premières planètes."},
+{"k":"paires","q":"Relie le nombre à ce qu'il mesure.","r":[["8","planètes du Soleil"],["1","Lune de la Terre"],["12","mois dans une année"]],"e":"Huit planètes, une Lune naturelle et douze mois.","a":"La Terre a-t-elle plusieurs lunes ?"},
+{"k":"mot","q":"Touche les deux planètes géantes de la phrase.","p":"Mars est petite, Jupiter et Saturne sont immenses.","r":["Jupiter","Saturne"],"e":"Jupiter et Saturne sont les deux plus grosses planètes.","a":"Elles sont plus loin que Mars."},
+{"k":"qcm","q":"Une ombre faite par le Soleil est la plus courte...","r":"vers le milieu de la journée","f":["juste après le lever","juste avant le coucher"],"e":"Plus le Soleil est haut, plus l'ombre est courte.","a":"Imagine une lampe placée très haut."},
+{"k":"txt","q":"L'appareil qui grossit les astres lointains : le ...","r":["télescope","un télescope","le télescope"],"e":"Le télescope recueille la lumière et permet de voir des astres lointains.","a":"Les astronomes s'en servent la nuit.","v":"🌌"}
+],
+[
+{"k":"qcm","q":"En été, chez nous, les jours sont...","r":"plus longs","f":["plus courts","toujours de 12 heures"],"e":"Le Soleil monte plus haut et reste plus longtemps.","a":"Quand joue-t-on dehors tard ?"},
+{"k":"vf","q":"Une année dure environ 365 jours et un quart.","r":true,"e":"C'est pourquoi on ajoute un 29 février tous les 4 ans, sauf exceptions.","a":"Pense à l'année bissextile."},
+{"k":"tri","q":"Planète rocheuse ou planète géante ?","r":{"Rocheuse":["Mercure","Vénus","Mars"],"Géante":["Jupiter","Saturne","Uranus"]},"e":"Les quatre planètes proches du Soleil sont rocheuses, les quatre lointaines sont géantes.","a":"Les plus proches du Soleil sont petites."},
+{"k":"qcm","q":"Pourquoi le Soleil semble-t-il se déplacer dans le ciel ?","r":"la Terre tourne sur elle-même","f":["il tourne autour de la Lune","le ciel est une toile qui bouge"],"e":"C'est la rotation de la Terre qui donne cette impression.","a":"Qui est en mouvement ?"},
+{"k":"ordre","q":"Les planètes, de Jupiter vers l'extérieur.","r":["Jupiter","Saturne","Uranus","Neptune"],"e":"Neptune est la plus lointaine des 8 planètes.","a":"Saturne vient après Jupiter."},
+{"k":"txt","q":"La planète la plus proche du Soleil : ...","r":["Mercure","mercure","la planète Mercure"],"e":"Mercure est la plus proche et la plus petite.","a":"Le mot commence par « Mer »."}
+],
+[
+{"k":"qcm","q":"Quelle planète vient juste après Saturne en s'éloignant du Soleil ?","r":"Uranus","f":["Neptune","Jupiter"],"e":"L'ordre est Jupiter, Saturne, Uranus, Neptune.","a":"Neptune est la toute dernière."},
+{"k":"vf","q":"La Lune a la forme d'un croissant : une partie d'elle a disparu.","r":false,"e":"La Lune reste entière ; on ne voit qu'une partie de sa face éclairée.","a":"La Lune peut-elle vraiment être découpée ?","v":"🌙"},
+{"k":"tri","q":"Planète avec ou sans lune naturelle ?","r":{"Au moins une lune":["la Terre","Mars","Jupiter"],"Aucune lune":["Mercure","Vénus"]},"e":"Mercure et Vénus, les plus proches du Soleil, n'ont pas de lune.","a":"Les deux plus proches du Soleil sont seules."},
+{"k":"qcm","q":"Qu'est-ce qu'un satellite artificiel ?","r":"un engin humain qui tourne autour d'un astre","f":["une petite étoile","un nuage très haut"],"e":"Certains satellites servent à la météo ou aux communications.","a":"« Artificiel » veut dire fait par les humains."},
+{"k":"ordre","q":"Les planètes, de la plus lointaine à la plus proche du Soleil.","r":["Neptune","Saturne","Terre","Mercure"],"e":"En revenant vers le Soleil : Neptune, Saturne, la Terre puis Mercure.","a":"Récite la liste puis lis-la à l'envers."},
+{"k":"txt","q":"La ligne imaginaire autour de laquelle la Terre tourne sur elle-même : son ...","r":["axe","un axe","l'axe"],"e":"L'axe passe par les deux pôles et il est penché.","a":"Il traverse le globe d'un pôle à l'autre."}
+],
+[
+{"k":"qcm","q":"Pendant une éclipse de Soleil, qui est entre la Terre et le Soleil ?","r":"la Lune","f":["Mars","Vénus"],"e":"La Lune passe devant le Soleil et le cache en partie ou totalement.","a":"C'est notre voisin le plus proche."},
+{"k":"vf","q":"On peut regarder le Soleil sans protection.","r":false,"e":"C'est très dangereux pour les yeux, même pendant une éclipse.","a":"La lumière est-elle très intense ?","v":"⚠️"},
+{"k":"paires","q":"Relie la planète à sa particularité.","r":[["Mars","la planète rouge"],["Jupiter","la plus grosse"],["Saturne","de grands anneaux"],["Neptune","la plus lointaine"]],"e":"Chaque planète a des traits reconnaissables.","a":"Le rouge vient de la rouille sur le sol."},
+{"k":"qcm","q":"La lumière du Soleil met environ combien de temps pour arriver sur Terre ?","r":"8 minutes","f":["8 secondes","8 jours"],"e":"La lumière parcourt 150 millions de km en un peu plus de 8 minutes.","a":"Plus que quelques secondes, moins d'une heure."},
+{"k":"vf","q":"La Terre est légèrement penchée sur son axe.","r":true,"e":"C'est ce qui explique les saisons.","a":"Regarde un globe."},
+{"k":"txt","q":"La grande famille d'étoiles qui contient le Soleil : la Voie...","r":["lactée","lactee","Lactée"],"e":"Notre galaxie est la Voie lactée.","a":"Le mot fait penser au lait."}
+],
+[
+{"k":"qcm","q":"Pendant une éclipse de Lune, qui fait de l'ombre sur la Lune ?","r":"la Terre","f":["Jupiter","un gros nuage"],"e":"La Terre passe entre le Soleil et la Lune, qui entre dans son ombre.","a":"Qui se place entre le Soleil et la Lune ?"},
+{"k":"vf","q":"Mars met plus de temps que la Terre pour faire le tour du Soleil.","r":true,"e":"Plus loin du Soleil, Mars met près de deux années terrestres.","a":"Compare la longueur des deux trajets."},
+{"k":"paires","q":"Relie l'astre à sa catégorie.","r":[["Soleil","une étoile"],["Neptune","une planète géante"],["Pluton","une planète naine"],["Lune","un satellite naturel"]],"e":"Depuis 2006, Pluton est classée parmi les planètes naines.","a":"Pluton n'est plus comptée avec les huit."},
+{"k":"qcm","q":"En quelle année des humains ont-ils marché pour la première fois sur la Lune ?","r":"1969","f":["1789","2015"],"e":"En juillet 1969, deux astronautes américains ont marché sur la Lune.","a":"C'est à la fin des années 1960."},
+{"k":"mot","q":"Touche les mots qui désignent des étoiles.","p":"La nuit, Sirius scintille tandis que Jupiter luit et le Soleil est couché.","r":["Sirius","Soleil"],"e":"Sirius et le Soleil sont des étoiles ; Jupiter est une planète.","a":"Qui produit sa propre lumière ?"},
+{"k":"txt","q":"La saison en France quand notre hémisphère est le plus penché vers le Soleil :","r":["été","l'été"],"e":"Penchés vers le Soleil, nous recevons ses rayons plus longtemps et plus droit.","a":"C'est la saison des longues journées."}
+],
+[
+{"k":"qcm","q":"Combien de temps environ la Lune met-elle à tourner autour de la Terre ?","r":"27 à 30 jours","f":["24 heures","1 an"],"e":"Environ 27 jours pour un tour, et 29,5 jours pour revenir à la même phase.","a":"C'est proche d'un mois."},
+{"k":"vf","q":"Depuis la Terre, on voit toujours à peu près la même face de la Lune.","r":true,"e":"La Lune fait un tour sur elle-même pendant qu'elle fait un tour de la Terre.","a":"Les taches de la Lune changent-elles ?"},
+{"k":"ordre","q":"Du plus petit au plus grand.","r":["Lune","Terre","Jupiter","Soleil"],"e":"Le Soleil est énormément plus grand que les planètes.","a":"Le Soleil est le géant."},
+{"k":"tri","q":"Dû à la rotation ou à la révolution de la Terre ?","r":{"Rotation (un jour)":["le jour et la nuit","le lever du Soleil"],"Révolution (un an)":["le retour des saisons","la durée d'une année"]},"e":"Tourner sur soi fait le jour ; tourner autour du Soleil fait l'année.","a":"Qui dure 24 heures ?"},
+{"k":"qcm","q":"Dans quel hémisphère est-ce l'été en janvier ?","r":"l'hémisphère Sud","f":["l'hémisphère Nord","le pôle Nord"],"e":"L'été austral se déroule de décembre à mars.","a":"C'est l'inverse de chez nous."},
+{"k":"txt","q":"Le trajet d'un astre autour d'un autre s'appelle une...","r":["orbite","une orbite","l'orbite"],"e":"La Terre suit son orbite autour du Soleil.","a":"Le mot commence par « or »."}
+],
+[
+{"k":"qcm","q":"Quelle planète a la surface la plus chaude ?","r":"Vénus","f":["Mercure","Mars"],"e":"Vénus a une atmosphère épaisse qui retient la chaleur, même si Mercure est plus proche.","a":"La plus proche du Soleil n'est pas forcément la plus chaude."},
+{"k":"vf","q":"La lumière du Soleil met environ une heure pour arriver jusqu'à nous.","r":false,"e":"Elle met un peu plus de 8 minutes.","a":"La lumière va extraordinairement vite."},
+{"k":"ordre","q":"Range ces planètes de la plus petite à la plus grosse.","r":["Mercure","la Terre","Neptune","Jupiter"],"e":"Mercure est la plus petite planète, Jupiter la plus grosse ; Neptune est bien plus grande que la Terre.","a":"Les géantes sont plus grosses que les planètes rocheuses."},
+{"k":"tri","q":"Vrai mouvement ou mouvement apparent ?","r":{"Se produit vraiment":["la Terre tourne","la Lune fait son tour"],"Impression seulement":["le Soleil se déplace","les étoiles défilent"]},"e":"Le ciel semble bouger parce que nous tournons avec la Terre.","a":"Depuis un manège, le décor semble tourner."},
+{"k":"qcm","q":"Entre quelles planètes trouve-t-on surtout la ceinture d'astéroïdes ?","r":"Mars et Jupiter","f":["la Terre et Mars","Saturne et Uranus"],"e":"La ceinture principale se situe entre Mars et Jupiter.","a":"Elle sépare les planètes rocheuses des géantes."},
+{"k":"txt","q":"Il y a une année de 366 jours : on l'appelle année ...","r":["bissextile","une année bissextile"],"e":"On ajoute alors un 29 février pour rattraper le quart de jour de chaque année.","a":"Elle revient le plus souvent tous les 4 ans."}
+]
+]},
+{"id":"energie","titre":"L'énergie","icone":"⚡","lecon":[{"titre":"Les sources","texte":"Le soleil, le vent et l'eau sont des sources renouvelables. Le pétrole, le gaz et le charbon s'épuisent.","exemple":"Éolienne, panneau solaire, barrage."},{"titre":"Conversions","texte":"L'énergie change de forme : mouvement, chaleur, lumière, électricité. Un appareil la convertit.","exemple":"La lampe : électricité vers lumière."},{"titre":"Économiser","texte":"Économiser l'énergie, c'est en utiliser moins pour le même service. Cela protège les ressources.","exemple":"Éteindre en sortant."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle énergie vient du vent ?","r":"l'énergie éolienne","f":["l'énergie solaire","l'énergie du charbon"],"e":"Le vent fait tourner les pales d'une éolienne.","a":"Pense aux grandes hélices.","v":"🌬️"},
+{"k":"vf","q":"Le soleil est une source d'énergie renouvelable.","r":true,"e":"Le Soleil ne s'épuise pas à l'échelle humaine.","a":"Reviendra-t-il demain ?","v":"☀️"},
+{"k":"tri","q":"Renouvelable ou non ?","r":{"Renouvelable":["le vent","le soleil"],"Non renouvelable":["le pétrole","le charbon"]},"e":"Pétrole et charbon mettent des millions d'années à se former.","a":"Qu'est-ce qui s'épuise ?"},
+{"k":"qcm","q":"Que faire en quittant une pièce ?","r":"éteindre la lumière","f":["allumer plus de lampes","laisser tout allumé"],"e":"Cela évite de gaspiller de l'électricité.","a":"Que coûte une lampe allumée pour rien ?"},
+{"k":"vf","q":"Une lampe transforme l'électricité en lumière.","r":true,"e":"Elle produit aussi un peu de chaleur.","a":"Que vois-tu quand elle est allumée ?","v":"💡"},
+{"k":"txt","q":"Le panneau qui capte la lumière du Soleil : le panneau...","r":["solaire","photovoltaïque","solaires"],"e":"Il transforme la lumière en électricité ou en chaleur.","a":"Le mot vient de « soleil »."}
+],
+[
+{"k":"qcm","q":"Quel objet a besoin d'électricité pour fonctionner ?","r":"une télévision","f":["une cuillère","un livre en papier"],"e":"La télévision transforme l'électricité en images et en sons.","a":"Lequel faut-il brancher ?","v":"📺"},
+{"k":"vf","q":"Le vent peut servir à produire de l'électricité.","r":true,"e":"Les éoliennes utilisent le mouvement de l'air.","a":"Pense aux grandes hélices dans les champs."},
+{"k":"qcm","q":"Avec quelle énergie un voilier avance-t-il ?","r":"celle du vent","f":["celle du charbon","celle d'une pile"],"e":"Le vent pousse les voiles et fait avancer le bateau.","a":"Qu'est-ce qui gonfle les voiles ?","v":"⛵"},
+{"k":"paires","q":"Relie l'objet à ce qu'il produit.","r":[["lampe de poche","de la lumière"],["cuisinière","de la chaleur"],["sonnette","du son"]],"e":"Chaque appareil transforme l'énergie en quelque chose d'utile.","a":"Qu'entend-on à la porte ?"},
+{"k":"mot","q":"Touche la source d'énergie naturelle.","p":"Le soleil chauffe notre maison.","r":["soleil"],"e":"Le Soleil apporte de la lumière et de la chaleur.","a":"Qu'est-ce qui brille dans le ciel ?"},
+{"k":"txt","q":"Petit objet qui fournit de l'électricité à une télécommande : la ...","r":["pile","une pile","la pile","batterie"],"e":"La pile produit de l'électricité grâce à une réaction chimique.","a":"On la remplace quand elle est usée.","v":"📺"}
+],
+[
+{"k":"qcm","q":"Laquelle n'est pas renouvelable ?","r":"le gaz naturel","f":["l'énergie du vent","la force de l'eau"],"e":"Le gaz naturel est un combustible fossile limité.","a":"Il vient du sous-sol, formé il y a longtemps."},
+{"k":"paires","q":"Relie l'appareil à la conversion.","r":[["lampe","électricité vers lumière"],["radiateur","électricité vers chaleur"],["ventilateur","vers mouvement"]],"e":"Chaque appareil convertit l'énergie à sa façon.","a":"Lequel tourne ?"},
+{"k":"vf","q":"Un barrage utilise l'énergie de l'eau.","r":true,"e":"L'eau qui tombe fait tourner des turbines.","a":"Qui fait tourner la roue ?"},
+{"k":"tri","q":"Économise ou gaspille ?","r":{"Économise":["fermer la porte du frigo","mettre un pull"],"Gaspille":["eau chaude qui coule","chauffer en aérant"]},"e":"Une porte fermée et un pull gardent la chaleur ou le froid.","a":"Qu'est-ce qui fait tourner le chauffage ?"},
+{"k":"qcm","q":"D'où vient l'électricité d'une pile ?","r":"d'une réaction chimique","f":["du vent à l'intérieur","du soleil stocké liquide"],"e":"La pile contient des substances qui réagissent.","a":"Pense aux produits dans la pile."},
+{"k":"txt","q":"Charbon, pétrole et gaz sont des énergies...","r":["fossiles","fossile"],"e":"Ils viennent de restes d'êtres vivants enfouis il y a des millions d'années.","a":"Le mot fait penser aux fossiles."}
+],
+[
+{"k":"qcm","q":"Laquelle de ces sources est renouvelable ?","r":"la force des rivières","f":["le pétrole","le charbon"],"e":"Les rivières sont sans cesse réalimentées par les pluies.","a":"Qu'est-ce qui revient avec la pluie ?"},
+{"k":"vf","q":"Un sèche-cheveux produit de la chaleur et du mouvement d'air.","r":true,"e":"Une résistance chauffe et un petit moteur souffle l'air.","a":"Que sens-tu quand il marche ?"},
+{"k":"tri","q":"Avec ou sans électricité ?","r":{"Avec électricité":["une machine à laver","un grille-pain"],"Sans électricité":["une trottinette simple","un cerf-volant"]},"e":"Certains objets marchent grâce à nos muscles ou au vent.","a":"Lequel a une prise ?"},
+{"k":"qcm","q":"Qu'est-ce qui fait avancer un vélo sans moteur ?","r":"la force des muscles","f":["la force du pétrole","l'énergie d'une pile"],"e":"En pédalant, tes muscles fournissent l'énergie du mouvement.","a":"Qui travaille quand tu pédales ?","v":"🚲"},
+{"k":"ordre","q":"De l'éolienne à la lampe.","r":["le vent souffle","les pales tournent","le courant est produit","la lampe s'allume"],"e":"Le mouvement de l'air devient électricité, puis lumière.","a":"Tout part de l'air qui bouge."},
+{"k":"txt","q":"Pour économiser l'eau en se brossant les dents, on ferme le ...","r":["robinet","le robinet"],"e":"Fermer le robinet évite de gaspiller de l'eau.","a":"D'où coule l'eau du lavabo ?","v":"🪥"}
+],
+[
+{"k":"qcm","q":"Que transforme une éolienne ?","r":"le mouvement de l'air","f":["la chaleur du sol","la lumière de la Lune"],"e":"L'énergie du vent devient électricité grâce à un alternateur.","a":"Qui fait tourner les pales ?"},
+{"k":"vf","q":"La géothermie utilise la chaleur du sous-sol.","r":true,"e":"« Géo » veut dire terre et « thermie » chaleur.","a":"Pense aux sources d'eau chaude."},
+{"k":"ordre","q":"L'électricité d'un barrage.","r":["l'eau tombe","la turbine tourne","l'alternateur produit","le courant arrive"],"e":"L'eau entraîne la turbine, qui entraîne l'alternateur.","a":"Tout commence par l'eau."},
+{"k":"tri","q":"Quelle forme d'énergie sort surtout ?","r":{"Chaleur":["un four","un fer à repasser"],"Mouvement":["un mixeur","un aspirateur"],"Lumière":["une lampe","un phare"]},"e":"On classe selon l'usage principal.","a":"Qui tourne ? qui chauffe ?"},
+{"k":"qcm","q":"La voiture à essence utilise surtout...","r":"du pétrole","f":["du vent","de l'eau"],"e":"L'essence est fabriquée à partir du pétrole.","a":"On la prend à la pompe."},
+{"k":"txt","q":"L'énergie de l'eau des barrages est dite hydr...","r":["hydraulique","hydroélectrique"],"e":"« Hydro » veut dire eau.","a":"Le mot commence par « hydr »."}
+],
+[
+{"k":"qcm","q":"Dans un radiateur électrique, l'électricité devient surtout...","r":"de la chaleur","f":["du mouvement","du son"],"e":"Le radiateur convertit l'électricité en chaleur.","a":"À quoi sert un radiateur en hiver ?"},
+{"k":"vf","q":"Le charbon se reforme aussi vite qu'on le brûle.","r":false,"e":"Il s'est formé sur des millions d'années : les réserves ne se refont pas à notre échelle.","a":"Combien de temps faut-il pour le refabriquer ?"},
+{"k":"paires","q":"Relie l'énergie à son origine.","r":[["éolienne","l'air en mouvement"],["solaire","la lumière du Soleil"],["géothermique","la chaleur du sous-sol"],["hydraulique","l'eau en mouvement"]],"e":"Les noms rappellent souvent la source utilisée.","a":"« Géo » désigne la Terre."},
+{"k":"tri","q":"Bon geste ou gaspillage ?","r":{"Bon geste":["couvrir la casserole","fermer les volets"],"Gaspillage":["frigo resté ouvert","écran allumé la nuit"]},"e":"Garder la chaleur ou le froid évite de consommer plus.","a":"Qu'est-ce qui laisse l'énergie s'échapper ?"},
+{"k":"qcm","q":"Quand un appareil reste en veille, il...","r":"consomme encore un peu","f":["ne consomme rien du tout","fabrique de l'électricité"],"e":"La veille consomme de l'énergie, même faiblement.","a":"Une petite lumière reste parfois allumée."},
+{"k":"txt","q":"Une source qui se renouvelle naturellement est dite ...","r":["renouvelable","renouvelables"],"e":"Le vent, le Soleil ou l'eau ne s'épuisent pas à notre échelle.","a":"Pense à ce qui revient encore et encore."}
+],
+[
+{"k":"qcm","q":"Le corps humain tire son énergie surtout...","r":"des aliments","f":["du métal","des cailloux"],"e":"Les nutriments libèrent de l'énergie pour les organes.","a":"Pourquoi mange-t-on ?"},
+{"k":"vf","q":"Une fois utilisée, l'énergie disparaît complètement.","r":false,"e":"Elle change de forme, souvent en chaleur, mais ne disparaît pas.","a":"Une lampe chauffe-t-elle ?"},
+{"k":"tri","q":"Renouvelable ou non ?","r":{"Renouvelable":["hydraulique","géothermie","bois bien géré"],"Non renouvelable":["charbon","pétrole","uranium"]},"e":"L'uranium, utilisé dans les centrales nucléaires, n'est pas renouvelable.","a":"Qui se renouvelle vite ?"},
+{"k":"paires","q":"Relie au gain.","r":[["vélo","sans carburant"],["isolation","moins de chauffage"],["lampe LED","moins d'électricité"]],"e":"Ces choix réduisent la consommation.","a":"LED consomment peu."},
+{"k":"qcm","q":"Quelle lampe consomme le moins pour la même lumière ?","r":"la lampe à LED","f":["l'ampoule à filament","la lampe halogène"],"e":"Les LED consomment bien moins d'énergie.","a":"Elles chauffent peu."},
+{"k":"txt","q":"Le centre où l'on produit de l'électricité s'appelle une...","r":["centrale","une centrale","la centrale"],"e":"Il existe des centrales hydrauliques, nucléaires ou thermiques.","a":"Le mot commence par « cent »."}
+],
+[
+{"k":"qcm","q":"Un moteur d'ascenseur transforme l'électricité surtout en...","r":"mouvement","f":["nourriture","pétrole"],"e":"Un moteur électrique fait tourner un axe.","a":"Que fait la cabine quand le moteur marche ?"},
+{"k":"vf","q":"Un panneau photovoltaïque produit de l'électricité à partir de la lumière.","r":true,"e":"Il convertit directement la lumière du Soleil en électricité.","a":"« Photo » veut dire lumière."},
+{"k":"ordre","q":"L'eau chaude d'un chauffe-eau solaire.","r":["le Soleil éclaire","le capteur chauffe","l'eau se réchauffe","on prend sa douche"],"e":"Le capteur transforme le rayonnement du Soleil en chaleur.","a":"La douche arrive à la fin."},
+{"k":"mot","q":"Touche les deux énergies fossiles.","p":"Le pétrole et le gaz viennent du sous-sol, pas le vent.","r":["pétrole","gaz"],"e":"Pétrole et gaz se sont formés à partir d'êtres vivants très anciens.","a":"Lesquels peuvent manquer un jour ?"},
+{"k":"tri","q":"Dans quoi l'électricité est-elle surtout changée ?","r":{"En chaleur":["une plaque de cuisson","un chauffe-biberon"],"En mouvement":["une perceuse","un lave-linge qui essore"]},"e":"On regarde l'effet principal recherché.","a":"Qu'est-ce qui tourne ?"},
+{"k":"txt","q":"L'appareil qui tourne dans le vent et produit de l'électricité : une ...","r":["éolienne","une éolienne","l'éolienne"],"e":"Son nom vient d'Éole, le maître des vents dans les récits grecs.","a":"Elle a souvent trois pales."}
+],
+[
+{"k":"ordre","q":"Conversions dans un vélo à dynamo.","r":["tu manges","tu pédales","la dynamo tourne","la lampe s'allume"],"e":"Aliments, mouvement, électricité puis lumière.","a":"L'énergie commence dans ton repas."},
+{"k":"qcm","q":"Une bouilloire transforme l'électricité en...","r":"chaleur","f":["froid","lumière surtout"],"e":"La résistance chauffe l'eau.","a":"Que ressent ta main près de l'eau ?"},
+{"k":"vf","q":"Le nucléaire est une énergie renouvelable.","r":false,"e":"Il utilise l'uranium, dont les réserves sont limitées.","a":"L'uranium se reforme-t-il vite ?"},
+{"k":"tri","q":"Avantage ou inconvénient du charbon ?","r":{"Inconvénient":["émet du CO2","s'épuise","pollue l'air"],"Avantage":["se stocke bien","brûle par tout temps"]},"e":"Le charbon pollue et réchauffe le climat, mais se stocke facilement.","a":"Que rejette-t-on en le brûlant ?"},
+{"k":"qcm","q":"Quelle source dépend du temps qu'il fait ?","r":"l'énergie éolienne","f":["le pétrole stocké","le charbon stocké"],"e":"Sans vent, une éolienne ne produit rien.","a":"Sans quoi l'hélice s'arrête-t-elle ?"},
+{"k":"txt","q":"Le gaz rejeté en brûlant du charbon, qui réchauffe le climat : le CO...","r":["2","CO2"],"e":"Le dioxyde de carbone est un gaz à effet de serre.","a":"Un chiffre."}
+],
+[
+{"k":"qcm","q":"En France, quelle source produit le plus d'électricité ?","r":"le nucléaire","f":["le charbon","le panneau solaire"],"e":"Les centrales nucléaires fournissent la plus grande part de l'électricité française.","a":"Elle utilise de l'uranium."},
+{"k":"vf","q":"Une lampe qui chauffe beaucoup perd une partie de l'énergie au lieu d'éclairer.","r":true,"e":"La chaleur produite n'est pas la lumière recherchée.","a":"Que demande-t-on à une lampe ?"},
+{"k":"paires","q":"Relie le trajet à la solution sobre.","r":[["500 mètres","à pied"],["quelques kilomètres","à vélo"],["ville à ville","en train"]],"e":"Choisir le moyen adapté fait économiser de l'énergie.","a":"Pour un très court trajet, faut-il un moteur ?"},
+{"k":"qcm","q":"Pourquoi isoler le toit d'une maison ?","r":"pour que la chaleur s'échappe moins","f":["pour produire de l'électricité","pour faire entrer la pluie"],"e":"L'air chaud monte : un toit isolé le retient mieux.","a":"Où va l'air chaud ?"},
+{"k":"tri","q":"Source renouvelable ou fossile ?","r":{"Renouvelable":["la marée","la lumière solaire","le vent marin"],"Fossile":["la houille","le gaz naturel","le gazole"]},"e":"La houille est un charbon et le gazole vient du pétrole.","a":"Qu'est-ce qui sort de gisements souterrains ?"},
+{"k":"txt","q":"L'ouvrage qui retient l'eau d'une rivière pour produire du courant : un ...","r":["barrage","un barrage","le barrage"],"e":"L'eau retenue tombe et fait tourner des turbines.","a":"C'est un grand mur en travers d'une vallée."}
+],
+[
+{"k":"qcm","q":"Quelle maison perd le moins de chaleur ?","r":"la maison bien isolée","f":["la maison aux fenêtres ouvertes","la maison sans toit"],"e":"L'isolation limite les fuites de chaleur.","a":"Que fait un bonnet ?"},
+{"k":"vf","q":"Le bois est une source renouvelable si on replante.","r":true,"e":"Une forêt bien gérée se renouvelle.","a":"Un arbre repousse-t-il ?"},
+{"k":"paires","q":"Relie la source à l'installation.","r":[["vent","éolienne"],["soleil","panneau solaire"],["rivière","barrage"],["sous-sol chaud","géothermie"]],"e":"Chaque source a sa technique de captage.","a":"Le barrage retient l'eau."},
+{"k":"ordre","q":"Formation du pétrole.","r":["êtres vivants anciens","enfouissement","millions d'années","pétrole"],"e":"Des restes d'êtres vivants enfouis se transforment très lentement.","a":"Cela prend énormément de temps."},
+{"k":"qcm","q":"Parmi ces gestes, lequel économise le plus l'eau chaude ?","r":"une douche courte","f":["un grand bain","la douche très longue"],"e":"Une douche courte utilise moins d'eau et d'énergie qu'un bain.","a":"Quel geste utilise le moins d'eau ?"},
+{"k":"txt","q":"La capacité à faire bouger, chauffer ou éclairer : l'...","r":["énergie","l'énergie","energie","une énergie"],"e":"L'énergie permet d'agir et de transformer.","a":"C'est le thème de cette leçon."}
+],
+[
+{"k":"ordre","q":"Les conversions dans une centrale à charbon.","r":["le charbon brûle","l'eau devient vapeur","la turbine tourne","le courant est produit"],"e":"La chaleur crée la vapeur, qui entraîne la turbine et l'alternateur.","a":"Il faut d'abord du feu."},
+{"k":"qcm","q":"Dans une centrale nucléaire, à quoi sert surtout la chaleur produite ?","r":"à faire la vapeur qui entraîne la turbine","f":["à chauffer les nuages","à fabriquer du pétrole"],"e":"La vapeur entraîne une turbine reliée à un alternateur.","a":"Que faut-il faire tourner pour produire du courant ?"},
+{"k":"vf","q":"Un panneau solaire produit autant d'électricité la nuit que le jour.","r":false,"e":"Sans lumière du Soleil, il ne produit presque rien.","a":"De quoi le panneau a-t-il besoin ?"},
+{"k":"paires","q":"Relie la machine à son rôle.","r":[["turbine","tourne sous la poussée"],["alternateur","produit le courant"],["câbles","transportent le courant"]],"e":"La turbine entraîne l'alternateur, puis les lignes distribuent le courant.","a":"Le mot « câble » évoque un long fil."},
+{"k":"mot","q":"Touche les deux formes d'énergie que donne la lampe.","p":"Branchée, cette vieille lampe donne lumière et chaleur au salon.","r":["lumière","chaleur"],"e":"Une ampoule éclaire et chauffe un peu en même temps.","a":"Que voit-on et que sent-on près d'elle ?"},
+{"k":"txt","q":"Au bord de la mer, l'énergie produite grâce aux marées est dite ...","r":["marémotrice","maremotrice"],"e":"Une usine marémotrice utilise la montée et la descente de la mer.","a":"Pense à la mer qui monte et qui descend."}
+]
+]},
+{"id":"vivant","titre":"Cellules et sang","icone":"🔬","lecon":[{"titre":"La cellule","texte":"Tous les êtres vivants sont faits de cellules. Une cellule est très petite : on la voit au microscope.","exemple":"Le corps a des milliards de cellules."},{"titre":"Parenté","texte":"Les espèces changent au cours du temps et sont parentes. Des attributs communs montrent une origine partagée.","exemple":"Tous les vertébrés ont une colonne."},{"titre":"Circulation","texte":"Le cœur pompe le sang dans les vaisseaux. Les artères partent du cœur et les veines y reviennent.","exemple":"Le pouls se sent au poignet."}],"niveaux":[
+[
+{"k":"qcm","q":"Avec quoi observe-t-on une cellule ?","r":"un microscope","f":["une règle","une boussole"],"e":"Les cellules sont trop petites pour être vues à l'œil nu.","a":"Il grossit énormément.","v":"🔬"},
+{"k":"vf","q":"Les êtres vivants sont faits de cellules.","r":true,"e":"La cellule est l'unité de base du vivant.","a":"Qu'ont en commun toi et un chêne ?"},
+{"k":"qcm","q":"Quel organe pompe le sang ?","r":"le cœur","f":["le poumon","le foie"],"e":"Le cœur est un muscle qui fait circuler le sang.","a":"Tu le sens battre.","v":"❤️"},
+{"k":"vf","q":"Le sang circule dans des vaisseaux.","r":true,"e":"Les vaisseaux sont les artères, les veines et les capillaires.","a":"Le sang est-il libre partout ?"},
+{"k":"paires","q":"Relie au milieu de vie.","r":[["truite","rivière"],["dromadaire","désert"],["pic","forêt"]],"e":"Un écosystème réunit des êtres vivants et leur milieu.","a":"Le pic creuse les troncs."},
+{"k":"txt","q":"Le muscle qui pompe le sang : le...","r":["cœur","coeur","le cœur","le coeur"],"e":"Il bat environ 70 à 100 fois par minute chez un enfant au repos.","a":"Il est dans la poitrine."}
+],
+[
+{"k":"qcm","q":"Lequel de ces éléments est un être vivant ?","r":"une coccinelle","f":["une pierre","une chaise en métal"],"e":"La coccinelle naît, se nourrit, grandit et se reproduit.","a":"Lequel peut grandir ?","v":"🐞"},
+{"k":"vf","q":"Un chêne est fait de cellules.","r":true,"e":"Tous les êtres vivants, animaux comme végétaux, sont faits de cellules.","a":"Un arbre est-il vivant ?","v":"🌳"},
+{"k":"qcm","q":"Quel liquide rouge circule dans notre corps ?","r":"le sang","f":["la salive","la sueur"],"e":"Le sang transporte ce dont les organes ont besoin.","a":"On le voit quand on se coupe."},
+{"k":"paires","q":"Relie l'animal à sa nourriture.","r":[["vache","herbe"],["lion","viande"],["écureuil","noisettes"]],"e":"Chaque animal a un régime alimentaire.","a":"Qui grimpe aux arbres avec sa réserve ?"},
+{"k":"mot","q":"Touche le nom de l'organe qui bat.","p":"Quand je cours, mon cœur tape fort.","r":["cœur"],"e":"Le cœur est un muscle qui pompe le sang.","a":"Il se trouve dans la poitrine."},
+{"k":"txt","q":"Le milieu de vie d'un poisson : l'...","r":["eau","l'eau"],"e":"Les poissons respirent le dioxygène dissous dans l'eau grâce à leurs branchies.","a":"Où nage-t-il ?","v":"🐟"}
+],
+[
+{"k":"qcm","q":"Les vaisseaux qui partent du cœur sont les...","r":"artères","f":["veines","nerfs"],"e":"Les artères emportent le sang loin du cœur.","a":"Le mot commence par « art »."},
+{"k":"vf","q":"Les veines ramènent le sang vers le cœur.","r":true,"e":"Elles font le chemin du retour.","a":"C'est le contraire des artères."},
+{"k":"ordre","q":"Le trajet du sang, en partant du cœur.","r":["cœur","artères","organes","veines"],"e":"Le sang part du cœur, va aux organes par les artères et revient par les veines.","a":"On finit par le retour."},
+{"k":"tri","q":"Une cellule ou plusieurs ?","r":{"Une seule cellule":["bactérie","paramécie"],"De nombreuses":["chien","chêne"]},"e":"Certains êtres vivants n'ont qu'une cellule.","a":"Qui est très petit ?"},
+{"k":"qcm","q":"Que transporte le sang vers les organes ?","r":"dioxygène et nutriments","f":["des dents","de la lumière"],"e":"Le sang distribue aussi d'autres substances et emporte des déchets.","a":"Ce dont les organes ont besoin."},
+{"k":"txt","q":"Le battement qu'on sent au poignet s'appelle le...","r":["pouls","le pouls"],"e":"Le pouls traduit le battement du cœur dans les artères.","a":"Le mot commence par « po »."}
+],
+[
+{"k":"qcm","q":"Quelle est la plus petite unité du vivant ?","r":"la cellule","f":["l'organe","le squelette"],"e":"Tout être vivant est formé d'au moins une cellule.","a":"On la voit au microscope."},
+{"k":"vf","q":"Une bactérie est visible facilement à l'œil nu.","r":false,"e":"La plupart des bactéries sont bien trop petites : il faut un microscope.","a":"Vois-tu les microbes sur tes mains ?"},
+{"k":"ordre","q":"La vie d'une grenouille, en partant de l'œuf.","r":["œuf","têtard","jeune grenouille","grenouille adulte"],"e":"Le têtard se transforme peu à peu : c'est une métamorphose.","a":"Les pattes arrivent après la sortie de l'œuf.","v":"🐸"},
+{"k":"tri","q":"Végétal ou animal ?","r":{"Végétal":["fougère","pissenlit"],"Animal":["hérisson","fourmi"]},"e":"Les végétaux fabriquent leur matière avec la lumière ; les animaux se nourrissent d'autres êtres.","a":"Qui se déplace pour manger ?"},
+{"k":"qcm","q":"Comment s'appellent les tuyaux dans lesquels circule le sang ?","r":"les vaisseaux","f":["les tendons","les nerfs"],"e":"Artères, veines et capillaires sont des vaisseaux sanguins.","a":"Les artères en font partie."},
+{"k":"txt","q":"L'ensemble des os qui soutient notre corps : le ...","r":["squelette","le squelette"],"e":"Le squelette soutient le corps et protège des organes.","a":"On le voit sur une radiographie.","v":"🦴"}
+],
+[
+{"k":"qcm","q":"La partie de la cellule qui contient l'information génétique :","r":"le noyau","f":["la membrane","l'eau"],"e":"Le noyau contient l'information héréditaire.","a":"Il est au centre."},
+{"k":"paires","q":"Relie la partie de la cellule à son rôle.","r":[["membrane","entoure la cellule"],["noyau","contient l'ADN"],["cytoplasme","remplit l'intérieur"]],"e":"Ce sont les trois parties principales d'une cellule simple.","a":"La membrane est le bord."},
+{"k":"vf","q":"Les êtres humains descendent des chimpanzés actuels.","r":false,"e":"Humains et chimpanzés ont un ancêtre commun ; l'un ne descend pas de l'autre.","a":"Pense à des cousins."},
+{"k":"tri","q":"Qui mange quoi ?","r":{"Producteurs":["herbe","chêne"],"Consommateurs":["lapin","renard","chouette"]},"e":"Les producteurs fabriquent leur matière ; les consommateurs en mangent d'autres.","a":"Qui fait la photosynthèse ?"},
+{"k":"qcm","q":"Un fossile est...","r":"une trace d'un être ancien","f":["un animal vivant actuel","un nuage de pierre"],"e":"Les fossiles renseignent sur les espèces du passé.","a":"Les dinosaures en ont laissé."},
+{"k":"txt","q":"L'ensemble formé par un milieu et ses êtres vivants : un...","r":["écosystème","ecosysteme","un écosystème","l'écosystème"],"e":"La forêt ou la mare sont des écosystèmes.","a":"Le mot commence par « éco »."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui entoure une cellule et la délimite ?","r":"la membrane","f":["le noyau","le pouls"],"e":"La membrane sépare l'intérieur de la cellule de l'extérieur.","a":"C'est son enveloppe."},
+{"k":"vf","q":"La chauve-souris est plus proche parente de la souris que du pigeon.","r":true,"e":"Chauve-souris et souris ont des poils et des mamelles : ce sont des mammifères.","a":"Compare leurs attributs, pas leur façon de se déplacer.","v":"🦇"},
+{"k":"paires","q":"Relie l'animal à son groupe.","r":[["pigeon","oiseau"],["lézard","reptile"],["salamandre","amphibien"],["chauve-souris","mammifère"]],"e":"On classe d'après les attributs, pas d'après le mode de déplacement.","a":"Voler ne suffit pas pour être un oiseau."},
+{"k":"tri","q":"Avec ou sans colonne vertébrale ?","r":{"Avec":["requin","couleuvre"],"Sans":["araignée","ver de terre"]},"e":"Les vertébrés ont un squelette avec une colonne vertébrale.","a":"Qui possède des os ou un cartilage dans le dos ?"},
+{"k":"mot","q":"Touche les deux êtres qui fabriquent leur matière avec la lumière.","p":"Le pissenlit, le champignon et la fougère poussent près du mur.","r":["pissenlit","fougère"],"e":"Le pissenlit et la fougère sont des végétaux verts ; le champignon se nourrit autrement.","a":"Lesquels ont des feuilles vertes ?"},
+{"k":"txt","q":"Les organes qui font entrer l'air dans notre corps : les ...","r":["poumons","les poumons","poumon"],"e":"Aux poumons, le sang prend du dioxygène.","a":"Ils se gonflent quand tu inspires."}
+],
+[
+{"k":"qcm","q":"Deux animaux partagent beaucoup d'attributs. Cela indique...","r":"qu'ils sont proches parents","f":["qu'ils sont identiques","qu'ils vivent pareil"],"e":"Plus ils partagent d'attributs, plus leur ancêtre commun est récent.","a":"Pense à une famille."},
+{"k":"vf","q":"Les espèces restent toujours exactement identiques.","r":false,"e":"Les espèces évoluent au fil de très longues durées.","a":"Que montrent les fossiles ?"},
+{"k":"ordre","q":"De l'organisme à la cellule : du plus grand au plus petit.","r":["organisme","organe","tissu","cellule"],"e":"Un organisme est fait d'organes, faits de tissus, faits de cellules.","a":"La cellule est la plus petite."},
+{"k":"paires","q":"Relie le changement à l'effet.","r":[["pollution d'une mare","des espèces souffrent"],["plantation de haies","des abris en plus"],["forêt détruite","des habitats perdus"]],"e":"Modifier un milieu agit sur les êtres vivants.","a":"Que donne un abri ?"},
+{"k":"qcm","q":"Quand l'effort augmente, le cœur...","r":"bat plus vite","f":["s'arrête","bat moins fort"],"e":"Les muscles ont besoin de plus de sang.","a":"Que sens-tu après une course ?"},
+{"k":"txt","q":"Les vaisseaux très fins où ont lieu les échanges : les...","r":["capillaires","les capillaires","capillaire"],"e":"Les capillaires permettent les échanges entre sang et organes.","a":"Le mot fait penser aux cheveux fins."}
+],
+[
+{"k":"qcm","q":"Dans la chaîne herbe, lapin, renard, qui mange le lapin ?","r":"le renard","f":["l'herbe","personne"],"e":"Le renard est un prédateur du lapin.","a":"Suis l'ordre de la chaîne."},
+{"k":"vf","q":"Toutes les cellules du corps humain ont la même forme.","r":false,"e":"Les cellules du sang, des muscles ou des nerfs ont des formes adaptées à leur rôle.","a":"Un nerf et un globule font-ils le même travail ?"},
+{"k":"ordre","q":"Une chaîne alimentaire de la mare, à partir du végétal.","r":["algue","têtard","poisson","héron"],"e":"L'algue est mangée par le têtard, lui-même mangé par le poisson, puis par le héron.","a":"Le plus grand chasseur vient à la fin."},
+{"k":"qcm","q":"Quel gaz est plus abondant dans l'air qu'on souffle que dans l'air qu'on inspire ?","r":"du dioxyde de carbone","f":["du dioxygène","de la poussière"],"e":"Le corps rejette du CO2 produit par ses organes.","a":"C'est un déchet transporté par le sang."},
+{"k":"tri","q":"Combien de cellules ont ces êtres vivants ?","r":{"Une seule cellule":["amibe","levure de boulanger"],"Plusieurs cellules":["coquelicot","dauphin"]},"e":"La levure est un champignon microscopique fait d'une seule cellule.","a":"Ceux qu'on voit à l'œil nu en ont des milliards."},
+{"k":"txt","q":"Les restes d'un être ancien conservés dans la roche : un ...","r":["fossile","un fossile"],"e":"Les fossiles montrent que des espèces ont disparu ou changé.","a":"Les ammonites en sont un exemple.","v":"🐚"}
+],
+[
+{"k":"qcm","q":"Dans un écosystème, si les abeilles disparaissent...","r":"des plantes se reproduisent moins","f":["les rochers poussent","rien ne change"],"e":"Les abeilles transportent le pollen d'une fleur à l'autre.","a":"Que fait une abeille sur une fleur ?"},
+{"k":"vf","q":"Le sang rejoint les poumons pour se charger en dioxygène.","r":true,"e":"Aux poumons, le sang prend du dioxygène et rejette du CO2.","a":"Où l'air arrive-t-il ?"},
+{"k":"ordre","q":"La boucle du sang, en partant du côté droit du cœur.","r":["cœur droit","poumons","cœur gauche","organes"],"e":"Le sang part vers les poumons, revient au cœur, puis va aux organes.","a":"Il repasse par le cœur."},
+{"k":"tri","q":"Vertébré ou invertébré ?","r":{"Vertébré":["grenouille","moineau","thon"],"Invertébré":["méduse","escargot","crevette"]},"e":"Les vertébrés ont une colonne vertébrale.","a":"Qui a des os ?"},
+{"k":"qcm","q":"Une chaîne alimentaire montre...","r":"qui mange qui","f":["qui est le plus vieux","qui dort le plus"],"e":"Elle relie les êtres vivants par leur nourriture.","a":"Pense aux flèches."},
+{"k":"txt","q":"L'ancêtre commun et les changements au fil du temps : c'est l'...","r":["évolution","l'évolution","evolution"],"e":"L'évolution explique la parenté entre les espèces.","a":"Le mot commence par « évo »."}
+],
+[
+{"k":"qcm","q":"Quel groupe actuel descend de certains dinosaures ?","r":"les oiseaux","f":["les grenouilles","les poissons"],"e":"Les fossiles montrent que les oiseaux descendent de petits dinosaures à plumes.","a":"Certains dinosaures portaient déjà des plumes."},
+{"k":"vf","q":"Les artères transportent le sang des organes vers le cœur.","r":false,"e":"Les artères partent du cœur ; ce sont les veines qui y ramènent le sang.","a":"Dans quel sens va le sang dans une artère ?"},
+{"k":"paires","q":"Relie au rôle dans l'écosystème.","r":[["herbe","producteur"],["sauterelle","mange les plantes"],["buse","chasse des animaux"]],"e":"Les végétaux sont à la base de la chaîne alimentaire.","a":"Qui fabrique sa matière avec la lumière ?"},
+{"k":"mot","q":"Touche les deux animaux qui sont des mammifères.","p":"Au parc, la loutre nage près du canard et la biche observe la carpe.","r":["loutre","biche"],"e":"La loutre et la biche allaitent leurs petits.","a":"Lesquels ont des poils et donnent du lait ?"},
+{"k":"qcm","q":"Chat et chien ont des squelettes très semblables. Qu'est-ce que cela indique ?","r":"qu'ils ont un ancêtre commun","f":["que le chien vient du chat","qu'ils sont de la même espèce"],"e":"Des attributs communs indiquent une parenté, pas une descendance directe.","a":"Pense à deux cousins."},
+{"k":"txt","q":"Les cellules du sang qui nous défendent : les globules ...","r":["blancs","blanc"],"e":"Les globules blancs combattent les microbes.","a":"Ce ne sont pas les rouges."}
+],
+[
+{"k":"vf","q":"Une cellule peut se diviser pour en donner deux.","r":true,"e":"C'est ainsi que l'on grandit et que les blessures se réparent.","a":"Comment une plaie se referme-t-elle ?"},
+{"k":"qcm","q":"Quelle cellule transporte le dioxygène dans le sang ?","r":"le globule rouge","f":["le globule blanc","la plaquette"],"e":"Le globule rouge contient l'hémoglobine qui fixe le dioxygène.","a":"Sa couleur est celle du sang."},
+{"k":"paires","q":"Relie au rôle.","r":[["globules rouges","dioxygène"],["globules blancs","défense"],["plaquettes","stopper le saignement"]],"e":"Le sang a plusieurs sortes d'éléments.","a":"Qui défend contre les microbes ?"},
+{"k":"tri","q":"Parenté ou pas ?","r":{"Indice de parenté":["même squelette interne","poils et mamelles"],"Pas un indice sûr":["vivre dans l'eau","même couleur"]},"e":"On compare les attributs hérités, pas le milieu ni la couleur.","a":"Ce qui est transmis par les ancêtres."},
+{"k":"qcm","q":"Les êtres vivants ont tous en commun...","r":"d'être faits de cellules","f":["d'avoir des os","d'avoir des feuilles"],"e":"La cellule est l'unité commune à tout le vivant.","a":"La plus petite unité."},
+{"k":"txt","q":"La molécule qui porte l'information génétique : l'...","r":["ADN","l'ADN"],"e":"L'ADN est dans le noyau des cellules.","a":"Trois lettres."}
+],
+[
+{"k":"qcm","q":"Après une course, pourquoi respire-t-on plus vite ?","r":"les muscles ont besoin de plus de dioxygène","f":["le sang s'est arrêté","le cœur ne travaille plus"],"e":"L'effort augmente les besoins : respiration et cœur accélèrent.","a":"De quoi les muscles ont-ils besoin pour travailler ?"},
+{"k":"vf","q":"Une espèce disparue peut être connue grâce à ses fossiles.","r":true,"e":"Les fossiles gardent la trace d'êtres qui n'existent plus aujourd'hui.","a":"Comment connaît-on le mammouth ?","v":"🦣"},
+{"k":"ordre","q":"Le trajet du dioxygène jusqu'à un muscle.","r":["air inspiré","poumons","sang","muscle"],"e":"Le dioxygène passe des poumons au sang, qui le livre aux muscles.","a":"Il faut d'abord respirer."},
+{"k":"tri","q":"Qu'arrive-t-il à une haie coupée ?","r":{"Conséquence probable":["des nids disparaissent","moins d'abris","moins de baies"],"Impossible":["plus de nids","plus d'abris","plus de baies"]},"e":"Détruire un milieu enlève nourriture et refuges.","a":"Que trouvaient les oiseaux dans la haie ?"},
+{"k":"qcm","q":"Si les renards disparaissent d'un pré, que risque-t-il d'arriver ?","r":"les rongeurs deviennent plus nombreux","f":["l'herbe pousse sans fin","le Soleil chauffe moins"],"e":"Sans prédateur, les proies peuvent se multiplier.","a":"Qui le renard chasse-t-il souvent ?"},
+{"k":"txt","q":"Chez l'humain, les échanges avec le sang se font dans des vaisseaux très fins : les ...","r":["capillaires","capillaire","les capillaires"],"e":"Leur paroi très mince laisse passer le dioxygène et les nutriments.","a":"Leur nom évoque la finesse d'un cheveu."}
+]
+]},
+{"id":"terre","titre":"La Terre","icone":"🌋","lecon":[{"titre":"Volcans, séismes","texte":"Un volcan rejette de la lave, des cendres et des gaz. Un séisme est une secousse du sol due à une rupture des roches.","exemple":"La Réunion a un volcan actif."},{"titre":"Cycle de l'eau","texte":"L'eau s'évapore, forme des nuages, retombe en pluie ou en neige et rejoint les rivières et la mer.","exemple":"La pluie alimente les nappes."},{"titre":"Environnement","texte":"Nos gestes agissent sur la nature. Trier, réparer et économiser l'eau la protègent.","exemple":"Ne rien jeter par terre."}],"niveaux":[
+[
+{"k":"qcm","q":"Que rejette un volcan ?","r":"de la lave","f":["de la neige sucrée","des feuilles"],"e":"La lave est de la roche fondue.","a":"Elle est très chaude et rouge.","v":"🌋"},
+{"k":"vf","q":"Un séisme fait trembler le sol.","r":true,"e":"Séisme veut dire tremblement de terre.","a":"Que sens-tu sous tes pieds ?"},
+{"k":"ordre","q":"Le cycle de l'eau, en commençant par l'évaporation.","r":["évaporation","nuages","pluie","rivières et mer"],"e":"L'eau monte, forme des nuages, retombe puis coule.","a":"D'abord l'eau s'envole."},
+{"k":"qcm","q":"Où l'eau de pluie s'infiltre-t-elle ?","r":"dans le sol","f":["dans la Lune","dans le métal"],"e":"Elle rejoint les nappes souterraines.","a":"Sous nos pieds."},
+{"k":"vf","q":"Trier le verre permet de le recycler.","r":true,"e":"Le verre trié est fondu pour fabriquer de nouvelles bouteilles.","a":"Que devient une bouteille mise au conteneur ?"},
+{"k":"txt","q":"Les gouttes qui tombent des nuages :","r":["pluie","la pluie","de la pluie"],"e":"La pluie est l'eau des nuages qui retombe.","a":"On sort le parapluie."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui sort d'un volcan en éruption ?","r":"des cendres","f":["du lait","des bulles de savon"],"e":"Un volcan peut rejeter lave, cendres et gaz.","a":"C'est une poussière grise.","v":"🌋"},
+{"k":"vf","q":"La neige est de l'eau à l'état solide.","r":true,"e":"La neige est faite de cristaux de glace.","a":"Que devient la neige dans ta main ?","v":"❄️"},
+{"k":"qcm","q":"Où met-on une bouteille en verre vide ?","r":"dans le conteneur à verre","f":["dans la rivière","dans le compost"],"e":"Le verre se recycle très bien, et plusieurs fois.","a":"Quel bac accueille les bocaux ?","v":"🍾"},
+{"k":"paires","q":"Relie au paysage.","r":[["volcan","montagne avec cratère"],["océan","grande étendue salée"],["glacier","masse de glace"]],"e":"La Terre présente des paysages très variés.","a":"Lequel est froid et blanc ?"},
+{"k":"mot","q":"Touche ce qui tombe du nuage.","p":"Un gros nuage lâche sa pluie sur le village.","r":["pluie"],"e":"La pluie fait partie du cycle de l'eau.","a":"On ouvre le parapluie contre elle."},
+{"k":"txt","q":"Grande étendue d'eau salée entre les continents : un ...","r":["océan","un océan","l'océan"],"e":"Les océans couvrent environ les deux tiers de la planète.","a":"L'Atlantique en est un.","v":"🌊"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on la roche fondue sous la surface ?","r":"le magma","f":["la lave froide","le sable"],"e":"Magma sous terre, lave quand il sort à la surface.","a":"Le mot commence par « mag »."},
+{"k":"vf","q":"La lave est du magma arrivé à la surface.","r":true,"e":"Le magma change de nom en sortant.","a":"Où est le magma ?"},
+{"k":"paires","q":"Relie au mot.","r":[["magma","sous terre"],["lave","en surface"],["cratère","ouverture du volcan"]],"e":"Ces mots décrivent le volcan.","a":"Le cratère est en haut."},
+{"k":"tri","q":"Trier : quelle poubelle ?","r":{"Verre":["un bocal","une bouteille en verre"],"Papier":["un journal","une enveloppe"]},"e":"Le verre et le papier se recyclent séparément.","a":"Lequel est transparent et dur ?"},
+{"k":"qcm","q":"Que faire si la terre tremble pendant la classe ?","r":"s'abriter sous une table","f":["courir dans l'escalier","se coller aux vitres"],"e":"On se protège sous un meuble solide, loin des fenêtres.","a":"Qu'est-ce qui peut tomber sur toi ?"},
+{"k":"txt","q":"L'eau qui passe à l'état de gaz : l'...","r":["évaporation","l'évaporation","evaporation"],"e":"L'évaporation fait monter l'eau dans l'air.","a":"Le mot commence par « éva »."}
+],
+[
+{"k":"qcm","q":"Que devient l'eau d'une flaque quand le Soleil chauffe ?","r":"de la vapeur invisible","f":["du sable","de la lave"],"e":"L'eau s'évapore et passe dans l'air.","a":"La flaque disparaît peu à peu."},
+{"k":"vf","q":"Un tremblement de terre s'appelle aussi un séisme.","r":true,"e":"Les deux mots désignent la même chose.","a":"Le sol bouge dans les deux cas."},
+{"k":"ordre","q":"De la neige à la rivière.","r":["la neige tombe","elle reste en montagne","elle fond au printemps","l'eau rejoint la rivière"],"e":"La fonte des neiges alimente les cours d'eau.","a":"La neige fond quand il fait plus doux."},
+{"k":"tri","q":"Où jeter ou porter ?","r":{"Compost":["peau de banane","trognon de pomme"],"Point de collecte":["pile usée","vieux téléphone"]},"e":"Les restes végétaux se compostent ; piles et appareils ont des collectes spéciales.","a":"Qu'est-ce qui pourrit naturellement ?"},
+{"k":"qcm","q":"Comment appelle-t-on l'ouverture au sommet d'un volcan ?","r":"le cratère","f":["l'estuaire","le foyer"],"e":"Le cratère est la bouche par où sortent les matières.","a":"C'est un creux en haut de la montagne."},
+{"k":"txt","q":"La roche liquide et brûlante qui coule d'un volcan : la ...","r":["lave","la lave"],"e":"La lave est du magma arrivé en surface.","a":"Elle est rouge orangé et très chaude."}
+],
+[
+{"k":"qcm","q":"Quel appareil enregistre les secousses ?","r":"le sismographe","f":["le thermomètre","la boussole"],"e":"Le sismographe mesure les vibrations du sol.","a":"Le mot commence par « sism »."},
+{"k":"vf","q":"Les plaques de la surface terrestre bougent lentement.","r":true,"e":"Elles bougent de quelques centimètres par an.","a":"C'est la cause de nombreux séismes."},
+{"k":"ordre","q":"Ce qui se passe lors d'un séisme.","r":["les roches subissent des forces","elles cassent","des ondes partent","le sol tremble"],"e":"La rupture libère de l'énergie sous forme d'ondes.","a":"La cassure vient avant les tremblements."},
+{"k":"qcm","q":"Pourquoi les nuages se forment-ils ?","r":"la vapeur se condense en hauteur","f":["la Lune les fabrique","la mer les lance"],"e":"En montant, l'air se refroidit et la vapeur devient gouttelettes.","a":"Il fait plus froid en altitude."},
+{"k":"tri","q":"Protège ou abîme l'environnement ?","r":{"Protège":["réparer un jouet","aller à vélo"],"Abîme":["jeter des piles","laisser couler l'eau"]},"e":"Les piles contiennent des produits polluants : on les rapporte à un point de collecte.","a":"Où vont les piles usées ?"},
+{"k":"txt","q":"L'eau sous la terre s'appelle la nappe...","r":["phréatique","phreatique","souterraine"],"e":"On y puise de l'eau potable.","a":"Le mot commence par « ph »."}
+],
+[
+{"k":"qcm","q":"À quelle température l'eau pure gèle-t-elle ?","r":"0 degré Celsius","f":["50 degrés Celsius","100 degrés Celsius"],"e":"L'eau pure devient solide à 0 °C.","a":"Il fait très froid à cette température."},
+{"k":"vf","q":"Les nuages sont faits de fines gouttelettes d'eau ou de cristaux de glace.","r":true,"e":"Un nuage est un amas de minuscules gouttes ou cristaux.","a":"De quoi la pluie vient-elle ?","v":"☁️"},
+{"k":"paires","q":"Relie le changement d'état à son nom.","r":[["glace vers liquide","fusion"],["liquide vers glace","solidification"],["vapeur vers gouttes","condensation"]],"e":"Ces changements d'état font partie du cycle de l'eau.","a":"« Solide » aide à trouver l'une des paires."},
+{"k":"tri","q":"Phénomène naturel ou action humaine ?","r":{"Naturel":["une éruption","un séisme"],"Humain":["jeter un déchet","planter une haie"]},"e":"Les volcans et les séismes viennent de l'intérieur de la Terre.","a":"Qui peut-on choisir de faire ou non ?"},
+{"k":"qcm","q":"Que faut-il faire si un séisme surprend dehors ?","r":"s'éloigner des bâtiments","f":["se coller à un mur","entrer dans un ascenseur"],"e":"Les tuiles, vitres ou murs peuvent tomber.","a":"D'où pourraient venir des débris ?"},
+{"k":"txt","q":"La grande masse de glace qui avance très lentement en montagne : un ...","r":["glacier","un glacier"],"e":"Un glacier est formé de neige tassée devenue glace : il glisse lentement vers le bas.","a":"Il se forme quand la neige s'entasse d'année en année.","v":"🏔️"}
+],
+[
+{"k":"qcm","q":"Quel volcan se trouve à La Réunion ?","r":"le Piton de la Fournaise","f":["l'Etna","le Vésuve"],"e":"L'Etna et le Vésuve sont en Italie.","a":"C'est l'un des volcans les plus actifs du monde."},
+{"k":"vf","q":"Un volcan peut être endormi pendant longtemps.","r":true,"e":"Certains restent calmes des siècles avant de se réveiller.","a":"Les volcans d'Auvergne crachent-ils aujourd'hui ?"},
+{"k":"paires","q":"Relie au geste utile.","r":[["déchets verts","compost"],["verre","conteneur à verre"],["vêtements usés","collecte textile"]],"e":"Chaque matière a son circuit.","a":"Les épluchures pourrissent."},
+{"k":"qcm","q":"L'eau de la Terre est surtout...","r":"salée, dans les océans","f":["douce, dans les lacs","gelée partout"],"e":"Environ 97 % de l'eau est salée.","a":"Pense à la taille des océans."},
+{"k":"ordre","q":"De la source à la mer.","r":["source","ruisseau","rivière","mer"],"e":"Les cours d'eau grossissent jusqu'à la mer.","a":"Le plus petit vient d'abord."},
+{"k":"txt","q":"Le gaz qu'émettent les voitures et qui réchauffe le climat : le CO...","r":["2","CO2"],"e":"Le dioxyde de carbone est un gaz à effet de serre.","a":"Un chiffre."}
+],
+[
+{"k":"qcm","q":"Dans quelle région de France voit-on la chaîne des Puys ?","r":"en Auvergne","f":["en Bretagne","en Normandie"],"e":"La chaîne des Puys est un alignement d'anciens volcans près de Clermont-Ferrand.","a":"C'est dans le Massif central."},
+{"k":"vf","q":"La plus grande partie de l'eau douce de la Terre est gelée ou souterraine.","r":true,"e":"Glaciers, calottes et nappes en contiennent bien plus que les lacs et rivières.","a":"Pense à l'Antarctique."},
+{"k":"ordre","q":"L'eau du robinet, de la nature à la maison.","r":["pompage de l'eau","traitement en usine","stockage au château d'eau","arrivée au robinet"],"e":"L'eau est captée, rendue potable, stockée puis distribuée.","a":"On la rend potable avant de la stocker."},
+{"k":"mot","q":"Touche les deux gestes qui protègent la nature.","p":"Léo ramasse ses papiers et composte, au lieu de gaspiller.","r":["ramasse","composte"],"e":"Ramasser et composter limitent la pollution et le gaspillage.","a":"Quels verbes sont bons pour l'environnement ?"},
+{"k":"qcm","q":"Où va l'eau sale des maisons reliées au tout-à-l'égout ?","r":"à une station d'épuration","f":["directement au château d'eau","dans les nuages"],"e":"La station nettoie l'eau avant de la rendre à la nature.","a":"Elle doit être nettoyée avant de retrouver la rivière."},
+{"k":"txt","q":"La roche sombre formée par de la lave refroidie, fréquente dans les volcans : le ...","r":["basalte","le basalte"],"e":"Le basalte est une roche volcanique très répandue.","a":"On le voit souvent en colonnes noires."}
+],
+[
+{"k":"qcm","q":"Comment réduire les déchets avant le tri ?","r":"acheter moins emballé","f":["tout brûler au jardin","jeter dans la rivière"],"e":"Le meilleur déchet est celui qu'on ne produit pas.","a":"Comment éviter le déchet ?"},
+{"k":"vf","q":"Brûler des déchets dans son jardin est sans danger.","r":false,"e":"La fumée pollue et c'est interdit.","a":"La fumée est-elle bonne à respirer ?"},
+{"k":"tri","q":"Ça va avec le volcan ou avec le séisme ?","r":{"Volcan":["lave","cratère"],"Séisme":["épicentre","sismographe"]},"e":"L'épicentre est le point en surface au-dessus du début du séisme.","a":"Qui crache de la roche ?"},
+{"k":"qcm","q":"L'épicentre d'un séisme est...","r":"le point en surface au-dessus","f":["le sommet du volcan","le fond de la mer seulement"],"e":"Le foyer est en profondeur, l'épicentre juste au-dessus.","a":"Le mot contient « centre »."},
+{"k":"paires","q":"Relie le milieu à ce qu'on protège.","r":[["océan","poissons"],["forêt","oiseaux et arbres"],["sol","vers et cultures"]],"e":"Chaque milieu abrite des êtres vivants.","a":"Les vers vivent sous terre."},
+{"k":"txt","q":"Le point de départ d'un séisme en profondeur : le...","r":["foyer","le foyer"],"e":"Le foyer est le lieu de la rupture des roches.","a":"Comme le foyer d'un feu."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui peut provoquer un tsunami ?","r":"un séisme sous la mer","f":["une petite averse","une pleine lune ordinaire"],"e":"Un séisme sous-marin peut soulever brusquement une grande masse d'eau.","a":"Il faut un grand choc au fond de l'eau."},
+{"k":"vf","q":"On sait prévoir le jour et l'heure exacts d'un séisme longtemps à l'avance.","r":false,"e":"On connaît les zones à risque, mais pas le moment précis.","a":"Peut-on voir les roches casser à l'avance ?"},
+{"k":"paires","q":"Relie le risque à la protection.","r":[["séisme","bâtiments renforcés"],["inondation","monter à l'étage"],["pluie de cendres","se protéger le nez"]],"e":"Chaque risque a des consignes adaptées.","a":"Que fait-on quand l'eau monte ?"},
+{"k":"tri","q":"Cela pollue l'eau ou la protège ?","r":{"Pollue":["verser de l'huile","jeter de la peinture"],"Protège":["porter à la déchèterie","moins de produits"]},"e":"Les produits versés dans l'évier ou au sol peuvent atteindre les rivières.","a":"Qu'est-ce qui finit dans les canalisations ?"},
+{"k":"qcm","q":"Quelle ville romaine a été ensevelie par le Vésuve en l'an 79 ?","r":"Pompéi","f":["Athènes","Marseille"],"e":"Pompéi a été recouverte de cendres et de pierres volcaniques.","a":"Elle se trouve près de Naples."},
+{"k":"txt","q":"La vapeur d'eau qui redevient liquide : c'est la ...","r":["condensation","la condensation"],"e":"En se refroidissant, la vapeur forme des gouttelettes.","a":"C'est la buée sur un verre froid."}
+],
+[
+{"k":"ordre","q":"Histoire d'une éruption.","r":["le magma monte","la pression augmente","le volcan érupte","la lave refroidit"],"e":"Le magma monte, la pression augmente, puis la lave sort et devient roche.","a":"La lave durcit à la fin."},
+{"k":"qcm","q":"Quand la lave refroidit, elle devient...","r":"de la roche","f":["de l'eau douce","du plastique"],"e":"Le basalte est une roche formée de lave refroidie.","a":"Que se passe-t-il en durcissant ?"},
+{"k":"vf","q":"L'eau que nous buvons a été recyclée par la nature pendant très longtemps.","r":true,"e":"Elle circule sans cesse dans le cycle de l'eau.","a":"L'eau disparaît-elle ?"},
+{"k":"tri","q":"État de l'eau dans le cycle.","r":{"Gaz":["vapeur d'eau"],"Liquide":["pluie","rivière"],"Solide":["neige","glacier"]},"e":"L'eau passe par les trois états dans la nature.","a":"Le glacier est-il dur ?"},
+{"k":"qcm","q":"Le réchauffement climatique fait surtout...","r":"fondre des glaces et monter la mer","f":["geler la mer","disparaître la gravité"],"e":"La fonte des glaces continentales et la dilatation de l'eau font monter la mer.","a":"Que fait la chaleur sur la glace ?"},
+{"k":"txt","q":"L'eau qu'on peut boire sans risque est dite...","r":["potable"],"e":"L'eau potable a été contrôlée et traitée.","a":"Le mot commence par « po »."}
+],
+[
+{"k":"ordre","q":"Comment se forme une pluie à partir de la mer.","r":["le Soleil chauffe la mer","l'eau s'évapore","la vapeur se condense","la pluie tombe"],"e":"La chaleur du Soleil fait tourner tout le cycle de l'eau.","a":"La chaleur agit en premier."},
+{"k":"qcm","q":"Où se produisent la plupart des séismes et des volcans ?","r":"près des limites des plaques","f":["au centre des déserts","seulement aux pôles"],"e":"Les plaques s'écartent ou se rapprochent, ce qui crée tensions et magma.","a":"La surface terrestre est découpée en grands morceaux."},
+{"k":"vf","q":"Il y a moins d'eau douce disponible que d'eau salée sur Terre.","r":true,"e":"L'eau douce ne représente qu'environ 3 % de l'eau de la planète.","a":"Compare la taille des océans et des lacs."},
+{"k":"mot","q":"Touche les mots qui désignent l'eau à l'état solide.","p":"Sur le sommet, la glace et la neige brillent sous la brume.","r":["glace","neige"],"e":"Glace et neige sont solides ; la brume est faite de gouttelettes.","a":"Lesquels peut-on tenir en boule ou en bloc ?"},
+{"k":"tri","q":"Cela concerne un volcan ou le cycle de l'eau ?","r":{"Volcan":["magma","coulée de lave","cendres"],"Cycle de l'eau":["évaporation","condensation","précipitations"]},"e":"Les précipitations sont la pluie, la neige et la grêle.","a":"Lesquels sont brûlants ?"},
+{"k":"txt","q":"Pluie, neige et grêle sont des ...","r":["précipitations","précipitation","des précipitations"],"e":"On appelle précipitations toute l'eau qui tombe des nuages.","a":"La météo emploie ce mot pour ce qui tombe du ciel."}
+]
+]}
+]}

@@ -1,0 +1,198 @@
+{"classe":"cm1","matiere":"emc","sections":[
+{"id":"citoyen","titre":"Droits et règles","icone":"⚖️","lecon":[{"titre":"Droits de l'enfant","texte":"La Convention des droits de l'enfant de 1989 protège tous les enfants. Ils ont droit à l'école, aux soins et à la protection.","exemple":"Le 20 novembre : journée des droits de l'enfant."},{"titre":"Règles et lois","texte":"Les règles s'appliquent dans un groupe. La loi s'applique à tous dans le pays et elle est votée par le Parlement.","exemple":"Règle de classe, loi du pays."},{"titre":"Laïcité, harcèlement","texte":"La laïcité garantit la liberté de croire ou de ne pas croire. Contre le harcèlement, on parle à un adulte ; le 3018 aide aussi.","exemple":"Le 3018 est gratuit."}],"niveaux":[
+[
+{"k":"qcm","q":"Lequel est un droit de l'enfant ?","r":"être soigné","f":["travailler à l'usine","conduire une voiture"],"e":"Tout enfant a le droit d'être soigné.","a":"Qu'est-ce qui protège sa santé ?"},
+{"k":"vf","q":"La loi s'applique à tout le monde en France.","r":true,"e":"Adultes et enfants sont soumis à la loi.","a":"Y a-t-il des personnes au-dessus de la loi ?"},
+{"k":"qcm","q":"Tu es témoin d'un harcèlement. Que fais-tu ?","r":"j'en parle à un adulte","f":["je regarde sans rien faire","je me moque aussi"],"e":"Se taire laisse le harcèlement continuer. Un adulte peut aider.","a":"Qui peut arrêter cela ?"},
+{"k":"tri","q":"Harcèlement ou pas ?","r":{"Harcèlement":["moqueries répétées","exclure chaque jour"],"Pas harcèlement":["un désaccord une fois","un jeu à deux"]},"e":"Le harcèlement est une violence répétée contre quelqu'un.","a":"Est-ce que ça se répète ?"},
+{"k":"vf","q":"Il est interdit de harceler un camarade.","r":true,"e":"Le harcèlement scolaire est puni par la loi.","a":"Est-ce respectueux ?"},
+{"k":"txt","q":"Le numéro contre le harcèlement :","r":["3018","le 3018"],"e":"Le 3018 est gratuit et aide les enfants et les familles.","a":"Il commence par 30."}
+],
+[
+{"k":"qcm","q":"Quel est un droit pour tous les enfants ?","r":"aller à l'école","f":["voter pour le Président","conduire un bus"],"e":"Chaque enfant a droit à l'instruction.","a":"Où vas-tu pour apprendre à lire ?","v":"🧒"},
+{"k":"vf","q":"Les enfants ont le droit de jouer.","r":true,"e":"Le droit aux loisirs et au jeu fait partie des droits de l'enfant.","a":"Le repos et le jeu comptent-ils pour grandir ?","v":"⚽"},
+{"k":"tri","q":"Droit ou interdit ?","r":{"C'est un droit":["manger à sa faim","avoir un toit"],"C'est interdit":["voler un goûter","taper un voisin"]},"e":"Se nourrir et être logé sont des droits ; voler et frapper sont interdits.","a":"Qu'est-ce qui fait du tort à quelqu'un ?"},
+{"k":"qcm","q":"Un camarade est toujours seul dans la cour. Que peux-tu faire ?","r":"lui proposer de jouer","f":["le montrer du doigt","l'ignorer exprès"],"e":"Inviter quelqu'un l'aide à se sentir à sa place.","a":"Qu'aimerais-tu qu'on fasse pour toi ?","v":"🤝"},
+{"k":"txt","q":"Contre le harcèlement, on en parle à un...","r":["adulte","un adulte"],"e":"Un adulte de confiance peut écouter et agir.","a":"Qui a le pouvoir d'intervenir ?"},
+{"k":"vf","q":"Dans la classe, on peut couper la parole quand on veut.","r":false,"e":"Écouter les autres est une règle qui permet à chacun de s'exprimer.","a":"Que se passe-t-il si tout le monde parle en même temps ?","v":"🗣️"}
+],
+[
+{"k":"qcm","q":"Que garantit la laïcité ?","r":"la liberté de croire ou non","f":["une seule religion obligatoire","interdire toute pensée"],"e":"La laïcité protège la liberté de conscience de chacun.","a":"Chacun peut-il penser ce qu'il veut ?"},
+{"k":"vf","q":"À l'école publique, chaque élève a les mêmes droits quelle que soit sa religion.","r":true,"e":"L'école publique est laïque et accueille tous.","a":"La religion change-t-elle les droits ?"},
+{"k":"paires","q":"Relie le droit à un exemple.","r":[["droit à l'instruction","aller en classe"],["droit à la santé","voir un médecin"],["droit aux loisirs","jouer"]],"e":"Les droits de l'enfant se vivent tous les jours.","a":"Qui soigne ?"},
+{"k":"tri","q":"Règle de classe ou loi ?","r":{"Règle de classe":["lever le doigt","ranger sa case"],"Loi":["ne pas voler","mettre sa ceinture"]},"e":"La loi s'applique à tout le pays ; la règle de classe à un groupe.","a":"Cela vaut-il aussi dans la rue ?"},
+{"k":"qcm","q":"Qui vote les lois en France ?","r":"le Parlement","f":["le boulanger","l'équipe de foot"],"e":"Les députés et les sénateurs votent les lois.","a":"Ce sont des élus."},
+{"k":"txt","q":"Les députés siègent à l'Assemblée...","r":["nationale","Assemblée nationale"],"e":"L'Assemblée nationale vote les lois avec le Sénat.","a":"Ce mot vient de « nation »."}
+],
+[
+{"k":"qcm","q":"En France, l'école publique est ouverte...","r":"à tous les enfants","f":["aux enfants d'une seule religion","seulement aux plus riches"],"e":"L'école publique est laïque, gratuite et accueille chacun.","a":"Faut-il croire quelque chose pour y entrer ?"},
+{"k":"vf","q":"Les règles d’une classe sont des lois votées par le Parlement.","r":false,"e":"Une règle de classe vaut pour un groupe ; la loi, votée par le Parlement, vaut pour tout le pays.","a":"Qui décide des règles dans une classe ?"},
+{"k":"paires","q":"Relie la situation à ce qu'on fait.","r":[["un incendie","appeler les pompiers"],["une dent qui fait mal","voir le dentiste"],["des moqueries répétées","prévenir un adulte"]],"e":"Chaque problème a la bonne personne pour aider.","a":"Qui sait régler chaque problème ?"},
+{"k":"tri","q":"Droit ou devoir de l'élève ?","r":{"Droit":["apprendre","être en sécurité"],"Devoir":["respecter les autres","faire son travail"]},"e":"Un droit est ce qu'on peut attendre ; un devoir est ce qu'on doit faire.","a":"Est-ce qu'on te le doit, ou est-ce à toi de le faire ?"},
+{"k":"txt","q":"La règle qui s'applique à tout le pays s'appelle la...","r":["loi","la loi"],"e":"La loi vaut pour tous, partout en France.","a":"Ce n'est pas seulement une règle de classe."},
+{"k":"qcm","q":"Qui dirige la commune, avec le conseil municipal ?","r":"le maire","f":["le facteur","le directeur d'école"],"e":"Le maire et le conseil municipal s'occupent de la vie de la commune.","a":"On le reconnaît dans les cérémonies à son écharpe tricolore.","v":"🏛️"}
+],
+[
+{"k":"vf","q":"La Convention des droits de l'enfant date de 1989.","r":true,"e":"Adoptée par l'ONU le 20 novembre 1989.","a":"Fin des années 1980."},
+{"k":"qcm","q":"Qui est protégé par cette convention ?","r":"les enfants jusqu'à 18 ans","f":["seulement les bébés","seulement les adultes"],"e":"Est un enfant toute personne de moins de 18 ans.","a":"L'âge de la majorité."},
+{"k":"ordre","q":"On est harcelé et on demande de l'aide. Range les étapes.","r":["le harcèlement commence","l'élève en parle","l'adulte écoute","l'adulte agit"],"e":"L'élève parle, l'adulte l'écoute puis agit pour faire cesser le harcèlement.","a":"Pour aider, un adulte doit d'abord être au courant."},
+{"k":"tri","q":"Aide ou aggrave ?","r":{"Aide":["soutenir la victime","alerter un adulte"],"Aggrave":["partager la moquerie","rire avec les autres"]},"e":"Le témoin peut beaucoup aider.","a":"Qui renforce l'agresseur ?"},
+{"k":"qcm","q":"Peut-on rire d'une photo gênante d'un camarade et la partager ?","r":"non, c'est interdit","f":["oui, si c'est drôle","oui, s'il ne le sait pas"],"e":"Partager une image sans accord peut blesser et est puni.","a":"Aimerais-tu que ce soit toi ?"},
+{"k":"txt","q":"L'organisation qui a adopté la Convention des droits de l'enfant :","r":["ONU","l'ONU"],"e":"L'Organisation des Nations unies regroupe la plupart des pays.","a":"Trois lettres. Elle réunit presque tous les pays."}
+],
+[
+{"k":"qcm","q":"Quelle est la devise de la République française ?","r":"Liberté, Égalité, Fraternité","f":["Travail, Silence, Obéissance","Sport, Santé, Vacances"],"e":"La devise est souvent inscrite sur les mairies et les écoles publiques.","a":"Elle parle de droits et de solidarité.","v":"🇫🇷"},
+{"k":"vf","q":"La loi protège les enfants contre les violences.","r":true,"e":"Frapper ou maltraiter un enfant est interdit.","a":"Un enfant a-t-il droit à la protection ?"},
+{"k":"ordre","q":"Un élève est bousculé chaque jour. Que fait le témoin ?","r":["il remarque que ça se répète","il prévient un adulte","l'adulte intervient"],"e":"Le témoin n'a pas à régler cela seul : il alerte un adulte.","a":"Il faut avoir vu le problème avant d'en parler."},
+{"k":"paires","q":"Relie le symbole à sa description.","r":[["le drapeau","bleu, blanc, rouge"],["la Marseillaise","l'hymne national"],["Marianne","une figure de femme"],["le 14 juillet","la fête nationale"]],"e":"Ce sont des symboles de la République française.","a":"Lequel se chante ?"},
+{"k":"txt","q":"Le droit d'aller à l'école s'appelle le droit à l'...","r":["instruction","éducation","l'instruction","l'éducation"],"e":"Ce droit permet à chaque enfant d'apprendre.","a":"Que reçoit-on en apprenant à lire et à compter ?"},
+{"k":"mot","q":"Touche les deux droits de l'enfant.","p":"Il faut garantir les soins et l'instruction, pas les insultes.","r":["soins","instruction"],"e":"Se soigner et s'instruire sont des droits ; insulter n'en est pas un.","a":"Qu'est-ce qui aide un enfant à grandir ?"}
+],
+[
+{"k":"qcm","q":"De quelle année date la loi de séparation des Églises et de l'État ?","r":"1905","f":["1789","2010"],"e":"La loi de 1905 est à la base de la laïcité.","a":"Début du vingtième siècle."},
+{"k":"vf","q":"Dans une école publique, un enseignant peut imposer sa religion.","r":false,"e":"La neutralité est obligatoire pour les personnels de l'école publique.","a":"L'école est-elle laïque ?"},
+{"k":"paires","q":"Relie au mot.","r":[["règle","dans un groupe"],["loi","pour tout le pays"],["droit","ce qu'on peut faire"],["devoir","ce qu'on doit faire"]],"e":"Ces mots organisent la vie en société.","a":"La loi est la plus générale."},
+{"k":"tri","q":"Droit de l'enfant ou non ?","r":{"Oui":["avoir un nom","être protégé","exprimer son avis"],"Non":["voter aux élections","conduire un camion"]},"e":"Voter et conduire sont réservés aux adultes.","a":"Que ne peut-on faire avant 18 ans ?"},
+{"k":"qcm","q":"Pourquoi des règles en collectivité ?","r":"pour protéger chacun","f":["pour punir au hasard","pour ne plus parler"],"e":"Les règles permettent de vivre ensemble en sécurité.","a":"Que se passerait-il sans règle ?"},
+{"k":"txt","q":"Le principe qui sépare l'État et les religions : la...","r":["laïcité","laicité","laicite","la laïcité"],"e":"La France est une République laïque.","a":"La loi de 1905 la met en place."}
+],
+[
+{"k":"qcm","q":"Qui vote les lois, avec les députés ?","r":"les sénateurs","f":["les policiers","les médecins"],"e":"Le Parlement réunit l'Assemblée nationale et le Sénat.","a":"Le Parlement réunit deux assemblées : quelle est la seconde ?"},
+{"k":"vf","q":"Un enfant peut donner son avis sur les sujets qui le concernent.","r":true,"e":"La Convention des droits de l'enfant reconnaît le droit d'exprimer son avis.","a":"Un enfant a-t-il le droit d'être écouté ?"},
+{"k":"tri","q":"Qui appeler en urgence ?","r":{"Pompiers (18)":["un feu de cuisine","une maison qui fume"],"Police (17)":["un cambriolage","une bagarre dangereuse"]},"e":"Le 18 pour les incendies, le 17 pour les délits et les dangers causés par quelqu'un.","a":"Y a-t-il des flammes, ou une personne qui menace ?"},
+{"k":"qcm","q":"Quel numéro appeler quand un enfant est en danger à la maison ?","r":"119","f":["3018","3000"],"e":"Le 119, Allô Enfance en Danger, est gratuit et répond jour et nuit.","a":"C'est un numéro à trois chiffres.","v":"📞"},
+{"k":"txt","q":"Le principe qui laisse chacun libre de croire ou de ne pas croire est la...","r":["laïcité","la laïcité","laicité","laicite"],"e":"La laïcité protège la liberté de conscience.","a":"L'école publique respecte ce principe."},
+{"k":"paires","q":"Relie la personne à son lieu.","r":[["le maire","la mairie"],["le député","l'Assemblée nationale"],["le juge","le tribunal"]],"e":"Chaque institution a son rôle et son lieu.","a":"Où rend-on la justice ?"}
+],
+[
+{"k":"qcm","q":"Une personne voit du harcèlement. Ne rien dire, c'est...","r":"le laisser continuer","f":["aider la victime","toujours neutre et utile"],"e":"Le silence laisse la victime seule.","a":"La victime est-elle aidée ?"},
+{"k":"vf","q":"Le harcèlement peut se faire aussi par téléphone ou internet.","r":true,"e":"On parle alors de cyberharcèlement. Le 3018 aide aussi.","a":"Les messages blessent-ils aussi ?"},
+{"k":"ordre","q":"Les étapes d'une loi, simplifiées.","r":["une idée est proposée","le Parlement débat","la loi est votée","le Président la promulgue"],"e":"La loi est proposée, débattue, votée puis promulguée.","a":"On vote avant de rendre la loi officielle."},
+{"k":"qcm","q":"Qui fait respecter la loi et juge les conflits ?","r":"la justice","f":["la météo","la cantine"],"e":"Les juges appliquent la loi et tranchent les litiges.","a":"Pense au tribunal."},
+{"k":"tri","q":"Ce que la loi permet ou interdit.","r":{"Permis":["croire en une religion","changer d'avis"],"Interdit":["insulter un croyant","frapper un camarade"]},"e":"La liberté de conscience est protégée ; la violence et insulter ou frapper une personne est interdit.","a":"Qu'est-ce qui fait du mal ?"},
+{"k":"txt","q":"Le texte que tout le monde doit suivre dans un pays : la...","r":["loi","la loi","une loi"],"e":"La loi est votée par le Parlement.","a":"Trois lettres."}
+],
+[
+{"k":"qcm","q":"Un élève est mis à l'écart chaque jour par un groupe. C'est...","r":"du harcèlement","f":["une simple dispute","un jeu normal"],"e":"Des actes répétés qui font souffrir sont du harcèlement, même sans coups.","a":"Est-ce arrivé une fois ou souvent ?"},
+{"k":"vf","q":"Seuls les coups peuvent être du harcèlement.","r":false,"e":"Les mots, les rumeurs ou la mise à l'écart répétés en sont aussi.","a":"Des mots peuvent-ils faire mal longtemps ?"},
+{"k":"ordre","q":"Devant un accident de la route, range les actions.","r":["se mettre à l'abri","alerter un adulte ou le 112","dire où l'on est","attendre les consignes"],"e":"On se protège, on alerte, on donne le lieu et on écoute les secours.","a":"Se mettre soi-même en danger n'aide personne."},
+{"k":"txt","q":"Le numéro d'urgence qui fonctionne dans toute l'Europe est le...","r":["112","le 112"],"e":"Le 112 met en relation avec les secours dans les pays de l'Union européenne.","a":"Il a trois chiffres."},
+{"k":"tri","q":"Liberté respectée ou non ?","r":{"Respectée":["ne pas croire en un dieu","pratiquer sa religion"],"Non respectée":["obliger un ami à prier","se moquer d'une croyance"]},"e":"Chacun est libre de ses convictions, sans contrainte ni moquerie.","a":"La personne a-t-elle le choix ?"},
+{"k":"qcm","q":"À quel âge obtient-on le droit de vote en France ?","r":"18 ans","f":["12 ans","25 ans"],"e":"On vote à partir de la majorité, à 18 ans.","a":"C'est l'âge où l'on devient adulte aux yeux de la loi.","v":"🗳️"}
+],
+[
+{"k":"qcm","q":"Si le harcèlement continue malgré tout, que faire ?","r":"en reparler à d'autres adultes","f":["se taire pour toujours","se venger violemment"],"e":"On insiste : parents, enseignant, directeur, 3018.","a":"Faut-il abandonner ?"},
+{"k":"vf","q":"La violence est une bonne solution pour se défendre d'une moquerie.","r":false,"e":"La violence aggrave la situation. On parle à un adulte.","a":"Règle-t-elle vraiment le problème ?"},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1905","loi de laïcité"],["1989","droits de l'enfant"],["1789","Déclaration des droits"]],"e":"La Déclaration des droits de l'homme et du citoyen date de 1789.","a":"La plus ancienne est liée à la Révolution."},
+{"k":"tri","q":"Qui fait quoi ?","r":{"Parlement":["vote les lois"],"Juge":["tranche un litige"],"Police":["protège et arrête","constate une infraction"]},"e":"Chaque rôle est distinct.","a":"Qui siège à l'Assemblée ?"},
+{"k":"qcm","q":"La liberté d'expression permet-elle d'insulter quelqu'un ?","r":"non","f":["oui, toujours","oui, sur internet"],"e":"La liberté a des limites : les insultes sont punies.","a":"Les autres ont aussi des droits."},
+{"k":"txt","q":"Numéro gratuit contre le harcèlement et le cyberharcèlement :","r":["3018","le 3018"],"e":"Le 3018 traite harcèlement et cyberharcèlement.","a":"Quatre chiffres."}
+],
+[
+{"k":"qcm","q":"Pourquoi une règle de classe ne peut-elle pas autoriser à frapper ?","r":"elle doit respecter la loi","f":["elle est écrite au tableau","elle ne dure qu'une année"],"e":"La loi est au-dessus des règles d'un groupe : aucune règle ne permet la violence.","a":"Entre la loi et une règle de groupe, laquelle l'emporte ?"},
+{"k":"vf","q":"Se moquer en ligne d'un camarade, jour après jour, peut être puni par la loi.","r":true,"e":"Le cyberharcèlement est interdit, comme le harcèlement en face.","a":"La loi s'arrête-t-elle devant un écran ?"},
+{"k":"paires","q":"Relie le numéro à son usage.","r":[["15","urgence médicale"],["17","police"],["18","pompiers"],["119","enfance en danger"]],"e":"Ces numéros sont gratuits : on les compose seulement en cas de besoin réel.","a":"Le SAMU s'occupe des urgences médicales."},
+{"k":"ordre","q":"Range du plus petit groupe au plus grand.","r":["la classe","l'école","la commune","la France"],"e":"La classe fait partie de l'école, l'école est dans une commune, et la commune est en France.","a":"Lequel contient tous les autres ?"},
+{"k":"tri","q":"Droit ou devoir ?","r":{"Droit":["être protégé","se reposer","avoir un nom"],"Devoir":["respecter la loi","ne blesser personne"]},"e":"Les droits vont avec des devoirs envers les autres.","a":"Est-ce quelque chose qu'on reçoit ou qu'on doit ?"},
+{"k":"txt","q":"Dans la devise « Liberté, Égalité, ... », quel est le troisième mot ?","r":["fraternité","la fraternité","fraternite"],"e":"La fraternité invite à s'entraider et à se respecter.","a":"Récite la devise : on la lit sur beaucoup de mairies."}
+]
+]},
+{"id":"internet","titre":"Internet et moi","icone":"💻","lecon":[{"titre":"Données","texte":"Nom, adresse, photo, mot de passe sont des données personnelles. On ne les donne pas à des inconnus en ligne.","exemple":"Mon adresse reste privée."},{"titre":"Vérifier","texte":"Tout ce qu'on lit n'est pas vrai. On regarde qui le dit et on compare avec une autre source fiable.","exemple":"Demander aussi à un adulte."},{"titre":"Écrans et respect","texte":"On limite le temps d'écran et on respecte les autres en ligne comme en face.","exemple":"Pas d'écran juste avant de dormir."}],"niveaux":[
+[
+{"k":"qcm","q":"Que dois-tu garder secret ?","r":"ton mot de passe","f":["la couleur du ciel","le titre d'un livre"],"e":"Le mot de passe protège ton compte. Seuls tes parents peuvent le connaître.","a":"Qui ouvre ton compte avec ?","v":"🔑"},
+{"k":"vf","q":"Tout ce qu'on lit sur internet est vrai.","r":false,"e":"Internet contient aussi des erreurs et des mensonges.","a":"N'importe qui peut-il publier ?"},
+{"k":"qcm","q":"Un inconnu demande ton adresse en ligne. Que fais-tu ?","r":"je refuse et préviens un adulte","f":["je la donne","j'envoie ma photo"],"e":"On ne donne pas d'informations personnelles à un inconnu.","a":"Qui est derrière l'écran ?"},
+{"k":"vf","q":"En ligne, on doit rester poli.","r":true,"e":"Le respect s'applique aussi sur internet.","a":"Les mots écrits peuvent-ils blesser ?"},
+{"k":"tri","q":"À partager ou à garder ?","r":{"À garder privé":["mon adresse","mon mot de passe"],"Sans risque":["mon dessin préféré","mon sport préféré"]},"e":"Adresse et mot de passe sont des données sensibles.","a":"Qu'est-ce qui permet de te trouver ?"},
+{"k":"txt","q":"Le mot secret qui protège un compte : le...","r":["mot de passe"],"e":"Un bon mot de passe est difficile à deviner.","a":"Tu le tapes pour ouvrir ton compte."}
+],
+[
+{"k":"qcm","q":"Laquelle de ces choses est une donnée personnelle ?","r":"ton nom de famille","f":["la couleur d'une pomme","le titre d'une chanson"],"e":"Ton nom permet de savoir qui tu es : on le protège en ligne.","a":"Qu'est-ce qui parle de toi ?","v":"🪪"},
+{"k":"vf","q":"On peut donner son numéro de téléphone à un inconnu sur un jeu.","r":false,"e":"Le numéro de téléphone est une donnée personnelle à garder pour les proches.","a":"Connais-tu vraiment cette personne ?","v":"📱"},
+{"k":"tri","q":"À garder privé ou sans risque ?","r":{"À garder privé":["mon numéro","mon école"],"Sans risque":["ma couleur préférée","mon animal préféré"]},"e":"Le numéro et l'école peuvent aider quelqu'un à te retrouver.","a":"Est-ce que cela permet de te trouver ?"},
+{"k":"qcm","q":"Avant de télécharger un nouveau jeu, que fais-tu ?","r":"je demande à un parent","f":["je clique partout","je donne mon adresse"],"e":"Un adulte vérifie que le jeu convient et qu'il n'y a pas de piège.","a":"Qui peut vérifier avant toi ?","v":"🎮"},
+{"k":"txt","q":"Un surnom qu'on utilise en ligne à la place de son vrai nom est un...","r":["pseudo","un pseudo","pseudonyme","un pseudonyme"],"e":"Un pseudo évite de montrer son identité à tous.","a":"Pense à ce que tu choisis en créant ton personnage de jeu."},
+{"k":"vf","q":"Il faut faire des pauses quand on utilise un écran.","r":true,"e":"Les pauses reposent les yeux et permettent de bouger.","a":"Tes yeux peuvent-ils regarder de près sans fin ?","v":"👀"}
+],
+[
+{"k":"qcm","q":"Quel mot de passe est le plus sûr ?","r":"Kp7!vert-Lune","f":["123456","ton prénom"],"e":"Mélanger lettres, chiffres et symboles rend le mot de passe plus difficile à deviner.","a":"Lequel est difficile à deviner ?"},
+{"k":"vf","q":"On peut publier la photo d'un ami sans son accord.","r":false,"e":"Chacun a un droit à l'image. Il faut l'accord.","a":"La photo est-elle à toi ?"},
+{"k":"tri","q":"Donnée personnelle ou non ?","r":{"Personnelle":["ma date de naissance","ma photo","mon école"],"Non personnelle":["la météo","le nom d'un fleuve"]},"e":"Les données personnelles permettent de t'identifier.","a":"Parle-t-on de toi ?"},
+{"k":"ordre","q":"Vérifier une information.","r":["je lis","je cherche qui l'a écrite","je compare ailleurs","je décide si je le crois"],"e":"On vérifie l'auteur et plusieurs sources avant de croire.","a":"Lire vient en premier."},
+{"k":"qcm","q":"Une page dit « les chats savent voler ». Que fais-tu ?","r":"je doute et je vérifie","f":["je le crois","je le partage vite"],"e":"Une information étonnante doit être vérifiée.","a":"As-tu déjà vu un chat voler ?"},
+{"k":"txt","q":"Avant de croire une information, il faut la...","r":["vérifier","verifier"],"e":"Vérifier évite de propager des erreurs.","a":"Le mot commence par « véri »."}
+],
+[
+{"k":"qcm","q":"Un copain te demande ton mot de passe pour jouer. Que fais-tu ?","r":"je le garde pour moi","f":["je le lui écris","je le dis à voix haute en classe"],"e":"Même à un ami, on ne donne pas son mot de passe. Les parents peuvent le connaître.","a":"Un secret reste-t-il secret si on le partage ?"},
+{"k":"vf","q":"Sur un ordinateur partagé, il faut se déconnecter à la fin.","r":true,"e":"Sinon, la personne suivante pourrait utiliser ton compte.","a":"Que voit la personne qui s'assoit après toi ?","v":"🖥️"},
+{"k":"tri","q":"Mot de passe fragile ou solide ?","r":{"Fragile":["azerty","111111"],"Solide":["Tz9?bleu-Kiwi","R4dis!Nuage7"]},"e":"Les suites de touches ou de chiffres identiques se devinent très vite.","a":"Lesquels quelqu'un trouverait-il en quelques essais ?"},
+{"k":"qcm","q":"Tu veux mettre en ligne la photo de ton cousin. Que fais-tu d'abord ?","r":"je demande son accord et celui d'un parent","f":["je la publie puis je le préviens","je la publie s'il dort"],"e":"L'accord se demande avant : chacun a un droit à l'image.","a":"Est-ce à toi seul de décider ?","v":"📷"},
+{"k":"ordre","q":"Tu veux savoir si une nouvelle est vraie. Range les étapes.","r":["lire la nouvelle","regarder qui la publie","chercher ailleurs","la partager si c'est confirmé"],"e":"On ne partage qu'après avoir vérifié.","a":"Le partage vient en tout dernier."},
+{"k":"paires","q":"Relie au bon réflexe.","r":[["corps engourdi","aller bouger"],["heure de dormir","éteindre l'écran"],["repas en famille","poser le téléphone"]],"e":"Ces habitudes protègent le sommeil et les moments avec les autres.","a":"Quel geste convient à chaque moment ?"}
+],
+[
+{"k":"qcm","q":"Une vidéo demande « partage avant minuit ou malheur ! »","r":"je ne partage pas","f":["je partage à tous","je la regarde dix fois"],"e":"C'est une chaîne : elle joue sur la peur pour se répandre.","a":"Pourquoi presse-t-on les gens ?"},
+{"k":"vf","q":"Ce que l'on publie en ligne peut rester longtemps.","r":true,"e":"Une photo peut être copiée et ressortir des années plus tard.","a":"Peut-on tout effacer ?"},
+{"k":"paires","q":"Relie à la bonne attitude.","r":[["message méchant","je le montre à un adulte"],["inconnu insistant","je le bloque"],["information douteuse","je vérifie"]],"e":"Chaque situation a sa réponse prudente.","a":"Que fais-tu avec un inconnu ?"},
+{"k":"tri","q":"Bonne ou mauvaise habitude d'écran ?","r":{"Bonne":["faire des pauses","éteindre le soir"],"Mauvaise":["écran à table","écran au lit tard"]},"e":"Les pauses et le repos sont essentiels pour le cerveau et les yeux.","a":"Qu'est-ce qui gêne le sommeil ?"},
+{"k":"qcm","q":"Tu reçois une image qui fait peur. Que fais-tu ?","r":"j'en parle à un adulte","f":["je la garde secrète","je la transmets"],"e":"Un adulte peut t'aider et signaler.","a":"Qui peut te rassurer ?"},
+{"k":"txt","q":"L'auteur ou le lieu d'où vient une information : la...","r":["source","la source","une source"],"e":"Vérifier la source aide à juger la fiabilité.","a":"Comme l'origine d'une rivière."}
+],
+[
+{"k":"qcm","q":"Un jeu propose d'acheter des pièces avec de l'argent réel. Que fais-tu ?","r":"je demande à un parent avant tout","f":["je tape le code de la carte","je clique sur « payer » vite"],"e":"Un achat coûte de l'argent réel : seul un adulte peut le décider.","a":"À qui appartient cet argent ?","v":"💰"},
+{"k":"vf","q":"Une personne en ligne peut mentir sur son âge.","r":true,"e":"On ne voit pas qui écrit : un adulte peut se faire passer pour un enfant.","a":"Peux-tu vérifier qui tape le message ?"},
+{"k":"tri","q":"Source fiable ou peu fiable pour un exposé ?","r":{"Fiable":["un livre documentaire","le site d'un musée"],"Peu fiable":["une rumeur de la cour","un message sans auteur"]},"e":"Une source fiable a un auteur connu et compétent.","a":"Sait-on qui a écrit, et s'il connaît le sujet ?"},
+{"k":"mot","q":"Touche les deux données à ne pas donner à un inconnu.","p":"Il demande ton adresse, ton avis sur un film et ta photo.","r":["adresse","photo"],"e":"L'adresse et la photo permettent de t'identifier ; un avis sur un film, beaucoup moins.","a":"Qu'est-ce qui permet de te reconnaître ou de te trouver ?"},
+{"k":"txt","q":"Si un joueur t'insulte sans arrêt, tu peux le signaler et le...","r":["bloquer","le bloquer"],"e":"Bloquer empêche le joueur de te contacter ; ensuite, parles-en à un adulte.","a":"Que faire pour qu'il ne puisse plus t'écrire ?"},
+{"k":"qcm","q":"Que veut souvent une publicité dans une vidéo ?","r":"te donner envie d'acheter","f":["t'aider à faire tes devoirs","te faire dormir"],"e":"La publicité présente un produit sous son meilleur jour pour le vendre.","a":"Qui gagne quelque chose si tu achètes ?"}
+],
+[
+{"k":"qcm","q":"Quelle source est la plus fiable pour un exposé ?","r":"une encyclopédie reconnue","f":["un message anonyme","une publicité"],"e":"Une encyclopédie est rédigée et relue par des spécialistes.","a":"Qui a vérifié le texte ?"},
+{"k":"vf","q":"Une publicité cherche souvent à faire acheter.","r":true,"e":"La publicité veut vendre : elle n'est pas neutre.","a":"Qui paie une publicité ?"},
+{"k":"ordre","q":"Si tu as publié une photo d'un ami sans accord.","r":["je la retire","je m'excuse","la fois d'après, je demande"],"e":"On répare, on s'excuse et on retient la leçon.","a":"On retire d'abord."},
+{"k":"tri","q":"Respect ou manque de respect en ligne ?","r":{"Respect":["répondre calmement","demander avant de poster"],"Manque de respect":["insulter un joueur","humilier un élève"]},"e":"En ligne comme en face, chacun a droit au respect.","a":"Dirais-tu cela en face ?"},
+{"k":"qcm","q":"Un site promet un cadeau si tu donnes ton adresse. Que fais-tu ?","r":"je refuse et demande à un parent","f":["je remplis vite","je donne aussi celle de mes amis"],"e":"Ce genre d'offre peut être un piège pour récupérer des données.","a":"Est-ce vraiment gratuit ?"},
+{"k":"txt","q":"Une fausse information se dit aussi une...","r":["infox","intox","une infox","une intox"],"e":"On appelle aussi cela une « infox ».","a":"Commence par « in »."}
+],
+[
+{"k":"qcm","q":"Une information date de plusieurs années. Que vérifies-tu ?","r":"qu'elle est toujours d'actualité","f":["que la page est colorée","qu'elle a une grande image"],"e":"Une information vraie hier peut avoir changé : on regarde la date.","a":"Les choses changent-elles avec le temps ?","v":"📅"},
+{"k":"vf","q":"Une vidéo vue des millions de fois est forcément vraie.","r":false,"e":"Le nombre de vues montre qu'elle circule, pas qu'elle est exacte.","a":"Être très regardé, est-ce une preuve ?"},
+{"k":"ordre","q":"Tu as reçu un message inquiétant. Range les actions.","r":["ne pas répondre","montrer à un parent","le parent bloque et signale"],"e":"On ne répond pas, on montre à un adulte qui peut agir.","a":"Le parent doit d'abord voir le message."},
+{"k":"tri","q":"Fait ou opinion ?","r":{"Fait":["la Lune tourne","un an a douze mois"],"Opinion":["les maths sont amusantes","ce film est ennuyeux"]},"e":"Un fait se vérifie ; une opinion dépend de la personne.","a":"Tout le monde peut-il penser autrement ?"},
+{"k":"paires","q":"Relie le risque à la protection.","r":[["compte volé","mot de passe secret"],["inconnu curieux","ne rien dévoiler"],["fatigue des yeux","faire une pause"]],"e":"À chaque risque correspond un geste simple.","a":"Quel geste évite chaque problème ?"},
+{"k":"txt","q":"Le numéro qui aide en cas de cyberharcèlement est le...","r":["3018","le 3018"],"e":"Le 3018 est gratuit et peut aider à faire retirer des contenus.","a":"C'est un numéro à quatre chiffres."}
+],
+[
+{"k":"qcm","q":"Deux sites sérieux disent l'inverse. Que fais-tu ?","r":"je cherche une 3e source fiable","f":["je choisis au hasard","je crois le plus coloré"],"e":"On croise les sources avant de conclure.","a":"Comment trancher ?"},
+{"k":"vf","q":"Une photo sur internet peut avoir été modifiée.","r":true,"e":"Des outils permettent de retoucher ou créer des images.","a":"Peut-on tout croire avec ses yeux ?"},
+{"k":"paires","q":"Relie la menace à la protection.","r":[["vol de compte","mot de passe solide"],["message piégé","ne pas cliquer"],["harcèlement","appeler le 3018"]],"e":"Chaque risque a sa parade.","a":"Le 3018 sert à quoi ?"},
+{"k":"tri","q":"Demander l'accord ou non ?","r":{"Accord nécessaire":["photo de ta cousine","vidéo de ton voisin"],"Pas besoin d'accord":["photo d'une fleur","dessin que tu as fait"]},"e":"Les personnes ont un droit à l'image ; les fleurs non.","a":"Qui est sur l'image ?"},
+{"k":"qcm","q":"Pourquoi limiter les écrans le soir ?","r":"ils gênent l'endormissement","f":["ils font pousser les cheveux","ils réchauffent la chambre"],"e":"La lumière et l'excitation retardent le sommeil.","a":"Qu'est-ce qui empêche de dormir ?"},
+{"k":"txt","q":"Il faut couper la connexion avec un message qui harcèle : on peut le...","r":["bloquer","le bloquer","signaler"],"e":"Bloquer et signaler protège, puis on parle à un adulte.","a":"Le mot commence par « blo »."}
+],
+[
+{"k":"qcm","q":"Une page te dit : « Vous avez gagné ! Cliquez ici. » Que fais-tu ?","r":"je ne clique pas et je préviens un adulte","f":["je clique tout de suite","je tape mon mot de passe"],"e":"Un faux cadeau sert souvent à voler des données ou à installer un virus.","a":"Peut-on gagner à un jeu auquel on n'a pas joué ?","v":"🎁"},
+{"k":"vf","q":"Effacer une photo de son téléphone efface aussi les copies des autres.","r":false,"e":"Une photo envoyée peut avoir été enregistrée ailleurs.","a":"Les autres ont-ils leur propre appareil ?"},
+{"k":"tri","q":"Demande l'accord d'un adulte ?","r":{"Oui":["créer un compte","acheter dans un jeu","allumer la webcam"],"Non":["faire une pause","éteindre l'écran"]},"e":"Ce qui expose tes données, ton image ou de l'argent demande un adulte.","a":"Qu'est-ce qui pourrait avoir des conséquences ?"},
+{"k":"qcm","q":"Une amie reçoit des messages méchants chaque soir. Que lui conseilles-tu ?","r":"garder les messages et en parler","f":["répondre par des insultes","tout effacer et se taire"],"e":"Les messages gardés servent de preuves, et un adulte peut agir.","a":"Comment prouver ce qui s'est passé ?"},
+{"k":"txt","q":"Avant de publier la photo de quelqu'un, il faut son...","r":["accord","autorisation","son accord","son autorisation"],"e":"Chacun décide si son image peut être diffusée.","a":"Qu'est-ce qu'on demande à la personne ?"},
+{"k":"mot","q":"Touche les deux mots qui montrent qu'on vérifie.","p":"Zoé compare puis contrôle avant de partager la nouvelle.","r":["compare","contrôle"],"e":"Comparer et contrôler permettent de ne pas propager une erreur.","a":"Quelles actions se font avant de faire circuler ?"}
+],
+[
+{"k":"qcm","q":"Un « ami » en ligne veut te rencontrer. Que fais-tu ?","r":"j'en parle à mes parents","f":["j'y vais en secret","je lui donne mon adresse"],"e":"On ne sait pas qui est derrière l'écran : les parents doivent savoir.","a":"Qui te protège ?"},
+{"k":"vf","q":"Un titre très choquant prouve que l'information est vraie.","r":false,"e":"Les titres chocs cherchent à attirer l'attention, pas à prouver.","a":"Faut-il une preuve ?"},
+{"k":"ordre","q":"Réagir à un cyberharcèlement.","r":["je ne réponds pas","je garde les preuves","j'en parle à un adulte","on signale"],"e":"Ne pas répondre, garder des traces, demander de l'aide et signaler.","a":"On signale à la fin, avec les preuves sous la main."},
+{"k":"tri","q":"Fait ou opinion ?","r":{"Fait":["Paris est en France","l'eau bout à 100 °C"],"Opinion":["le bleu est le plus beau","le foot est le mieux"]},"e":"Un fait se vérifie ; une opinion est un avis personnel.","a":"Peut-on le prouver ?"},
+{"k":"qcm","q":"Cliquer sur un lien reçu d'un inconnu est...","r":"risqué","f":["sans aucun risque","obligatoire"],"e":"Le lien peut installer un virus ou voler des informations.","a":"Sais-tu où il mène ?"},
+{"k":"txt","q":"Ce qui décrit une personne et la distingue : des données...","r":["personnelles","personnelle"],"e":"Les données personnelles doivent être protégées.","a":"Elles concernent une personne."}
+],
+[
+{"k":"qcm","q":"Une image montre un requin dans une rue inondée. Que fais-tu ?","r":"je cherche si l'image est truquée","f":["je la crois puisque je la vois","je l'envoie à toute la classe"],"e":"Des images sont retouchées ou fabriquées : on vérifie avant de croire.","a":"Une image peut-elle tromper ?","v":"🦈"},
+{"k":"vf","q":"Une personne payée pour montrer un produit en vidéo fait de la publicité.","r":true,"e":"Son avis n'est pas neutre, car elle reçoit de l'argent pour en parler.","a":"Donne-t-on le même avis quand on est payé ?"},
+{"k":"ordre","q":"Une photo gênante de toi circule. Range ce qui se passe.","r":["tu la découvres","tu gardes une preuve","un parent la signale","la photo est retirée"],"e":"On garde la preuve avant de signaler, car une photo retirée ne se voit plus.","a":"La preuve doit être gardée avant que l'image disparaisse."},
+{"k":"tri","q":"Geste responsable ou non en ligne ?","r":{"Responsable":["vérifier l'auteur","défendre un camarade","refuser une rumeur"],"Pas responsable":["relayer sans lire","se moquer d'une photo","inventer une nouvelle"]},"e":"En ligne, chacun est responsable de ce qu'il publie et partage.","a":"Est-ce que cela protège ou fait du tort ?"},
+{"k":"paires","q":"Relie la question à ce qu'on vérifie.","r":[["Qui l'a écrit ?","l'auteur"],["Quand ?","la date"],["Qui d'autre le dit ?","le recoupement"],["Pour quoi faire ?","l'intention"]],"e":"Ces questions aident à juger une information.","a":"« Recouper » veut dire comparer plusieurs sources."},
+{"k":"txt","q":"Comment appelle-t-on une fausse nouvelle qui circule de bouche à oreille ?","r":["rumeur","une rumeur","la rumeur","ragot","un ragot"],"e":"Une rumeur se répand sans preuve : mieux vaut ne pas la répéter.","a":"On dit qu'elle « court » dans la cour ou le quartier."}
+]
+]}
+]}

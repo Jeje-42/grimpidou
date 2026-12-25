@@ -1,0 +1,590 @@
+{"classe":"tous","matiere":"allemand","sections":[
+{"id":"bonjour","titre":"Dire bonjour","icone":"👋","lecon":[{"titre":"Saluer","texte":"Pour dire salut, on dit « Hallo ». Pour partir, on dit « Tschüss ».","exemple":"Hallo, Tom! … Tschüss, Tom!"},{"titre":"Être poli","texte":"« Bitte » veut dire s’il te plaît et « danke » veut dire merci. « Ja » c’est oui, « nein » c’est non.","exemple":"Ja, bitte. / Nein, danke."},{"titre":"Se présenter","texte":"Pour dire ton prénom, commence par « Ich heiße ». La lettre ß se prononce comme un s.","exemple":"Ich heiße Léa."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","en":"Hallo","r":"salut","f":["merci","non"],"e":"« Hallo » veut dire salut. Il ressemble à « allô », que l’on dit au téléphone.","a":"On le dit quand on rencontre un copain."},
+{"k":"qcm","q":"Écoute. Que veut dire ce petit mot ?","en":"Ja","r":"oui","f":["non","merci"],"e":"« Ja » veut dire oui. Le j allemand se prononce comme dans « yaourt ».","a":"C’est un mot très court pour répondre à une question."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « non ».","en":"Nein","r":true,"e":"« Nein » veut dire non. Il ressemble au « no » anglais et commence par n comme « non ».","a":"Écoute bien la première lettre."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « bonne nuit ».","en":"Danke","r":false,"e":"« Danke » veut dire merci. Il ressemble à « thank you » en anglais.","a":"C’est un mot de politesse très court."},
+{"k":"paires","q":"Écoute, puis relie chaque mot à son sens.","en":"Hallo. Danke. Nein.","r":[["Hallo","salut"],["Danke","merci"],["Nein","non"]],"e":"Hallo = salut, Danke = merci (comme « thank you »), Nein = non.","a":"Commence par le mot qui ressemble à « allô »."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","en":"Tschüss","r":"salut, à bientôt","f":["s’il te plaît","merci beaucoup"],"e":"« Tschüss » se dit quand on part entre amis. On entend « tchuss ».","a":"On le dit en faisant un signe de la main pour partir."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","en":"Guten Tag","r":"bonjour (en journée)","f":["bonne nuit","à demain"],"e":"« Guten Tag » veut dire bonjour. « Tag » veut dire jour.","a":"On le dit quand on croise quelqu’un dans la journée."},
+{"k":"vf","q":"« Hallo, Lisa! » sert à saluer Lisa.","en":"Hallo, Lisa!","v":"🙋","r":true,"e":"« Hallo » veut dire salut : on salue Lisa.","a":"Regarde le premier mot : tu l’entends souvent entre copains."},
+{"k":"qcm","q":"Tu reçois un cadeau. Que dis-tu ?","v":"🎁","r":"Danke!","f":["Nein!","Gute Nacht!"],"e":"Pour remercier, on dit « Danke! ».","a":"Cherche le mot de politesse qui sert à remercier."},
+{"k":"paires","q":"Relie chaque image au mot qui va avec.","r":[["👋","Hallo"],["🌙","Gute Nacht"],["🎁","Danke"]],"e":"La main salue, la lune annonce la nuit, le cadeau appelle un merci.","a":"Pense d’abord à la lune : que dit-on avant de dormir ?"},
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","en":"Danke schön","r":"merci beaucoup","f":["de rien","au revoir"],"e":"« Danke schön » est un merci plus appuyé : merci beaucoup.","a":"Tu connais le premier mot."},
+{"k":"vf","q":"Quand on s’en va, on peut dire « Tschüss ».","en":"Tschüss","r":true,"e":"« Tschüss » est le salut que l’on dit en partant.","a":"Repense à la leçon : un mot sert à arriver, un autre à partir."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","en":"Guten Morgen","r":"bonjour (le matin)","f":["bonne nuit","au revoir"],"e":"« Morgen » ressemble à « morning » en anglais : c’est le matin.","a":"Le deuxième mot ressemble à un mot anglais : « morning »."},
+{"k":"qcm","q":"Écoute. Quand dit-on cela ?","en":"Gute Nacht","r":"avant d’aller dormir","f":["en se réveillant","pour dire merci"],"e":"« Gute Nacht » veut dire bonne nuit. « Nacht » ressemble à « night » en anglais.","a":"Le deuxième mot ressemble à « night » en anglais."},
+{"k":"paires","q":"Écoute, puis relie chaque mot à son sens.","en":"Ja. Bitte. Tschüss.","r":[["Ja","oui"],["Bitte","s’il te plaît"],["Tschüss","salut (je pars)"]],"e":"Ja = oui, Bitte = s’il te plaît, Tschüss = salut quand on s’en va.","a":"Trouve d’abord le mot le plus court."},
+{"k":"tri","q":"Range : on le dit en arrivant ou en partant ?","en":"Hallo. Tschüss. Guten Morgen. Auf Wiedersehen.","r":{"En arrivant":["Hallo","Guten Morgen"],"En partant":["Tschüss","Auf Wiedersehen"]},"e":"Hallo et Guten Morgen saluent. Tschüss et Auf Wiedersehen disent au revoir.","a":"Pense à « morning » : on le dit quand la journée commence."},
+{"k":"vf","q":"Écoute. Cela veut dire « au revoir ».","en":"Auf Wiedersehen","r":true,"e":"« Auf Wiedersehen » veut dire au revoir, mot à mot « jusqu’à se revoir ».","a":"C’est une longue formule polie."},
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","en":"Guten Abend","r":"bonsoir","f":["bon appétit","bonne nuit"],"e":"« Abend » veut dire soir. On dit « Guten Abend » quand on arrive le soir.","a":"On salue ainsi quand le soleil se couche."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","en":"Bis später","r":"à plus tard","f":["bonjour","s’il te plaît"],"e":"« Bis später » veut dire à plus tard. « Bis » veut dire jusqu’à.","a":"« Bis » veut dire « jusqu’à ». Qu’annonce-t-on quand on parle de plus tard ?"},
+{"k":"paires","q":"Écoute, puis relie chaque expression.","en":"Guten Tag. Danke schön. Bis später.","r":[["Guten Tag","bonjour"],["Danke schön","merci beaucoup"],["Bis später","à plus tard"]],"e":"« Tag » = jour, « Danke » = merci, « Bis » = jusqu’à.","a":"Repère d’abord le mot de merci que tu connais."},
+{"k":"qcm","q":"Tu bouscules quelqu’un sans le faire exprès. Que dis-tu ?","v":"🙇","r":"Entschuldigung!","f":["Guten Morgen!","Bis bald!"],"e":"« Entschuldigung! » veut dire pardon ou excuse-moi.","a":"Les deux autres servent à saluer ou à se quitter."},
+{"k":"vf","q":"« Guten Tag » se dit pour aller se coucher.","en":"Guten Tag","r":false,"e":"« Guten Tag » veut dire bonjour. Au moment de dormir, on dit « Gute Nacht ».","a":"« Tag » veut dire jour."},
+{"k":"tri","q":"Range : un salut ou un merci ?","r":{"Saluer":["Hallo!","Guten Tag!"],"Remercier":["Danke!","Danke schön!"]},"e":"Hallo et Guten Tag saluent. Danke et Danke schön remercient.","a":"Cherche le mot qui veut dire merci."},
+{"k":"qcm","q":"Lis. Que veut dire « Nein, danke. » ?","en":"Nein, danke.","r":"non merci","f":["oui, s’il te plaît","de rien"],"e":"« Nein » veut dire non et « danke » merci.","a":"Traduis les deux mots l’un après l’autre."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette question ?","en":"Wie heißt du?","r":"Comment tu t’appelles ?","f":["Comment vas-tu ?","Quel âge as-tu ?"],"e":"« Wie heißt du? » demande le prénom. « Wie » veut dire comment.","a":"La réponse commence souvent par « Ich heiße »."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Ich heiße Paul.","r":"Je m’appelle Paul.","f":["Je connais Paul.","Au revoir, Paul."],"e":"« Ich heiße » veut dire je m’appelle. « Ich » c’est moi, je.","a":"Le premier mot, « Ich », veut dire « je »."},
+{"k":"qcm","q":"Écoute. Que veut dire cette question ?","en":"Wie geht's?","r":"Comment ça va ?","f":["Comment tu t’appelles ?","Où vas-tu ?"],"e":"« Wie geht’s? » veut dire comment ça va. On répond « Gut, danke! ».","a":"On peut répondre « Gut, danke! » (bien, merci)."},
+{"k":"vf","q":"Écoute. Cette réponse veut dire « Très bien, merci ».","en":"Sehr gut, danke.","r":true,"e":"« Sehr » = très, « gut » = bien (comme « good »), « danke » = merci.","a":"Cherche un mot qui ressemble à « good » en anglais."},
+{"k":"paires","q":"Écoute, puis relie chaque phrase à son sens.","en":"Wie geht's? Mir geht es gut. Wie heißt du?","r":[["Wie geht’s?","Ça va ?"],["Mir geht es gut.","Je vais bien."],["Wie heißt du?","Ton prénom ?"]],"e":"« geht » parle de comment ça va, « heißt » parle du prénom.","a":"« gut » ressemble à « good » : cela va bien."},
+{"k":"mot","q":"Écoute, puis touche le prénom.","en":"Ich heiße Emma.","p":"Ich heiße Emma.","r":["Emma"],"e":"Après « Ich heiße » (je m’appelle) vient le prénom : Emma.","a":"Le prénom vient après « je m’appelle »."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette question ?","en":"Und du?","r":"Et toi ?","f":["Qui est-ce ?","Où es-tu ?"],"e":"« Und du? » veut dire et toi ? On s’en sert pour retourner une question.","a":"C’est une question très courte que l’on renvoie à l’autre."},
+{"k":"paires","q":"Lis et relie chaque phrase à son sens.","en":"Wer bist du? Ich bin Nina. Und du?","r":[["Wer bist du?","Qui es-tu ?"],["Ich bin Nina.","Je suis Nina."],["Und du?","Et toi ?"]],"e":"« Wer » veut dire qui, « ich bin » je suis, « und du » et toi.","a":"Repère d’abord la phrase qui contient un prénom."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Ich bin Jonas.","r":["Ich","bin","Jonas"],"e":"« Ich bin Jonas » veut dire je suis Jonas.","a":"Comme en français : je, puis le verbe, puis le prénom."},
+{"k":"txt","q":"Complète le salut du soir : « Guten ___ ! »","v":"🌆","r":["Abend"],"e":"Le soir, on dit « Guten Abend ».","a":"Tu as déjà entendu ce mot : il veut dire soir."},
+{"k":"qcm","q":"Ta maîtresse s’appelle Madame Weber. Comment la salues-tu poliment ?","v":"👩‍🏫","r":"Guten Tag, Frau Weber!","f":["Tschüss, Herr Weber!","Gute Nacht, Weber!"],"e":"« Frau » veut dire madame et « Herr » monsieur.","a":"Il faut un salut d’arrivée et le mot pour « madame »."},
+{"k":"vf","q":"« Herr Braun » veut dire « Madame Braun ».","en":"Herr Braun","r":false,"e":"« Herr » veut dire monsieur. Madame se dit « Frau ».","a":"Compare avec « Frau », le mot pour une dame."}
+],
+[
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Ich heiße Lena.","r":["Ich","heiße","Lena"],"e":"On dit « Ich heiße Lena » : je, m’appelle, Lena.","a":"Comme en français, commence par « je »."},
+{"k":"txt","q":"Écris « oui » en allemand.","r":["ja"],"e":"Oui se dit « Ja ». Il s’écrit avec un j mais s’entend « ya ».","a":"Deux lettres. Le son « y » s’écrit avec un j."},
+{"k":"txt","q":"Écoute et écris le mot.","en":"Hallo","r":["Hallo"],"e":"« Hallo » prend deux l. En allemand on entend bien le h du début.","a":"Il ressemble à « allô », mais on entend un h soufflé au début."},
+{"k":"qcm","q":"Lis et choisis : comment dit-on « merci » ?","r":"Danke","f":["Bitte","Tschüss"],"e":"Merci se dit « Danke ». « Bitte » sert à demander poliment.","a":"Il ressemble à « thank you » en anglais."},
+{"k":"ordre","q":"Remets la question dans l’ordre : « Comment tu t’appelles ? »","en":"Wie heißt du?","r":["Wie","heißt","du?"],"e":"« Wie heißt du? » : d’abord « Wie » (comment), puis le verbe, puis « du » (tu).","a":"Commence par le mot qui veut dire « comment »."},
+{"k":"vf","q":"« Gute Nacht » se dit le matin en arrivant à l’école.","en":"Gute Nacht","r":false,"e":"« Gute Nacht » veut dire bonne nuit. Le matin, on dit « Guten Morgen ».","a":"Pense à « night » en anglais."}
+],
+[
+{"k":"txt","q":"Écris « bonjour » (dans la journée) en deux mots allemands.","r":["Guten Tag"],"e":"Bonjour se dit « Guten Tag » ; « Tag » veut dire jour.","a":"La formule ressemble à « Guten Morgen », mais elle sert toute la journée."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Auch gut, danke.","r":["Auch","gut,","danke"],"e":"« Auch gut, danke » : bien aussi, merci.","a":"Le mot qui veut dire « aussi » vient en premier."},
+{"k":"qcm","q":"Lis : « Mir geht es nicht gut. » Comment va l’enfant ?","en":"Mir geht es nicht gut.","v":"🤒","r":"il ne va pas bien","f":["il va très bien","il va mieux qu’hier"],"e":"« nicht » sert à dire non : « nicht gut » veut dire pas bien.","a":"Regarde le petit mot placé juste avant « gut »."},
+{"k":"txt","q":"Complète : « Danke ___ ! » (merci beaucoup)","r":["schön","schoen"],"e":"Merci beaucoup se dit « Danke schön ».","a":"Le mot s’écrit avec « sch » et un o à deux points."},
+{"k":"tri","q":"Lis et range : ça va bien ou ça ne va pas ?","r":{"Ça va":["Sehr gut!","Super!"],"Ça ne va pas":["Nicht gut.","Schlecht."]},"e":"« gut » et « super » sont positifs. « nicht gut » et « schlecht » disent que ça va mal.","a":"« nicht » veut dire « ne… pas »."},
+{"k":"mot","q":"Touche les deux mots qui servent à remercier et à demander poliment.","en":"Danke, Tom. Ein Eis, bitte.","r":["Danke","bitte"],"p":"Danke, Tom. Ein Eis, bitte.","e":"« Danke » veut dire merci et « bitte » s’il te plaît.","a":"Ce ne sont ni le prénom ni la chose demandée."}
+],
+[
+{"k":"txt","q":"Écris « non » en allemand.","r":["nein"],"e":"Non se dit « Nein ». Le groupe « ei » se prononce « aï ».","a":"Quatre lettres ; le son « aï » s’écrit ei."},
+{"k":"txt","q":"Complète : « Guten ___ ! » (bonjour, le matin)","r":["Morgen"],"e":"Le matin, on dit « Guten Morgen ». Pense à « morning ».","a":"Le mot ressemble à « morning » en anglais."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Mir geht es gut.","r":["Mir","geht","es","gut"],"e":"« Mir geht es gut » veut dire je vais bien. « gut » ferme la phrase.","a":"Le mot qui veut dire « bien » est à la fin."},
+{"k":"txt","q":"Écris « merci » en allemand.","r":["danke"],"e":"Merci se dit « Danke », proche de « thank you ».","a":"Cinq lettres, la première est un d."},
+{"k":"qcm","q":"Quelqu’un te dit « Danke! ». Que réponds-tu pour dire « de rien » ?","en":"Danke!","r":"Bitte!","f":["Nein!","Gute Nacht!"],"e":"« Bitte » veut dire s’il te plaît, mais aussi « de rien » après un merci.","a":"Ce mot sert aussi à dire « s’il te plaît »."},
+{"k":"paires","q":"Relie la phrase allemande à la phrase française.","en":"Ich heiße Max. Bis bald! Bis morgen!","r":[["Ich heiße Max.","Je m’appelle Max."],["Bis bald!","À bientôt !"],["Bis morgen!","À demain !"]],"e":"« Bis » veut dire jusqu’à. « bald » = bientôt, « morgen » = demain.","a":"Tu connais déjà « Ich heiße »."}
+],
+[
+{"k":"txt","q":"Complète : « Ich ___ Emil. » (je suis Emil)","r":["bin"],"e":"Je suis = ich bin.","a":"C’est le verbe de la réponse à « Wer bist du? »."},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « Bonjour, monsieur Klein ! »","r":["Guten","Tag,","Herr","Klein!"],"e":"« Guten Tag, Herr Klein! » : on salue, puis « Herr » (monsieur) et le nom.","a":"Le salut vient d’abord, puis « monsieur » avant le nom."},
+{"k":"paires","q":"Lis et relie chaque souhait à son sens.","en":"Viel Spaß! Schlaf gut! Gute Reise!","r":[["Viel Spaß!","Amuse-toi bien !"],["Schlaf gut!","Dors bien !"],["Gute Reise!","Bon voyage !"]],"e":"Spaß = amusement, schlafen ≈ to sleep, Reise = voyage.","a":"« Schlaf » ressemble à « sleep » en anglais."},
+{"k":"qcm","q":"C’est l’anniversaire de Lina. Que lui souhaites-tu ?","v":"🎂","r":"Alles Gute zum Geburtstag!","f":["Gute Nacht und bis morgen!","Entschuldigung, Frau Lina!"],"e":"« Alles Gute zum Geburtstag! » veut dire joyeux anniversaire.","a":"Cherche la formule qui contient « gut » et parle d’un jour de fête."},
+{"k":"txt","q":"Écris « à bientôt » en allemand (deux mots).","r":["Bis bald"],"e":"« Bis bald » : jusqu’à bientôt.","a":"Le premier mot veut dire « jusqu’à »."},
+{"k":"vf","q":"On peut répondre « Gern geschehen » quand quelqu’un nous dit merci.","en":"Gern geschehen","r":true,"e":"« Gern geschehen » veut dire « avec plaisir », comme une réponse à « Danke ».","a":"« gern » parle de quelque chose que l’on fait avec plaisir."}
+],
+[
+{"k":"txt","q":"Complète : « Ich ___ Julie. » (je m’appelle)","r":["heiße","heisse"],"e":"Après « Ich », on écrit « heiße ». Le ß se prononce comme un s.","a":"Le mot contient « ei » et une lettre spéciale qui fait « s »."},
+{"k":"txt","q":"Écris « salut » (quand on part) en allemand.","r":["Tschüss","Tschüs","Tschuess","Tschues","Tschau","Ciao"],"e":"On écrit « Tschüss » : tsch se prononce « tch » et ü ressemble au u français.","a":"Il commence par « Tsch » (le son « tch »)."},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Hallo!","Wie heißt du?","Ich heiße Tom.","Tschüss!"],"e":"On salue, on demande le prénom, on répond, puis on dit au revoir.","a":"On commence par saluer et on finit par partir."},
+{"k":"txt","q":"Écris « s’il te plaît » en allemand.","r":["bitte"],"e":"S’il te plaît se dit « Bitte », avec deux t.","a":"Cinq lettres, avec une lettre doublée."},
+{"k":"qcm","q":"Lis. Que demande-t-on avec « Wie alt bist du? » ?","en":"Wie alt bist du?","r":"ton âge","f":["ton prénom","ton adresse"],"e":"« alt » veut dire vieux, comme « old » en anglais : on demande l’âge.","a":"« alt » ressemble à « old » en anglais."},
+{"k":"tri","q":"Range les mots : politesse ou moment de la journée ?","en":"Danke. Bitte. Morgen. Abend.","r":{"Politesse":["Danke","Bitte"],"Moment":["Morgen","Abend"]},"e":"Danke et Bitte sont des mots polis. Morgen (matin) et Abend (soir) sont des moments.","a":"Pense à « Guten … » : deux mots suivent cette formule."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Comment s’appelle la fille ?","t":"Guten Morgen! Ich heiße Sophie. Und du? Bist du Paul?","en":"Guten Morgen! Ich heiße Sophie. Und du? Bist du Paul?","r":"Sophie","f":["Paul","Morgen"],"e":"« Ich heiße Sophie » : elle s’appelle Sophie.","a":"Cherche la phrase qui sert à donner son nom."},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Guten Tag!","Wer bist du?","Ich bin Ida.","Bis bald, Ida!"],"e":"On salue, on demande qui c’est, on répond, puis on se quitte.","a":"Le mot « Bis » sert à se quitter."},
+{"k":"txt","q":"Complète la question : « Wie ___ du? » (Comment tu t’appelles ?)","r":["heißt","heisst"],"e":"Avec « du », on dit « heißt » : Wie heißt du?","a":"C’est le verbe de « Ich heiße », avec une autre terminaison."},
+{"k":"txt","q":"Écris « au revoir » (formule polie, deux mots).","r":["Auf Wiedersehen"],"e":"« Auf Wiedersehen » veut dire au revoir.","a":"C’est la longue formule polie que l’on dit avant de se quitter."},
+{"k":"qcm","q":"Lis : « Wie geht es dir? » Quelle réponse convient ?","en":"Wie geht es dir?","r":"Es geht mir gut, danke.","f":["Ich heiße Gut.","Bis morgen, Frau Gut."],"e":"La question demande comment tu vas : on répond « Es geht mir gut ».","a":"La réponse reprend les mots « geht » de la question."},
+{"k":"tri","q":"Range : on parle à un copain ou à un adulte que l’on ne connaît pas ?","r":{"Copain":["Hallo, Ben!","Tschüss, Mia!"],"Adulte":["Guten Tag, Herr Wolf!","Auf Wiedersehen!"]},"e":"Hallo et Tschüss sont familiers. Guten Tag et Auf Wiedersehen sont plus polis.","a":"Les formules longues sont les plus polies."}
+]
+]},
+{"id":"nombres","titre":"Nombres et couleurs","icone":"🔢","lecon":[{"titre":"Compter jusqu’à 12","texte":"eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Écoute-les comme une comptine.","exemple":"eins, zwei, drei… los! (un, deux, trois… partez !)"},{"titre":"De 13 à 20","texte":"De 13 à 19, on colle « zehn » (dix) après le petit nombre. Onze (elf), douze (zwölf) et vingt (zwanzig) sont à part.","exemple":"drei + zehn = dreizehn (13)"},{"titre":"Les couleurs","texte":"rot, blau, grün, gelb, schwarz, weiß. Plusieurs ressemblent à l’anglais.","exemple":"blau = bleu, grün = vert"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"eins","r":"1","f":["2","8"],"e":"« eins » veut dire un. Il commence par « ein », comme « un » ou « une ».","a":"C’est le tout premier nombre de la comptine."},
+{"k":"qcm","q":"Écoute. Quel chiffre entends-tu ?","en":"drei","r":"3","f":["5","9"],"e":"« drei » veut dire trois. Il ressemble à « three » et à « trois ».","a":"Il ressemble à « three » en anglais."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « rouge ».","en":"rot","r":true,"e":"« rot » veut dire rouge. Il ressemble à « red » et commence par r.","a":"Il commence comme le mot français."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","en":"blau","r":"bleu","f":["rouge","jaune"],"e":"« blau » veut dire bleu, comme « blue ». On entend « bla-ou ».","a":"Il commence par les mêmes lettres que le mot français."},
+{"k":"paires","q":"Écoute, puis relie chaque mot à son chiffre.","en":"eins. zwei. drei.","r":[["eins","1"],["zwei","2"],["drei","3"]],"e":"eins, zwei, drei : un, deux, trois. « zwei » ressemble à « two ».","a":"Récite la comptine dans l’ordre."},
+{"k":"vf","q":"Écoute. Ce nombre est 10.","en":"zwei","r":false,"e":"« zwei » veut dire deux. Dix se dit « zehn ».","a":"Il commence par « zw », comme « two » contient un w."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"zwei","r":"2","f":["3","12"],"e":"« zwei » veut dire deux, comme « two ».","a":"Récite le début de la comptine."},
+{"k":"qcm","q":"Combien vois-tu d’étoiles ?","v":"⭐⭐⭐","r":"drei","f":["eins","zwei"],"e":"Il y a trois étoiles : drei.","a":"Compte les étoiles, puis récite « eins, zwei… »."},
+{"k":"paires","q":"Relie chaque image à sa couleur.","r":[["🍓","rot"],["🍋","gelb"],["🥦","grün"]],"e":"La fraise est rouge (rot), le citron jaune (gelb), le brocoli vert (grün).","a":"« grün » ressemble à « green »."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « quatre ».","en":"vier","r":true,"e":"« vier » veut dire quatre, comme « four ».","a":"Il vient juste après « drei » dans la comptine."},
+{"k":"vf","q":"« blau » est la couleur d’une banane mûre.","en":"blau","v":"🍌","r":false,"e":"« blau » veut dire bleu. Une banane mûre est jaune : « gelb ».","a":"« blau » ressemble à « blue »."},
+{"k":"qcm","q":"Combien vois-tu de ballons ?","v":"🎈🎈","r":"zwei","f":["vier","zehn"],"e":"Il y a deux ballons : zwei.","a":"Compte, puis pense au mot qui ressemble à « two »."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"fünf","r":"5","f":["4","9"],"e":"« fünf » veut dire cinq. Il ressemble à « five » : les deux commencent par f.","a":"Il commence par f, comme « five »."},
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"sechs","r":"6","f":["7","10"],"e":"« sechs » veut dire six. Il ressemble beaucoup à « six ».","a":"Il ressemble au nombre français, mais commence par le son « z »."},
+{"k":"paires","q":"Écoute, puis relie chaque mot à son chiffre.","en":"vier. sieben. acht. neun.","r":[["vier","4"],["sieben","7"],["acht","8"],["neun","9"]],"e":"sieben ressemble à « seven », neun à « nine », vier à « four ».","a":"Cherche les mots proches de l’anglais : « seven », « nine »."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","en":"grün","r":"vert","f":["gris","noir"],"e":"« grün » veut dire vert, comme « green » en anglais.","a":"Il ressemble à « green » en anglais."},
+{"k":"vf","q":"Écoute. Cette couleur est le jaune.","en":"gelb","r":true,"e":"« gelb » veut dire jaune. Au début on entend « guè », à la fin « lp ».","a":"En anglais, cette couleur se dit « yellow » : entends-tu une ressemblance ?"},
+{"k":"tri","q":"Écoute, puis range : nombre ou couleur ?","en":"zehn. rot. acht. blau.","r":{"Nombres":["zehn","acht"],"Couleurs":["rot","blau"]},"e":"zehn = dix et acht = huit. rot = rouge et blau = bleu.","a":"Les nombres se trouvent dans la comptine « eins, zwei, drei… »."}
+],
+[
+{"k":"paires","q":"Écoute, puis relie chaque nombre.","en":"fünf. sechs. sieben.","r":[["fünf","5"],["sechs","6"],["sieben","7"]],"e":"fünf, sechs, sieben : cinq, six, sept.","a":"Récite la comptine à partir de « vier »."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","en":"rosa","v":"🎨","r":"rose","f":["gris","orange"],"e":"« rosa » veut dire rose.","a":"Ce mot sonne presque comme en français."},
+{"k":"qcm","q":"Quelle couleur obtient-on en mélangeant « blau » et « gelb » ?","v":"🎨","r":"grün","f":["rot","schwarz"],"e":"Le bleu et le jaune donnent du vert : grün.","a":"Cherche d’abord la couleur en français."},
+{"k":"paires","q":"Relie chaque image à sa couleur.","r":[["🐘","grau"],["🍫","braun"],["🍆","lila"]],"e":"L’éléphant est gris (grau), le chocolat marron (braun), l’aubergine violette (lila).","a":"« braun » ressemble à « brown »."},
+{"k":"qcm","q":"Lis. Quel est le nombre « neun » ?","en":"neun","r":"9","f":["8","19"],"e":"« neun » veut dire neuf, comme « nine ».","a":"Il ressemble à « nine » en anglais."},
+{"k":"vf","q":"« acht » vient juste après « sieben ».","en":"sieben. acht.","r":true,"e":"sieben, acht : sept, huit.","a":"Récite la comptine à partir de « sieben »."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"zwölf","r":"12","f":["2","11"],"e":"« zwölf » veut dire douze. Il ressemble à « twelve ».","a":"Il ressemble à « twelve » en anglais."},
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"fünfzehn","r":"15","f":["50","5"],"e":"« fünf » (5) + « zehn » (10) = fünfzehn (15).","a":"Tu entends deux nombres collés : lesquels ?"},
+{"k":"paires","q":"Écoute, puis relie chaque couleur.","en":"schwarz. weiß. braun.","r":[["schwarz","noir"],["weiß","blanc"],["braun","marron"]],"e":"weiß ressemble à « white », braun à « brown ». schwarz = noir.","a":"braun et weiß ressemblent à l’anglais."},
+{"k":"ordre","q":"Écoute, puis range du plus petit au plus grand.","en":"zehn. zwei. sechs. vier.","r":["zwei","vier","sechs","zehn"],"e":"zwei = 2, vier = 4, sechs = 6, zehn = 10.","a":"Traduis d’abord chaque mot en chiffre."},
+{"k":"vf","q":"Écoute. Ce nombre est 20.","en":"zwanzig","r":true,"e":"« zwanzig » veut dire vingt. Il ressemble à « twenty » et commence comme « zwei ».","a":"La fin « -zig » sert pour les dizaines."},
+{"k":"mot","q":"Écoute, puis touche le mot qui est une couleur.","en":"Der Ball ist rot.","p":"Der Ball ist rot.","r":["rot"],"e":"« Der Ball ist rot » : le ballon est rouge. La couleur est « rot ».","a":"La couleur arrive après « ist » (est)."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","en":"elf","r":"11","f":["12","1"],"e":"« elf » veut dire onze.","a":"Ce nombre a un nom à part, sans « zehn » dedans. Pense à l’anglais."},
+{"k":"tri","q":"Range : avant ou après six dans la comptine ?","r":{"Avant six":["drei","vier"],"Après six":["neun","acht"]},"e":"drei = 3, vier = 4, neun = 9, acht = 8.","a":"Traduis chaque mot en chiffre."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["eins","vier","fünf","neun"],"e":"1, 4, 5, 9 : eins, vier, fünf, neun.","a":"Écris les chiffres dans ta tête avant de ranger."},
+{"k":"paires","q":"Lis et relie chaque nombre.","en":"dreizehn. vierzehn. achtzehn.","r":[["dreizehn","13"],["vierzehn","14"],["achtzehn","18"]],"e":"Le petit nombre vient avant « zehn » : drei + zehn = 13.","a":"Regarde le début de chaque mot."},
+{"k":"txt","q":"Écris le nombre 2 en allemand.","v":"✌️","r":["zwei"],"e":"2 = zwei.","a":"Il ressemble à « two » ; le son « aï » s’écrit ei."},
+{"k":"qcm","q":"Combien font « vier + vier » ?","v":"➕","r":"acht","f":["sechs","neun"],"e":"4 + 4 = 8, et 8 se dit « acht ».","a":"Calcule en français, puis dis le résultat en allemand."}
+],
+[
+{"k":"txt","q":"Écris le nombre 3 en allemand.","r":["drei"],"e":"3 = drei. Le groupe « ei » se prononce « aï ».","a":"Quatre lettres ; le son « aï » s’écrit ei."},
+{"k":"txt","q":"Écris « rouge » en allemand.","r":["rot"],"v":"🍅","e":"Rouge se dit « rot », proche de « red ».","a":"Trois lettres, commence par r."},
+{"k":"ordre","q":"Remets les nombres dans l’ordre de 1 à 5.","r":["eins","zwei","drei","vier","fünf"],"e":"eins, zwei, drei, vier, fünf : un, deux, trois, quatre, cinq.","a":"Récite la comptine dans ta tête."},
+{"k":"qcm","q":"Combien font « zwei + zwei » ?","en":"zwei plus zwei","r":"vier","f":["drei","fünf"],"v":"➕","e":"2 + 2 = 4, et 4 se dit « vier ».","a":"Calcule en français, puis cherche le mot allemand."},
+{"k":"tri","q":"Lis et range : plus petit que 10, ou plus grand ?","r":{"Plus petit que 10":["sieben","drei"],"Plus grand que 10":["elf","dreizehn"]},"e":"sieben = 7, drei = 3, elf = 11, dreizehn = 13.","a":"Traduis chaque mot en chiffre avant de ranger."},
+{"k":"vf","q":"« weiß » veut dire « noir ».","en":"weiß","r":false,"e":"« weiß » veut dire blanc (comme « white »). Noir se dit « schwarz ».","a":"Il ressemble à « white » en anglais."}
+],
+[
+{"k":"txt","q":"Écris le nombre 1 en comptant : « ___, zwei, drei »","v":"☝️","r":["eins"],"e":"La comptine commence par « eins ».","a":"C’est le mot qui précède « zwei »."},
+{"k":"qcm","q":"Combien font « zehn - drei » ?","v":"➖","r":"sieben","f":["siebzehn","dreizehn"],"e":"10 - 3 = 7, et 7 se dit « sieben ».","a":"Ici on enlève, on n’ajoute pas."},
+{"k":"vf","q":"« dreizehn » est plus grand que « neunzehn ».","en":"dreizehn. neunzehn.","r":false,"e":"dreizehn = 13 et neunzehn = 19 : 13 est plus petit.","a":"Compare les petits nombres placés devant « zehn »."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Der Hund ist braun.","v":"🐶","r":["Der","Hund","ist","braun"],"e":"« Der Hund ist braun » : le chien est marron.","a":"La couleur vient après « ist »."},
+{"k":"txt","q":"Écris « jaune » en allemand.","v":"🐤","r":["gelb"],"e":"Jaune se dit « gelb ».","a":"Il ressemble un peu à « yellow » en anglais."},
+{"k":"mot","q":"Touche les deux couleurs.","en":"Die Blume ist rot und gelb.","v":"🌷","r":["rot","gelb"],"p":"Die Blume ist rot und gelb.","e":"La fleur est rouge et jaune : « rot und gelb ».","a":"« und » veut dire « et » : les couleurs l’entourent."}
+],
+[
+{"k":"txt","q":"Écris le nombre 8 en allemand.","r":["acht"],"e":"8 = acht. Le « ch » se prononce en soufflant au fond de la gorge.","a":"Quatre lettres ; il commence par a."},
+{"k":"txt","q":"Écris « bleu » en allemand.","r":["blau"],"v":"🌊","e":"Bleu se dit « blau », avec « au » prononcé « a-ou ».","a":"Quatre lettres ; les deux premières sont comme en français."},
+{"k":"qcm","q":"Combien font « zehn + sieben » ?","en":"zehn plus sieben","r":"siebzehn","f":["siebzig","sieben"],"e":"17 se dit « siebzehn » : sieben perd « en » devant zehn. « siebzig » veut dire 70.","a":"Pour 13 à 19, la fin du mot est « zehn »."},
+{"k":"txt","q":"Écris le nombre 5 en allemand.","r":["fünf","fuenf"],"e":"5 = fünf. Le ü se prononce comme le u français.","a":"Il commence par f et contient un u avec deux points."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Die Banane ist gelb.","r":["Die","Banane","ist","gelb"],"e":"« Die Banane ist gelb » : la banane est jaune.","a":"La phrase commence par « Die » (la) et finit par la couleur."},
+{"k":"paires","q":"Lis et relie chaque calcul à son résultat.","r":[["drei + drei","sechs"],["zehn + zwei","zwölf"],["vier + fünf","neun"]],"e":"3+3 = sechs (6), 10+2 = zwölf (12), 4+5 = neun (9).","a":"Calcule en chiffres, puis dis le résultat en allemand."}
+],
+[
+{"k":"txt","q":"Écris le nombre 6 en allemand.","r":["sechs"],"e":"6 = sechs.","a":"Il ressemble à « six » en anglais, mais il s’écrit un peu autrement."},
+{"k":"txt","q":"Écris le nombre 10 en allemand.","v":"🔟","r":["zehn"],"e":"10 = zehn. Le z se prononce « ts ».","a":"C’est la fin des nombres de 13 à 19."},
+{"k":"qcm","q":"Comment écrit-on 17 en allemand ?","r":"siebzehn","f":["siebenzehn","siebzig"],"e":"17 = siebzehn : « sieben » perd « en ». « siebzig » veut dire 70.","a":"Le mot « sieben » se raccourcit avant « zehn »."},
+{"k":"paires","q":"Lis et relie chaque calcul à son résultat.","r":[["zehn + fünf","fünfzehn"],["elf - eins","zehn"],["sechs + sechs","zwölf"]],"e":"10+5 = 15, 11-1 = 10, 6+6 = 12.","a":"Fais les calculs en chiffres d’abord."},
+{"k":"txt","q":"Écris « blanc » en allemand.","v":"⛄","r":["weiß","weiss"],"e":"Blanc se dit « weiß ».","a":"Il ressemble à « white » et contient le son « aï »."},
+{"k":"ordre","q":"Range du plus grand au plus petit.","r":["achtzehn","sechzehn","zwölf","sieben","drei"],"e":"18, 16, 12, 7, 3.","a":"Traduis chaque mot en chiffre avant de ranger."}
+],
+[
+{"k":"txt","q":"Écris le nombre 12 en allemand.","r":["zwölf","zwoelf"],"e":"12 = zwölf. Le z se prononce « ts » et ö ressemble à « eu ».","a":"Il commence par « zw » et contient un o avec deux points."},
+{"k":"txt","q":"Écris « vert » en allemand.","r":["grün","gruen"],"v":"🐸","e":"Vert se dit « grün », proche de « green ».","a":"Quatre lettres ; il ressemble à « green »."},
+{"k":"qcm","q":"Comment écrit-on 16 en allemand ?","r":"sechzehn","f":["sechszehn","sechzig"],"e":"16 = sechzehn : « sechs » perd son s. « sechzig » veut dire 60.","a":"De 13 à 19 on finit par « zehn » ; une lettre disparaît ici."},
+{"k":"txt","q":"Écris le résultat en allemand : zehn + zehn = ?","en":"zehn plus zehn","r":["zwanzig"],"e":"10 + 10 = 20, et 20 se dit « zwanzig ».","a":"C’est le mot proche de « twenty »."},
+{"k":"ordre","q":"Remets les nombres du plus grand au plus petit.","r":["zwanzig","neunzehn","elf","sieben","zwei"],"e":"20, 19, 11, 7, 2 : zwanzig, neunzehn, elf, sieben, zwei.","a":"Traduis chaque mot en chiffre avant de ranger."},
+{"k":"txt","q":"Écris « noir » en allemand.","r":["schwarz"],"v":"🐈‍⬛","e":"Noir se dit « schwarz » : sch se prononce « ch » et z se prononce « ts ».","a":"Il commence par « sch » et finit par z."}
+],
+[
+{"k":"qcm","q":"Lis : « Ich habe drei rote Bälle. » Que dit l’enfant ?","en":"Ich habe drei rote Bälle.","r":"J’ai trois ballons rouges.","f":["J’ai deux ballons rouges.","J’ai trois ballons verts."],"e":"« drei » = trois et « rote » vient de « rot », rouge.","a":"Repère le nombre, puis la couleur."},
+{"k":"txt","q":"Écris le résultat en allemand : neun + zwei = ?","r":["elf"],"e":"9 + 2 = 11, et 11 se dit « elf ».","a":"Onze a un nom à part, très court."},
+{"k":"txt","q":"Écris le nombre 14 en allemand.","r":["vierzehn"],"e":"14 = vier + zehn : vierzehn.","a":"Colle « dix » après « quatre »."},
+{"k":"txt","q":"Écris « marron » en allemand.","v":"🌰","r":["braun"],"e":"Marron se dit « braun ».","a":"Il ressemble à « brown » en anglais, avec le son « a-ou »."},
+{"k":"qcm","q":"Lis : « Tom ist acht. Mia ist zwei Jahre älter. » Quel âge a Mia ?","en":"Tom ist acht. Mia ist zwei Jahre älter.","r":"zehn","f":["sechs","zwölf"],"e":"« älter » veut dire plus âgée : 8 + 2 = 10, zehn.","a":"« älter » vient de « alt » : Mia est-elle plus jeune ou plus âgée ?"},
+{"k":"tri","q":"Lis et range : nombre pair ou impair ?","r":{"Pair":["vierzehn","zwanzig"],"Impair":["elf","siebzehn"]},"e":"14 et 20 sont pairs ; 11 et 17 sont impairs.","a":"Traduis en chiffres, puis regarde le dernier chiffre."}
+]
+]},
+{"id":"famille","titre":"Famille et animaux","icone":"🐶","lecon":[{"titre":"Ma famille","texte":"die Mutter (la mère), der Vater (le père), der Bruder (le frère), die Schwester (la sœur). En allemand, les noms prennent toujours une majuscule.","exemple":"Das ist meine Mutter."},{"titre":"Les animaux","texte":"der Hund (le chien), die Katze (le chat), die Maus (la souris). Beaucoup ressemblent à l’anglais.","exemple":"die Maus = the mouse = la souris"},{"titre":"der, die, das","texte":"L’allemand a trois petits mots devant les noms : der, die, das. Apprends toujours le nom avec son petit mot.","exemple":"der Hund, die Katze, das Pferd"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","en":"die Mama","r":"la maman","f":["le papa","le bébé"],"e":"« die Mama » veut dire la maman, presque comme en français.","a":"Ce mot sonne presque comme en français."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"der Hund","r":"le chien","f":["le chat","le cheval"],"e":"« der Hund » veut dire le chien. On pense à « hound », un chien de chasse en anglais.","a":"Il aboie ou il miaule ? Écoute « Hund »."},
+{"k":"vf","q":"Écoute. Ce mot désigne une souris.","en":"die Maus","r":true,"e":"« die Maus » veut dire la souris, comme « mouse » en anglais.","a":"Pense à « mouse » en anglais."},
+{"k":"paires","q":"Écoute, puis relie.","en":"der Papa. das Baby. die Oma.","r":[["der Papa","le papa"],["das Baby","le bébé"],["die Oma","la mamie"]],"e":"Oma veut dire mamie. Papa et Baby sont faciles à reconnaître.","a":"Commence par les deux mots que tu connais déjà."},
+{"k":"vf","q":"Écoute. Ce mot désigne un chien.","en":"die Katze","r":false,"e":"« die Katze » est le chat, comme « cat ». Le chien se dit « der Hund ».","a":"Le mot ressemble à « cat » en anglais."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"der Elefant","r":"l’éléphant","f":["la girafe","le lion"],"e":"« der Elefant » ressemble beaucoup à « éléphant », avec un f.","a":"Il ressemble à un mot français."}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","en":"der Cousin","r":"le cousin","f":["la maman","le bébé"],"e":"« der Cousin » veut dire le cousin.","a":"Ce mot ressemble beaucoup à un mot français."},
+{"k":"qcm","q":"Comment dit-on le nom de cet animal ?","v":"🐱","r":"die Katze","f":["der Hund","die Maus"],"e":"Le chat se dit « die Katze ».","a":"Cherche le mot qui ressemble à « cat »."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"der Tiger","r":"le tigre","f":["l’ours","le loup"],"e":"« der Tiger » veut dire le tigre.","a":"Il ressemble beaucoup à un mot français."},
+{"k":"vf","q":"« der Papa » désigne le père.","en":"der Papa","v":"👨","r":true,"e":"« der Papa » est le papa.","a":"Ce mot se dit presque pareil en français."},
+{"k":"paires","q":"Relie chaque image à son nom.","r":[["🐭","die Maus"],["🐘","der Elefant"],["🐟","der Fisch"]],"e":"Maus = souris, Elefant = éléphant, Fisch = poisson.","a":"Repère d’abord le mot qui ressemble au français."},
+{"k":"vf","q":"« die Oma » désigne un animal.","en":"die Oma","r":false,"e":"« die Oma » est la mamie, une personne de la famille.","a":"Repense aux mots de la famille."}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","en":"der Bruder","r":"le frère","f":["la sœur","l’oncle"],"e":"« der Bruder » veut dire le frère, comme « brother » en anglais.","a":"Il ressemble à « brother » en anglais."},
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","en":"die Schwester","r":"la sœur","f":["la tante","la mère"],"e":"« die Schwester » veut dire la sœur, comme « sister » en anglais.","a":"Il finit comme « sister » en anglais."},
+{"k":"paires","q":"Écoute, puis relie chaque animal.","en":"die Katze. der Fisch. die Kuh. der Bär.","r":[["die Katze","le chat"],["der Fisch","le poisson"],["die Kuh","la vache"],["der Bär","l’ours"]],"e":"Katze ≈ cat, Fisch ≈ fish, Kuh ≈ cow, Bär ≈ bear.","a":"Chaque mot ressemble à un mot anglais."},
+{"k":"tri","q":"Écoute, puis range : famille ou animal ?","en":"die Mutter. der Hund. der Vater. die Maus.","r":{"Famille":["die Mutter","der Vater"],"Animaux":["der Hund","die Maus"]},"e":"Mutter ≈ mother, Vater ≈ father. Hund = chien, Maus = souris.","a":"Deux mots ressemblent à « mother » et « father »."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « le père ».","en":"der Vater","r":true,"e":"« der Vater » veut dire le père. Le v se prononce f, comme « father ».","a":"Le v allemand s’entend comme un f."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"das Pferd","r":"le cheval","f":["le cochon","le mouton"],"e":"« das Pferd » veut dire le cheval. On souffle « pf » d’un seul coup.","a":"Il galope. Écoute le son « pf »."}
+],
+[
+{"k":"paires","q":"Écoute, puis relie chaque animal.","en":"der Löwe. der Affe. die Giraffe.","r":[["der Löwe","le lion"],["der Affe","le singe"],["die Giraffe","la girafe"]],"e":"Löwe = lion, Affe = singe (comme « ape »), Giraffe = girafe.","a":"« Giraffe » est presque français."},
+{"k":"qcm","q":"Lis. Qui est « die Tante » ?","en":"die Tante","r":"la tante","f":["l’oncle","la fille"],"e":"« die Tante » veut dire la tante.","a":"Ce mot ressemble beaucoup au français."},
+{"k":"qcm","q":"Quel est le nom allemand de cet animal ?","v":"🐑","r":"das Schaf","f":["die Kuh","das Pferd"],"e":"Le mouton se dit « das Schaf », proche de « sheep ».","a":"Tu connais déjà la vache et le cheval."},
+{"k":"vf","q":"Écoute. Ce mot désigne l’oncle.","en":"der Onkel","r":true,"e":"« der Onkel » veut dire l’oncle, comme « uncle ».","a":"Pense à « uncle » en anglais."},
+{"k":"paires","q":"Relie chaque image à son nom.","r":[["🐰","das Kaninchen"],["🐢","die Schildkröte"],["🦋","der Schmetterling"]],"e":"Kaninchen = lapin, Schildkröte = tortue, Schmetterling = papillon.","a":"Le mot « Schild » veut dire bouclier : quel animal en porte un ?"},
+{"k":"tri","q":"Range : famille ou animal ?","en":"die Tante. der Löwe. der Onkel. das Schaf.","r":{"Famille":["die Tante","der Onkel"],"Animal":["der Löwe","das Schaf"]},"e":"Tante et Onkel : tante et oncle. Löwe = lion, Schaf = mouton.","a":"Deux mots ressemblent à des mots français de la famille."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"der Vogel","r":"l’oiseau","f":["le poisson","la grenouille"],"e":"« der Vogel » veut dire l’oiseau. Le v se prononce f.","a":"Son nom ressemble à l’anglais « fowl », qui veut dire volaille."},
+{"k":"qcm","q":"Écoute. Quelle phrase entends-tu ?","en":"Das ist meine Oma.","r":"C’est ma mamie.","f":["C’est mon papi.","C’est ma maman."],"e":"« Das ist » = c’est, « meine » = ma, « Oma » = mamie.","a":"Oma et Opa : lequel est la mamie ?"},
+{"k":"paires","q":"Écoute, puis relie.","en":"der Opa. der Hase. die Ente. der Frosch.","r":[["der Opa","le papi"],["der Hase","le lièvre"],["die Ente","le canard"],["der Frosch","la grenouille"]],"e":"Frosch ≈ frog. Ente = canard. Hase = lièvre. Opa = papi.","a":"« Frosch » ressemble à « frog » en anglais."},
+{"k":"vf","q":"Écoute. Ce mot désigne un cochon.","en":"das Schwein","r":true,"e":"« das Schwein » est le cochon, comme « swine » en anglais. On entend « chvaïne ».","a":"En anglais, un mot très proche commence par « sw » et désigne un animal de la ferme."},
+{"k":"mot","q":"Écoute, puis touche l’animal.","en":"Hier ist eine Maus.","p":"Hier ist eine Maus.","r":["Maus"],"e":"« Hier ist eine Maus » : voici une souris. Le nom a une majuscule.","a":"Un nom allemand a toujours une majuscule : cherche-le après « eine »."},
+{"k":"tri","q":"Écoute, puis range : homme ou femme de la famille ?","en":"der Bruder. die Schwester. der Opa. die Mutter.","r":{"Homme":["der Bruder","der Opa"],"Femme":["die Schwester","die Mutter"]},"e":"Bruder (frère) et Opa (papi) ; Schwester (sœur) et Mutter (mère).","a":"Ici, « der » va avec les hommes et « die » avec les femmes."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « die Eltern » ?","en":"die Eltern","r":"les parents","f":["les enfants","les grands-parents"],"e":"« die Eltern » désigne le père et la mère ensemble.","a":"On y entend presque « alt » (âgé) : les grandes personnes de la maison."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Das ist meine Tante.","r":["Das","ist","meine","Tante"],"e":"« Das ist meine Tante » : c’est ma tante.","a":"La phrase sert à présenter : « c’est » vient en tête."},
+{"k":"mot","q":"Écoute, puis touche les deux animaux.","en":"Der Affe mag den Löwen nicht.","r":["Affe","Löwen"],"p":"Der Affe mag den Löwen nicht.","e":"Le singe (Affe) n’aime pas le lion (Löwen).","a":"En allemand, les noms ont une majuscule."},
+{"k":"txt","q":"Écris « papa » en allemand.","v":"👨","r":["Papa","der Papa","Papi"],"e":"Papa se dit « Papa », avec une majuscule.","a":"Presque comme en français."},
+{"k":"paires","q":"Lis et relie.","en":"der Sohn. die Tochter. die Eltern.","r":[["der Sohn","le fils"],["die Tochter","la fille (des parents)"],["die Eltern","les parents"]],"e":"Sohn ≈ son, Tochter ≈ daughter, Eltern = parents.","a":"Compare avec « son » et « daughter » en anglais."},
+{"k":"vf","q":"« der Hahn » est le mâle de la poule.","en":"der Hahn","v":"🐔","r":true,"e":"« der Hahn » est le coq et « das Huhn » la poule.","a":"Il porte « der », comme beaucoup de mâles."}
+],
+[
+{"k":"txt","q":"Écris « maman » en allemand (mot court).","r":["Mama","die Mama","Mami","die Mami"],"e":"Maman se dit « Mama », avec une majuscule car c’est un nom.","a":"Quatre lettres, presque comme en français."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Das ist mein Bruder.","r":["Das","ist","mein","Bruder"],"e":"« Das ist mein Bruder » : c’est mon frère.","a":"On commence par « Das ist » (c’est)."},
+{"k":"qcm","q":"Lis. Que veut dire « die Familie » ?","en":"die Familie","r":"la famille","f":["la ferme","la fille"],"e":"« die Familie » veut dire la famille : presque le même mot.","a":"Ressemble beaucoup à un mot français."},
+{"k":"txt","q":"Écris « le chien » avec son article.","r":["der Hund"],"v":"🐶","e":"Le chien = der Hund. Retiens le nom avec son article « der ».","a":"Trois lettres pour l’article, puis un nom avec une majuscule."},
+{"k":"vf","q":"« die Schwester » veut dire « le frère ».","en":"die Schwester","r":false,"e":"« die Schwester » est la sœur. Le frère se dit « der Bruder ».","a":"Pense à « sister »."},
+{"k":"paires","q":"Lis et relie chaque mot à son sens.","r":[["die Oma","la grand-mère"],["der Opa","le grand-père"],["das Kind","l’enfant"]],"e":"Oma et Opa sont les grands-parents. « das Kind » est l’enfant.","a":"« Kind » est le mot que l’on retrouve dans « Kindergarten »."}
+],
+[
+{"k":"txt","q":"Écris « la souris » avec son article.","v":"🐭","r":["die Maus"],"e":"La souris = die Maus.","a":"N’oublie pas le petit mot appris avec ce nom. Il ressemble à « mouse » en anglais."},
+{"k":"txt","q":"Écris « la mamie » avec son article (mot court).","v":"👵","r":["die Oma"],"e":"La mamie = die Oma.","a":"N’oublie pas le petit mot devant le nom. Ce nom très court ressemble à celui du papi."},
+{"k":"qcm","q":"Quel article va avec « Schaf » (mouton) ?","v":"🐑","r":"das","f":["der","die"],"e":"On dit « das Schaf ».","a":"Repense au moment où tu as vu « Schaf » pour la première fois."},
+{"k":"tri","q":"Range selon l’article.","r":{"der":["Löwe","Onkel"],"die":["Giraffe","Tante"]},"e":"On dit der Löwe, der Onkel, die Giraffe, die Tante.","a":"Repense aux phrases où tu as vu chaque nom avec son article."},
+{"k":"txt","q":"Complète : « ___ Hund » (le chien)","v":"🐶","r":["der"],"e":"On dit « der Hund ».","a":"Choisis entre der, die et das."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Der Affe ist braun.","v":"🐒","r":["Der","Affe","ist","braun"],"e":"« Der Affe ist braun » : le singe est marron.","a":"La couleur vient à la fin."}
+],
+[
+{"k":"txt","q":"Écris « le chat » avec son article.","r":["die Katze"],"v":"🐱","e":"Le chat = die Katze. Le tz se prononce « ts ».","a":"L’article est « die » ; le nom ressemble à « cat »."},
+{"k":"txt","q":"Complète : « ___ Maus » (la souris : der, die ou das ?)","r":["die"],"v":"🐭","e":"On dit « die Maus ». Apprends le nom avec son article.","a":"C’est le même article que pour « Katze »."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Meine Katze ist schwarz.","r":["Meine","Katze","ist","schwarz"],"e":"« Meine Katze ist schwarz » : mon chat est noir.","a":"Commence par « Meine » (mon, ma) et finis par la couleur."},
+{"k":"txt","q":"Écoute et écris l’animal (sans article).","en":"Fisch","r":["Fisch"],"e":"« Fisch » veut dire poisson. Le son « ch » s’écrit sch.","a":"Cinq lettres ; il ressemble à « fish »."},
+{"k":"tri","q":"Lis et range : il vole, ou il vit à la ferme sans voler ?","r":{"Il vole":["der Vogel","die Biene"],"Ferme, sans voler":["die Kuh","das Schwein"]},"e":"Vogel = oiseau, Biene = abeille (comme « bee »). Kuh = vache, Schwein = cochon.","a":"« Biene » ressemble à « bee » en anglais."},
+{"k":"qcm","q":"Lis : « Ich habe einen Hund. » Que dit l’enfant ?","en":"Ich habe einen Hund.","r":"J’ai un chien.","f":["Je vois un chat.","Je veux un chien."],"e":"« Ich habe » = j’ai (comme « I have »). « Hund » = chien.","a":"« habe » ressemble à « have » en anglais."}
+],
+[
+{"k":"txt","q":"Écris « le lion » avec son article.","v":"🦁","r":["der Löwe","der Loewe"],"e":"Le lion = der Löwe.","a":"N’oublie pas le petit mot devant le nom, qui porte deux points sur une voyelle."},
+{"k":"txt","q":"Écris « la tante » avec son article.","v":"👩","r":["die Tante"],"e":"La tante = die Tante, avec une majuscule au nom.","a":"N’oublie pas le petit mot devant le nom. Il s’écrit presque comme en français."},
+{"k":"qcm","q":"Lis : « Meine Eltern haben zwei Kinder. » Combien d’enfants ont-ils ?","en":"Meine Eltern haben zwei Kinder.","r":"deux","f":["trois","douze"],"e":"« zwei Kinder » veut dire deux enfants. « Kinder » est le pluriel de « Kind ».","a":"Cherche le nombre dans la phrase."},
+{"k":"paires","q":"Lis et relie chaque animal à son nom français.","en":"der Hund. die Ziege. der Esel. der Fuchs.","r":[["der Hund","le chien"],["die Ziege","la chèvre"],["der Esel","l’âne"],["der Fuchs","le renard"]],"e":"Ziege = chèvre, Esel = âne, Fuchs ≈ fox.","a":"« Fuchs » ressemble à « fox » en anglais."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon père a un cheval. »","r":["Mein","Vater","hat","ein","Pferd"],"e":"« Mein Vater hat ein Pferd » : mon père a un cheval.","a":"Le verbe « hat » (a) vient après « mon père »."},
+{"k":"vf","q":"En allemand, « Hund » prend une majuscule même au milieu d’une phrase.","r":true,"e":"Oui : en allemand, tous les noms prennent une majuscule, partout dans la phrase.","a":"Repense à ce que dit la leçon sur les noms."}
+],
+[
+{"k":"txt","q":"Écris « le frère » avec son article.","r":["der Bruder"],"e":"Le frère = der Bruder. Le u se prononce « ou ».","a":"Article « der », nom proche de « brother »."},
+{"k":"txt","q":"Écris « l’ours » avec son article.","r":["der Bär","der Baer"],"v":"🐻","e":"L’ours = der Bär. Le ä se prononce « è ».","a":"Article « der » ; nom de trois lettres proche de « bear »."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai une sœur. »","en":"Ich habe eine Schwester.","r":["Ich","habe","eine","Schwester"],"e":"« Ich habe eine Schwester » : « eine » va avec les noms en « die ».","a":"Sujet, verbe, puis « eine » et le nom."},
+{"k":"txt","q":"Complète : « ___ Pferd » (der, die ou das ?)","r":["das"],"v":"🐴","e":"On dit « das Pferd ». « das » est le troisième article de l’allemand.","a":"Ce n’est ni « der » ni « die »."},
+{"k":"qcm","q":"Lis : « Mein Vater hat eine Katze. » Qui a un chat ?","en":"Mein Vater hat eine Katze.","r":"mon père","f":["ma mère","mon frère"],"e":"« Mein Vater » veut dire mon père. « hat » veut dire a.","a":"Regarde le deuxième mot : il ressemble à « father »."},
+{"k":"txt","q":"Écris « la mère » avec son article (pas « Mama »).","r":["die Mutter"],"e":"La mère = die Mutter, proche de « mother ».","a":"Article « die » ; le nom a deux t."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Quel animal a la sœur d’Anna ?","t":"Ich heiße Anna. Ich habe einen Hund. Meine Schwester hat ein Kaninchen.","en":"Ich heiße Anna. Ich habe einen Hund. Meine Schwester hat ein Kaninchen.","r":"un lapin","f":["un chien","un lièvre"],"e":"« Meine Schwester hat ein Kaninchen » : sa sœur a un lapin.","a":"Cherche la phrase qui parle de « Schwester »."},
+{"k":"txt","q":"Écris « le cheval » avec son article.","v":"🐴","r":["das Pferd"],"e":"Le cheval = das Pferd.","a":"N’oublie pas le petit mot appris avec ce nom. On entend « pf » au début."},
+{"k":"txt","q":"Écris « la vache » avec son article.","v":"🐮","r":["die Kuh"],"e":"La vache = die Kuh.","a":"N’oublie pas le petit mot devant le nom. Le nom est très court, avec un h muet."},
+{"k":"qcm","q":"Lis : « Der Vater von meiner Mutter. » De qui s’agit-il ?","en":"Der Vater von meiner Mutter.","r":"mon grand-père","f":["mon oncle","mon frère"],"e":"Le père de ma mère est mon grand-père (mein Opa).","a":"« von meiner Mutter » veut dire « de ma mère »."},
+{"k":"tri","q":"Range : animal de la ferme ou animal de la savane ?","r":{"Ferme":["das Schaf","die Kuh"],"Savane":["der Löwe","die Giraffe"]},"e":"Schaf (mouton) et Kuh (vache) à la ferme ; Löwe (lion) et Giraffe dans la savane.","a":"Traduis chaque nom avant de ranger."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma sœur a un petit lapin. »","r":["Meine","Schwester","hat","ein","kleines","Kaninchen"],"e":"« klein » (petit) se place avant le nom : ein kleines Kaninchen.","a":"En allemand, « petit » vient avant le nom."}
+]
+]},
+{"id":"ecole-corps","titre":"L’école et le corps","icone":"🎒","lecon":[{"titre":"Dans la classe","texte":"das Buch (le livre), das Heft (le cahier), der Stift (le crayon), die Schere (les ciseaux). On apprend le nom avec son article.","exemple":"Das ist ein Buch."},{"titre":"Mon corps","texte":"der Kopf (la tête), die Nase (le nez), der Mund (la bouche), die Hand (la main), der Fuß (le pied).","exemple":"die Hand, comme « hand » en anglais"},{"titre":"Les consignes","texte":"« Hör zu! » veut dire écoute. « Steh auf! » veut dire lève-toi et « Setz dich! » assieds-toi.","exemple":"Hör zu und schreib! (Écoute et écris !)"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De quel objet parle-t-on ?","en":"das Buch","r":"le livre","f":["le sac","la chaise"],"e":"« das Buch » veut dire le livre, comme « book » en anglais.","a":"Il ressemble à « book »."},
+{"k":"qcm","q":"Écoute. De quelle partie du corps parle-t-on ?","en":"die Nase","r":"le nez","f":["la main","le pied"],"e":"« die Nase » veut dire le nez, comme « nose ».","a":"Il ressemble à « nose » en anglais."},
+{"k":"vf","q":"Écoute. Ce mot désigne la main.","en":"die Hand","r":true,"e":"« die Hand » veut dire la main, comme « hand » en anglais.","a":"C’est le même mot qu’en anglais."},
+{"k":"paires","q":"Écoute, puis relie.","en":"der Arm. die Nase. das Buch.","r":[["der Arm","le bras"],["die Nase","le nez"],["das Buch","le livre"]],"e":"Arm = bras (comme en anglais), Nase = nez, Buch = livre.","a":"« Arm » s’écrit comme en anglais."},
+{"k":"vf","q":"Écoute. Ce mot désigne un livre.","en":"der Fuß","r":false,"e":"« der Fuß » est le pied, comme « foot ». Le livre se dit « das Buch ».","a":"Il ressemble à « foot » en anglais."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","en":"die Schule","r":"l’école","f":["la maison","le jardin"],"e":"« die Schule » veut dire l’école, comme « school ». On entend « choule ».","a":"Il ressemble à « school » en anglais."}
+],
+[
+{"k":"qcm","q":"Écoute. De quelle partie du corps parle-t-on ?","en":"der Finger","r":"le doigt","f":["le dos","le cou"],"e":"« der Finger » veut dire le doigt, comme « finger ».","a":"Ce mot est le même en anglais."},
+{"k":"qcm","q":"Quel est le nom allemand de cet objet ?","v":"📘","r":"das Buch","f":["die Schere","der Tisch"],"e":"Le livre se dit « das Buch ».","a":"Cherche le mot qui ressemble à « book »."},
+{"k":"vf","q":"Écoute. Ce mot désigne le nez.","en":"das Ohr","r":false,"e":"« das Ohr » est l’oreille. Le nez se dit « die Nase ».","a":"Pense à « ear » en anglais."},
+{"k":"paires","q":"Relie chaque image à son nom.","r":[["✋","die Hand"],["👃","die Nase"],["👄","der Mund"]],"e":"Hand = main, Nase = nez, Mund = bouche.","a":"Repère d’abord le mot qui existe aussi en anglais."},
+{"k":"qcm","q":"Lis. Quel objet est « das Mäppchen » ?","en":"das Mäppchen","v":"✏️","r":"la trousse","f":["la fenêtre","le tableau"],"e":"« das Mäppchen » est la trousse, où l’on range les crayons.","a":"C’est un petit mot pour un objet qui se range dans le cartable."},
+{"k":"vf","q":"« der Arm » désigne le bras.","en":"der Arm","v":"💪","r":true,"e":"« der Arm » est le bras, comme « arm » en anglais.","a":"Pense au mot anglais qui s’écrit pareil."}
+],
+[
+{"k":"qcm","q":"Écoute. De quel objet parle-t-on ?","en":"die Schere","r":"les ciseaux","f":["la colle","la règle"],"e":"« die Schere » désigne les ciseaux. En allemand c’est un mot au singulier.","a":"En anglais, des cisailles se disent « shears » : le son est proche."},
+{"k":"qcm","q":"Écoute. De quelle partie du corps parle-t-on ?","en":"der Mund","r":"la bouche","f":["l’oreille","le ventre"],"e":"« der Mund » veut dire la bouche. On entend « mounnt ».","a":"Il ressemble un peu à « mouth » en anglais."},
+{"k":"paires","q":"Écoute, puis relie.","en":"das Auge. das Ohr. der Kopf.","r":[["das Auge","l’œil"],["das Ohr","l’oreille"],["der Kopf","la tête"]],"e":"Ohr ≈ ear. Auge = œil. Kopf = tête.","a":"« Ohr » ressemble à « ear » en anglais."},
+{"k":"tri","q":"Écoute, puis range : objet de classe ou corps ?","en":"das Heft. die Hand. der Stift. der Fuß.","r":{"Classe":["das Heft","der Stift"],"Corps":["die Hand","der Fuß"]},"e":"Heft = cahier, Stift = crayon. Hand = main, Fuß = pied.","a":"Deux mots ressemblent à « hand » et « foot »."},
+{"k":"vf","q":"Écoute. Ce mot désigne la table.","en":"der Tisch","r":true,"e":"« der Tisch » veut dire la table. On entend « tiche ».","a":"C’est un meuble de la classe."},
+{"k":"qcm","q":"Écoute. Que te demande-t-on de faire ?","en":"Hör zu!","r":"écouter","f":["écrire","dessiner"],"e":"« Hör zu! » veut dire écoute ! « Hör » ressemble à « hear » en anglais.","a":"Le premier mot ressemble à « hear »."}
+],
+[
+{"k":"paires","q":"Écoute, puis relie.","en":"der Bauch. der Rücken. der Zahn.","r":[["der Bauch","le ventre"],["der Rücken","le dos"],["der Zahn","la dent"]],"e":"Bauch = ventre, Rücken = dos, Zahn = dent.","a":"L’un est devant ton corps, un autre derrière, le dernier est dans ta bouche."},
+{"k":"paires","q":"Relie chaque image à son nom.","r":[["🚪","die Tür"],["🪟","das Fenster"],["🪑","der Stuhl"]],"e":"Tür = porte, Fenster = fenêtre, Stuhl = chaise.","a":"« Tür » ressemble à « door » en anglais."},
+{"k":"qcm","q":"Lis. Quel objet est « der Radiergummi » ?","en":"der Radiergummi","r":"la gomme","f":["la colle","la feuille"],"e":"« der Radiergummi » est la gomme : « Gummi » veut dire caoutchouc.","a":"La fin du mot fait penser au caoutchouc."},
+{"k":"qcm","q":"Écoute la consigne. Que fais-tu ?","en":"Lauf!","r":"je cours","f":["je dors","j’écris"],"e":"« Lauf! » veut dire cours !","a":"C’est un ordre pour bouger vite avec ses jambes."},
+{"k":"vf","q":"« die Lehrerin » désigne la maîtresse.","en":"die Lehrerin","r":true,"e":"« die Lehrerin » est la maîtresse ; le maître se dit « der Lehrer ».","a":"Cette personne enseigne ; la fin en -in désigne une femme."},
+{"k":"tri","q":"Range : partie du corps ou chose de la classe ?","en":"der Bauch. die Tür. der Zahn. das Fenster.","r":{"Corps":["der Bauch","der Zahn"],"Classe":["die Tür","das Fenster"]},"e":"Bauch = ventre, Zahn = dent ; Tür = porte, Fenster = fenêtre.","a":"« Fenster » fait penser à « fenêtre »."}
+],
+[
+{"k":"qcm","q":"Écoute la consigne. Que fais-tu ?","en":"Steh auf!","r":"je me lève","f":["je m’assois","je lis"],"e":"« Steh auf! » veut dire lève-toi, comme « stand up ».","a":"Il ressemble à « stand up » en anglais."},
+{"k":"qcm","q":"Écoute la consigne. Que fais-tu ?","en":"Setz dich!","r":"je m’assois","f":["je me lève","je chante"],"e":"« Setz dich! » veut dire assieds-toi, comme « sit ».","a":"Le premier mot ressemble à « sit »."},
+{"k":"paires","q":"Écoute, puis relie chaque consigne.","en":"Lies! Schreib! Male! Sing!","r":[["Lies!","lis"],["Schreib!","écris"],["Male!","dessine, peins"],["Sing!","chante"]],"e":"Sing ≈ sing en anglais. Lies = lis, Schreib = écris, Male = dessine, peins.","a":"Commence par celui qui ressemble à l’anglais."},
+{"k":"vf","q":"Écoute. Ce mot désigne le cartable.","en":"die Schultasche","r":true,"e":"Schul(e) = école + Tasche = sac : c’est le cartable.","a":"Tu entends le mot « école » au début."},
+{"k":"mot","q":"Écoute, puis touche la partie du corps.","en":"Meine Nase ist rot.","p":"Meine Nase ist rot.","r":["Nase"],"e":"« Meine Nase ist rot » : mon nez est rouge. « Nase » = nez.","a":"Le nom a une majuscule et vient juste après « Meine »."},
+{"k":"tri","q":"Écoute : ça se trouve sur la tête ou au bas du corps ?","en":"die Nase. das Ohr. der Fuß. das Knie.","r":{"Sur la tête":["die Nase","das Ohr"],"Au bas du corps":["der Fuß","das Knie"]},"e":"Nase = nez, Ohr = oreille ; Fuß = pied, Knie = genou (comme « knee »).","a":"« Knie » ressemble à « knee » en anglais."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « die Haare » ?","en":"die Haare","r":"les cheveux","f":["les dents","les mains"],"e":"« die Haare » désigne les cheveux, comme « hair » en anglais.","a":"Le mot ressemble à « hair »."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Das ist mein Finger.","r":["Das","ist","mein","Finger"],"e":"« Das ist mein Finger » : c’est mon doigt.","a":"« c’est » se place en tête de la phrase."},
+{"k":"paires","q":"Lis et relie chaque consigne.","en":"Spring! Klatsch! Zeig!","r":[["Spring!","saute"],["Klatsch!","tape des mains"],["Zeig!","montre"]],"e":"Spring = saute, Klatsch = applaudis, Zeig = montre.","a":"« Klatsch » imite le bruit que font deux mains."},
+{"k":"mot","q":"Écoute, puis touche l’objet de la classe.","en":"Meine Tasche ist grün.","v":"🎒","r":["Tasche"],"p":"Meine Tasche ist grün.","e":"« die Tasche » est le sac : mon sac est vert.","a":"Le nom a une majuscule."},
+{"k":"txt","q":"Écris « le bras » avec son article.","v":"💪","r":["der Arm"],"e":"Le bras = der Arm.","a":"Article masculin ; le nom s’écrit comme en anglais."},
+{"k":"vf","q":"Pour écouter, on se sert de « die Augen ».","en":"die Augen","r":false,"e":"« die Augen » sont les yeux. On écoute avec « die Ohren ».","a":"Demande-toi quelle partie du corps désigne ce mot."}
+],
+[
+{"k":"txt","q":"Écris « la main » avec son article.","r":["die Hand"],"v":"✋","e":"La main = die Hand. Le d final s’entend comme un t.","a":"Article « die » ; le nom s’écrit comme en anglais."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Das ist ein Buch.","r":["Das","ist","ein","Buch"],"e":"« Das ist ein Buch » : c’est un livre.","a":"On commence par « c’est » : « Das ist »."},
+{"k":"qcm","q":"Lis. Quel objet est « der Bleistift » ?","en":"der Bleistift","r":"le crayon à papier","f":["la gomme","le taille-crayon"],"e":"« der Bleistift » est le crayon à papier. « Stift » veut dire crayon.","a":"La fin du mot veut dire « crayon »."},
+{"k":"txt","q":"Écris « le livre » avec son article.","r":["das Buch"],"v":"📕","e":"Le livre = das Buch. Le u se prononce « ou ».","a":"Article « das » ; le nom ressemble à « book »."},
+{"k":"paires","q":"Lis et relie.","r":[["der Stuhl","la chaise"],["die Tafel","le tableau"],["der Kleber","la colle"],["das Lineal","la règle"]],"e":"Kleber = colle, Tafel = tableau, Stuhl = chaise, Lineal = règle.","a":"« Lineal » fait penser à « ligne »."},
+{"k":"vf","q":"« das Bein » veut dire « la jambe ».","en":"das Bein","r":true,"e":"Oui : « das Bein » est la jambe. « ei » se prononce « aï ».","a":"C’est une partie du corps, avec le son « aï »."}
+],
+[
+{"k":"txt","q":"Écris « l’oreille » avec son article.","v":"👂","r":["das Ohr"],"e":"L’oreille = das Ohr.","a":"N’oublie pas le petit mot appris avec ce nom. Le nom n’a que trois lettres."},
+{"k":"txt","q":"Écris « la table » avec son article.","r":["der Tisch"],"e":"La table = der Tisch : en allemand, elle est au masculin.","a":"N’oublie pas le petit mot devant le nom. On entend « ch » à la fin."},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « La porte est marron. »","v":"🚪","r":["Die","Tür","ist","braun"],"e":"« Die Tür ist braun » : la porte est marron.","a":"Article, nom, verbe, puis couleur."},
+{"k":"qcm","q":"La maîtresse dit « Mach das Fenster zu! ». Que fais-tu ?","en":"Mach das Fenster zu!","r":"je ferme la fenêtre","f":["j’ouvre la fenêtre","je regarde dehors"],"e":"« zu » indique ici que l’on ferme : ferme la fenêtre !","a":"Tu connais « Fenster » : regarde bien aussi le petit mot à la fin."},
+{"k":"tri","q":"Range selon l’article.","r":{"der":["Finger","Bauch"],"die":["Tür","Schere"]},"e":"On dit der Finger, der Bauch, die Tür, die Schere.","a":"Dis chaque nom avec son article tel que tu l’as appris."},
+{"k":"txt","q":"Complète : « ___ Fenster » (der, die ou das ?)","v":"🪟","r":["das"],"e":"On dit « das Fenster ».","a":"Repense au moment où tu as appris « Fenster » avec son image."}
+],
+[
+{"k":"txt","q":"Écris « le nez » avec son article.","r":["die Nase"],"v":"👃","e":"En allemand, le nez se dit au féminin : die Nase.","a":"Article « die » ; le nom ressemble à « nose »."},
+{"k":"txt","q":"Écris « le pied » avec son article.","r":["der Fuß","der Fuss"],"v":"🦶","e":"Le pied = der Fuß. Le ß se prononce comme un s.","a":"Article « der » ; trois lettres pour le nom."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Mein Heft ist blau.","r":["Mein","Heft","ist","blau"],"e":"« Mein Heft ist blau » : mon cahier est bleu.","a":"Commence par « Mein » (mon) et finis par la couleur."},
+{"k":"txt","q":"Écris « l’école » avec son article.","r":["die Schule"],"v":"🏫","e":"L’école = die Schule : le son « ch » s’écrit Sch.","a":"Article « die » ; le nom commence par « Sch »."},
+{"k":"qcm","q":"La maîtresse dit « Schreib deinen Namen! ». Que fais-tu ?","en":"Schreib deinen Namen!","r":"j’écris mon nom","f":["je dis mon âge","je lis mon livre"],"e":"« Schreib » = écris, « Namen » = nom, comme « name ».","a":"« Namen » ressemble à « name » en anglais."},
+{"k":"tri","q":"Lis et range : pour écrire, ou un meuble ?","r":{"Pour écrire":["der Stift","der Füller"],"Meubles":["der Stuhl","der Tisch"]},"e":"Stift = crayon, Füller = stylo plume ; Stuhl = chaise, Tisch = table.","a":"« Stuhl » ressemble à « stool » (tabouret) en anglais."}
+],
+[
+{"k":"txt","q":"Écris « la porte » avec son article.","v":"🚪","r":["die Tür","die Tuer"],"e":"La porte = die Tür.","a":"N’oublie pas le petit mot devant le nom. Il ressemble à « door » et porte deux points."},
+{"k":"txt","q":"Écris « la jambe » avec son article.","v":"🦵","r":["das Bein"],"e":"La jambe = das Bein.","a":"N’oublie pas le petit mot devant le nom. Le son « aï » s’écrit ei."},
+{"k":"qcm","q":"Lis : « Mein Bauch tut weh. » Que dit l’enfant ?","en":"Mein Bauch tut weh.","v":"🤕","r":"J’ai mal au ventre.","f":["J’ai mal aux dents.","J’ai mal au dos."],"e":"« tut weh » veut dire fait mal ; « Bauch » est le ventre.","a":"Retrouve la partie du corps nommée dans la phrase."},
+{"k":"ordre","q":"Écoute, puis remets la consigne dans l’ordre.","en":"Mach die Tür zu!","r":["Mach","die","Tür","zu!"],"e":"« Mach die Tür zu! » : ferme la porte !","a":"Le petit mot « zu » va tout à la fin."},
+{"k":"paires","q":"Lis et relie chaque action à la partie du corps.","r":[["sehen (voir)","die Augen"],["hören (entendre)","die Ohren"],["riechen (sentir)","die Nase"],["essen (manger)","der Mund"]],"e":"On voit avec les yeux, on entend avec les oreilles, on sent avec le nez, on mange avec la bouche.","a":"Lis d’abord le verbe français entre parenthèses."},
+{"k":"txt","q":"Écris « les cheveux » avec leur article.","r":["die Haare"],"e":"Les cheveux = die Haare, au pluriel avec « die ».","a":"Il y en a beaucoup sur une tête : le petit mot est celui du pluriel."}
+],
+[
+{"k":"txt","q":"Écris « la tête » avec son article.","r":["der Kopf"],"e":"La tête = der Kopf. On finit en soufflant « pf ».","a":"Article « der » ; le nom commence par K et finit par « pf »."},
+{"k":"txt","q":"Complète : « ___ Heft » (der, die ou das ?)","r":["das"],"v":"📓","e":"On dit « das Heft » : le cahier.","a":"C’est le même article que pour « Buch »."},
+{"k":"ordre","q":"Remets la consigne dans l’ordre : « Ouvre ton livre ! »","en":"Öffne dein Buch!","r":["Öffne","dein","Buch!"],"e":"« Öffne dein Buch! » : « Öffne » ressemble à « open ».","a":"La consigne commence par le verbe, qui ressemble à « open »."},
+{"k":"txt","q":"Écris « les ciseaux » avec leur article.","r":["die Schere"],"v":"✂️","e":"Les ciseaux = die Schere, au singulier en allemand.","a":"Article « die » ; le nom commence par « Sch »."},
+{"k":"qcm","q":"Lis : « Ich habe zwei Augen. » Que dit l’enfant ?","en":"Ich habe zwei Augen.","r":"J’ai deux yeux.","f":["J’ai deux oreilles.","J’ai deux mains."],"e":"« Augen » est le pluriel de « Auge », l’œil. « zwei » = deux.","a":"Tu connais « das Auge » : ici il y en a deux."},
+{"k":"paires","q":"Lis et relie chaque phrase à son sens.","en":"Komm her! Schau mal! Sei leise!","r":[["Komm her!","Viens ici !"],["Schau mal!","Regarde !"],["Sei leise!","Ne fais pas de bruit !"]],"e":"Komm ≈ come. Schau = regarde. leise = sans bruit.","a":"« Komm » ressemble à « come » en anglais."}
+],
+[
+{"k":"qcm","q":"Lis le texte. De quelle couleur est le cahier de Leo ?","t":"Ich heiße Leo. Mein Buch ist blau. Mein Heft ist rot. Mein Stift ist grün.","en":"Ich heiße Leo. Mein Buch ist blau. Mein Heft ist rot. Mein Stift ist grün.","r":"rouge","f":["bleu","vert"],"e":"« Mein Heft ist rot » : son cahier est rouge.","a":"Trois objets ont une couleur : cherche « Heft »."},
+{"k":"txt","q":"Écris « le doigt » avec son article.","v":"👆","r":["der Finger"],"e":"Le doigt = der Finger.","a":"N’oublie pas le petit mot appris avec ce nom. Le nom est le même qu’en anglais."},
+{"k":"txt","q":"Écris « le cahier » avec son article.","v":"📓","r":["das Heft"],"e":"Le cahier = das Heft.","a":"N’oublie pas le petit mot devant le nom. Le nom n’a que quatre lettres."},
+{"k":"ordre","q":"Remets la consigne dans l’ordre : « Montre-moi ton livre ! »","r":["Zeig","mir","dein","Buch!"],"e":"« Zeig mir dein Buch! » : montre-moi ton livre.","a":"Le verbe d’abord, puis « mir » (moi)."},
+{"k":"qcm","q":"Lis : « Nimm dein Heft und schreib! » Que dois-tu faire ?","en":"Nimm dein Heft und schreib!","r":"prendre mon cahier et écrire","f":["ouvrir mon livre et lire","ranger mon cahier"],"e":"« Nimm » veut dire prends, « schreib » écris.","a":"Tu connais « Heft » et « schreib »."},
+{"k":"vf","q":"« die Zähne » est le pluriel de « der Zahn » (la dent).","en":"der Zahn, die Zähne","r":true,"e":"Une dent : der Zahn ; des dents : die Zähne.","a":"Au pluriel, certains noms prennent deux points sur le a."}
+]
+]},
+{"id":"manger-temps","titre":"Manger, jours, météo","icone":"🍎","lecon":[{"titre":"J’aime, je n’aime pas","texte":"« Ich mag » veut dire j’aime. Pour dire je n’aime pas, on ajoute « nicht » ou « kein ».","exemple":"Ich mag Milch. / Ich mag keinen Fisch."},{"titre":"Les jours","texte":"Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. « Tag » veut dire jour.","exemple":"Sonntag = le jour du soleil (Sonne)"},{"titre":"La météo","texte":"« Die Sonne scheint » : le soleil brille. « Es regnet » : il pleut. « Es schneit » : il neige.","exemple":"Es ist kalt. (Il fait froid.)"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","en":"der Apfel","r":"la pomme","f":["la banane","le pain"],"e":"« der Apfel » veut dire la pomme, comme « apple ».","a":"Il ressemble à « apple » en anglais."},
+{"k":"qcm","q":"Écoute. Quelle boisson est-ce ?","en":"die Milch","r":"le lait","f":["l’eau","le jus"],"e":"« die Milch » veut dire le lait, comme « milk ».","a":"Il ressemble à « milk »."},
+{"k":"vf","q":"Écoute. Ce mot désigne une banane.","en":"die Banane","r":true,"e":"« die Banane » : presque le même mot qu’en français.","a":"Tu connais presque ce mot."},
+{"k":"paires","q":"Écoute, puis relie.","en":"das Brot. der Käse. das Ei.","r":[["das Brot","le pain"],["der Käse","le fromage"],["das Ei","l’œuf"]],"e":"Brot ≈ bread, Käse ≈ cheese, Ei ≈ egg.","a":"« Brot » ressemble à « bread »."},
+{"k":"vf","q":"Écoute. Cela veut dire « Il neige ».","en":"Es regnet.","r":false,"e":"« Es regnet » veut dire il pleut, comme « rain ». Il neige = « Es schneit ».","a":"Pense à « rain » en anglais."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Die Sonne scheint.","r":"Le soleil brille.","f":["Il pleut.","Il fait nuit."],"e":"« Sonne » = soleil, comme « sun ». « scheint » ressemble à « shine ».","a":"« Sonne » ressemble à « sun » en anglais."}
+],
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","en":"die Tomate","r":"la tomate","f":["la pomme","la fraise"],"e":"« die Tomate » veut dire la tomate.","a":"Ce mot ressemble beaucoup au français."},
+{"k":"qcm","q":"Comment dit-on le nom de ce fruit ?","v":"🍌","r":"die Banane","f":["das Brot","die Milch"],"e":"La banane se dit « die Banane ».","a":"Un des mots ressemble beaucoup au français."},
+{"k":"vf","q":"« die Suppe » désigne la soupe.","en":"die Suppe","r":true,"e":"« die Suppe » veut dire la soupe.","a":"Il sonne comme « soup » en anglais."},
+{"k":"paires","q":"Relie chaque image à son nom.","r":[["🍎","der Apfel"],["🥛","die Milch"],["🍞","das Brot"]],"e":"Apfel = pomme, Milch = lait, Brot = pain.","a":"Compare avec « apple », « milk » et « bread »."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Es ist heiß.","v":"🌡️","r":"Il fait chaud.","f":["Il neige.","Il fait nuit."],"e":"« heiß » veut dire très chaud, comme « hot ».","a":"Pense à une journée de plein été."},
+{"k":"vf","q":"« die Schokolade » désigne le chocolat.","en":"die Schokolade","v":"🍫","r":true,"e":"Oui : « die Schokolade » est le chocolat.","a":"Écoute la ressemblance avec le français."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle boisson est-ce ?","en":"das Wasser","r":"l’eau","f":["le lait","le chocolat chaud"],"e":"« das Wasser » veut dire l’eau, comme « water ». Le w se prononce v.","a":"Il ressemble à « water » en anglais."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Es schneit.","r":"Il neige.","f":["Il pleut.","Il y a du vent."],"e":"« Es schneit » veut dire il neige, comme « snow ».","a":"Le mot commence comme « snow », avec un « ch »."},
+{"k":"paires","q":"Écoute, puis relie chaque jour.","en":"Montag. Freitag. Sonntag.","r":[["Montag","lundi"],["Freitag","vendredi"],["Sonntag","dimanche"]],"e":"Montag ≈ Monday, Freitag ≈ Friday, Sonntag ≈ Sunday.","a":"Compare avec les jours en anglais."},
+{"k":"tri","q":"Écoute, puis range : ça se mange ou ça se boit ?","en":"der Kuchen. das Wasser. die Wurst. der Saft.","r":{"Ça se mange":["der Kuchen","die Wurst"],"Ça se boit":["das Wasser","der Saft"]},"e":"Kuchen = gâteau, Wurst = saucisse ; Wasser = eau, Saft = jus.","a":"« Wasser » ressemble à « water »."},
+{"k":"vf","q":"Écoute. Cela veut dire « J’aime le gâteau ».","en":"Ich mag Kuchen.","r":true,"e":"« Ich mag » = j’aime, « Kuchen » = gâteau.","a":"« Kuchen » fait penser à « cake » en anglais."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Es ist kalt.","r":"Il fait froid.","f":["Il fait chaud.","Il fait beau."],"e":"« kalt » veut dire froid, comme « cold ».","a":"« kalt » ressemble à « cold » en anglais."}
+],
+[
+{"k":"paires","q":"Écoute, puis relie chaque fruit.","en":"die Birne. die Kirsche. die Zitrone.","r":[["die Birne","la poire"],["die Kirsche","la cerise"],["die Zitrone","le citron"]],"e":"Birne = poire, Kirsche = cerise, Zitrone ≈ citron.","a":"« Zitrone » ressemble à un mot français."},
+{"k":"qcm","q":"Quel est le nom allemand de ce légume ?","v":"🥕","r":"die Karotte","f":["die Kartoffel","der Salat"],"e":"La carotte se dit « die Karotte ».","a":"Attention, « Kartoffel » est la pomme de terre."},
+{"k":"paires","q":"Relie chaque image à sa météo.","r":[["🌧️","Es regnet."],["❄️","Es schneit."],["☀️","Es ist sonnig."]],"e":"regnet = pleut, schneit = neige, sonnig = ensoleillé.","a":"Dans « sonnig », tu reconnais le mot « Sonne »."},
+{"k":"qcm","q":"Écoute. Que boit-on ?","en":"Ich trinke Tee.","r":"du thé","f":["du jus","du lait"],"e":"« der Tee » veut dire le thé, comme « tea ».","a":"Écoute le dernier mot : il ressemble à un mot anglais."},
+{"k":"vf","q":"« der Reis » désigne le riz.","en":"der Reis","r":true,"e":"« der Reis » veut dire le riz, comme « rice ».","a":"Pense à « rice » en anglais."},
+{"k":"tri","q":"Range : fruit ou légume (au sens de la cuisine) ?","en":"die Birne. die Karotte. die Kirsche. der Salat.","r":{"Fruit":["die Birne","die Kirsche"],"Légume":["die Karotte","der Salat"]},"e":"Birne = poire, Kirsche = cerise ; Karotte = carotte, Salat = salade.","a":"Les fruits se mangent souvent au dessert."}
+],
+[
+{"k":"qcm","q":"Écoute. L’enfant aime-t-il le fromage ?","en":"Ich mag keinen Käse.","r":"non, il n’aime pas ça","f":["oui, il adore ça","il n’en parle pas"],"e":"« keinen » sert à dire non : « Ich mag keinen Käse » = je n’aime pas le fromage.","a":"Écoute bien le troisième mot, juste avant « Käse »."},
+{"k":"qcm","q":"Écoute. Quel jour entends-tu ?","en":"Mittwoch","r":"mercredi","f":["mardi","jeudi"],"e":"« Mittwoch » veut dire mercredi : c’est le milieu (Mitte) de la semaine.","a":"Le début du mot veut dire « milieu »."},
+{"k":"paires","q":"Écoute, puis relie chaque jour.","en":"Dienstag. Donnerstag. Samstag.","r":[["Dienstag","mardi"],["Donnerstag","jeudi"],["Samstag","samedi"]],"e":"Donnerstag est le jour du tonnerre (Donner). Samstag = samedi.","a":"« Samstag » commence comme « samedi »."},
+{"k":"vf","q":"Écoute. Cela veut dire « Il y a du vent ».","en":"Es ist windig.","r":true,"e":"« windig » vient de « Wind », le vent, comme en anglais.","a":"Tu entends un mot anglais qui veut dire « vent »."},
+{"k":"mot","q":"Écoute, puis touche l’aliment.","en":"Ich mag Eis.","p":"Ich mag Eis.","r":["Eis"],"e":"« Eis » est la glace que l’on mange. « Ich mag » = j’aime.","a":"C’est le nom avec une majuscule, à la fin."},
+{"k":"tri","q":"Écoute, puis range : fruit ou pas un fruit ?","en":"der Apfel. die Erdbeere. das Brot. der Käse.","r":{"Fruits":["der Apfel","die Erdbeere"],"Pas des fruits":["das Brot","der Käse"]},"e":"Apfel = pomme, Erdbeere = fraise ; Brot = pain, Käse = fromage.","a":"« Erdbeere » finit comme « strawberry » : « beere » ≈ « berry »."}
+],
+[
+{"k":"qcm","q":"Écoute. L’enfant aime-t-il la soupe ?","en":"Ich mag Suppe.","r":"oui, il l’aime","f":["non, pas du tout","il n’en parle pas"],"e":"« Ich mag Suppe » veut dire j’aime la soupe : il n’y a pas de « keine ».","a":"Y a-t-il un mot pour dire non ?"},
+{"k":"qcm","q":"Lis. Que veut dire « das Wochenende » ?","en":"das Wochenende","r":"le week-end","f":["la semaine","le matin"],"e":"Woche = semaine et Ende = fin : la fin de la semaine.","a":"« Ende » ressemble à « end » en anglais."},
+{"k":"ordre","q":"Remets dans l’ordre, à partir de vendredi.","r":["Freitag","Samstag","Sonntag","Montag"],"e":"Vendredi, samedi, dimanche, puis lundi.","a":"Après le dimanche, la semaine recommence."},
+{"k":"txt","q":"Écris « la banane » avec son article.","v":"🍌","r":["die Banane"],"e":"La banane = die Banane.","a":"N’oublie pas le petit mot devant le nom. Il ressemble beaucoup au français."},
+{"k":"mot","q":"Écoute, puis touche le jour de la semaine.","en":"Am Dienstag esse ich Reis.","r":["Dienstag"],"p":"Am Dienstag esse ich Reis.","e":"« Dienstag » veut dire mardi : le mardi, je mange du riz.","a":"Un jour se termine souvent comme « Montag »."},
+{"k":"vf","q":"« Mittwoch » vient juste avant « Donnerstag ».","en":"Mittwoch. Donnerstag.","r":true,"e":"Mercredi vient juste avant jeudi.","a":"Traduis les deux jours."}
+],
+[
+{"k":"txt","q":"Écris « le pain » avec son article.","r":["das Brot"],"v":"🍞","e":"Le pain = das Brot, proche de « bread ».","a":"Article « das » ; nom de quatre lettres."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Ich mag Milch.","r":["Ich","mag","Milch"],"e":"« Ich mag Milch » : j’aime le lait.","a":"Commence par « je »."},
+{"k":"ordre","q":"Remets les jours dans l’ordre, à partir de lundi.","r":["Montag","Dienstag","Mittwoch","Donnerstag"],"e":"Lundi Montag, mardi Dienstag, mercredi Mittwoch, jeudi Donnerstag.","a":"Mittwoch est au milieu de la semaine."},
+{"k":"qcm","q":"Lis. Que veut dire « Ich habe Hunger. » ?","en":"Ich habe Hunger.","r":"J’ai faim.","f":["J’ai soif.","J’ai froid."],"e":"« Hunger » veut dire faim, comme « hungry » en anglais.","a":"Le mot ressemble à « hungry »."},
+{"k":"vf","q":"« Sonntag » veut dire « samedi ».","en":"Sonntag","r":false,"e":"« Sonntag » est dimanche, comme « Sunday ». Samedi se dit « Samstag ».","a":"Compare avec « Sunday »."},
+{"k":"txt","q":"Écoute la phrase et écris le dernier mot.","en":"Das ist ein Ei.","r":["Ei","das Ei","ein Ei"],"e":"« das Ei » veut dire l’œuf. Deux lettres, prononcées « aï ».","a":"Deux lettres seulement ; le son « aï »."}
+],
+[
+{"k":"txt","q":"Écris « le fromage » avec son article.","v":"🧀","r":["der Käse","der Kaese"],"e":"Le fromage = der Käse.","a":"N’oublie pas le petit mot devant le nom, qui a deux points sur une voyelle."},
+{"k":"txt","q":"Écris « l’eau » avec son article.","v":"💧","r":["das Wasser"],"e":"L’eau = das Wasser.","a":"N’oublie pas le petit mot devant le nom. Il ressemble à « water », avec deux s."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Heute ist es kalt.","v":"🧣","r":["Heute","ist","es","kalt"],"e":"« Heute ist es kalt » : aujourd’hui il fait froid.","a":"Le verbe vient juste après « aujourd’hui »."},
+{"k":"qcm","q":"Lis : « Ich trinke Kakao. » Que fait l’enfant ?","en":"Ich trinke Kakao.","r":"il boit du chocolat chaud","f":["il mange un gâteau","il prépare une soupe"],"e":"« trinke » veut dire je bois ; « Kakao » est la boisson au cacao.","a":"« trinke » ressemble à « drink »."},
+{"k":"txt","q":"Complète : « Ich ___ einen Apfel. » (je mange)","v":"😋","r":["esse"],"e":"Je mange = ich esse.","a":"Il vient du verbe « essen » (manger) ; avec « ich », le verbe finit en -e."},
+{"k":"tri","q":"Range : quel temps fait-il ?","r":{"Il fait chaud":["Es ist heiß.","Es ist warm."],"Il fait froid":["Es ist kalt.","Es schneit."]},"e":"heiß et warm : chaud. kalt = froid, et la neige vient quand il fait froid.","a":"« warm » se comprend comme en anglais."}
+],
+[
+{"k":"txt","q":"Écris « la pomme » avec son article.","r":["der Apfel"],"v":"🍎","e":"En allemand, la pomme est masculine : der Apfel.","a":"Article « der » ; le nom ressemble à « apple »."},
+{"k":"txt","q":"Écris « lundi » en allemand.","r":["Montag"],"e":"Lundi = Montag, le jour de la lune (Mond), comme « Monday ».","a":"Il ressemble à « Monday » et finit par « tag »."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Ich mag keinen Fisch.","r":["Ich","mag","keinen","Fisch"],"e":"« Ich mag keinen Fisch » : je n’aime pas le poisson. « keinen » vient avant le nom.","a":"Le mot qui dit « pas de » se place juste avant le nom."},
+{"k":"paires","q":"Lis et relie chaque saison.","en":"Frühling. Sommer. Herbst. Winter.","r":[["der Frühling","le printemps"],["der Sommer","l’été"],["der Herbst","l’automne"],["der Winter","l’hiver"]],"e":"Sommer ≈ summer, Winter ≈ winter. Frühling = printemps, Herbst = automne.","a":"Commence par les deux qui ressemblent à l’anglais."},
+{"k":"qcm","q":"Lis : « Ich habe Durst. » Que demande l’enfant le plus logiquement ?","en":"Ich habe Durst.","r":"Wasser, bitte!","f":["Brot, bitte!","Käse, bitte!"],"v":"🥵","e":"« Durst » veut dire soif, comme « thirsty ». On demande de l’eau : « Wasser ».","a":"« Durst » ressemble à « thirst » en anglais."},
+{"k":"txt","q":"Complète : « Es ___. » (il pleut)","r":["regnet"],"v":"☔","e":"Il pleut = Es regnet.","a":"Six lettres, commence par « reg »."}
+],
+[
+{"k":"txt","q":"Écris « vendredi » en allemand.","r":["Freitag"],"e":"Vendredi = Freitag, proche de « Friday ».","a":"Il ressemble à « Friday » ; « Tag » veut dire jour."},
+{"k":"txt","q":"Écris « la soupe » avec son article.","v":"🍲","r":["die Suppe"],"e":"La soupe = die Suppe, avec deux p.","a":"N’oublie pas le petit mot devant le nom. Une consonne est doublée."},
+{"k":"qcm","q":"Lis : « Gestern war Samstag. » Quel jour sommes-nous « heute » ?","en":"Gestern war Samstag.","r":"Sonntag","f":["Freitag","Montag"],"e":"« Gestern » veut dire hier : après samedi vient dimanche.","a":"« Gestern » ressemble à « yesterday » : on parle d’hier."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas la soupe. »","r":["Ich","mag","keine","Suppe"],"e":"Devant un nom en « die », on dit « keine » : keine Suppe.","a":"Le mot qui dit « pas de » se place juste avant le nom."},
+{"k":"paires","q":"Lis et relie chaque mot de météo.","en":"die Wolke. der Regenbogen. der Schnee. der Wind.","r":[["die Wolke","le nuage"],["der Regenbogen","l’arc-en-ciel"],["der Schnee","la neige"],["der Wind","le vent"]],"e":"Regen = pluie et Bogen = arc : l’arc de la pluie.","a":"« Schnee » ressemble à « snow » et « Wind » au mot anglais."},
+{"k":"txt","q":"Complète : « Es ___. » (il neige)","v":"❄️","r":["schneit"],"e":"Il neige = Es schneit.","a":"Pense au mot « Schnee » (la neige) : le verbe lui ressemble."}
+],
+[
+{"k":"txt","q":"Écris « le lait » avec son article.","r":["die Milch"],"v":"🥛","e":"Le lait est féminin en allemand : die Milch.","a":"Article « die » ; le nom ressemble à « milk »."},
+{"k":"txt","q":"Écris « dimanche » en allemand.","r":["Sonntag"],"e":"Dimanche = Sonntag, le jour du soleil, avec deux n.","a":"« soleil » + « jour » : le mot finit par « tag »."},
+{"k":"ordre","q":"Commence par « aujourd’hui » : « Aujourd’hui, c’est vendredi. »","en":"Heute ist Freitag.","r":["Heute","ist","Freitag"],"e":"« Heute ist Freitag » : « Heute » veut dire aujourd’hui.","a":"Le verbe « ist » (est) vient en deuxième."},
+{"k":"txt","q":"Complète : « Ich ___ Bananen. » (j’aime)","r":["mag"],"v":"🍌","e":"J’aime = Ich mag. « mag » a trois lettres.","a":"Trois lettres, commence par m."},
+{"k":"qcm","q":"Lis : « Heute ist Montag. » Quel jour sera « morgen » (demain) ?","en":"Heute ist Montag.","r":"Dienstag","f":["Sonntag","Donnerstag"],"e":"Après lundi (Montag) vient mardi : Dienstag.","a":"Cherche le jour qui suit « Montag »."},
+{"k":"txt","q":"Complète : « Die ___ scheint. » (le soleil brille)","r":["Sonne"],"v":"😎","e":"Le soleil = die Sonne, avec deux n et une majuscule.","a":"Cinq lettres ; ressemble à « sun »."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Qu’est-ce que Nina n’aime pas ?","t":"Ich heiße Nina. Ich mag Äpfel und Milch. Ich mag keinen Fisch.","en":"Ich heiße Nina. Ich mag Äpfel und Milch. Ich mag keinen Fisch.","r":"le poisson","f":["le lait","les pommes"],"e":"« Ich mag keinen Fisch » : elle n’aime pas le poisson.","a":"Cherche la phrase qui contient « keinen »."},
+{"k":"txt","q":"Écris « mercredi » en allemand.","r":["Mittwoch"],"e":"Mercredi = Mittwoch, le milieu de la semaine.","a":"Le mot veut dire « milieu de la semaine » et prend deux t."},
+{"k":"txt","q":"Écris « samedi » en allemand.","r":["Samstag","Sonnabend"],"e":"Samedi = Samstag.","a":"Le mot ressemble au français, et « Tag » veut dire jour."},
+{"k":"qcm","q":"Lis : « Es regnet und die Sonne scheint. » Que peut-on voir dans le ciel ?","en":"Es regnet und die Sonne scheint.","r":"un arc-en-ciel","f":["des étoiles","de la neige"],"e":"Pluie et soleil ensemble peuvent faire un « Regenbogen ».","a":"Traduis les deux parties : que se passe-t-il en même temps ?"},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « Le lundi, je mange des pâtes. »","r":["Am","Montag","esse","ich","Nudeln"],"e":"Le verbe reste en deuxième place : Am Montag esse ich Nudeln.","a":"« Am Montag » forme un bloc ; le verbe le suit tout de suite."},
+{"k":"mot","q":"Touche les deux aliments.","en":"Zum Frühstück esse ich Brot und Honig.","r":["Brot","Honig"],"p":"Zum Frühstück esse ich Brot und Honig.","e":"Au petit déjeuner : du pain (Brot) et du miel (Honig).","a":"« und » relie les deux aliments."}
+]
+]},
+{"id":"phrases","titre":"Mes premières phrases","icone":"💬","lecon":[{"titre":"J’ai, je suis","texte":"« Ich habe » veut dire j’ai et « ich bin » veut dire je suis. Pour l’âge, on dit « je suis » : ich bin acht.","exemple":"Ich bin acht Jahre alt. Ich habe einen Hund."},{"titre":"Où est… ?","texte":"« Wo ist…? » veut dire où est… ? On peut répondre avec in (dans), auf (sur) ou unter (sous).","exemple":"Wo ist der Ball? Unter dem Tisch."},{"titre":"Où parle-t-on allemand ?","texte":"On parle allemand en Allemagne, en Autriche et dans une partie de la Suisse. On le parle aussi ailleurs, par exemple au Liechtenstein.","exemple":"Deutschland, Österreich, die Schweiz"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Ich habe einen Ball.","r":"J’ai un ballon.","f":["Je vois un ballon.","Je cherche un ballon."],"e":"« Ich habe » veut dire j’ai, comme « I have ».","a":"« habe » ressemble à « have »."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Ich bin müde.","r":"Je suis fatigué.","f":["Je suis content.","J’ai faim."],"e":"« Ich bin » = je suis, « müde » = fatigué.","a":"« Ich bin » veut dire « je suis » : écoute bien le dernier mot."},
+{"k":"vf","q":"Écoute. Cela demande où est le chien.","en":"Wo ist der Hund?","r":true,"e":"« Wo ist » = où est. « der Hund » = le chien.","a":"Tu connais « Hund ». Écoute le premier mot."},
+{"k":"paires","q":"Écoute, puis relie.","en":"ich bin. ich habe. wo ist.","r":[["ich bin","je suis"],["ich habe","j’ai"],["wo ist","où est"]],"e":"bin = suis, habe = ai (comme « have »), wo = où.","a":"Commence par celui qui ressemble à « have »."},
+{"k":"vf","q":"En Allemagne, on parle allemand.","en":"Deutschland","r":true,"e":"Oui : en Allemagne (Deutschland), la langue est l’allemand (Deutsch).","a":"Le nom du pays et de la langue se ressemblent : Deutschland, Deutsch."},
+{"k":"qcm","q":"Quelle est la capitale de l’Allemagne ?","r":"Berlin","f":["Londres","Madrid"],"v":"🗺️","e":"La capitale de l’Allemagne est Berlin. Londres est en Angleterre, Madrid en Espagne.","a":"Ce n’est ni la capitale de l’Angleterre ni celle de l’Espagne."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Ich habe eine Katze.","r":"J’ai un chat.","f":["J’ai un chien.","Je suis un chat."],"e":"« Ich habe » = j’ai et « eine Katze » = un chat.","a":"Écoute le nom de l’animal."},
+{"k":"vf","q":"« Ich bin da » veut dire « Je suis là ».","en":"Ich bin da.","r":true,"e":"« Ich bin da » : je suis là.","a":"« Ich bin » veut dire « je suis »."},
+{"k":"qcm","q":"Lis : « Ich bin froh. » Comment est l’enfant ?","en":"Ich bin froh.","r":"content","f":["triste","malade"],"e":"« froh » veut dire content, joyeux.","a":"On sourit quand on est ainsi."},
+{"k":"paires","q":"Relie chaque dessin à la phrase.","r":[["🐶","Ich habe einen Hund."],["📕","Ich habe ein Buch."],["⚽","Ich habe einen Ball."]],"e":"Hund = chien, Buch = livre, Ball = ballon.","a":"Cherche le nom à la fin de chaque phrase."},
+{"k":"vf","q":"En Autriche, on parle allemand.","en":"Österreich","v":"🗺️","r":true,"e":"Oui : en Autriche (Österreich), la langue officielle est l’allemand.","a":"Repense à la leçon sur les pays où l’on parle allemand."},
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","en":"Wo ist Mama?","r":"Où est maman ?","f":["Qui est maman ?","Comment va maman ?"],"e":"« Wo ist Mama? » veut dire où est maman ?","a":"Le premier mot demande un lieu."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le ballon ?","en":"Der Ball ist unter dem Tisch.","r":"sous la table","f":["sur la table","dans le sac"],"e":"« unter » veut dire sous, comme « under » en anglais.","a":"Un mot ressemble à « under » en anglais."},
+{"k":"qcm","q":"Écoute. Où est le chat ?","en":"Die Katze ist auf dem Stuhl.","r":"sur la chaise","f":["sous la chaise","sous le lit"],"e":"« auf » veut dire sur, « Stuhl » veut dire chaise.","a":"Écoute le petit mot placé avant « dem Stuhl »."},
+{"k":"paires","q":"Écoute, puis relie.","en":"in der Tasche. auf dem Tisch. unter dem Bett.","r":[["in der Tasche","dans le sac"],["auf dem Tisch","sur la table"],["unter dem Bett","sous le lit"]],"e":"in = dans (comme en anglais), auf = sur, unter = sous (comme « under »).","a":"Regarde le premier mot : « unter » ressemble à « under »."},
+{"k":"tri","q":"Écoute, puis range : une question ou une réponse ?","en":"Wie heißt du? Ich heiße Ben. Wo ist Mia? Mia ist hier.","r":{"Question":["Wie heißt du?","Wo ist Mia?"],"Réponse":["Ich heiße Ben.","Mia ist hier."]},"e":"Les questions commencent ici par « Wie » (comment) et « Wo » (où).","a":"Regarde les signes à la fin des phrases."},
+{"k":"vf","q":"La capitale de l’Autriche est Vienne (Wien).","en":"Wien","r":true,"e":"Oui : Vienne se dit « Wien » en allemand. C’est la capitale de l’Autriche.","a":"En allemand, l’Autriche se dit « Österreich »."},
+{"k":"mot","q":"Écoute, puis touche le mot qui veut dire « sous ».","en":"Die Maus ist unter dem Bett.","p":"Die Maus ist unter dem Bett.","r":["unter"],"e":"« unter » veut dire sous : la souris est sous le lit.","a":"Il ressemble à « under » en anglais."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le livre ?","en":"Das Buch ist in der Tasche.","r":"dans le sac","f":["sous le sac","sur la table"],"e":"« in der Tasche » veut dire dans le sac.","a":"Le petit mot placé avant « der Tasche » existe aussi en anglais."},
+{"k":"paires","q":"Écoute, puis relie.","en":"ich bin. du bist. er ist.","r":[["ich bin","je suis"],["du bist","tu es"],["er ist","il est"]],"e":"ich bin, du bist, er ist : je suis, tu es, il est.","a":"« du » veut dire « tu »."},
+{"k":"vf","q":"« Die Katze ist auf dem Tisch » veut dire que le chat est sous la table.","en":"Die Katze ist auf dem Tisch.","r":false,"e":"« auf » veut dire sur : le chat est sur la table.","a":"« unter » veut dire sous ; quel mot lis-tu ici ?"},
+{"k":"qcm","q":"Lis. Que veut dire « Du bist nett. » ?","en":"Du bist nett.","v":"😊","r":"Tu es gentil.","f":["Tu es petit.","Tu as faim."],"e":"« Du bist » = tu es ; « nett » = gentil.","a":"C’est un compliment."},
+{"k":"tri","q":"Range : « je suis » ou « j’ai » ?","en":"ich bin. ich habe.","r":{"ich bin":["müde","froh"],"ich habe":["einen Hund","ein Buch"]},"e":"On dit ich bin müde, ich bin froh, mais ich habe einen Hund, ein Buch.","a":"On « a » une chose ou un animal ; on « est » d’une certaine façon."},
+{"k":"qcm","q":"Lis. Que veut dire « Das ist mein Haus. » ?","en":"Das ist mein Haus.","r":"C’est ma maison.","f":["C’est mon école.","C’est mon chien."],"e":"« Das ist » veut dire c’est, « mein Haus » ma maison.","a":"Le dernier mot ressemble à un mot anglais."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel âge a l’enfant ?","en":"Ich bin sieben Jahre alt.","r":"7 ans","f":["6 ans","17 ans"],"e":"« sieben » = 7. « Jahre alt » veut dire « ans ».","a":"Le nombre ressemble à « seven »."},
+{"k":"tri","q":"Écoute, puis range les noms : der, die ou das ?","en":"der Hund. die Katze. das Buch. der Ball. die Schule. das Haus.","r":{"der":["Hund","Ball"],"die":["Katze","Schule"],"das":["Buch","Haus"]},"e":"On dit der Hund, der Ball, die Katze, die Schule, das Buch, das Haus.","a":"Écoute bien le petit mot devant chaque nom."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Das Haus ist groß.","r":"La maison est grande.","f":["La maison est petite.","La maison est rouge."],"e":"« Haus » ≈ « house », « groß » = grand. Petit se dit « klein ».","a":"« groß » fait penser à « gros »."},
+{"k":"paires","q":"Écoute, puis relie ces contraires à leur sens.","en":"groß. klein. warm. kalt.","r":[["groß","grand"],["klein","petit"],["warm","chaud"],["kalt","froid"]],"e":"warm ≈ warm, kalt ≈ cold. groß = grand, klein = petit.","a":"Commence par les mots proches de l’anglais."},
+{"k":"vf","q":"Écoute. L’enfant dit qu’il a une sœur.","en":"Ich habe einen Bruder.","r":false,"e":"« Bruder » veut dire frère. La sœur se dit « Schwester ».","a":"Pense à « brother » et « sister »."},
+{"k":"qcm","q":"Dans quel pays l’allemand, le français et l’italien sont-ils tous les trois des langues officielles ?","r":"la Suisse","f":["l’Espagne","le Portugal"],"e":"En Suisse (die Schweiz) on parle allemand, français, italien et romanche.","a":"Ce pays de montagnes touche la France et l’Italie."}
+],
+[
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Du bist mein Freund.","r":["Du","bist","mein","Freund"],"e":"« Du bist mein Freund » : tu es mon ami.","a":"Comme en français, on dit d’abord qui, puis le verbe."},
+{"k":"mot","q":"Écoute, puis touche le mot qui veut dire « sur ».","en":"Der Vogel ist auf dem Haus.","v":"🐦","r":["auf"],"p":"Der Vogel ist auf dem Haus.","e":"« auf » veut dire sur : l’oiseau est sur la maison.","a":"C’est un mot très court, juste avant « dem »."},
+{"k":"qcm","q":"Lis : « Ist das ein Hund? Nein, das ist eine Katze. » Qu’est-ce que c’est ?","en":"Ist das ein Hund? Nein, das ist eine Katze.","r":"un chat","f":["un chien","une souris"],"e":"La réponse dit « Nein » au chien, puis « eine Katze » : un chat.","a":"Lis bien la deuxième phrase."},
+{"k":"txt","q":"Complète : « Ich ___ froh. » (je suis)","r":["bin"],"e":"Je suis = ich bin.","a":"C’est la forme qui va avec « ich » pour dire ce que l’on est."},
+{"k":"paires","q":"Lis et relie chaque phrase.","en":"Der Ball ist klein. Der Ball ist neu. Der Ball ist weg.","r":[["Der Ball ist klein.","Le ballon est petit."],["Der Ball ist neu.","Le ballon est neuf."],["Der Ball ist weg.","Le ballon a disparu."]],"e":"klein = petit, neu ≈ new, weg = parti, disparu.","a":"« neu » ressemble à « new » en anglais."},
+{"k":"vf","q":"La ville de Munich (München) se trouve en Allemagne.","en":"München","v":"🏙️","r":true,"e":"München est une grande ville du sud de l’Allemagne.","a":"Son nom allemand est « München »."}
+],
+[
+{"k":"ordre","q":"Écoute, puis remets la question dans l’ordre.","en":"Wo ist der Ball?","r":["Wo","ist","der","Ball?"],"e":"« Wo ist der Ball? » : où est le ballon ?","a":"Commence par le mot qui veut dire « où »."},
+{"k":"txt","q":"Complète : « Ich ___ einen Hund. » (j’ai)","r":["habe"],"v":"🐕","e":"J’ai = ich habe. La fin en -e va avec « ich ».","a":"Quatre lettres ; ressemble à « have »."},
+{"k":"txt","q":"Complète avec der, die ou das : « ___ Katze ist klein. »","r":["die"],"v":"🐈","e":"On dit « die Katze ».","a":"Même article que « die Mama »."},
+{"k":"ordre","q":"Écoute, puis remets la phrase dans l’ordre.","en":"Ich bin acht Jahre alt.","r":["Ich","bin","acht","Jahre","alt"],"e":"« Ich bin acht Jahre alt » : j’ai huit ans. « alt » est à la fin.","a":"« alt » (vieux, âgé) termine la phrase."},
+{"k":"qcm","q":"Lis : « Wo ist Tom? Er ist in der Schule. » Où est Tom ?","en":"Wo ist Tom? Er ist in der Schule.","r":"à l’école","f":["à la maison","au parc"],"e":"« Schule » = école, « in » = dans.","a":"Cherche le mot qui ressemble à « school »."},
+{"k":"vf","q":"Au Liechtenstein, la langue officielle est l’allemand.","en":"Liechtenstein","r":true,"e":"Oui : le Liechtenstein, petit pays entre la Suisse et l’Autriche, a l’allemand pour langue officielle.","a":"Ce petit pays est voisin de la Suisse et de l’Autriche."}
+],
+[
+{"k":"txt","q":"Complète : « Du ___ groß. » (tu es)","v":"📏","r":["bist"],"e":"Tu es = du bist.","a":"C’est la forme du verbe « être » qui va avec « du »."},
+{"k":"ordre","q":"Écoute, puis remets la question dans l’ordre.","en":"Hast du einen Bruder?","r":["Hast","du","einen","Bruder?"],"e":"« Hast du einen Bruder? » : as-tu un frère ?","a":"Dans cette question, le verbe vient en premier."},
+{"k":"qcm","q":"Lis : « Hast du ein Haustier? » Que demande-t-on ?","en":"Hast du ein Haustier?","r":"As-tu un animal à la maison ?","f":["As-tu une maison ?","Aimes-tu ta maison ?"],"e":"« Haus » = maison et « Tier » = animal : un animal de la maison.","a":"Le mot est fait de deux morceaux. Le premier veut dire maison."},
+{"k":"txt","q":"Complète avec der, die ou das : « ___ Schule ist groß. »","v":"🏫","r":["die"],"e":"On dit « die Schule ».","a":"Retrouve l’article appris avec le mot « école »."},
+{"k":"tri","q":"Lis et range : une personne, un animal ou un lieu ?","r":{"Personne":["die Mutter","der Bruder"],"Animal":["das Pferd","der Vogel"],"Lieu":["die Schule","das Haus"]},"e":"Mutter = mère, Bruder = frère ; Pferd = cheval, Vogel = oiseau ; Schule = école, Haus = maison.","a":"Traduis chaque nom avant de ranger.","en":"die Mutter. der Bruder. das Pferd. der Vogel. die Schule. das Haus."},
+{"k":"vf","q":"En Belgique, l’allemand est l’une des langues officielles.","r":true,"e":"La Belgique a trois langues officielles : le néerlandais, le français et l’allemand.","a":"Ce pays a plusieurs langues officielles, et il touche l’Allemagne."}
+],
+[
+{"k":"txt","q":"Complète : « Ich ___ zehn Jahre alt. » (j’ai dix ans)","r":["bin"],"v":"🎂","e":"Pour l’âge, l’allemand dit « je suis » : ich bin zehn Jahre alt.","a":"En allemand, pour l’âge on utilise « je suis », pas « j’ai »."},
+{"k":"txt","q":"Complète avec der, die ou das : « ___ Haus ist rot. »","r":["das"],"v":"🏠","e":"On dit « das Haus » : la maison.","a":"Même article que pour « Buch »."},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Hallo, wie geht’s?","Gut, danke. Und dir?","Auch gut."],"e":"« Und dir? » veut dire « et toi ? ». « Auch gut » : bien aussi.","a":"Commence par la personne qui salue. « Auch » veut dire « aussi »."},
+{"k":"txt","q":"Complète : « ___ ist mein Ball? » (où)","r":["Wo"],"v":"⚽","e":"« Wo » veut dire où. Attention, ce n’est pas « who » (qui) en anglais.","a":"Deux lettres, commence par W."},
+{"k":"qcm","q":"Lis : « Mia hat eine Katze. Die Katze ist weiß. » De quelle couleur est le chat ?","en":"Mia hat eine Katze. Die Katze ist weiß.","r":"blanc","f":["noir","marron"],"e":"« weiß » veut dire blanc, comme « white ».","a":"La couleur est le dernier mot."},
+{"k":"paires","q":"Relie chaque nom de pays en allemand à son nom en français.","en":"Deutschland. Österreich. die Schweiz. Frankreich.","r":[["Deutschland","l’Allemagne"],["Österreich","l’Autriche"],["die Schweiz","la Suisse"],["Frankreich","la France"]],"e":"Frankreich = la France, Schweiz = Suisse, Österreich = Autriche.","a":"Commence par celui qui ressemble à « France »."}
+],
+[
+{"k":"txt","q":"Complète : « Das Buch ist ___ dem Stuhl. » (sur)","v":"⬆️","r":["auf"],"e":"Sur = auf.","a":"Trois lettres ; c’est le contraire de « unter »."},
+{"k":"txt","q":"Complète : « Ich ___ eine Katze. » (j’ai)","v":"🐱","r":["habe"],"e":"J’ai = ich habe.","a":"Le verbe ressemble à « have » et prend un e avec « ich »."},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « Le chien est sous la chaise. »","r":["Der","Hund","ist","unter","dem","Stuhl"],"e":"« Der Hund ist unter dem Stuhl » : unter veut dire sous.","a":"Qui ? Puis le verbe, puis « sous », puis la chaise."},
+{"k":"qcm","q":"Lis : « Ich wohne in Köln. » Que dit l’enfant ?","en":"Ich wohne in Köln.","v":"🏠","r":"J’habite à Cologne.","f":["Je vais à Cologne.","Je viens de Berlin."],"e":"« Ich wohne in » = j’habite à ; Köln est le nom allemand de Cologne.","a":"« wohnen » : pense à ce que l’on fait dans sa maison."},
+{"k":"paires","q":"Lis et relie chaque question à sa réponse.","r":[["Wie alt bist du?","Ich bin neun."],["Wo ist Papa?","Er ist im Garten."],["Wie geht's?","Gut, danke."]],"e":"alt → un âge, wo → un lieu, wie geht's → comment ça va.","a":"Repère d’abord la question qui demande un âge."},
+{"k":"txt","q":"Complète : « ___ du einen Hund? » (as-tu)","r":["Hast"],"e":"As-tu = hast du.","a":"C’est le verbe « avoir » avec « du » ; il perd le b de « habe »."}
+],
+[
+{"k":"txt","q":"Complète : « Der Ball ist ___ dem Tisch. » (sous)","r":["unter"],"v":"⬇️","e":"Sous = unter, comme « under ».","a":"Cinq lettres ; ressemble à « under »."},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « Mon frère a un chat noir. »","en":"Mein Bruder hat eine schwarze Katze.","r":["Mein","Bruder","hat","eine","schwarze","Katze"],"e":"La couleur se place avant le nom : « eine schwarze Katze ».","a":"En allemand, la couleur vient avant le nom."},
+{"k":"txt","q":"Complète : « Ich ___ Anna. Ich bin neun. » (je m’appelle)","r":["heiße","heisse"],"e":"Je m’appelle = ich heiße.","a":"Le mot contient « ei » et le son « s » s’écrit avec ß."},
+{"k":"qcm","q":"Lis le texte. Quel animal a Ben ?","t":"Hallo! Ich heiße Ben. Ich bin neun Jahre alt. Ich habe einen Hund. Er heißt Bello.","en":"Hallo! Ich heiße Ben. Ich bin neun Jahre alt. Ich habe einen Hund. Er heißt Bello.","r":"un chien","f":["un chat","un cheval"],"e":"« Ich habe einen Hund » : Ben a un chien, qui s’appelle Bello.","a":"Cherche la phrase qui commence par « Ich habe »."},
+{"k":"txt","q":"Lis le texte. Écris l’âge de Lea en chiffres.","t":"Ich heiße Lea. Ich bin elf Jahre alt. Ich wohne in Wien.","en":"Ich heiße Lea. Ich bin elf Jahre alt. Ich wohne in Wien.","r":["11","11 ans"],"e":"« elf » veut dire onze.","a":"Cherche le mot placé avant « Jahre alt »."},
+{"k":"qcm","q":"Lis le texte. Dans quel pays habite Paul ?","t":"Ich heiße Paul. Ich wohne in Wien. Wien ist in Österreich.","en":"Ich heiße Paul. Ich wohne in Wien. Wien ist in Österreich.","r":"en Autriche","f":["en Allemagne","en Suisse"],"e":"« Österreich » est l’Autriche, et Wien (Vienne) est sa capitale.","a":"Regarde le dernier mot du texte."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Où est le chat de Tim ?","t":"Ich heiße Tim. Mein Ball ist in der Tasche. Meine Katze ist unter dem Bett.","en":"Ich heiße Tim. Mein Ball ist in der Tasche. Meine Katze ist unter dem Bett.","r":"sous le lit","f":["sur le lit","dans le sac"],"e":"« Die Katze ist unter dem Bett » : le chat est sous le lit.","a":"Attention, le texte parle aussi d’un ballon."},
+{"k":"txt","q":"Lis le texte. Combien de frères a Emma ? Écris en chiffres.","t":"Ich bin Emma. Ich habe zwei Brüder und eine Schwester.","en":"Ich bin Emma. Ich habe zwei Brüder und eine Schwester.","r":["2"],"e":"« zwei Brüder » veut dire deux frères.","a":"Cherche le nombre placé avant « Brüder »."},
+{"k":"txt","q":"Complète : « Er ___ mein Freund. » (il est)","r":["ist"],"e":"Il est = er ist.","a":"C’est la forme du verbe « être » qui va avec « er » (il)."},
+{"k":"ordre","q":"Remets la phrase dans l’ordre : « Mon ami a un petit chien. »","r":["Mein","Freund","hat","einen","kleinen","Hund"],"e":"« Mein Freund hat einen kleinen Hund » : la taille se place avant le nom.","a":"Qui ? Puis le verbe, puis le chien avec sa taille."},
+{"k":"qcm","q":"Lis : « Berlin ist die Hauptstadt von Deutschland. » Que veut dire « Hauptstadt » ?","en":"Berlin ist die Hauptstadt von Deutschland.","r":"capitale","f":["village","rivière"],"e":"« Haupt » veut dire principal et « Stadt » ville : la capitale.","a":"Pense à ce qu’est Berlin pour l’Allemagne."},
+{"k":"vf","q":"Dans la phrase « Die Maus ist in dem Haus », la souris est dehors.","en":"Die Maus ist in dem Haus.","r":false,"e":"« in » veut dire dans : la souris est dans la maison.","a":"Regarde le petit mot placé avant « dem Haus »."}
+]
+]}
+]}

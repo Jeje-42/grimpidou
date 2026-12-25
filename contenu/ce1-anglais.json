@@ -1,0 +1,394 @@
+{"classe":"ce1","matiere":"anglais","sections":[
+{"id":"hello","titre":"Hello, how are you?","icone":"👋","lecon":[{"titre":"Saluer","texte":"On dit « hello » ou « hi » pour saluer. Pour partir, on dit « goodbye » ou « bye ».","exemple":"Hi, Tom! = Salut, Tom !"},{"titre":"Se présenter","texte":"« My name is » veut dire « je m’appelle ». « I am » veut dire « je suis ».","exemple":"My name is Léa."},{"titre":"Dire comment ça va","texte":"À « How are you? », on répond « I’m fine », « I’m happy » ou « I’m sad ».","exemple":"I’m happy 😀"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"Salut","f":["Merci","Non"],"e":"« Hi » est une façon courte de dire bonjour. On entend « haï ».","a":"C’est un mot pour saluer un copain.","en":"Hi","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « au revoir » ?","r":"goodbye","f":["hello","please"],"e":"« Goodbye » veut dire au revoir. « Bye » est la forme courte.","a":"C’est le mot que l’on dit en partant, en agitant la main.","v":"👋"},
+{"k":"vf","q":"« Please » veut dire « s’il te plaît ».","r":true,"e":"Oui : « please » est le mot magique pour demander.","a":"C’est un mot poli pour demander.","en":"please"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « non ».","r":false,"e":"« Yes » veut dire oui. Non se dit « no ».","a":"Écoute le début du mot.","en":"Yes"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["hello","bonjour"],["yes","oui"],["no","non"]],"e":"Hello : bonjour. Yes : oui. No : non.","a":"Commence par le mot qui ressemble au français.","en":"hello, yes, no"},
+{"k":"paires","q":"Relie chaque image à son mot.","r":[["👋","hello"],["🎁","thank you"],["👍","yes"]],"e":"La main salue : hello. Le cadeau : thank you. Le pouce levé : yes.","a":"Touche Écouter pour entendre les trois mots.","en":"hello, thank you, yes"}
+],
+[
+{"k":"qcm","q":"Tu rencontres un camarade dans la cour. Que dis-tu ?","r":"Hi!","f":["Goodbye!","No!"],"e":"« Hi! » veut dire salut : on le dit en retrouvant un copain.","a":"Vous vous retrouvez : cherche le mot pour saluer.","v":"🧒🤝🧒"},
+{"k":"qcm","q":"Ton voisin te prête sa gomme. Que lui dis-tu ?","r":"Thank you!","f":["Please!","Goodbye!"],"e":"On remercie avec « thank you ». « Please » sert à demander.","a":"Il vient de te donner quelque chose.","v":"🤝","en":"Please! Thank you! Goodbye!"},
+{"k":"vf","q":"« Bye » est une façon courte de dire « goodbye ».","r":true,"e":"Oui : « bye » et « goodbye » veulent dire au revoir.","a":"Compare les deux mots : un morceau est pareil.","en":"Bye. Goodbye."},
+{"k":"paires","q":"Relie chaque situation au mot anglais.","r":[["Je demande","please"],["Je remercie","thank you"],["Je refuse","no"],["J’accepte","yes"]],"e":"Please pour demander, thank you pour remercier, no pour refuser, yes pour accepter.","a":"Trouve d’abord les deux réponses très courtes.","en":"thank you, yes, please, no"},
+{"k":"tri","q":"Range chaque mot.","r":{"On se retrouve":["hi","hello"],"On se quitte":["bye","goodbye"]},"e":"Hi et hello pour saluer, bye et goodbye pour partir.","a":"Dis chaque mot en imaginant une porte : tu entres ou tu sors ?","en":"bye, hello, goodbye, hi"},
+{"k":"vf","q":"Écoute. Cet enfant accepte poliment.","r":true,"e":"« Yes, please » veut dire « oui, s’il te plaît ».","a":"Le premier mot dit oui ou non ?","en":"Yes, please.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit-on ?","r":"À demain !","f":["Bonne nuit !","Merci beaucoup !"],"e":"« See you tomorrow! » veut dire « à demain ! ».","a":"Le mot « tomorrow » parle du jour d’après.","en":"See you tomorrow!","v":"👂"},
+{"k":"qcm","q":"Quelle est la bonne réponse à « How are you? » ?","r":"I’m fine, thank you.","f":["My name is Sam.","Goodbye."],"e":"On demande comment ça va : « I’m fine » veut dire « je vais bien ».","a":"La question porte sur la santé, pas sur le prénom.","en":"How are you?"},
+{"k":"vf","q":"« Good morning » se dit le matin.","r":true,"e":"« Morning » veut dire matin. « Good morning » : bonjour, le matin.","a":"Cherche le mot qui veut dire matin.","en":"Good morning"},
+{"k":"vf","q":"« Good night » se dit en arrivant à l’école.","r":false,"e":"« Good night » veut dire bonne nuit : on le dit avant de dormir.","a":"« Night » veut dire la nuit.","en":"Good night"},
+{"k":"ordre","q":"Remets les mots dans l’ordre pour dire : « Comment ça va ? »","r":["How","are","you?"],"e":"En anglais : « How are you? ». La question commence par « How ».","a":"Le mot qui pose la question vient en premier."},
+{"k":"paires","q":"Relie chaque moment à sa salutation.","r":[["🌅 le matin","good morning"],["🌆 le soir","good evening"],["🌙 au coucher","good night"]],"e":"Morning : matin. Evening : soir. Night : nuit.","a":"Commence par le matin et la nuit : « morning » et « night ».","en":"good morning, good evening, good night"}
+],
+[
+{"k":"qcm","q":"Il est 8 heures, tu entres en classe. Que dis-tu au maître ?","r":"Good morning!","f":["Good night!","Goodbye!"],"e":"Le matin, on salue avec « good morning ».","a":"À quel moment de la journée es-tu ?","v":"🕗🏫"},
+{"k":"qcm","q":"Que veut dire « See you! » ?","r":"À bientôt","f":["Bonne nuit","S’il te plaît"],"e":"« See you! » veut dire « à bientôt ». On le dit en se quittant.","a":"C’est une petite phrase qu’on dit avant de partir.","en":"See you!","v":"👋"},
+{"k":"vf","q":"Quand le soleil se couche, on peut saluer avec « good evening ».","r":true,"e":"Oui : « good evening » veut dire bonsoir.","a":"« Evening » est le moment entre l’après-midi et la nuit.","en":"Good evening","v":"🌇"},
+{"k":"paires","q":"Relie ce qu’on dit au français.","r":[["How are you?","Comment ça va ?"],["See you!","À bientôt !"],["I’m fine.","Je vais bien."],["Good evening!","Bonsoir !"]],"e":"How are you : comment ça va. See you : à bientôt. I’m fine : je vais bien.","a":"Trouve d’abord la question, puis le bonsoir.","en":"How are you? See you! I’m fine. Good evening!"},
+{"k":"ordre","q":"Remets la conversation dans l’ordre.","r":["Good morning!","How are you?","I’m fine, thanks.","Goodbye!"],"e":"On salue, on prend des nouvelles, on répond, puis on part.","a":"Cherche d’abord la toute première et la toute dernière phrase."},
+{"k":"qcm","q":"Écoute. À quel moment dit-on cela ?","r":"Avant de dormir","f":["En se levant","En arrivant en classe"],"e":"« Good night, Mum » : bonne nuit, maman.","a":"Écoute le deuxième mot : jour ou nuit ?","en":"Good night, Mum.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Comment va cet enfant ?","r":"Il est content","f":["Il est triste","Il est fatigué"],"e":"« I’m happy » veut dire « je suis content ».","a":"Ce mot va avec un grand sourire ou des larmes ?","en":"I'm happy.","v":"👂"},
+{"k":"qcm","q":"Quel visage va avec « I’m sad » ?","r":"😢","f":["😀","😡"],"e":"« Sad » veut dire triste.","a":"Dans cette phrase, c’est le dernier mot qui dit le sentiment.","en":"I'm sad."},
+{"k":"vf","q":"« I’m tired » veut dire « j’ai faim ».","r":false,"e":"« Tired » veut dire fatigué. J’ai faim se dit « I’m hungry ».","a":"Quand on est « tired », on a envie d’un lit.","en":"I'm tired."},
+{"k":"paires","q":"Relie le sentiment au visage.","r":[["happy","😀"],["sad","😢"],["angry","😡"],["tired","😴"]],"e":"Happy : content. Sad : triste. Angry : fâché. Tired : fatigué.","a":"Écoute les quatre mots dans l’ordre.","en":"happy, sad, angry, tired"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je suis très fatigué. »","r":["I","am","very","tired."],"e":"« Very » (très) se place avant « tired » (fatigué).","a":"On commence par « je », et « très » précède le mot qu’il renforce."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je suis triste. »","r":["I","am","sad."],"e":"« I am sad » : d’abord I (je), puis am (suis), puis le sentiment.","a":"En anglais comme en français, on commence par « je »."}
+],
+[
+{"k":"qcm","q":"Quel visage va avec « I’m angry » ?","r":"😠","f":["😊","😴"],"e":"« Angry » veut dire fâché.","a":"Cherche le sentiment dans le dernier mot.","en":"I'm angry."},
+{"k":"paires","q":"Hungry : faim. Thirsty : soif. Cold : froid. Relie la phrase au dessin.","r":[["I’m hungry.","🍽️"],["I’m thirsty.","🥤"],["I’m cold.","🥶"]],"e":"Hungry : j’ai faim. Thirsty : j’ai soif. Cold : j’ai froid.","a":"Relis la consigne : elle donne le sens de chaque mot.","en":"I'm cold. I'm hungry. I'm thirsty."},
+{"k":"vf","q":"Une personne qui pleure dit souvent « I’m happy ».","r":false,"e":"Quand on pleure de chagrin, on dit « I’m sad ».","a":"Que veut dire « happy » ? Pense à la chanson d’anniversaire.","en":"I'm happy.","v":"😭"},
+{"k":"tri","q":"Range les phrases.","r":{"Dans le corps 🍽️":["I’m hungry.","I’m thirsty."],"Dans le cœur 💗":["I’m sad.","I’m happy."]},"e":"La faim et la soif sont des besoins du corps. La joie et la tristesse sont des sentiments.","a":"Est-ce qu’un verre d’eau ou un goûter peut répondre à la phrase ?","en":"I'm sad. I'm hungry. I'm happy. I'm thirsty."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je suis très content. »","r":["I","am","very","happy."],"e":"I am very happy : « very » se place avant « happy ».","a":"« Very » veut dire très : il précède le sentiment."},
+{"k":"qcm","q":"Écoute. De quoi cet enfant a-t-il besoin ?","r":"De boire","f":["De manger","De dormir"],"e":"« I’m thirsty » veut dire « j’ai soif ».","a":"Est-ce le mot de la faim, de la soif ou de la fatigue ?","en":"I'm thirsty.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Si tu es Tom","f":["Où est Tom","Comment va Tom"],"e":"« Are you Tom? » veut dire « es-tu Tom ? ».","a":"On peut répondre par « yes » ou par « no ».","en":"Are you Tom?","v":"👂"},
+{"k":"qcm","q":"Comment dire « Je m’appelle Zoé » ?","r":"My name is Zoé.","f":["I’m fine, Zoé.","Goodbye, Zoé."],"e":"« My name is » : mon nom est, donc je m’appelle.","a":"Cherche le mot « name »."},
+{"k":"vf","q":"« I’m Tom » veut dire « je suis Tom ».","r":true,"e":"« I’m » est la forme courte de « I am », je suis.","a":"« I » veut dire je.","en":"I'm Tom.","v":"🧒"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je m’appelle Max. »","r":["My","name","is","Max."],"e":"My (mon) name (nom) is (est) Max.","a":"Commence par le mot qui veut dire « mon »."},
+{"k":"paires","q":"Relie la question à sa réponse.","r":[["What’s your name?","I’m Lily."],["How are you?","I’m fine."],["Goodbye!","Bye! See you!"]],"e":"Name : le prénom. How are you : ça va. Goodbye : au revoir.","a":"Cherche d’abord la réponse qui dit au revoir.","en":"What's your name? How are you? Goodbye!"},
+{"k":"mot","q":"Touche le prénom de l’enfant.","p":"Hello, my name is Ben.","r":["Ben"],"e":"Après « my name is » vient le prénom : ici, Ben.","a":"Le prénom suit le mot « is ».","en":"Hello, my name is Ben."}
+],
+[
+{"k":"qcm","q":"Comment demander à un nouvel élève son prénom ?","r":"What’s your name?","f":["How are you?","See you!"],"e":"« What’s your name? » veut dire « comment tu t’appelles ? ».","a":"Cherche le mot qui veut dire « nom ».","v":"🧒❓"},
+{"k":"vf","q":"« Your name » veut dire « ton prénom ».","r":true,"e":"Oui : « your » veut dire ton ou ta. « My » veut dire mon ou ma.","a":"Dans « What’s your name? », à qui parle-t-on ?","en":"your name"},
+{"k":"txt","q":"Complète : « My ___ is Julie. » (Je m’appelle Julie.)","r":["name"],"e":"« My name is » veut dire « je m’appelle ».","a":"Pense à la question qu’on pose pour connaître le prénom de quelqu’un.","v":"🧒"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["my","mon"],["your","ton"],["friend","ami"],["name","nom"]],"e":"My : mon. Your : ton. Friend : ami. Name : nom.","a":"Relis « My name is » et « What’s your name? » pour t’aider.","en":"friend, your, name, my"},
+{"k":"ordre","q":"Remets dans l’ordre : « Voici mon ami Paul. »","r":["This","is","my","friend","Paul."],"e":"This is (voici) my (mon) friend (ami) Paul.","a":"Le prénom arrive après le mot « ami »."},
+{"k":"mot","q":"Touche le prénom de l’amie.","p":"My friend is called Lucy.","r":["Lucy"],"e":"« Called » veut dire « appelée » : l’amie s’appelle Lucy.","a":"Un prénom prend une majuscule, et ce n’est pas le premier mot.","en":"My friend is called Lucy."}
+],
+[
+{"k":"qcm","q":"Écoute. Qui parle ?","r":"Une fille nommée Emma","f":["Un garçon nommé Sam","Une dame nommée Lucy"],"e":"« I’m Emma. I’m a girl » : je suis Emma, je suis une fille.","a":"« Girl » veut dire fille, « boy » veut dire garçon.","en":"Hi! I'm Emma. I'm a girl.","v":"👂"},
+{"k":"qcm","q":"Écoute. Comment va Jack ?","r":"Il est fatigué","f":["Il est content","Il est fâché"],"e":"« Jack is tired » : Jack est fatigué.","a":"Le sentiment est le dernier mot.","en":"Jack is tired."},
+{"k":"vf","q":"Écoute. Cette personne a très faim.","r":true,"e":"« I’m very hungry » : j’ai très faim. « Very » veut dire très.","a":"Le mot « hungry » parle du ventre.","en":"I'm very hungry.","v":"👂"},
+{"k":"tri","q":"Range chaque mot.","r":{"Pour saluer":["hi","good morning"],"Un sentiment":["happy","sad"]},"e":"Hi et good morning saluent. Happy et sad disent comment on se sent.","a":"Écoute et pense au visage ou à la main qui salue.","en":"hi, happy, good morning, sad"},
+{"k":"ordre","q":"Remets dans l’ordre : « Bonjour, je suis Léo. »","r":["Hello,","I","am","Léo."],"e":"D’abord on salue, puis « I am » (je suis) et le prénom.","a":"Le mot qui salue vient en premier."},
+{"k":"mot","q":"Touche le mot qui veut dire « content ».","p":"I am very happy today.","r":["happy"],"e":"« Happy » veut dire content. Pense à « Happy birthday » !","a":"C’est le mot de la chanson d’anniversaire.","en":"I am very happy today."}
+],
+[
+{"k":"qcm","q":"Écoute. Qui parle ?","r":"Un garçon nommé Leo","f":["Une fille nommée Mia","Un monsieur nommé Paul"],"e":"« I’m Leo. I’m a boy » : je suis Leo, je suis un garçon.","a":"Écoute le prénom, puis le dernier mot.","en":"Hello! I'm Leo. I'm a boy.","v":"👂"},
+{"k":"qcm","q":"Écoute. Comment va Anna ?","r":"Elle a froid","f":["Elle a faim","Elle est fâchée"],"e":"« Anna is cold » veut dire « Anna a froid ».","a":"Le dernier mot dit comment elle va.","en":"Anna is cold.","v":"👂"},
+{"k":"tri","q":"Range : une question ou une réponse ?","r":{"Question":["How are you?","What’s your name?"],"Réponse":["I’m Sam.","I’m very well."]},"e":"Les questions finissent par un point d’interrogation.","a":"Regarde le signe à la fin de chaque phrase.","en":"I’m Sam. How are you? I’m very well. What’s your name?"},
+{"k":"vf","q":"« I’m a girl » veut dire « je suis un garçon ».","r":false,"e":"« Girl » veut dire fille. Garçon se dit « boy ».","a":"« Girl » et « boy » : lequel désigne qui ?","en":"I'm a girl."},
+{"k":"paires","q":"Relie la phrase au français.","r":[["I’m sorry.","Pardon."],["I’m fine.","Je vais bien."],["I’m Jim.","Je suis Jim."]],"e":"Sorry : pardon. Fine : bien. Après « I’m » on peut aussi dire son prénom.","a":"Trouve d’abord la phrase qui contient un prénom.","en":"I'm Jim. I'm sorry. I'm fine."},
+{"k":"ordre","q":"Remets dans l’ordre : « Salut, je suis une fille. »","r":["Hi,","I","am","a","girl."],"e":"Hi, I am a girl : on salue, puis on se présente.","a":"« Une » se dit « a » et se place avant le nom."}
+],
+[
+{"k":"txt","q":"Écoute et écris le mot : il veut dire « oui ».","r":["yes"],"e":"« Yes » : oui. Il s’écrit y, e, s.","a":"Il commence par la lettre y.","en":"yes"},
+{"k":"txt","q":"Comment dit-on « non » en anglais ?","r":["no"],"e":"« No » : non. Deux lettres seulement !","a":"Il ressemble au mot français.","v":"🙅"},
+{"k":"txt","q":"Complète : « I am ___ » (triste).","r":["sad"],"e":"« Sad » veut dire triste. Trois lettres : s, a, d.","a":"Il commence par s.","v":"😢"},
+{"k":"qcm","q":"Écoute. Que répond-on à cette question ?","r":"I’m fine, thanks.","f":["My name is Anna.","Good night."],"e":"« How are you today? » : comment vas-tu aujourd’hui ?","a":"Écoute les premiers mots : « How are… ».","en":"How are you today?"},
+{"k":"ordre","q":"Remets les mots dans l’ordre pour demander le prénom.","r":["What","is","your","name?"],"e":"« What is your name? » : What (quel) is (est) your (ton) name (nom) ?","a":"Le mot qui pose la question est en premier."},
+{"k":"vf","q":"Écoute. Cet enfant dit qu’il va mal.","r":false,"e":"« I’m very well » veut dire « je vais très bien ».","a":"Écoute le dernier mot : « well » veut dire bien.","en":"I'm very well.","v":"👂"}
+],
+[
+{"k":"txt","q":"Tu pars de l’école 🎒👋. Écris « au revoir » en anglais.","r":["goodbye","bye","good bye","bye bye"],"e":"« Goodbye » ou « bye » veulent dire au revoir.","a":"Il existe une forme longue et une forme courte : écris celle que tu veux."},
+{"k":"txt","q":"Complète : « How ___ you? »","r":["are"],"e":"« How are you? » veut dire « comment ça va ? ».","a":"Il manque le petit verbe qui va avec « you »."},
+{"k":"txt","q":"Écoute et écris le mot : un sentiment.","r":["happy"],"e":"« Happy » veut dire content. Il s’écrit avec deux p.","a":"Réécoute lentement et pense aux sentiments de la leçon.","en":"Happy","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Comment t’appelles-tu, mon ami ? »","r":["What","is","your","name,","my","friend?"],"e":"What is your name, my friend? La question d’abord, « my friend » à la fin.","a":"Le mot qui interroge est en premier, « ami » est en dernier."},
+{"k":"qcm","q":"Écoute. Que faut-il répondre ?","r":"My name is Tina.","f":["I’m very well.","I’m ten."],"e":"« Hello! What’s your name? » demande le prénom.","a":"Repère le mot important à la fin de la question.","en":"Hello! What's your name?","v":"👂"},
+{"k":"vf","q":"On répond « I’m sorry » quand on a bousculé quelqu’un.","r":true,"e":"Oui : « I’m sorry » sert à demander pardon.","a":"Que dis-tu en français quand tu as bousculé quelqu’un ?","en":"I'm sorry."}
+]
+]},
+{"id":"numbers-colours","titre":"Nombres, couleurs, formes","icone":"🔢","lecon":[{"titre":"Compter jusqu’à 20","texte":"De 13 à 19, les nombres finissent par « teen » : thirteen, fourteen. Vingt se dit « twenty ».","exemple":"seventeen = 17"},{"titre":"Les couleurs","texte":"Red, blue, green, yellow, pink, purple, brown, grey, black, white, orange.","exemple":"pink = rose 🌸"},{"titre":"Les formes","texte":"Circle : rond. Square : carré. Triangle : triangle. Star : étoile.","exemple":"A red circle 🔴"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Combien de chats y a-t-il ?","r":"2","f":["3","5"],"e":"« Two cats » veut dire deux chats.","a":"Écoute bien le mot avant « cats ».","en":"Two cats","v":"🐱"},
+{"k":"qcm","q":"Écoute. Quelle couleur entends-tu ?","r":"rose","f":["violet","marron"],"e":"« Pink » veut dire rose.","a":"C’est la couleur d’un petit cochon ou d’une aubergine ?","en":"Pink","v":"👂"},
+{"k":"vf","q":"« Purple » veut dire violet.","r":true,"e":"Oui : « purple » est le violet. On entend « peur-peul ».","a":"C’est une couleur faite de bleu et de rouge, ou de jaune et de bleu ?","en":"purple"},
+{"k":"vf","q":"Écoute. Ce nombre est 7.","r":false,"e":"« Six » veut dire six. Sept se dit « seven ».","a":"Seven a deux morceaux quand on le dit.","en":"Six"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["5","five"],["7","seven"],["9","nine"]],"e":"Five : 5. Seven : 7. Nine : 9.","a":"Compte jusqu’à dix en anglais.","en":"five, seven, nine"},
+{"k":"paires","q":"Relie la forme à son nom.","r":[["⚪","circle"],["🟥","square"],["🔺","triangle"]],"e":"Circle : rond. Square : carré. Triangle : triangle.","a":"L’un des mots ressemble au français.","en":"circle, square, triangle"}
+],
+[
+{"k":"qcm","q":"Combien de bougies ? 🕯️🕯️🕯️🕯️","r":"four","f":["five","two"],"e":"Il y a quatre bougies : « four ».","a":"Compte-les en anglais une par une.","en":"two, four, five"},
+{"k":"qcm","q":"De quelle couleur est la banane 🍌 ?","r":"yellow","f":["green","pink"],"e":"La banane mûre est jaune : « yellow ».","a":"Pense d’abord à la couleur en français.","en":"green, yellow, pink"},
+{"k":"vf","q":"Ce ballon 🏀 se dit « an orange ball ».","r":true,"e":"Oui : « orange » veut dire orange et « ball » ballon.","a":"La couleur est avant le mot « ball ».","en":"an orange ball"},
+{"k":"paires","q":"Relie la forme à son nom.","r":[["⭐","star"],["🟦","square"],["🔵","circle"]],"e":"Star : étoile. Square : carré. Circle : rond.","a":"L’un des mots commence comme « cercle ».","en":"circle, star, square"},
+{"k":"tri","q":"Range chaque mot.","r":{"Nombre":["two","eight"],"Couleur":["black","blue"]},"e":"Two et eight sont des nombres ; black et blue sont des couleurs.","a":"Peut-on compter avec ce mot ?","en":"black, two, blue, eight"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["one","four","nine"],"e":"One : 1. Four : 4. Nine : 9.","a":"Trouve le chiffre de chaque mot."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"12","f":["20","2"],"e":"« Twelve » veut dire douze. On entend « touelv ».","a":"Il est plus grand que dix.","en":"Twelve","v":"👂"},
+{"k":"qcm","q":"Comment dit-on 11 en anglais ?","r":"eleven","f":["seven","twelve"],"e":"« Eleven » veut dire onze. Il rime avec « seven » mais commence par « el ».","a":"Il vient juste après ten.","v":"🔢"},
+{"k":"vf","q":"Écoute. Ce nombre est 13.","r":true,"e":"« Thirteen » : treize. La fin « teen » est pour 13 à 19.","a":"Écoute le début : il ressemble à « three ».","en":"Thirteen"},
+{"k":"vf","q":"« Grey » veut dire vert.","r":false,"e":"« Grey » veut dire gris. Vert se dit « green ».","a":"Les deux mots commencent pareil : écoute la fin.","en":"grey"},
+{"k":"tri","q":"Range chaque mot.","r":{"Couleur":["brown","grey"],"Forme":["star","circle"]},"e":"Brown (marron) et grey (gris) sont des couleurs. Star et circle sont des formes.","a":"Star, c’est ce qui brille la nuit.","en":"brown, star, grey, circle"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["eight","ten","twelve"],"e":"Eight : 8. Ten : 10. Twelve : 12.","a":"Traduis d’abord chaque mot en chiffre."}
+],
+[
+{"k":"qcm","q":"Une boîte a 12 œufs 🥚. Comment dit-on ce nombre ?","r":"twelve","f":["twenty","two"],"e":"12 se dit « twelve ».","a":"Ces trois mots commencent pareil : compte après « eleven ».","en":"two, twelve, twenty"},
+{"k":"vf","q":"Après « ten » vient « eleven ».","r":true,"e":"Oui : ten (10), puis eleven (11).","a":"Récite la suite en anglais après dix.","en":"ten, eleven"},
+{"k":"vf","q":"La neige est « brown ».","r":false,"e":"La neige est blanche : « white ». « Brown » veut dire marron.","a":"Que veut dire « brown » ? Pense à un ours.","en":"brown","v":"❄️"},
+{"k":"paires","q":"Relie la chose à sa couleur.","r":[["🐘","grey"],["🌰","brown"],["🍆","purple"],["🐸","green"]],"e":"Éléphant : grey. Châtaigne : brown. Aubergine : purple. Grenouille : green.","a":"Associe d’abord la couleur que tu connais le mieux.","en":"purple, grey, green, brown"},
+{"k":"ordre","q":"Remets la suite dans l’ordre.","r":["nine","ten","eleven","twelve","thirteen"],"e":"9, 10, 11, 12, 13.","a":"Commence à compter depuis « one » dans ta tête."},
+{"k":"qcm","q":"Écoute. Combien de ronds faut-il dessiner ?","r":"11","f":["7","12"],"e":"« Eleven circles » : onze ronds.","a":"Compte à partir de « ten ».","en":"Eleven circles.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"15","f":["50","5"],"e":"« Fifteen » : quinze. La voix appuie sur « teen ».","a":"Il est entre dix et vingt.","en":"Fifteen","v":"👂"},
+{"k":"qcm","q":"Quel nombre fait « four plus four » ?","r":"eight","f":["nine","six"],"e":"4 + 4 = 8, et 8 se dit « eight ».","a":"Traduis « four », puis calcule.","en":"four plus four","v":"➕"},
+{"k":"vf","q":"Vingt se dit « twenty ».","r":true,"e":"Oui : « twenty » veut dire 20.","a":"Ce mot commence comme « twelve ».","en":"twenty"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["14","fourteen"],["16","sixteen"],["19","nineteen"],["20","twenty"]],"e":"Ajoute « teen » à four, six, nine. Vingt : twenty.","a":"Cherche le petit nombre caché au début du mot.","en":"fourteen, sixteen, nineteen, twenty"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["eleven","thirteen","seventeen","twenty"],"e":"11, 13, 17 puis 20.","a":"Traduis chaque mot en chiffre avant de les ranger."},
+{"k":"mot","q":"Touche le mot qui est une couleur.","p":"The big star is yellow.","r":["yellow"],"e":"« Yellow » veut dire jaune.","a":"C’est le dernier mot : écoute-le bien.","en":"The big star is yellow."}
+],
+[
+{"k":"qcm","q":"Combien font « ten plus four » ?","r":"fourteen","f":["forty","sixteen"],"e":"10 + 4 = 14, qui se dit « fourteen ».","a":"De 13 à 19, les mots finissent de la même façon.","en":"ten plus four","v":"➕"},
+{"k":"vf","q":"« Seventeen » est le nombre 70.","r":false,"e":"« Seventeen » veut dire 17. La fin « teen » va de 13 à 19.","a":"Regarde la fin du mot : entre quels nombres la trouve-t-on ?","en":"seventeen"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["13","thirteen"],["15","fifteen"],["17","seventeen"],["18","eighteen"]],"e":"Thirteen : 13. Fifteen : 15. Seventeen : 17. Eighteen : 18.","a":"Repère d’abord « seven » et « eight » cachés dans les mots.","en":"fifteen, eighteen, thirteen, seventeen"},
+{"k":"tri","q":"Range les nombres.","r":{"Moins de 15":["twelve","fourteen"],"Plus de 15":["sixteen","nineteen"]},"e":"12 et 14 sont plus petits que 15 ; 16 et 19 sont plus grands.","a":"Écris chaque mot en chiffre dans ta tête.","en":"sixteen, twelve, nineteen, fourteen"},
+{"k":"ordre","q":"Compte à rebours : du plus grand au plus petit.","r":["twenty","nineteen","eighteen","seventeen"],"e":"20, 19, 18, 17.","a":"Compte d’abord à l’endroit, puis inverse."},
+{"k":"qcm","q":"Écoute. Quel numéro faut-il chercher ?","r":"16","f":["6","13"],"e":"« Number sixteen » : le numéro seize.","a":"Écoute le début du nombre et sa fin.","en":"Number sixteen.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle image correspond ?","r":"🟦","f":["🔵","🟥"],"e":"« A blue square » : un carré bleu. La couleur vient avant la forme.","a":"Deux choses à entendre : la couleur et la forme.","en":"A blue square.","v":"👂"},
+{"k":"qcm","q":"Écoute. Combien d’étoiles entends-tu ?","r":"18","f":["8","16"],"e":"« Eighteen stars » : dix-huit étoiles.","a":"Écoute la fin du nombre : « teen » ou pas ?","en":"Eighteen stars.","v":"👂"},
+{"k":"vf","q":"Écoute. On parle d’un triangle vert.","r":true,"e":"« A green triangle » : un triangle vert.","a":"Vérifie la couleur puis la forme.","en":"A green triangle."},
+{"k":"qcm","q":"Comment dire « un rond rouge » ?","r":"a red circle","f":["a circle red","a red square"],"e":"La couleur se place avant le nom : a red circle.","a":"En anglais, la couleur passe devant.","v":"🔴"},
+{"k":"ordre","q":"Remets dans l’ordre : « une étoile jaune ».","r":["a","yellow","star"],"e":"Article, couleur, puis nom : a yellow star.","a":"La couleur vient avant l’objet."},
+{"k":"tri","q":"Range les nombres.","r":{"Moins de 10":["three","nine"],"Plus de 10":["sixteen","twenty"]},"e":"Three = 3, nine = 9, sixteen = 16, twenty = 20.","a":"Écris les chiffres dans ta tête.","en":"three, sixteen, nine, twenty"}
+],
+[
+{"k":"qcm","q":"Comment dit-on « un cœur violet » ?","r":"a purple heart","f":["a pink heart","a heart purple"],"e":"La couleur se place avant le nom : a purple heart.","a":"Cherche la bonne couleur, puis vérifie l’ordre des mots.","v":"💜"},
+{"k":"paires","q":"Relie le mot à la forme.","r":[["heart","❤️"],["rectangle","▬"],["triangle","🔺"],["star","⭐"]],"e":"Heart : cœur. Rectangle et triangle ressemblent au français. Star : étoile.","a":"Deux mots s’écrivent presque comme en français.","en":"triangle, heart, star, rectangle"},
+{"k":"vf","q":"Un « square » a trois côtés.","r":false,"e":"« Square » veut dire carré : il a quatre côtés. Trois côtés : « triangle ».","a":"Que veut dire « square » ?","en":"square"},
+{"k":"ordre","q":"Remets dans l’ordre : « un grand carré vert ».","r":["a","big","green","square"],"e":"Taille, couleur, puis forme : a big green square.","a":"La taille passe avant la couleur, et la forme vient en dernier."},
+{"k":"mot","q":"Touche le mot qui est une forme.","p":"Draw a grey circle.","r":["circle"],"e":"« Circle » veut dire rond. « Draw » : dessine.","a":"La forme vient après la couleur.","en":"Draw a grey circle."},
+{"k":"qcm","q":"Écoute. Quel dessin faut-il faire ?","r":"💛","f":["💙","⭐"],"e":"« A yellow heart » : un cœur jaune.","a":"Il faut entendre la couleur et la forme.","en":"A yellow heart.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel âge a cet enfant ?","r":"7 ans","f":["6 ans","17 ans"],"e":"« I’m seven » : j’ai sept ans.","a":"Écoute si le nombre finit par « teen ».","en":"I'm seven.","v":"👂"},
+{"k":"qcm","q":"Écoute. Combien font ces deux nombres ?","r":"12","f":["11","20"],"e":"« Six and six » : 6 + 6 = 12, twelve.","a":"Le même nombre est dit deux fois.","en":"Six and six.","v":"👂"},
+{"k":"vf","q":"Écoute. On parle d’un carré noir.","r":false,"e":"« A black circle » : un rond noir. Le carré se dit « square ».","a":"Écoute le dernier mot.","en":"A black circle."},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["It’s a red star.","🔴 étoile"],["It’s a blue circle.","🔵 rond"],["It’s a green square.","🟩 carré"]],"e":"Star : étoile. Circle : rond. Square : carré.","a":"La couleur seule suffit pour trouver.","en":"It's a red star. It's a blue circle. It's a green square."},
+{"k":"ordre","q":"Remets dans l’ordre : « deux chats noirs ».","r":["two","black","cats"],"e":"Nombre, couleur, puis nom : two black cats.","a":"La couleur passe avant le nom."},
+{"k":"mot","q":"Touche le mot qui est un nombre.","p":"I have fifteen red pens.","r":["fifteen"],"e":"« Fifteen » : quinze.","a":"Ce mot finit par « teen ».","en":"I have fifteen red pens."}
+],
+[
+{"k":"qcm","q":"Sur le gâteau il y a 9 bougies. Que dit l’enfant ?","r":"I’m nine.","f":["I’m five.","I’m nineteen."],"e":"Pour dire son âge : « I’m nine », j’ai neuf ans.","a":"Traduis 9, sans ajouter de « teen ».","v":"🎂"},
+{"k":"qcm","q":"Écoute. Calcule.","r":"15","f":["13","50"],"e":"« Ten plus five » : 10 + 5 = 15.","a":"Traduis les deux nombres avant de calculer.","en":"Ten plus five.","v":"👂"},
+{"k":"vf","q":"« Nine minus three » fait « six ».","r":true,"e":"9 − 3 = 6. « Minus » veut dire moins.","a":"« Minus » veut dire « moins ».","en":"nine minus three"},
+{"k":"paires","q":"Relie le calcul au résultat.","r":[["two plus two","four"],["five plus five","ten"],["six plus one","seven"]],"e":"2 + 2 = 4, 5 + 5 = 10, 6 + 1 = 7.","a":"Fais le calcul en chiffres, puis cherche le mot.","en":"five plus five, two plus two, six plus one"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai huit ans. »","r":["I","am","eight","years","old."],"e":"En anglais on dit : I am eight years old.","a":"Il faut d’abord « je suis », puis le nombre."},
+{"k":"mot","q":"Touche les deux couleurs.","p":"The flag is blue and white.","r":["blue","white"],"e":"« Blue » : bleu. « White » : blanc. « Flag » : drapeau.","a":"Il y en a deux : lis chaque mot et demande-toi si c’est une couleur.","en":"The flag is blue and white."}
+],
+[
+{"k":"txt","q":"Écoute et écris le mot : une couleur.","r":["red"],"e":"« Red » : rouge. r, e, d.","a":"Il commence par r.","en":"Red"},
+{"k":"txt","q":"Écris 6 en anglais.","r":["six"],"e":"« Six » s’écrit comme en français, mais on dit « siks ».","a":"Il s’écrit comme en français.","v":"6️⃣"},
+{"k":"txt","q":"Écris 10 en anglais.","r":["ten"],"e":"« Ten » : dix. t, e, n.","a":"Il commence par t.","v":"🔟"},
+{"k":"txt","q":"Écoute et écris le nombre en lettres.","r":["five"],"e":"« Five » : cinq. On écrit le « e » mais on ne l’entend pas.","a":"Quatre lettres, avec un e muet à la fin.","en":"Five"},
+{"k":"qcm","q":"Écoute. Quel est le résultat ?","r":"17","f":["7","16"],"e":"« Ten plus seven » : 10 + 7 = 17.","a":"Le premier nombre est « ten ».","en":"Ten plus seven.","v":"👂"},
+{"k":"paires","q":"Relie l’anglais à l’image.","r":[["a pink flower","🌸"],["a brown bear","🐻"],["a white star","☆"]],"e":"Pink : rose. Brown : marron. White : blanc.","a":"La fleur, l’ours, l’étoile : écoute le dernier mot.","en":"a pink flower, a brown bear, a white star"}
+],
+[
+{"k":"txt","q":"Combien de doigts ? ✌️ Écris en anglais.","r":["two"],"e":"Deux se dit « two ». Il y a un w qu’on n’entend pas.","a":"Compte les doigts en anglais, puis revois le mot dans ta tête.","v":"✌️"},
+{"k":"txt","q":"Écris la couleur de la mer 🌊 en anglais.","r":["blue"],"e":"La mer est dessinée en bleu : « blue ».","a":"Ce mot anglais ressemble beaucoup au mot français."},
+{"k":"txt","q":"Écoute et écris le nombre en lettres.","r":["nine"],"e":"« Nine » : neuf. Il s’écrit avec un e à la fin.","a":"Réécoute lentement, puis pense aux nombres que tu as déjà lus.","en":"Nine","v":"👂"},
+{"k":"txt","q":"Écris la couleur de l’herbe 🌱 en anglais.","r":["green"],"e":"L’herbe est verte : « green ».","a":"Pense à la couleur d’une grenouille, puis revois son nom anglais."},
+{"k":"qcm","q":"Écoute. Quelle image correspond ?","r":"⭐⭐⭐","f":["⭐⭐","🔺🔺🔺"],"e":"« Three white stars » : trois étoiles blanches.","a":"Vérifie le nombre, puis la forme.","en":"Three white stars.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « trois petits ronds roses ».","r":["three","small","pink","circles"],"e":"Nombre, taille, couleur, puis forme : three small pink circles.","a":"D’abord combien, et à la fin quoi."}
+]
+]},
+{"id":"animals-family","titre":"Animaux et famille","icone":"🐾","lecon":[{"titre":"Les animaux","texte":"Cat, dog, fish, bird, rabbit, horse, cow, pig, duck, sheep. La ferme et la maison !","exemple":"A pig 🐷"},{"titre":"La famille","texte":"Mum, dad, brother, sister, grandma, grandpa, baby.","exemple":"This is my grandma."},{"titre":"Présenter quelqu’un","texte":"« This is » veut dire « voici ». « I have » veut dire « j’ai ».","exemple":"I have a cat."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel animal entends-tu ?","r":"🐮","f":["🐷","🐑"],"e":"« Cow » veut dire vache. On entend « kaou ».","a":"Cet animal donne-t-il du lait, de la laine ou du jambon ?","en":"Cow","v":"👂"},
+{"k":"qcm","q":"Qui est « grandma » ?","r":"la grand-mère","f":["la maman","la sœur"],"e":"« Grandma » : mamie. « Grand » comme grand-mère.","a":"Le début du mot ressemble au français.","en":"grandma"},
+{"k":"vf","q":"« Duck » veut dire canard.","r":true,"e":"Oui : « duck » est le canard.","a":"Cet animal aime l’eau.","en":"duck"},
+{"k":"vf","q":"Écoute. Cet animal est un mouton.","r":false,"e":"« Pig » veut dire cochon. Le mouton se dit « sheep ».","a":"Réécoute le premier son.","en":"Pig"},
+{"k":"paires","q":"Relie l’animal à son nom.","r":[["🐶","dog"],["🐷","pig"],["🐑","sheep"]],"e":"Dog : chien. Pig : cochon. Sheep : mouton.","a":"Écoute les trois mots dans l’ordre.","en":"dog, pig, sheep"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["mum","maman"],["dad","papa"],["baby","bébé"]],"e":"Mum : maman. Dad : papa. Baby : bébé.","a":"Un des mots ressemble au français.","en":"mum, dad, baby"}
+],
+[
+{"k":"qcm","q":"Quel animal fait « meow » ?","r":"cat","f":["duck","pig"],"e":"C’est le chat, « cat », qui miaule.","a":"Lis « meow » à voix haute.","en":"duck, cat, pig","v":"🔊"},
+{"k":"qcm","q":"Quel animal donne de la laine ?","r":"sheep","f":["duck","cat"],"e":"La laine vient du mouton, « sheep ».","a":"Pense à ton pull et à l’animal qu’on tond.","en":"cat, sheep, duck","v":"🧶"},
+{"k":"vf","q":"Un « baby » est plus vieux qu’un « grandpa ».","r":false,"e":"« Baby » est le bébé et « grandpa » le grand-père, bien plus âgé.","a":"Traduis les deux mots, puis compare leurs âges.","en":"baby, grandpa"},
+{"k":"paires","q":"Relie le dessin à l’anglais.","r":[["👴","grandpa"],["👵","grandma"],["👶","baby"]],"e":"Grandpa : papi. Grandma : mamie. Baby : bébé.","a":"Un seul de ces trois mots désigne un tout petit.","en":"baby, grandpa, grandma"},
+{"k":"tri","q":"Des plumes ou pas de plumes ?","r":{"Plumes":["duck","bird"],"Pas de plumes":["cow","rabbit"]},"e":"Le canard et l’oiseau ont des plumes ; la vache et le lapin ont des poils.","a":"Imagine chaque animal de près.","en":"cow, duck, rabbit, bird"},
+{"k":"qcm","q":"Écoute. Quel animal cherche-t-on ?","r":"🐴","f":["🐮","🐰"],"e":"« Where is the horse? » : où est le cheval ?","a":"Le nom de l’animal est à la fin de la question.","en":"Where is the horse?","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Qui est-ce ?","r":"le grand-père","f":["le papa","le frère"],"e":"« Grandpa » : papi.","a":"Le début veut dire « grand ».","en":"Grandpa","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la sœur » ?","r":"sister","f":["brother","mother"],"e":"« Sister » : sœur. Pense : « sister » et « sœur » commencent par s.","a":"Ce mot commence comme le mot français.","v":"👧"},
+{"k":"vf","q":"« Brother » veut dire cousin.","r":false,"e":"« Brother » veut dire frère.","a":"C’est un garçon qui a les mêmes parents que toi.","en":"brother","v":"👦"},
+{"k":"vf","q":"Écoute. C’est un lapin.","r":true,"e":"« Rabbit » veut dire lapin.","a":"Il saute et a de longues oreilles.","en":"Rabbit"},
+{"k":"tri","q":"Range chaque mot.","r":{"Animal":["cat","horse"],"Famille":["mum","brother"]},"e":"Cat et horse sont des animaux. Mum et brother sont de la famille.","a":"Qui peut te lire une histoire ?","en":"cat, mum, horse, brother"},
+{"k":"ordre","q":"Remets dans l’ordre : « Voici ma maman. »","r":["This","is","my","mum."],"e":"This is (voici) my (ma) mum (maman).","a":"Commence par le mot qui montre quelqu’un."}
+],
+[
+{"k":"paires","q":"Hen : poule. Goat : chèvre. Mouse : souris. Frog : grenouille. Relie.","r":[["🐔","hen"],["🐐","goat"],["🐭","mouse"],["🐸","frog"]],"e":"Hen : poule. Goat : chèvre. Mouse : souris. Frog : grenouille.","a":"Relis la consigne : elle donne le nom de chaque animal.","en":"goat, hen, frog, mouse"},
+{"k":"qcm","q":"Qui est le papa de ton papa ?","r":"grandpa","f":["brother","baby"],"e":"Le père de ton père est ton grand-père, « grandpa ».","a":"Cherche dans la famille le plus âgé.","en":"brother, grandpa, baby","v":"👨‍👦"},
+{"k":"vf","q":"Ta « sister » est un garçon.","r":false,"e":"« Sister » veut dire sœur : c’est une fille. Le frère se dit « brother ».","a":"Sister ou brother : lequel veut dire sœur ?","en":"sister"},
+{"k":"tri","q":"Un homme ou une femme ?","r":{"Homme ou garçon":["dad","brother"],"Femme ou fille":["mum","sister"]},"e":"Dad et brother sont masculins. Mum et sister sont féminins.","a":"Traduis chaque mot en français.","en":"mum, brother, dad, sister"},
+{"k":"ordre","q":"Remets dans l’ordre : « Voici mon frère. »","r":["This","is","my","brother."],"e":"This is (voici) my (mon) brother (frère).","a":"Le mot de la famille arrive en dernier."},
+{"k":"qcm","q":"Écoute. Qui présente-t-on ?","r":"La petite sœur","f":["Le grand frère","La mamie"],"e":"« This is my little sister » : voici ma petite sœur.","a":"Écoute les deux derniers mots.","en":"This is my little sister.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’a cet enfant ?","r":"un oiseau","f":["un poisson","un cheval"],"e":"« I have a bird » : j’ai un oiseau.","a":"L’animal est le dernier mot.","en":"I have a bird.","v":"👂"},
+{"k":"qcm","q":"Comment dire « J’ai un chien » ?","r":"I have a dog.","f":["I am a dog.","I like a dog."],"e":"« I have » veut dire j’ai. « I am » veut dire je suis !","a":"Cherche le verbe qui veut dire « avoir ».","v":"🐕"},
+{"k":"vf","q":"Écoute. Cet enfant aime les chevaux.","r":true,"e":"« I like horses » : j’aime les chevaux.","a":"Le mot « like » veut dire aimer.","en":"I like horses.","v":"👂"},
+{"k":"paires","q":"Relie chaque phrase à l’image.","r":[["This is my dad.","👨"],["This is my grandma.","👵"],["This is my baby sister.","👶"]],"e":"Dad : papa. Grandma : mamie. Baby sister : petite sœur.","a":"Cherche le mot de la famille à la fin.","en":"This is my dad. This is my grandma. This is my baby sister."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai un chat. »","r":["I","have","a","cat."],"e":"I (je) have (ai) a (un) cat (chat).","a":"Commence par « je »."},
+{"k":"mot","q":"Touche le nom de l’animal.","p":"My pet is a rabbit.","r":["rabbit"],"e":"« Rabbit » : lapin. « Pet » veut dire animal de la maison.","a":"C’est le dernier mot.","en":"My pet is a rabbit."}
+],
+[
+{"k":"qcm","q":"Comment dire « J’aime les canards » ?","r":"I like ducks.","f":["I have ducks.","I like dogs."],"e":"« I like » veut dire j’aime ; « ducks » les canards.","a":"Vérifie le verbe, puis l’animal.","v":"❤️🦆"},
+{"k":"vf","q":"« I have a goat » veut dire « j’ai une chèvre ».","r":true,"e":"Oui : « I have » veut dire j’ai et « goat » chèvre.","a":"Retrouve « goat » parmi les animaux découverts.","en":"I have a goat."},
+{"k":"paires","q":"Relie la phrase au dessin.","r":[["I have a hen.","🐔"],["I have a frog.","🐸"],["I have a mouse.","🐭"]],"e":"Hen : poule. Frog : grenouille. Mouse : souris.","a":"Seul le dernier mot change d’une phrase à l’autre.","en":"I have a frog. I have a mouse. I have a hen."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime les vaches. »","r":["I","like","cows."],"e":"I (je) like (aime) cows (les vaches).","a":"Comme en français : qui, fait quoi, quoi."},
+{"k":"mot","q":"Touche le mot qui veut dire « j’ai » (le verbe).","p":"I have a little rabbit.","r":["have"],"e":"« Have » veut dire « ai » : I have, j’ai.","a":"Écarte les mots qui veulent dire je, un, petit et lapin.","en":"I have a little rabbit."},
+{"k":"qcm","q":"Écoute. Qu’est-ce que cet enfant n’aime pas ?","r":"Les grenouilles","f":["Les souris","Les poules"],"e":"« I don’t like frogs » : je n’aime pas les grenouilles.","a":"Le nom de l’animal est à la fin de la phrase.","en":"I don’t like frogs.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute la devinette. Quel animal est-ce ?","r":"🐄","f":["🐖","🦆"],"e":"« I say moo. I give milk » : je fais meuh et je donne du lait.","a":"« Milk » veut dire lait.","en":"I say moo. I give milk.","v":"👂"},
+{"k":"qcm","q":"Écoute. Combien de sœurs a-t-il ?","r":"deux","f":["une","trois"],"e":"« I have two sisters » : j’ai deux sœurs.","a":"Le nombre vient avant « sisters ».","en":"I have two sisters.","v":"👂"},
+{"k":"vf","q":"Écoute. Le chat de Max est noir.","r":false,"e":"« Max has a white cat » : Max a un chat blanc.","a":"Écoute bien la couleur.","en":"Max has a white cat.","v":"👂"},
+{"k":"tri","q":"Range les animaux.","r":{"Il peut voler":["bird","duck"],"Il ne vole pas":["pig","dog"]},"e":"Bird et duck ont des ailes et volent. Pig et dog non.","a":"Qui a des ailes ?","en":"bird, pig, duck, dog"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai un petit frère. »","r":["I","have","a","little","brother."],"e":"« Little » (petit) se place avant « brother ».","a":"L’adjectif vient avant le nom."},
+{"k":"mot","q":"Touche le mot qui désigne une personne de la famille.","p":"My grandpa has a big horse.","r":["grandpa"],"e":"« Grandpa » : grand-père.","a":"C’est lui qui a le cheval.","en":"My grandpa has a big horse."}
+],
+[
+{"k":"qcm","q":"Devinette : « I am green. I can jump. » Qui suis-je ?","r":"a frog","f":["a pig","a cow"],"e":"Je suis verte et je sais sauter : la grenouille, « a frog ».","a":"« Green » est une couleur et « jump » veut dire sauter.","en":"I am green. I can jump.","v":"❓"},
+{"k":"qcm","q":"Devinette : « I give eggs. » Qui suis-je ?","r":"a hen","f":["a goat","a horse"],"e":"La poule, « a hen », pond des œufs.","a":"« Eggs » veut dire les œufs.","en":"I give eggs.","v":"🥚"},
+{"k":"vf","q":"Une « mouse » est plus grosse qu’un « horse ».","r":false,"e":"La souris est toute petite à côté du cheval.","a":"Imagine les deux animaux côte à côte.","en":"mouse, horse"},
+{"k":"tri","q":"Range les animaux selon leurs pattes.","r":{"Deux pattes":["hen","duck"],"Quatre pattes":["goat","horse","frog"]},"e":"La poule et le canard ont deux pattes ; la chèvre, le cheval et la grenouille en ont quatre.","a":"N’oublie pas les pattes de devant.","en":"goat, hen, frog, duck, horse"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai deux poissons rouges. »","r":["I","have","two","red","fish."],"e":"I have two red fish. « Fish » ne prend pas de s ici.","a":"Le nombre, puis la couleur, puis l’animal."},
+{"k":"qcm","q":"Écoute. Combien de frères a-t-elle ?","r":"trois","f":["deux","treize"],"e":"« I have three brothers » : j’ai trois frères.","a":"Écoute bien : y a-t-il « teen » à la fin du nombre ?","en":"I have three brothers.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel animal cet enfant n’a-t-il pas ?","r":"un chien","f":["un chat","un poisson"],"e":"« I have a cat and a fish » : il a un chat et un poisson, pas de chien.","a":"Écoute les deux animaux cités.","en":"I have a cat and a fish.","v":"👂"},
+{"k":"qcm","q":"Écoute. Comment est le cheval ?","r":"grand et marron","f":["petit et marron","grand et noir"],"e":"« A big brown horse » : un grand cheval marron.","a":"Deux mots décrivent le cheval.","en":"It's a big brown horse.","v":"👂"},
+{"k":"vf","q":"Écoute. La maman de Tom s’appelle Kate.","r":true,"e":"« Tom’s mum is Kate » : la maman de Tom est Kate.","a":"« Mum » veut dire maman.","en":"Tom's mum is Kate."},
+{"k":"tri","q":"Range les animaux.","r":{"À la ferme":["cow","sheep"],"Vit dans l’eau":["fish","whale 🐳"]},"e":"Cow (vache) et sheep (mouton) vivent à la ferme. Fish et whale vivent dans l’eau.","a":"Traduis d’abord chaque mot.","en":"cow, fish, sheep, whale"},
+{"k":"ordre","q":"Remets dans l’ordre : « Voici mon grand-père. »","r":["This","is","my","grandpa."],"e":"This is (voici) my (mon) grandpa (papi).","a":"Commence par le mot qui montre."},
+{"k":"mot","q":"Touche le mot qui veut dire « bébé ».","p":"The baby is with my dad.","r":["baby"],"e":"« Baby » : bébé. On dit « bébi ».","a":"Il ressemble au mot français.","en":"The baby is with my dad."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel animal a Lucy ?","r":"Une chèvre blanche","f":["Une chèvre noire","Une poule blanche"],"e":"« Lucy has a white goat » : Lucy a une chèvre blanche.","a":"La couleur vient juste avant l’animal.","en":"Lucy has a white goat.","v":"👂"},
+{"k":"qcm","q":"Écoute. Qui est Peter ?","r":"Le frère","f":["Le papa","Le grand-père"],"e":"« Peter is my brother » : Peter est mon frère.","a":"Le dernier mot donne la place dans la famille.","en":"Peter is my brother.","v":"👂"},
+{"k":"vf","q":"La maman de ta maman est ta « grandma ».","r":true,"e":"Oui : « grandma » veut dire grand-mère.","a":"Comment appelle-t-on en français la mère de sa mère ?","en":"grandma"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["a big cow","une grosse vache"],["a little pig","un petit cochon"],["an old horse","un vieux cheval"]],"e":"Big : gros. Little : petit. Old : vieux.","a":"Cherche d’abord le nom de l’animal.","en":"an old horse, a big cow, a little pig"},
+{"k":"mot","q":"Touche les deux animaux.","p":"The hen is next to the goat.","r":["hen","goat"],"e":"« Hen » : poule. « Goat » : chèvre. « Next to » : à côté de.","a":"Lis chaque mot : lesquels désignent un animal de la ferme ?","en":"The hen is next to the goat."},
+{"k":"ordre","q":"Remets dans l’ordre : « Le chien de ma mamie est noir. »","r":["My","grandma’s","dog","is","black."],"e":"My grandma’s dog : le chien de ma mamie.","a":"En anglais, on dit d’abord à qui est le chien."}
+],
+[
+{"k":"txt","q":"Comment dit-on « chat » en anglais ?","r":["cat"],"e":"« Cat » : chat. c, a, t.","a":"Il commence par c.","v":"🐱"},
+{"k":"txt","q":"Écoute et écris le mot : un animal.","r":["dog"],"e":"« Dog » : chien. d, o, g.","a":"Il commence par d.","en":"Dog"},
+{"k":"txt","q":"Écoute et écris le mot : quelqu’un de la famille.","r":["mum"],"e":"« Mum » : maman. Deux m et un u.","a":"La première et la dernière lettre sont les mêmes.","en":"Mum"},
+{"k":"txt","q":"Comment dit-on « papa » en anglais ?","r":["dad","daddy"],"e":"« Dad » : papa. d, a, d.","a":"Trois lettres, la première revient à la fin.","v":"👨"},
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"de la mamie","f":["du papi","de la maman"],"e":"« Her name is Rose. She is my grandma » : elle s’appelle Rose, c’est ma mamie.","a":"Écoute le dernier mot.","en":"Her name is Rose. She is my grandma."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon chien s’appelle Rex. »","r":["My","dog’s","name","is","Rex."],"e":"« My dog’s name » : le nom de mon chien.","a":"On commence par « mon »."}
+],
+[
+{"k":"txt","q":"Écris « cochon » en anglais.","r":["pig"],"e":"« Pig » veut dire cochon.","a":"Ce mot est court : trois sons, trois lettres.","v":"🐷"},
+{"k":"txt","q":"Écris « vache » en anglais.","r":["cow"],"e":"« Cow » veut dire vache.","a":"Pense à l’animal qui fait « meuh » et revois son nom anglais.","v":"🐮"},
+{"k":"txt","q":"Écoute et écris le mot : un animal qui nage.","r":["fish"],"e":"« Fish » veut dire poisson.","a":"Réécoute lentement le début et la fin du mot.","en":"Fish","v":"👂"},
+{"k":"txt","q":"Écris « bébé » en anglais.","r":["baby"],"e":"« Baby » s’écrit avec un y à la fin.","a":"Il ressemble au français, mais la fin change.","v":"👶"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma sœur a un petit lapin. »","r":["My","sister","has","a","little","rabbit."],"e":"Avec « my sister », on dit « has » et non « have ».","a":"La personne, le verbe, puis l’animal avec sa taille."},
+{"k":"qcm","q":"« He » : il. « She » : elle. Que dit « He has a duck » ?","r":"Un garçon a un canard","f":["Une fille a un canard","Un garçon a un chien"],"e":"« He » veut dire il, « she » veut dire elle.","a":"Regarde le premier mot et le dernier.","en":"He has a duck."}
+]
+]},
+{"id":"school-body","titre":"L’école et le corps","icone":"🏫","lecon":[{"titre":"Dans la classe","texte":"Book : livre. Pen : stylo. Pencil : crayon. Bag : sac. Ruler : règle. Chair : chaise.","exemple":"A red bag 🎒"},{"titre":"Mon corps","texte":"Head : tête. Eyes : yeux. Nose : nez. Mouth : bouche. Ears : oreilles. Arm : bras. Leg : jambe.","exemple":"Touch your nose!"},{"titre":"Les consignes","texte":"Listen : écoute. Look : regarde. Sit down : assieds-toi. Stand up : lève-toi.","exemple":"Listen, please!"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel objet entends-tu ?","r":"📕","f":["✏️","🎒"],"e":"« Book » veut dire livre. On entend « bouk ».","a":"On le lit, on écrit avec, ou on y range des affaires ?","en":"Book","v":"👂"},
+{"k":"qcm","q":"Quelle partie du corps est « nose » ?","r":"👃","f":["👂","👄"],"e":"« Nose » veut dire nez.","a":"Ce mot ressemble un peu au français.","en":"nose"},
+{"k":"vf","q":"« Bag » veut dire sac.","r":true,"e":"Oui : « bag » est le sac, comme le cartable.","a":"On le porte sur le dos.","en":"bag"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « assieds-toi ».","r":false,"e":"« Stand up » veut dire lève-toi. Assieds-toi : « sit down ».","a":"« Up » veut dire vers le haut.","en":"Stand up"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["book","📕"],["pencil","✏️"],["bag","🎒"]],"e":"Book : livre. Pencil : crayon. Bag : sac.","a":"Écoute les trois mots.","en":"book, pencil, bag"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["ear","👂"],["mouth","👄"],["hand","✋"]],"e":"Ear : oreille. Mouth : bouche. Hand : main.","a":"« Hand » commence comme un « h » soufflé.","en":"ear, mouth, hand"}
+],
+[
+{"k":"qcm","q":"Quel dessin montre un « pencil » ?","r":"✏️","f":["📕","🪑"],"e":"« Pencil » veut dire crayon.","a":"Cherche l’objet qui laisse un trait.","en":"pencil"},
+{"k":"qcm","q":"Avec quoi entend-on ?","r":"ears","f":["eyes","nose"],"e":"On entend avec les oreilles : « ears ».","a":"Pose la main sur ce qui sert à entendre, puis cherche son nom.","en":"eyes, ears, nose","v":"🎵"},
+{"k":"vf","q":"Une « chair » sert à s’asseoir.","r":true,"e":"Oui : « chair » veut dire chaise.","a":"Que veut dire « chair » ?","en":"chair","v":"🪑"},
+{"k":"paires","q":"Relie le dessin au mot.","r":[["👁️","eye"],["👃","nose"],["🦵","leg"]],"e":"Eye : œil. Nose : nez. Leg : jambe.","a":"Commence à chercher par le mot qui ressemble à « nez ».","en":"leg, eye, nose"},
+{"k":"tri","q":"Un objet ou une partie du corps ?","r":{"Objet":["book","ruler"],"Corps":["mouth","head"]},"e":"Book et ruler sont des objets ; mouth (bouche) et head (tête) sont sur le corps.","a":"Peut-on le ranger dans un cartable ?","en":"mouth, book, head, ruler"},
+{"k":"qcm","q":"Écoute. Quel objet faut-il montrer ?","r":"🎒","f":["✏️","🚪"],"e":"« Show me your bag » : montre-moi ton sac.","a":"Le nom de l’objet est le dernier mot.","en":"Show me your bag.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dois-tu faire ?","r":"Écouter","f":["Regarder","Écrire"],"e":"« Listen » veut dire écoute. Le t ne se prononce pas.","a":"Cette consigne sert à tes oreilles ou à tes yeux ?","en":"Listen!","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la règle » (pour tracer) ?","r":"ruler","f":["rubber","pencil"],"e":"« Ruler » : règle. « Rubber » : gomme.","a":"Attention, la gomme et la règle commencent pareil : pense à la fin du mot.","v":"📏"},
+{"k":"vf","q":"« Head » veut dire main.","r":false,"e":"« Head » veut dire tête. La main se dit « hand ».","a":"Les deux mots se ressemblent : regarde la voyelle.","en":"head"},
+{"k":"vf","q":"Écoute. Ce mot désigne les yeux.","r":true,"e":"« Eyes » : les yeux. On entend « aïz ».","a":"Ils servent à voir.","en":"Eyes","v":"👂"},
+{"k":"tri","q":"Range chaque mot.","r":{"Dans le cartable":["pen","book"],"Sur le corps":["leg","arm"]},"e":"Pen et book sont des objets. Leg (jambe) et arm (bras) sont sur le corps.","a":"Qu’est-ce qui ne s’enlève pas de toi ?","en":"pen, leg, book, arm"},
+{"k":"ordre","q":"Écoute, puis range les images dans l’ordre entendu.","r":["👃","👂","👄"],"e":"Nose, ear, mouth : nez, oreille, bouche.","a":"Un mot à la fois.","en":"Nose. Ear. Mouth."}
+],
+[
+{"k":"paires","q":"Teacher : maître. Glue : colle. Scissors : ciseaux. Exercise book : cahier. Relie.","r":[["🧑‍🏫","teacher"],["🧴","glue"],["✂️","scissors"],["📓","exercise book"]],"e":"Teacher : maître ou maîtresse. Glue : colle. Scissors : ciseaux. Exercise book : cahier.","a":"Relis la consigne : elle donne le sens de chaque mot.","en":"glue, teacher, scissors, exercise book"},
+{"k":"qcm","q":"Que demande-t-on avec « Sit down, please » ?","r":"De s’asseoir","f":["De se lever","De sortir"],"e":"« Sit down » veut dire assieds-toi.","a":"« Down » indique le bas ou le haut ?","en":"Sit down, please.","v":"🪑"},
+{"k":"vf","q":"Avec ses « eyes », on écoute une chanson.","r":false,"e":"Les « eyes » sont les yeux. On écoute avec les « ears ».","a":"À quoi servent les « eyes » ?","en":"eyes"},
+{"k":"tri","q":"Range les parties du corps.","r":{"Sur le visage":["nose","mouth"],"Pas sur le visage":["arm","leg"]},"e":"Le nez et la bouche sont sur le visage ; le bras et la jambe n’y sont pas.","a":"Regarde-toi dans un miroir en pensant à chaque mot.","en":"arm, nose, leg, mouth"},
+{"k":"ordre","q":"Remets dans l’ordre : « Regarde le tableau. »","r":["Look","at","the","board."],"e":"Look at the board : « board » est le tableau.","a":"Dans une consigne, le verbe vient en premier."},
+{"k":"qcm","q":"Écoute. Quel objet te faut-il ?","r":"✂️","f":["🧴","📏"],"e":"« Take your scissors » : prends tes ciseaux.","a":"Souviens-toi des nouveaux mots de la classe.","en":"Take your scissors.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dois-tu toucher ?","r":"ta tête","f":["ton pied","ton ventre"],"e":"« Touch your head » : touche ta tête.","a":"Le dernier mot est la partie du corps.","en":"Touch your head.","v":"👂"},
+{"k":"qcm","q":"Écoute. Que dois-tu faire ?","r":"Ouvrir ton livre","f":["Fermer ton livre","Prendre ton stylo"],"e":"« Open your book » : ouvre ton livre.","a":"Le premier mot est le contraire de « close ».","en":"Open your book.","v":"👂"},
+{"k":"vf","q":"Écoute. On te demande de regarder.","r":true,"e":"« Look » veut dire regarde.","a":"Ce mot concerne les yeux.","en":"Look!","v":"👂"},
+{"k":"paires","q":"Relie la consigne au français.","r":[["Sit down","assieds-toi"],["Stand up","lève-toi"],["Look","regarde"],["Listen","écoute"]],"e":"Down : en bas. Up : en haut. Look : les yeux. Listen : les oreilles.","a":"Commence par « down » et « up ».","en":"Sit down. Stand up. Look. Listen."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ouvre ton livre. »","r":["Open","your","book."],"e":"Le verbe vient en premier : Open (ouvre) your (ton) book.","a":"Une consigne commence par l’action."},
+{"k":"mot","q":"Touche le mot qui est une partie du corps.","p":"Show me your foot.","r":["foot"],"e":"« Foot » : pied.","a":"C’est ce que l’on met dans une chaussure.","en":"Show me your foot."}
+],
+[
+{"k":"paires","q":"Arm : bras. Finger : doigt. Tooth : dent. Foot : pied. Relie.","r":[["💪","arm"],["☝️","finger"],["🦷","tooth"],["🦶","foot"]],"e":"Arm : bras. Finger : doigt. Tooth : dent. Foot : pied.","a":"Relis la consigne : elle donne le sens de chaque mot.","en":"tooth, arm, foot, finger"},
+{"k":"qcm","q":"Comment dire « Touche ta bouche » ?","r":"Touch your mouth.","f":["Touch your nose.","Open your book."],"e":"« Touch » veut dire touche et « mouth » bouche.","a":"Vérifie le verbe, puis la partie du corps.","v":"👉👄"},
+{"k":"vf","q":"« Close your eyes » veut dire « ferme les yeux ».","r":true,"e":"Oui : « close » veut dire ferme, et « eyes » les yeux.","a":"« Close » est le contraire de « open ».","en":"Close your eyes."},
+{"k":"ordre","q":"Remets dans l’ordre : « Montre-moi ton doigt. »","r":["Show","me","your","finger."],"e":"Show me (montre-moi) your (ton) finger (doigt).","a":"D’abord l’action, puis « moi », puis l’objet."},
+{"k":"mot","q":"Touche le mot qui veut dire « dent ».","p":"Look at my new tooth!","r":["tooth"],"e":"« Tooth » veut dire dent. Au pluriel : « teeth ».","a":"Repense aux mots du corps découverts juste avant.","en":"Look at my new tooth!"},
+{"k":"qcm","q":"Écoute. Que dois-tu toucher ?","r":"Ton pied","f":["Ta jambe","Tes cheveux"],"e":"« Touch your foot » : touche ton pied.","a":"Le dernier mot est la partie du corps.","en":"Touch your foot.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Que te demande-t-on ?","r":"Fermer la porte","f":["Ouvrir la porte","Ouvrir la fenêtre"],"e":"« Close the door » : ferme la porte.","a":"« Door » veut dire porte.","en":"Close the door, please.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « des cheveux » ?","r":"hair","f":["ears","head"],"e":"« Hair » veut dire les cheveux. Sans s en anglais !","a":"Ce mot commence par un h soufflé.","v":"💇"},
+{"k":"vf","q":"« I have two legs » veut dire « j’ai deux bras ».","r":false,"e":"« Legs » veut dire jambes. Les bras se disent « arms ».","a":"Avec les « legs », on marche.","en":"I have two legs."},
+{"k":"tri","q":"Range chaque mot.","r":{"Un objet":["chair","ruler"],"Une consigne":["listen","sit down"]},"e":"Chair (chaise) et ruler (règle) sont des objets. Listen et sit down sont des ordres.","a":"Peut-on le toucher, ou faut-il le faire ?","en":"chair, listen, ruler, sit down"},
+{"k":"ordre","q":"Remets dans l’ordre : « Touche ton nez. »","r":["Touch","your","nose."],"e":"Touch (touche) your (ton) nose (nez).","a":"Commence par l’action."},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["This is my pencil.","✏️"],["This is my chair.","🪑"],["This is my foot.","🦶"]],"e":"Pencil : crayon. Chair : chaise. Foot : pied.","a":"Le dernier mot est la clé.","en":"This is my pencil. This is my chair. This is my foot."}
+],
+[
+{"k":"qcm","q":"« Window » : fenêtre. La maîtresse dit « Open the window ». Que fais-tu ?","r":"J’ouvre la fenêtre","f":["J’ouvre la porte","Je ferme la fenêtre"],"e":"« Open » : ouvre ; « window » : fenêtre.","a":"Cherche ce que veut dire le premier mot.","en":"Open the window.","v":"🧑‍🏫"},
+{"k":"qcm","q":"Avec quoi colle-t-on une feuille ?","r":"glue","f":["ruler","rubber"],"e":"« Glue » veut dire colle.","a":"Des trois objets, un seul sert à coller.","en":"ruler, glue, rubber","v":"📄"},
+{"k":"vf","q":"On a dix « fingers » avec les deux mains.","r":true,"e":"Oui : « fingers » sont les doigts, et il y en a dix.","a":"Regarde tes mains : où sont les « fingers » ?","en":"ten fingers"},
+{"k":"tri","q":"Draw : dessine. Write : écris. Cut : découpe. Range les consignes.","r":{"Avec les mains":["Draw","Write","Cut"],"Avec les oreilles":["Listen"]},"e":"Draw (dessine), write (écris) et cut (découpe) se font avec les mains. Listen se fait avec les oreilles.","a":"Mime chaque action dans ta tête.","en":"Listen. Draw. Write. Cut."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ferme ton livre, s’il te plaît. »","r":["Close","your","book,","please."],"e":"Close your book, please : le mot poli se place à la fin.","a":"L’action d’abord, le mot magique à la fin."},
+{"k":"mot","q":"Touche les deux objets de la classe.","p":"The ruler is on the chair.","r":["ruler","chair"],"e":"« Ruler » : règle. « Chair » : chaise. « On » : sur.","a":"Lis chaque mot : lesquels désignent une chose que l’on peut toucher ?","en":"The ruler is on the chair."}
+],
+[
+{"k":"qcm","q":"Écoute. Que te faut-il ?","r":"un stylo rouge","f":["un crayon rouge","un stylo bleu"],"e":"« Take your red pen » : prends ton stylo rouge.","a":"La couleur puis l’objet.","en":"Take your red pen.","v":"👂"},
+{"k":"qcm","q":"Écoute. Que dois-tu faire ?","r":"Lever la main","f":["Taper des mains","Laver tes mains"],"e":"« Put your hand up » : lève la main.","a":"« Up » veut dire vers le haut.","en":"Put your hand up.","v":"👂"},
+{"k":"vf","q":"Écoute. On parle d’une petite bouche.","r":true,"e":"« A small mouth » : une petite bouche.","a":"« Small » veut dire petit.","en":"A small mouth."},
+{"k":"paires","q":"Relie le mot anglais au français.","r":[["chair","chaise"],["desk","bureau"],["door","porte"],["window","fenêtre"]],"e":"Chair : chaise. Desk : bureau. Door : porte. Window : fenêtre.","a":"Commence par la chaise : « chair » se dit « tchèr ».","en":"chair, desk, door, window"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ferme ton sac. »","r":["Close","your","bag."],"e":"Close (ferme) your (ton) bag (sac).","a":"La consigne commence par l’action."},
+{"k":"mot","q":"Touche les deux parties du corps.","p":"Touch your ears and your knees.","r":["ears","knees"],"e":"« Ears » : oreilles. « Knees » : genoux.","a":"L’une sert à entendre, l’autre à plier la jambe.","en":"Touch your ears and your knees."}
+],
+[
+{"k":"qcm","q":"Écoute. Que faut-il sortir ?","r":"Ton cahier","f":["Tes ciseaux","Ta colle"],"e":"« Take your exercise book » : prends ton cahier.","a":"Écoute les derniers mots.","en":"Take your exercise book.","v":"👂"},
+{"k":"qcm","q":"Écoute. Où est le stylo ?","r":"Dans le sac","f":["Sur la chaise","Sous le livre"],"e":"« The pen is in the bag » : le stylo est dans le sac.","a":"Le dernier mot est le lieu.","en":"The pen is in the bag.","v":"👂"},
+{"k":"vf","q":"« My teeth are white » parle des cheveux.","r":false,"e":"« Teeth » veut dire les dents. Les cheveux se disent « hair ».","a":"« Teeth » est le pluriel d’un mot du corps.","en":"My teeth are white."},
+{"k":"paires","q":"Relie la consigne au français.","r":[["Draw","dessine"],["Write","écris"],["Read","lis"],["Cut","découpe"]],"e":"Draw : dessine. Write : écris. Read : lis. Cut : découpe.","a":"Pense à ce qu’on fait avec un crayon, un livre et des ciseaux.","en":"read, draw, cut, write"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai les cheveux noirs. »","r":["I","have","black","hair."],"e":"I have black hair : la couleur avant le nom.","a":"« Les » ne se traduit pas ici."},
+{"k":"mot","q":"Touche les deux mots qui veulent dire « lève-toi ».","p":"Stand up and show your hands.","r":["Stand","up"],"e":"« Stand up » veut dire lève-toi.","a":"Ces deux mots vont ensemble, et l’un indique le haut.","en":"Stand up and show your hands."}
+],
+[
+{"k":"txt","q":"Écoute et écris le mot : un objet pour écrire.","r":["pen"],"e":"« Pen » : stylo. p, e, n.","a":"Il commence par p.","en":"Pen"},
+{"k":"txt","q":"Comment dit-on « sac » en anglais ?","r":["bag"],"e":"« Bag » : sac. b, a, g.","a":"Il commence par b.","v":"🎒"},
+{"k":"txt","q":"Écoute et écris le mot : une partie du corps.","r":["arm"],"e":"« Arm » : bras. a, r, m.","a":"Il commence par a.","en":"Arm"},
+{"k":"txt","q":"Écoute et écris le mot : une partie du corps.","r":["leg"],"e":"« Leg » : jambe. l, e, g.","a":"Il commence par l.","en":"Leg"},
+{"k":"qcm","q":"Écoute. Combien de crayons faut-il prendre ?","r":"quatre","f":["deux","quatorze"],"e":"« Take four pencils » : prends quatre crayons.","a":"Écoute le nombre : y a-t-il « teen » ?","en":"Take four pencils.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai deux yeux bleus. »","r":["I","have","two","blue","eyes."],"e":"Le nombre, puis la couleur, puis le nom : two blue eyes.","a":"La couleur se place juste avant « eyes »."}
+],
+[
+{"k":"txt","q":"Écris « livre » en anglais.","r":["book"],"e":"« Book » veut dire livre. Deux o au milieu.","a":"C’est l’objet qu’on lit : revois son nom dans la leçon.","v":"📕"},
+{"k":"txt","q":"Écoute et écris le mot : une partie du visage.","r":["nose"],"e":"« Nose » veut dire nez. Il a un e muet à la fin.","a":"Réécoute lentement et pense aux parties du visage.","en":"Nose","v":"👂"},
+{"k":"txt","q":"Écris « main » en anglais.","r":["hand"],"e":"« Hand » veut dire main.","a":"Repense à la consigne pour lever la main.","v":"✋"},
+{"k":"txt","q":"Écris « bureau » (le meuble de l’élève) en anglais.","r":["desk"],"e":"« Desk » veut dire bureau.","a":"Ce mot court désigne la table où tu travailles."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mets ton crayon sur la table. »","r":["Put","your","pencil","on","the","table."],"e":"Put (mets) your pencil (ton crayon) on the table (sur la table).","a":"L’action, l’objet, puis l’endroit."},
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","r":"Lever les deux mains","f":["Lever une main","Fermer les yeux"],"e":"« Put your hands up » : lève les mains. Le s montre qu’il y en a deux.","a":"Écoute s’il y a un s au milieu de la phrase.","en":"Put your hands up.","v":"👂"}
+]
+]}
+]}

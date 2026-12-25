@@ -1,0 +1,198 @@
+{"classe":"ce2","matiere":"geographie","sections":[
+{"id":"terre","titre":"La planète Terre","icone":"🌍","lecon":[{"titre":"Le globe","texte":"La Terre a presque la forme d'une boule. Le globe la représente.","exemple":"Les océans sont en bleu sur le globe."},{"titre":"Continents et océans","texte":"Les grandes terres sont les continents. Les grandes étendues d'eau salée sont les océans.","exemple":"La France est en Europe."},{"titre":"Des repères","texte":"L'équateur est une ligne imaginaire au milieu. Les pôles sont en haut et en bas.","exemple":"Il fait très froid aux pôles."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle forme a la Terre ?","r":"presque une boule","f":["un carré","un disque plat"],"v":"🌍","e":"La Terre est presque ronde, légèrement aplatie aux pôles.","a":"Pense à un ballon."},
+{"k":"vf","q":"Sur la Terre, il y a plus d'eau que de terres.","r":true,"e":"Les mers et océans couvrent environ les deux tiers de la planète, et même un peu plus.","a":"Quelle couleur voit-on le plus sur un globe ?"},
+{"k":"qcm","q":"Sur quel continent se trouve la France ?","r":"l'Europe","f":["l'Asie","l'Afrique"],"e":"La France métropolitaine est en Europe.","a":"Le continent de l'Italie et de l'Espagne."},
+{"k":"paires","q":"Relie l'animal à son milieu sur la Terre.","r":[["manchot","Antarctique"],["kangourou","Australie"],["éléphant","Afrique"]],"e":"Le manchot vit près du pôle Sud, le kangourou en Australie.","a":"Le kangourou vient d'un grand pays d'Océanie."},
+{"k":"txt","q":"Comment appelle-t-on la boule qui représente la Terre ?","r":["globe","un globe","le globe"],"e":"Le globe montre la Terre en petit, avec sa forme ronde.","a":"Un mot de cinq lettres."},
+{"k":"tri","q":"Continent ou océan ?","r":{"Continent":["Afrique","Asie"],"Océan":["Atlantique","Pacifique"]},"e":"L'Afrique et l'Asie sont des terres ; l'Atlantique et le Pacifique sont des océans.","a":"Sur lesquels peut-on marcher ?"}
+],
+[
+{"k":"qcm","q":"Sur un globe, qu'est-ce qui entoure les continents ?","r":"des mers et des océans","f":["des murs","des routes"],"v":"🌊","e":"Les continents sont de grandes terres entourées d'eau salée.","a":"Pense à la couleur qui domine sur le globe."},
+{"k":"vf","q":"L'Afrique est un continent.","r":true,"v":"🦒","e":"L'Afrique est une très grande étendue de terre : c'est un continent.","a":"Est-ce une terre ou une mer ?"},
+{"k":"paires","q":"Relie le monument à son continent.","r":[["pyramides de Gizeh","Afrique"],["Grande Muraille","Asie"],["tour de Pise","Europe"]],"e":"Les pyramides sont en Égypte, la muraille en Chine, la tour de Pise en Italie.","a":"La muraille a été construite en Chine."},
+{"k":"txt","q":"Comment appelle-t-on une très grande étendue d'eau salée ?","r":["océan","un océan","l'océan","mer","la mer","une mer"],"e":"Les océans sont de vastes étendues d'eau salée entre les continents.","a":"L'Atlantique en est un."},
+{"k":"tri","q":"Eau ou terre ?","r":{"Eau":["mer","océan"],"Terre":["continent","désert"]},"e":"La mer et l'océan sont faits d'eau ; le continent et le désert sont des terres.","a":"Où peut-on poser les pieds ?"},
+{"k":"qcm","q":"Quel astre éclaire la Terre pendant le jour ?","r":"le Soleil","f":["la Lune","l'étoile polaire"],"e":"Le Soleil nous donne la lumière et la chaleur.","a":"Il se lève le matin."}
+],
+[
+{"k":"qcm","q":"Quel est le plus grand océan ?","r":"l'océan Pacifique","f":["l'océan Atlantique","l'océan Indien"],"e":"Le Pacifique est de loin le plus vaste des océans.","a":"Il sépare l'Asie et l'Amérique."},
+{"k":"vf","q":"L'équateur est une ligne que l'on voit tracée sur le sol.","r":false,"e":"C'est une ligne imaginaire, dessinée seulement sur les cartes et les globes.","a":"Est-elle réelle ou imaginaire ?"},
+{"k":"qcm","q":"Comment s'appelle le point le plus au nord de la Terre ?","r":"le pôle Nord","f":["l'équateur","le tropique"],"e":"Le pôle Nord est tout en haut du globe.","a":"Son nom contient la direction."},
+{"k":"txt","q":"Comment s'appelle la ligne qui partage la Terre en deux moitiés, nord et sud ?","r":["équateur","l'équateur"],"e":"L'équateur sépare l'hémisphère Nord de l'hémisphère Sud.","a":"Il est au milieu du globe."},
+{"k":"paires","q":"Relie le continent à un pays.","r":[["Europe","France"],["Asie","Chine"],["Afrique","Sénégal"],["Amérique","Brésil"]],"e":"Chaque pays se situe sur un continent.","a":"Le Brésil est en Amérique du Sud."},
+{"k":"qcm","q":"Quel continent est presque entièrement couvert de glace ?","r":"l'Antarctique","f":["l'Afrique","l'Europe"],"v":"🧊","e":"L'Antarctique entoure le pôle Sud.","a":"Il est tout en bas du globe."}
+],
+[
+{"k":"qcm","q":"Quelle est la plus haute montagne du monde ?","r":"l'Everest","f":["le mont Blanc","le Kilimandjaro"],"v":"🏔️","e":"L'Everest, dans l'Himalaya en Asie, dépasse 8 800 mètres.","a":"Elle se trouve dans l'Himalaya."},
+{"k":"vf","q":"La Lune tourne autour de la Terre.","r":true,"v":"🌙","e":"La Lune est le satellite naturel de la Terre.","a":"Pense à sa forme qui change dans le ciel au fil du mois."},
+{"k":"paires","q":"Relie le monument à son pays.","r":[["statue de la Liberté","États-Unis"],["Colisée","Italie"],["Taj Mahal","Inde"],["Machu Picchu","Pérou"]],"e":"Chaque monument célèbre se trouve dans un pays précis.","a":"Le Colisée est à Rome."},
+{"k":"txt","q":"Sur quel continent coule le Nil ?","r":["Afrique","l'Afrique","en Afrique"],"e":"Le Nil traverse notamment l'Égypte et se jette dans la Méditerranée.","a":"Il passe près des pyramides."},
+{"k":"tri","q":"Europe ou Asie ?","r":{"Europe":["Italie","Allemagne"],"Asie":["Chine","Japon"]},"e":"L'Italie et l'Allemagne sont en Europe ; la Chine et le Japon en Asie.","a":"Lesquels sont voisins de la France ou proches ?"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["une île","un continent","la Terre"],"e":"Les îles sont plus petites que les continents, qui ne sont qu'une partie de la Terre.","a":"Qui contient les deux autres ?"}
+],
+[
+{"k":"qcm","q":"Quel océan borde l'ouest de la France ?","r":"l'océan Atlantique","f":["l'océan Indien","l'océan Pacifique"],"e":"La côte ouest de la France donne sur l'Atlantique.","a":"Il sépare l'Europe de l'Amérique."},
+{"k":"vf","q":"Il fait en général chaud près de l'équateur.","r":true,"v":"🌴","e":"Les rayons du Soleil y arrivent presque à la verticale.","a":"Pense aux forêts tropicales."},
+{"k":"ordre","q":"Range du nord au sud.","r":["pôle Nord","Europe","équateur","pôle Sud"],"e":"L'Europe est dans l'hémisphère Nord, au-dessus de l'équateur.","a":"Commence tout en haut."},
+{"k":"tri","q":"Hémisphère Nord ou Sud ?","r":{"Nord":["France","Canada"],"Sud":["Australie","Argentine"]},"e":"La France et le Canada sont au-dessus de l'équateur, l'Australie et l'Argentine en dessous.","a":"Cherche leur place par rapport à l'équateur."},
+{"k":"txt","q":"Quel continent se trouve au sud de l'Europe, de l'autre côté de la Méditerranée ?","r":["Afrique","l'Afrique"],"e":"La mer Méditerranée sépare l'Europe et l'Afrique.","a":"On y trouve le désert du Sahara."},
+{"k":"qcm","q":"Quel océan se trouve autour du pôle Nord ?","r":"l'océan Arctique","f":["l'océan Indien","l'océan Pacifique Sud"],"e":"L'océan Arctique, souvent couvert de glace, entoure le pôle Nord.","a":"Son nom ressemble à « Antarctique »."}
+],
+[
+{"k":"qcm","q":"En combien de temps la Terre fait-elle le tour du Soleil ?","r":"en un an","f":["en un jour","en une semaine"],"e":"Le tour complet dure environ 365 jours : une année.","a":"C'est la durée entre deux anniversaires."},
+{"k":"vf","q":"Le Japon est un pays fait d'îles.","r":true,"v":"🗾","e":"Le Japon est un archipel : un ensemble d'îles, à l'est de l'Asie.","a":"Regarde sa forme sur un planisphère."},
+{"k":"txt","q":"Sur quel continent se trouve la forêt amazonienne ? L'Amérique du...","r":["Sud","sud"],"e":"L'Amazonie couvre une grande partie de l'Amérique du Sud.","a":"Nord ou Sud : où est le Brésil ?"},
+{"k":"paires","q":"Relie la chaîne de montagnes à son continent.","r":[["Himalaya","Asie"],["Andes","Amérique du Sud"],["Atlas","Afrique"],["Alpes","Europe"]],"e":"Des montagnes existent sur tous les continents.","a":"Les Alpes touchent la France."},
+{"k":"qcm","q":"Comment appelle-t-on un ensemble d'îles proches les unes des autres ?","r":"un archipel","f":["un océan","un désert"],"e":"Un archipel est un groupe d'îles, comme au Japon ou aux Antilles.","a":"C'est un mot que l'on utilise pour le Japon."},
+{"k":"tri","q":"Océan ou pays ?","r":{"Océan":["Indien","Arctique"],"Pays":["Canada","Égypte","Brésil"]},"e":"L'océan Indien et l'océan Arctique sont des mers immenses ; les autres sont des pays.","a":"Lesquels ont une capitale ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'un planisphère ?","r":"une carte du monde à plat","f":["une boule en plastique","un plan de la classe"],"v":"🗺️","e":"Le planisphère montre toute la Terre sur une surface plate.","a":"Le mot commence comme « plan »."},
+{"k":"vf","q":"La Russie s'étend sur l'Europe et sur l'Asie.","r":true,"e":"Ce très grand pays est sur deux continents.","a":"C'est le plus grand pays du monde."},
+{"k":"paires","q":"Relie le désert ou la forêt à son continent.","r":[["Sahara","Afrique"],["désert de Gobi","Asie"],["Amazonie","Amérique du Sud"]],"e":"Le Sahara est un désert chaud, l'Amazonie une immense forêt.","a":"L'Amazonie est liée au Brésil."},
+{"k":"qcm","q":"Quel océan borde l'Inde ?","r":"l'océan Indien","f":["l'océan Atlantique","l'océan Arctique"],"e":"L'océan Indien porte le nom de l'Inde.","a":"Son nom est un indice."},
+{"k":"txt","q":"Quel est le plus grand continent ?","r":["Asie","l'Asie"],"e":"L'Asie est le plus vaste et le plus peuplé des continents.","a":"La Chine et l'Inde s'y trouvent."},
+{"k":"tri","q":"Climat froid ou chaud ?","r":{"Très froid":["Groenland","Antarctique"],"Très chaud":["Sahara","Amazonie"]},"e":"Les régions polaires sont glacées ; les zones près de l'équateur et des tropiques sont chaudes.","a":"Où sont-ils par rapport à l'équateur ?"}
+],
+[
+{"k":"qcm","q":"Quel est le plus petit pays du monde ?","r":"le Vatican","f":["la Belgique","la Suisse"],"e":"Le Vatican est un tout petit État au milieu de la ville de Rome.","a":"Il est entièrement entouré par une grande ville italienne."},
+{"k":"vf","q":"Le Canada se trouve en Amérique du Sud.","r":false,"e":"Le Canada est en Amérique du Nord, au-dessus des États-Unis.","a":"Est-il au-dessus ou au-dessous des États-Unis ?"},
+{"k":"txt","q":"Quel grand désert de sable se trouve au nord de l'Afrique ?","r":["Sahara","le Sahara","désert du Sahara"],"v":"🐪","e":"Le Sahara est le plus grand désert chaud du monde.","a":"Des caravanes de dromadaires le traversent."},
+{"k":"ordre","q":"En allant d'ouest en est sur un planisphère, range ces continents.","r":["Amérique","Afrique","Asie"],"e":"Sur un planisphère centré sur l'Europe, l'Amérique est à gauche et l'Asie à droite.","a":"La France se trouve au milieu de la carte habituelle."},
+{"k":"paires","q":"Relie l'animal à l'endroit où il vit dans la nature.","r":[["ours blanc","Arctique"],["panda géant","Chine"],["lémurien","Madagascar"],["koala","Australie"]],"e":"Chaque animal est adapté au milieu et au climat où il vit.","a":"L'ours blanc aime la banquise."},
+{"k":"mot","q":"Touche les deux noms de continents.","p":"Nous allons voir un reportage sur l'Asie puis sur l'Europe.","r":["Asie","Europe"],"e":"L'Asie et l'Europe sont des continents.","a":"Cherche les noms de grandes terres."}
+],
+[
+{"k":"qcm","q":"Quel continent comprend l'Australie et de nombreuses îles du Pacifique ?","r":"l'Océanie","f":["l'Europe","l'Afrique"],"e":"L'Océanie réunit l'Australie, la Nouvelle-Zélande et des milliers d'îles.","a":"Son nom ressemble à « océan »."},
+{"k":"vf","q":"La Terre fait un tour sur elle-même en environ 24 heures.","r":true,"e":"Cette rotation crée l'alternance du jour et de la nuit.","a":"Combien dure un jour entier ?"},
+{"k":"qcm","q":"Pourquoi fait-il nuit quelque part quand il fait jour chez nous ?","r":"la Terre tourne et une moitié est éclairée","f":["le Soleil s'éteint","la Lune cache la Terre"],"e":"Le Soleil n'éclaire qu'une moitié de la Terre à la fois.","a":"Imagine une lampe devant un ballon."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["continent","vaste terre"],["océan","vaste eau salée"],["île","terre entourée d'eau"],["pôle","bout de l'axe"]],"e":"Ces mots servent à décrire le globe.","a":"Les pôles sont aux deux extrémités."},
+{"k":"txt","q":"Dans quel hémisphère se trouve la France : Nord ou Sud ?","r":["Nord","le Nord","hémisphère Nord"],"e":"La France est au nord de l'équateur.","a":"Regarde de quel côté de l'équateur est l'Europe."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["la ville","la France","l'Europe","la Terre"],"e":"La ville est en France, la France en Europe, l'Europe sur la Terre.","a":"Qui contient qui ?"}
+],
+[
+{"k":"qcm","q":"Un axe imaginaire traverse la Terre d'un pôle à l'autre. Que fait la Terre ?","r":"elle tourne autour de cet axe","f":["elle reste immobile","elle glisse le long de l'axe"],"e":"La Terre tourne sur elle-même autour de cet axe, ce qui crée le jour et la nuit.","a":"Pense à une toupie."},
+{"k":"vf","q":"Le Soleil est une étoile.","r":true,"e":"Le Soleil est l'étoile la plus proche de la Terre.","a":"Produit-il sa propre lumière ?"},
+{"k":"txt","q":"Comment appelle-t-on chaque moitié de la Terre, au-dessus ou au-dessous de l'équateur ?","r":["hémisphère","un hémisphère","l'hémisphère","hemisphere"],"e":"L'équateur partage la Terre en deux hémisphères : le Nord et le Sud.","a":"Il y a celui du Nord et celui du Sud."},
+{"k":"tri","q":"Planète, étoile ou satellite de la Terre ?","r":{"Planète":["Terre","Mars"],"Étoile":["Soleil","étoile polaire"],"Satellite":["Lune"]},"e":"Les planètes tournent autour d'une étoile ; la Lune tourne autour de la Terre.","a":"Lesquels produisent leur propre lumière ?"},
+{"k":"qcm","q":"Quel volcan célèbre se trouve en Sicile, en Italie ?","r":"l'Etna","f":["l'Everest","le mont Blanc"],"v":"🌋","e":"L'Etna est un volcan actif de l'île de Sicile.","a":"Il domine la ville de Catane."},
+{"k":"paires","q":"Relie la capitale à son pays.","r":[["Londres","Royaume-Uni"],["Rome","Italie"],["Madrid","Espagne"],["Tokyo","Japon"]],"e":"Chaque pays a une capitale, où siège son gouvernement.","a":"Rome est la ville du Colisée."}
+],
+[
+{"k":"qcm","q":"Quand c'est l'été en France, quelle saison est-il en Australie ?","r":"l'hiver","f":["l'été","le printemps"],"e":"Les saisons sont inversées entre les deux hémisphères.","a":"L'Australie est de l'autre côté de l'équateur."},
+{"k":"vf","q":"L'Antarctique est un continent, l'Arctique est surtout un océan gelé.","r":true,"e":"Au sud, il y a de la terre sous la glace ; au nord, surtout de la banquise sur l'océan.","a":"Au pôle Nord, la glace flotte-t-elle ?"},
+{"k":"tri","q":"Range les pays par continent.","r":{"Asie":["Japon","Inde"],"Afrique":["Maroc","Kenya"],"Amérique":["Mexique","Pérou"]},"e":"Le Maroc et le Kenya sont en Afrique ; le Mexique et le Pérou en Amérique.","a":"Le Japon est à l'est de la Chine."},
+{"k":"qcm","q":"Quelle mer borde le sud de la France ?","r":"la mer Méditerranée","f":["la Manche","la mer du Nord"],"e":"Marseille et Nice sont sur la Méditerranée.","a":"Pense à la mer de Marseille."},
+{"k":"mot","q":"Touche les deux noms d'océans.","p":"Ce bateau quitte l'Atlantique pour rejoindre le Pacifique.","r":["Atlantique","Pacifique"],"e":"L'Atlantique et le Pacifique sont deux océans.","a":"Cherche les noms avec une majuscule."},
+{"k":"txt","q":"Comment appelle-t-on la glace de mer qui flotte près des pôles ?","r":["banquise","la banquise"],"e":"La banquise est de l'eau de mer gelée.","a":"L'ours blanc y marche."}
+],
+[
+{"k":"qcm","q":"Il est midi en France. Quelle heure peut-il être au Japon ?","r":"le soir","f":["la même heure","très tôt le matin, avant midi"],"e":"Le Japon est à l'est : le Soleil y passe plus tôt, il y est donc plus tard dans la journée.","a":"À l'est, le Soleil se lève-t-il avant ou après ?"},
+{"k":"vf","q":"Sur beaucoup de planisphères, le Groenland paraît plus grand qu'en réalité.","r":true,"e":"Mettre une boule à plat déforme les terres près des pôles : elles paraissent agrandies.","a":"Peut-on aplatir une orange sans la déformer ?"},
+{"k":"txt","q":"Dans quel océan se trouve la grande île de Madagascar ?","r":["Indien","océan Indien","l'océan Indien"],"e":"Madagascar est dans l'océan Indien, à l'est de l'Afrique.","a":"Elle est à l'est de l'Afrique."},
+{"k":"ordre","q":"Range ces lieux du nord au sud.","r":["Groenland","France","Sénégal","Antarctique"],"e":"Le Groenland est près du pôle Nord, la France au milieu nord, le Sénégal près de l'équateur.","a":"Repère d'abord les deux régions polaires."},
+{"k":"tri","q":"Près d'un pôle ou près de l'équateur ?","r":{"Près d'un pôle":["banquise","manchot empereur"],"Près de l'équateur":["forêt tropicale","fleuve Congo"]},"e":"Près des pôles il fait très froid ; près de l'équateur, chaud et humide.","a":"Cherche le froid et la chaleur."},
+{"k":"qcm","q":"Quelle île immense couverte de glace est située près du Canada ?","r":"le Groenland","f":["Madagascar","la Corse"],"e":"Le Groenland est la plus grande île du monde.","a":"Elle appartient au royaume du Danemark."}
+]
+]},
+{"id":"france","titre":"La France","icone":"🗺️","lecon":[{"titre":"La carte","texte":"La France métropolitaine est en Europe. Sa forme fait penser à un hexagone.","exemple":"Un hexagone a 6 côtés."},{"titre":"Fleuves et montagnes","texte":"Un fleuve se jette dans la mer. Les plus hauts massifs sont les Alpes et les Pyrénées.","exemple":"La Seine traverse Paris."},{"titre":"Les climats","texte":"Le temps n'est pas le même partout. L'ouest est doux et humide, le sud-est a des étés secs.","exemple":"Il pleut souvent en Bretagne, mais en petites pluies."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle mer borde la ville de Marseille ?","r":"la Méditerranée","f":["la Manche","la mer du Nord"],"v":"🌊","e":"Marseille est un grand port du sud, au bord de la mer Méditerranée.","a":"Marseille se trouve tout au sud de la France."},
+{"k":"vf","q":"On appelle parfois la France « l'Hexagone ».","r":true,"e":"La forme de la France métropolitaine rappelle une figure à six côtés.","a":"Compte les côtés sur la carte."},
+{"k":"qcm","q":"Quel fleuve traverse Paris ?","r":"la Seine","f":["la Loire","le Rhône"],"e":"La Seine traverse Paris puis se jette dans la Manche.","a":"Son nom a cinq lettres."},
+{"k":"paires","q":"Relie la ville à ce qui la caractérise.","r":[["Paris","la tour Eiffel"],["Marseille","grand port du Sud"],["Strasbourg","près de l'Allemagne"]],"e":"Marseille est au bord de la Méditerranée, Strasbourg au bord du Rhin.","a":"La tour est à Paris."},
+{"k":"txt","q":"Quel est le plus haut sommet des Alpes ? Le mont...","r":["Blanc","mont Blanc"],"v":"🏔️","e":"Le mont Blanc culmine à plus de 4 800 mètres.","a":"C'est la couleur de la neige."},
+{"k":"tri","q":"Ville ou fleuve ?","r":{"Ville":["Lyon","Toulouse"],"Fleuve":["Loire","Garonne"]},"e":"Lyon et Toulouse sont des villes ; la Loire et la Garonne des fleuves.","a":"Lesquels coulent ?"}
+],
+[
+{"k":"qcm","q":"Dans quelle grande ville se trouve le Vieux-Port ?","r":"Marseille","f":["Lyon","Strasbourg"],"v":"⛵","e":"Le Vieux-Port est au cœur de Marseille, au bord de la Méditerranée.","a":"C'est un port : il faut la mer."},
+{"k":"vf","q":"La Seine passe près de la tour Eiffel.","r":true,"e":"La tour Eiffel se dresse au bord de la Seine, à Paris.","a":"Quel fleuve traverse la capitale ?"},
+{"k":"txt","q":"Quelle est la langue officielle de la France ?","r":["français","le français","francais"],"e":"Le français est la langue officielle de la France.","a":"C'est la langue dans laquelle tu lis cette question."},
+{"k":"tri","q":"Mer ou montagne en France ?","r":{"Mer":["Méditerranée","Manche"],"Montagne":["Alpes","Pyrénées"]},"e":"La Méditerranée et la Manche sont des mers ; les Alpes et les Pyrénées des montagnes.","a":"Où peut-on naviguer ?"},
+{"k":"paires","q":"Relie la région à ce qu'on y voit.","r":[["Bretagne","côtes rocheuses"],["Alpes","pistes de ski"],["Provence","champs de lavande"]],"e":"Chaque région a ses paysages.","a":"La lavande pousse dans le sud-est."},
+{"k":"qcm","q":"Quelles couleurs a le drapeau français ?","r":"bleu, blanc, rouge","f":["vert, blanc, rouge","noir, jaune, rouge"],"e":"Le drapeau tricolore est bleu, blanc et rouge.","a":"Pense aux maillots de l'équipe de France."}
+],
+[
+{"k":"qcm","q":"Quel est le plus long fleuve de France ?","r":"la Loire","f":["la Seine","la Garonne"],"e":"La Loire mesure environ 1 000 kilomètres.","a":"De nombreux châteaux la bordent."},
+{"k":"vf","q":"L'Espagne est un voisin de la France.","r":true,"e":"Les Pyrénées forment la frontière entre la France et l'Espagne.","a":"Regarde au sud-ouest de la carte."},
+{"k":"qcm","q":"Quelles montagnes séparent la France de l'Espagne ?","r":"les Pyrénées","f":["les Vosges","le Jura"],"e":"Les Pyrénées s'étendent entre l'Atlantique et la Méditerranée.","a":"Elles sont au sud-ouest."},
+{"k":"paires","q":"Relie le fleuve à une ville qu'il traverse.","r":[["Seine","Paris"],["Rhône","Lyon"],["Garonne","Toulouse"],["Loire","Nantes"]],"e":"Ces grandes villes se sont développées au bord des fleuves.","a":"La Garonne passe dans la ville rose."},
+{"k":"txt","q":"Quel pays voisin de la France a la forme d'une botte ?","r":["Italie","l'Italie"],"e":"L'Italie, au sud-est, a la forme d'une botte.","a":"Sa capitale est Rome."},
+{"k":"ordre","q":"Range ces villes du nord au sud.","r":["Lille","Paris","Lyon","Marseille"],"e":"Lille est près de la Belgique et Marseille au bord de la Méditerranée.","a":"Marseille est la plus au sud."}
+],
+[
+{"k":"qcm","q":"Quelle abbaye célèbre est sur un rocher entouré par la mer, en Normandie ?","r":"le Mont-Saint-Michel","f":["le mont Blanc","le Puy de Dôme"],"e":"Lors des grandes marées, la mer entoure le Mont-Saint-Michel, qui redevient une île.","a":"Le nom contient le mot « mont »."},
+{"k":"vf","q":"Monaco est un petit pays au bord de la Méditerranée.","r":true,"e":"Monaco est enclavé dans la France, près de l'Italie, au bord de la mer.","a":"Pense au Sud-Est."},
+{"k":"txt","q":"Quel petit pays, au nord-est de la France, a une capitale qui porte le même nom ?","r":["Luxembourg","le Luxembourg"],"e":"La capitale du Luxembourg s'appelle aussi Luxembourg.","a":"Il est entouré par la Belgique, l'Allemagne et la France."},
+{"k":"paires","q":"Relie la ville à la région ou au secteur.","r":[["Lille","dans le nord"],["Nice","Côte d'Azur"],["Rennes","Bretagne"],["Ajaccio","Corse"]],"e":"Chaque ville appartient à un coin de la France.","a":"Ajaccio est sur une île."},
+{"k":"tri","q":"Fleuve ou massif ?","r":{"Fleuve":["Rhin","Rhône"],"Massif":["Jura","Vosges","Massif central"]},"e":"Les fleuves coulent jusqu'à la mer ; les massifs sont des ensembles de montagnes.","a":"Lesquels sont faits d'eau ?"},
+{"k":"ordre","q":"Range ces villes d'ouest en est.","r":["Nantes","Tours","Dijon"],"e":"Nantes est près de l'Atlantique, Tours plus à l'intérieur, Dijon loin vers l'est.","a":"Nantes est la plus proche de l'océan."}
+],
+[
+{"k":"qcm","q":"Quel pays se trouve au nord de la France ?","r":"la Belgique","f":["l'Italie","l'Espagne"],"e":"La Belgique est voisine au nord.","a":"Sa capitale est Bruxelles."},
+{"k":"vf","q":"Le Portugal est un voisin direct de la France.","r":false,"e":"Le Portugal touche l'Espagne, mais pas la France.","a":"Y a-t-il un pays entre la France et le Portugal ?"},
+{"k":"tri","q":"Voisin de la France métropolitaine ou non ?","r":{"Voisin":["Suisse","Allemagne","Luxembourg"],"Pas voisin":["Pologne","Grèce"]},"e":"La Suisse, l'Allemagne et le Luxembourg touchent la France.","a":"Les voisins ont une frontière commune avec nous."},
+{"k":"qcm","q":"Dans quelle mer se jette le Rhône ?","r":"la mer Méditerranée","f":["la Manche","la mer du Nord"],"e":"Le Rhône coule vers le sud jusqu'à la Méditerranée.","a":"Il coule vers le sud."},
+{"k":"txt","q":"Quel fleuve forme une partie de la frontière avec l'Allemagne ?","r":["Rhin","le Rhin"],"e":"Le Rhin passe près de Strasbourg et sépare les deux pays.","a":"Quatre lettres, avec un h."},
+{"k":"paires","q":"Relie le massif à sa position.","r":[["Alpes","sud-est"],["Pyrénées","sud-ouest"],["Vosges","nord-est"],["Massif central","centre"]],"e":"Chaque massif a sa place sur la carte.","a":"Le Massif central porte sa position dans son nom."}
+],
+[
+{"k":"qcm","q":"Comment s'appelle la grande dune de sable près d'Arcachon ?","r":"la dune du Pilat","f":["la dune du Sahara","le Puy de Dôme"],"v":"🏜️","e":"La dune du Pilat est la plus haute dune de sable d'Europe.","a":"Elle est sur la côte atlantique."},
+{"k":"vf","q":"En Camargue, on peut voir des flamants roses.","r":true,"v":"🦩","e":"La Camargue, au delta du Rhône, est connue pour ses flamants roses et ses chevaux blancs.","a":"Il s'agit d'une région de marais près de la mer."},
+{"k":"txt","q":"Quelle grande ville est au confluent du Rhône et de la Saône ?","r":["Lyon"],"e":"À Lyon, la Saône rejoint le Rhône.","a":"C'est une grande ville du centre-est."},
+{"k":"tri","q":"Côte atlantique ou côte méditerranéenne ?","r":{"Atlantique":["La Rochelle","Biarritz"],"Méditerranée":["Toulon","Cannes"]},"e":"La Rochelle et Biarritz sont à l'ouest ; Toulon et Cannes au sud-est.","a":"Laquelle est à l'ouest de la France ?"},
+{"k":"paires","q":"Relie le pays voisin à sa place autour de la France.","r":[["Belgique","au nord"],["Allemagne","au nord-est"],["Italie","au sud-est"],["Espagne","au sud-ouest"]],"e":"Ces quatre pays touchent la France, chacun d'un côté différent.","a":"Imagine la carte de France, le nord en haut."},
+{"k":"qcm","q":"Quelle mer sépare la France de l'Angleterre ?","r":"la Manche","f":["la mer Noire","la mer Rouge"],"e":"La Manche est un bras de mer étroit entre les deux pays.","a":"Le Havre et Calais la regardent."}
+],
+[
+{"k":"qcm","q":"Quel climat a des étés chauds et secs dans le sud-est ?","r":"le climat méditerranéen","f":["le climat polaire","le climat océanique"],"v":"☀️","e":"Près de la Méditerranée, les étés sont chauds et secs, les hivers doux.","a":"Son nom vient de la mer voisine."},
+{"k":"vf","q":"Le climat océanique est doux et plutôt humide.","r":true,"e":"L'océan adoucit la température et apporte des pluies.","a":"Pense à la Bretagne."},
+{"k":"paires","q":"Relie le climat à sa description.","r":[["océanique","doux et humide"],["montagnard","hivers neigeux"],["méditerranéen","étés secs"],["continental","gros écarts"]],"e":"Le climat continental a des hivers froids et des étés chauds.","a":"« Montagnard » évoque la neige."},
+{"k":"qcm","q":"Quelle île française de Méditerranée est surnommée « l'île de Beauté » ?","r":"la Corse","f":["la Réunion","la Martinique"],"e":"La Corse est au sud-est de la France continentale. Les deux autres sont loin, outre-mer.","a":"Sa ville principale est Ajaccio."},
+{"k":"txt","q":"Quel massif, frontière avec la Suisse, commence par J ?","r":["Jura","le Jura"],"e":"Le Jura est une montagne boisée le long de la frontière suisse.","a":"Quatre lettres."},
+{"k":"ordre","q":"Range le trajet de la Loire.","r":["source au Gerbier-de-Jonc","passage à Orléans","passage à Nantes","océan Atlantique"],"e":"La Loire naît en Ardèche, monte vers Orléans puis part vers l'ouest.","a":"Elle finit dans l'océan."}
+],
+[
+{"k":"qcm","q":"Dans quelle ville siège le Parlement européen en France ?","r":"Strasbourg","f":["Bordeaux","Nantes"],"e":"Le Parlement européen se réunit à Strasbourg, près de l'Allemagne.","a":"Cette ville est au bord du Rhin."},
+{"k":"vf","q":"Un tunnel sous la Manche permet d'aller en train en Angleterre.","r":true,"v":"🚄","e":"Le tunnel sous la Manche relie la France à l'Angleterre par le train.","a":"Peut-on passer sous la mer ?"},
+{"k":"txt","q":"Quel grand lac est partagé entre la France et la Suisse ? Le lac...","r":["Léman","lac Léman","de Genève","Leman"],"e":"Le lac Léman borde la ville suisse de Genève et la Haute-Savoie.","a":"Une grande ville suisse se trouve au bout de ce lac."},
+{"k":"paires","q":"Relie le lieu à son massif.","r":[["mont Blanc","Alpes"],["Puy de Dôme","Massif central"],["Grand Ballon","Vosges"],["pic du Midi","Pyrénées"]],"e":"Chaque sommet appartient à un massif.","a":"Le Puy de Dôme est un ancien volcan d'Auvergne."},
+{"k":"ordre","q":"Range le trajet du Rhône, de la montagne à la mer.","r":["glacier en Suisse","lac Léman","Lyon","mer Méditerranée"],"e":"Le Rhône naît en Suisse, traverse le Léman, passe à Lyon et rejoint la Méditerranée.","a":"La source est en montagne et la mer tout à la fin."},
+{"k":"mot","q":"Touche les deux noms de fleuves.","p":"La péniche quitte la Seine et la barque suit la Garonne.","r":["Seine","Garonne"],"e":"La Seine et la Garonne sont des fleuves qui vont jusqu'à la mer.","a":"Cherche les noms avec une majuscule, qui désignent de l'eau."}
+],
+[
+{"k":"qcm","q":"Où la Loire prend-elle sa source ?","r":"au mont Gerbier-de-Jonc","f":["au mont Blanc","au mont Saint-Michel"],"e":"La Loire naît au pied du mont Gerbier-de-Jonc, en Ardèche.","a":"Ce mont est dans le Massif central."},
+{"k":"vf","q":"La Guadeloupe fait partie de la France.","r":true,"e":"C'est un territoire français d'outre-mer, dans les Antilles.","a":"Pense à la France d'outre-mer."},
+{"k":"tri","q":"France métropolitaine ou outre-mer ?","r":{"Métropole":["Bretagne","Alsace"],"Outre-mer":["Martinique","Mayotte","Guyane"]},"e":"La métropole est en Europe ; l'outre-mer est réparti dans le monde.","a":"Lesquels sont en Europe ?"},
+{"k":"qcm","q":"Dans quelle mer se jette la Seine ?","r":"la Manche","f":["la Méditerranée","la mer Noire"],"e":"La Seine rejoint la Manche près du Havre.","a":"Elle coule vers le nord-ouest."},
+{"k":"txt","q":"Quelle « ville rose » a une célèbre place appelée le Capitole ?","r":["Toulouse"],"e":"Toulouse doit ce surnom à la couleur de ses briques.","a":"La Garonne la traverse."},
+{"k":"paires","q":"Relie la ville à son bord d'eau.","r":[["Bordeaux","Garonne"],["Nice","Méditerranée"],["Brest","Atlantique"],["Rouen","Seine"]],"e":"Ces villes sont tournées vers l'eau.","a":"Nice est au sud."}
+],
+[
+{"k":"qcm","q":"Quelle île d'outre-mer française se trouve dans l'océan Indien ?","r":"La Réunion","f":["la Martinique","la Guadeloupe"],"e":"La Réunion est dans l'océan Indien, près de Madagascar. Les Antilles sont dans les Caraïbes.","a":"Les deux autres sont dans les Antilles."},
+{"k":"vf","q":"La Guyane française est une île.","r":false,"e":"La Guyane est un territoire d'Amérique du Sud, sur le continent, pas une île.","a":"Est-elle entourée d'eau de tous côtés ?"},
+{"k":"qcm","q":"Les fusées européennes décollent de Kourou. Où se trouve cette ville ?","r":"en Guyane","f":["en Corse","à La Réunion"],"v":"🚀","e":"Kourou est en Guyane, un territoire français d'Amérique du Sud.","a":"Pense aux territoires français situés loin de l'Europe."},
+{"k":"tri","q":"Océan Atlantique ou Indien ?","r":{"Atlantique":["Martinique","Guadeloupe"],"Indien":["La Réunion","Mayotte"]},"e":"Les Antilles sont du côté de l'Atlantique ; La Réunion et Mayotte dans l'océan Indien.","a":"Lesquelles sont aux Antilles ?"},
+{"k":"paires","q":"Relie le territoire à sa situation.","r":[["Corse","Méditerranée"],["Guyane","Amérique du Sud"],["Tahiti","océan Pacifique"],["Martinique","Antilles"]],"e":"La France a des territoires sur plusieurs océans.","a":"La Corse est la plus proche de la métropole."},
+{"k":"qcm","q":"Quelle grande région française est célèbre pour ses plages du débarquement ?","r":"la Normandie","f":["l'Auvergne","l'Alsace"],"e":"En 1944, des soldats alliés ont débarqué sur les plages de Normandie.","a":"Elle donne sur la Manche."}
+],
+[
+{"k":"qcm","q":"Quelle petite principauté est enclavée entre la France et l'Espagne ?","r":"Andorre","f":["Monaco","Malte"],"e":"Andorre est dans les Pyrénées. Monaco est sur la Méditerranée, près de l'Italie.","a":"Elle est dans la montagne."},
+{"k":"vf","q":"La France touche à la fois l'Atlantique et la Méditerranée.","r":true,"e":"La côte ouest donne sur l'Atlantique et le sud sur la Méditerranée.","a":"Regarde les deux côtés de la carte."},
+{"k":"qcm","q":"Quel massif a des volcans anciens en Auvergne ?","r":"le Massif central","f":["les Alpes","les Vosges"],"e":"La chaîne des Puys est un alignement d'anciens volcans.","a":"Il est au milieu du pays."},
+{"k":"ordre","q":"Range ces villes d'ouest en est.","r":["Brest","Rennes","Paris","Strasbourg"],"e":"Brest est à la pointe de la Bretagne, Strasbourg à la frontière allemande.","a":"L'ouest est à gauche de la carte."},
+{"k":"mot","q":"Touche les deux massifs de montagnes.","p":"Nous avons vu les Vosges puis les Alpes en voyage.","r":["Vosges","Alpes"],"e":"Les Vosges sont au nord-est, les Alpes au sud-est.","a":"Cherche les noms de montagnes."},
+{"k":"txt","q":"Quel pays a pour capitale Berne et touche l'est de la France ?","r":["Suisse","la Suisse"],"e":"La Suisse est un voisin de l'est, très montagneux.","a":"Il est connu pour ses montagnes et son chocolat."}
+],
+[
+{"k":"qcm","q":"Quel vent fort et froid souffle souvent dans la vallée du Rhône ?","r":"le mistral","f":["la mousson","le sirocco"],"v":"💨","e":"Le mistral descend la vallée du Rhône vers la Méditerranée.","a":"Il est très connu en Provence."},
+{"k":"vf","q":"La Garonne et la Dordogne se rejoignent avant l'Atlantique.","r":true,"e":"Elles forment ensemble un large estuaire, la Gironde, qui s'ouvre sur l'océan.","a":"Cherche l'estuaire près de Bordeaux."},
+{"k":"txt","q":"Comment appelle-t-on l'endroit où deux rivières se rejoignent ?","r":["confluent","un confluent","le confluent","confluence"],"e":"À un confluent, deux cours d'eau mêlent leurs eaux.","a":"Pense à des eaux qui coulent ensemble."},
+{"k":"ordre","q":"Range ces villes du nord au sud.","r":["Calais","Reims","Clermont-Ferrand","Perpignan"],"e":"Calais est au bord de la Manche et Perpignan près de l'Espagne.","a":"La Manche est au nord, l'Espagne au sud."},
+{"k":"paires","q":"Relie le climat à une ville où on le rencontre.","r":[["océanique","Brest"],["méditerranéen","Nice"],["continental","Strasbourg"],["montagnard","Chamonix"]],"e":"Le climat dépend de la mer, de l'altitude et de l'éloignement de l'océan.","a":"Chamonix est au pied du mont Blanc."},
+{"k":"tri","q":"De la France à ce pays : frontière à pied ou mer à traverser ?","r":{"Frontière à pied":["Suisse","Belgique"],"Mer à traverser":["Angleterre","Algérie"]},"e":"La Suisse et la Belgique touchent la France par la terre ; l'Angleterre et l'Algérie sont de l'autre côté de la mer.","a":"Peut-on s'y rendre à pied ?"}
+]
+]}
+]}

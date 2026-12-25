@@ -1,0 +1,394 @@
+{"classe":"ce2","matiere":"sciences","sections":[
+{"id":"vivant","titre":"Le monde vivant","icone":"🦊","lecon":[{"titre":"Chaîne alimentaire","texte":"Un être vivant en mange un autre, qui peut être mangé à son tour. La flèche veut dire « est mangé par ».","exemple":"Herbe → lapin → renard"},{"titre":"Classer","texte":"On classe les animaux selon ce qu'ils ont : des plumes, des poils, des écailles, un squelette. On ne classe pas selon l'endroit où ils vivent.","exemple":"Le dauphin a des mamelles : c'est un mammifère."},{"titre":"Se reproduire","texte":"Les ovipares pondent des œufs. Chez les vivipares, le petit grandit dans le ventre de sa mère.","exemple":"La poule est ovipare, la chatte est vivipare."}],"niveaux":[
+[
+{"k":"qcm","q":"Qui mange l'herbe ?","r":"le lapin","f":["le renard","l'aigle"],"e":"Le lapin est herbivore. Le renard et l'aigle mangent surtout des animaux.","a":"Cherche l'herbivore.","v":"🌿"},
+{"k":"vf","q":"La poule est ovipare.","r":true,"e":"La poule pond des œufs : elle est ovipare.","a":"Ovipare vient du mot qui veut dire « œuf ».","v":"🐔"},
+{"k":"tri","q":"Pond des œufs ou porte son petit ?","r":{"Ovipare":["la poule","la tortue"],"Vivipare":["la vache","la chienne"]},"e":"Les oiseaux et les tortues pondent. La vache et la chienne portent leur petit.","a":"Qui pond ?"},
+{"k":"ordre","q":"Construis la chaîne alimentaire, du début à la fin.","r":["l'herbe","le lapin","le renard"],"e":"L'herbe est mangée par le lapin, qui est mangé par le renard.","a":"Au début, il y a toujours une plante."},
+{"k":"qcm","q":"Quel animal a des plumes ?","r":"le moineau","f":["le lézard","le chat"],"e":"Les plumes sont propres aux oiseaux.","a":"Cherche l'oiseau.","v":"🐦"},
+{"k":"txt","q":"Les animaux qui pondent des œufs sont des...","r":["ovipares","ovipare","les ovipares","des ovipares"],"e":"Ovipare désigne un animal qui pond des œufs.","a":"Le mot commence par « ovi »."}
+],
+[
+{"k":"qcm","q":"Que mange le mouton ?","r":"de l'herbe","f":["des poissons","des souris"],"e":"Le mouton est herbivore : il broute l'herbe.","a":"Que voit-on le mouton faire dans un pré ?","v":"🐑"},
+{"k":"vf","q":"La cane pond des œufs.","r":true,"e":"La cane est un oiseau : elle pond des œufs, elle est ovipare.","a":"La cane est-elle un oiseau ?","v":"🦆"},
+{"k":"paires","q":"Relie le petit à son parent.","r":[["le poussin","la poule"],["le veau","la vache"],["le chaton","la chatte"]],"e":"Chaque animal donne des petits de la même espèce.","a":"Qui fait « meuh » ?"},
+{"k":"tri","q":"Mange des plantes ou des animaux ?","r":{"Des plantes":["le cheval","la chèvre"],"Des animaux":["le lion","le requin"]},"e":"Le cheval et la chèvre broutent ; le lion et le requin chassent.","a":"Qui a des dents faites pour attraper des proies ?"},
+{"k":"ordre","q":"Construis la chaîne alimentaire.","r":["le blé","la souris","le chat"],"e":"La souris grignote le blé, puis le chat mange la souris.","a":"Quel est le seul qui est une plante ?","v":"🌾"},
+{"k":"qcm","q":"Quel animal a des écailles ?","r":"la sardine","f":["le lapin","le chat"],"e":"La sardine est un poisson couvert d'écailles.","a":"Quels groupes d’animaux ont des écailles ?","v":"🐟"}
+],
+[
+{"k":"qcm","q":"Dans la chaîne salade → escargot → hérisson, qui mange l'escargot ?","r":"le hérisson","f":["la salade","le soleil"],"e":"La flèche signifie « est mangé par » : l'escargot est mangé par le hérisson.","a":"Suis la flèche qui part de l'escargot."},
+{"k":"vf","q":"Une chaîne alimentaire commence souvent par une plante.","r":true,"e":"Les plantes fabriquent leur propre nourriture grâce à la lumière.","a":"Qui ne mange aucun animal ?"},
+{"k":"paires","q":"Relie l'animal à son groupe.","r":[["le moineau","oiseau"],["la truite","poisson"],["le chien","mammifère"],["la fourmi","insecte"]],"e":"Chaque groupe a ses signes : plumes, nageoires, poils, 6 pattes.","a":"Qui a des poils ?"},
+{"k":"qcm","q":"Qu'est-ce qui caractérise un mammifère ?","r":"la mère allaite son petit","f":["il a des plumes","il a des écailles"],"e":"Les mammifères ont des mamelles qui produisent du lait et ont des poils.","a":"Pense au mot « mamelle »."},
+{"k":"tri","q":"Avec des os à l'intérieur ou sans os ?","r":{"Avec des os":["le chat","la grenouille"],"Sans os":["l'escargot","le ver de terre"]},"e":"Le chat et la grenouille ont des os. L'escargot et le ver n'en ont pas.","a":"Qui est tout mou ?"},
+{"k":"txt","q":"Un animal dont le petit grandit dans le ventre de sa mère est...","r":["vivipare","un vivipare","des vivipares"],"e":"Vivipare : le petit se développe dans le corps de la mère et naît formé.","a":"Le mot commence par « vivi »."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un animal qui mange des plantes et des animaux ?","r":"un omnivore","f":["un herbivore","un carnivore"],"e":"Omnivore : qui mange de tout, des plantes comme des animaux.","a":"Écarte les mots qui ne désignent qu’une seule sorte de nourriture."},
+{"k":"vf","q":"Le hérisson se développe dans le ventre de sa mère avant de naître.","r":true,"e":"Le hérisson est un mammifère vivipare : il ne pond pas d’œufs.","a":"Est-ce un animal à poils qui allaite ses petits ?","v":"🦔"},
+{"k":"tri","q":"Poisson ou mammifère ?","r":{"Poisson":["la truite","le requin"],"Mammifère":["le phoque","l'orque"]},"e":"La truite et le requin respirent avec des branchies ; le phoque et l'orque allaitent.","a":"Qui donne du lait à son petit ?"},
+{"k":"ordre","q":"La vie d'un oiseau : remets dans l'ordre.","r":["l'œuf","le poussin","l'adulte"],"e":"L'oiseau sort de l'œuf, puis grandit jusqu'à devenir adulte.","a":"Qu'y a-t-il dans le nid au tout début ?","v":"🐣"},
+{"k":"mot","q":"Touche les deux animaux qui pondent des œufs.","p":"La tortue, le chien et la mouette vivent ici.","r":["tortue","mouette"],"e":"La tortue et la mouette pondent ; la chienne porte ses petits.","a":"Les oiseaux et les reptiles font-ils des œufs ?"},
+{"k":"txt","q":"Un animal qui mange d'autres animaux est un...","r":["carnivore","un carnivore","prédateur","un prédateur"],"e":"Carnivore : qui se nourrit d'autres animaux.","a":"Ce mot est le contraire d'herbivore."}
+],
+[
+{"k":"ordre","q":"Construis la chaîne alimentaire.","r":["la feuille","la chenille","la mésange","l'épervier"],"e":"La chenille mange la feuille, la mésange mange la chenille et l'épervier chasse la mésange.","a":"Commence par la plante et finis par le rapace."},
+{"k":"vf","q":"La baleine est un mammifère.","r":true,"e":"Elle respire de l'air et allaite son petit : c'est un mammifère marin.","a":"Comment nourrit-elle son baleineau ?","v":"🐋"},
+{"k":"qcm","q":"Dans l'herbe → criquet → lézard, que mange le criquet ?","r":"l'herbe","f":["le lézard","d'autres criquets"],"e":"La flèche va de la nourriture vers celui qui mange.","a":"Regarde la flèche qui arrive sur le criquet."},
+{"k":"tri","q":"Range les animaux.","r":{"Oiseaux":["l'autruche","le pingouin"],"Mammifères":["la chauve-souris","le dauphin"]},"e":"L'autruche et le pingouin ont des plumes. La chauve-souris et le dauphin allaitent.","a":"Voler ou nager ne suffit pas pour classer."},
+{"k":"paires","q":"Relie l'animal à sa façon d'avoir des petits.","r":[["le python","couve ses œufs"],["la vache","porte son petit"],["la coccinelle","pond sur les feuilles"]],"e":"Le python pond puis couve ses œufs, la vache porte son veau, la coccinelle pond sur les feuilles.","a":"Qui est un mammifère ?"},
+{"k":"txt","q":"Un animal qui chasse un autre animal est un...","r":["prédateur","un prédateur","predateur","le prédateur"],"e":"Le prédateur chasse ; l'animal mangé est sa proie.","a":"Le mot commence par « préda »."}
+],
+[
+{"k":"qcm","q":"Dans la chaîne herbe → gazelle → lion, qui mange la gazelle ?","r":"le lion","f":["l'herbe","une autre gazelle"],"e":"La flèche veut dire « est mangée par » : la gazelle est mangée par le lion.","a":"Lis la flèche qui part de la gazelle.","v":"🦁"},
+{"k":"vf","q":"Les insectes ont un squelette fait d'os à l'intérieur.","r":false,"e":"Les insectes n'ont pas d'os : leur corps est protégé par une enveloppe dure à l'extérieur.","a":"La carapace dure d’un scarabée est-elle dedans ou dehors ?","v":"🪲"},
+{"k":"tri","q":"Range les animaux.","r":{"Insectes":["l'abeille","le moustique"],"Pas des insectes":["le scorpion","la limace"]},"e":"Les insectes ont 6 pattes ; le scorpion en a 8 et la limace aucune.","a":"Compte les pattes."},
+{"k":"ordre","q":"La vie du papillon : remets dans l'ordre.","r":["l'œuf","la chenille","la chrysalide","le papillon"],"e":"La chenille sort de l'œuf, se transforme en chrysalide, puis le papillon apparaît.","a":"Qu’est-ce qui vient avant que des ailes apparaissent ?","v":"🦋"},
+{"k":"paires","q":"Relie l'animal à ce qui couvre son corps.","r":[["la mésange","des plumes"],["le renard","des poils"],["le brochet","des écailles"],["la grenouille","une peau nue"]],"e":"La peau, les poils, les plumes et les écailles aident à classer.","a":"Lequel est un poisson ?"},
+{"k":"txt","q":"Les animaux à plumes forment le groupe des...","r":["oiseaux","les oiseaux","des oiseaux"],"e":"Tous les animaux qui ont des plumes sont des oiseaux.","a":"La mésange et l'autruche en font partie.","v":"🪶"}
+],
+[
+{"k":"qcm","q":"Le renard chasse le lapin. Que représente le lapin ?","r":"la proie","f":["le prédateur","le producteur"],"e":"La proie est l'animal qui est chassé et mangé.","a":"Qui est mangé ?"},
+{"k":"vf","q":"Dans « herbe → vache », la flèche veut dire que la vache mange l'herbe.","r":true,"e":"La flèche se lit « est mangé par » : l'herbe est mangée par la vache.","a":"Qui peut manger qui ?"},
+{"k":"tri","q":"Range les êtres vivants.","r":{"Plante":["le pissenlit","la fougère"],"Animal":["le crapaud","l'araignée"],"Champignon":["le cèpe","la girolle"]},"e":"Les champignons ne sont ni des plantes ni des animaux.","a":"Qui ne bouge pas mais n'est pas une plante ?"},
+{"k":"qcm","q":"Quel animal est un reptile ?","r":"le lézard","f":["la grenouille","la salamandre"],"e":"Le lézard a des écailles. La grenouille et la salamandre sont des amphibiens à peau nue.","a":"Cherche celui qui a des écailles."},
+{"k":"ordre","q":"Mets la vie de la grenouille dans l'ordre.","r":["l'œuf","le têtard","têtard à pattes","la grenouille"],"e":"Le têtard grandit, des pattes poussent, sa queue disparaît et il devient grenouille.","a":"La queue disparaît à la fin."},
+{"k":"txt","q":"Les animaux à 6 pattes sont des...","r":["insectes","insecte","les insectes","des insectes"],"e":"Les insectes ont 6 pattes et un corps en trois parties.","a":"La fourmi en fait partie."}
+],
+[
+{"k":"qcm","q":"Dans la forêt, quelle chaîne est juste ?","r":"gland → écureuil → martre","f":["martre → gland → écureuil","écureuil → gland → martre"],"e":"L'écureuil mange le gland et la martre chasse l'écureuil.","a":"Une chaîne part d'un aliment végétal.","v":"🐿️"},
+{"k":"vf","q":"Un animal peut être à la fois chasseur et proie.","r":true,"e":"La mésange mange des chenilles, mais elle peut être mangée par un rapace.","a":"Celui qui est au milieu d'une chaîne, que lui arrive-t-il ?"},
+{"k":"tri","q":"Combien de pattes ont-ils ?","r":{"6 pattes":["la coccinelle","la guêpe"],"8 pattes":["la tique","la mygale"]},"e":"Les insectes ont 6 pattes ; les araignées et les tiques en ont 8.","a":"Lesquels sont des insectes ?"},
+{"k":"qcm","q":"Comment reconnaît-on un oiseau à coup sûr ?","r":"il a des plumes","f":["il vole","il pond des œufs"],"e":"Des insectes volent, des poissons pondent : seuls les oiseaux ont des plumes.","a":"Qu'ont tous les oiseaux et aucun autre animal ?"},
+{"k":"mot","q":"Touche les deux prédateurs.","p":"La buse attrape un campagnol, la chouette aussi.","r":["buse","chouette"],"e":"La buse et la chouette chassent le campagnol, qui est leur proie.","a":"Qui attrape, et qui est attrapé ?"},
+{"k":"txt","q":"Dans une chaîne alimentaire, la flèche veut dire « est ... par ».","r":["mangé","mangée","mange"],"e":"La flèche va de celui qui est mangé vers celui qui le mange.","a":"Que fait un animal à sa nourriture ?"}
+],
+[
+{"k":"qcm","q":"Si les lapins disparaissent, que risque-t-il d'arriver aux renards d'ici ?","r":"ils auront moins à manger","f":["ils deviendront herbivores","ils pondront des œufs"],"e":"Dans une chaîne alimentaire, chaque maillon dépend des autres.","a":"De quoi le renard se nourrit-il ?"},
+{"k":"vf","q":"Tous les animaux qui vivent dans l'eau sont des poissons.","r":false,"e":"Le dauphin est un mammifère, le crabe un crustacé : tous ne sont pas des poissons.","a":"Pense au dauphin."},
+{"k":"tri","q":"Ovipare ou vivipare ?","r":{"Ovipare":["le saumon","la mouche","la cigogne"],"Vivipare":["la jument","la lapine","la baleine"]},"e":"Les mammifères cités portent leurs petits ; le saumon, la mouche et la cigogne pondent.","a":"Qui allaite ?"},
+{"k":"paires","q":"Relie à son rôle dans la chaîne.","r":[["l'herbe","producteur"],["la sauterelle","mange des plantes"],["la buse","chasseur au sommet"]],"e":"La plante produit, l'herbivore la mange, le rapace chasse.","a":"Qui fabrique sa nourriture avec la lumière ?"},
+{"k":"ordre","q":"Du producteur au dernier prédateur.","r":["les algues","la crevette","le poisson","le phoque"],"e":"La crevette broute les algues, le poisson mange la crevette et le phoque mange le poisson.","a":"Les algues sont comme des plantes."},
+{"k":"txt","q":"Les animaux à peau nue qui vivent dans l'eau et sur terre sont les...","r":["amphibiens","amphibien","batraciens","les amphibiens","des amphibiens","les batraciens"],"e":"Grenouilles, crapauds et salamandres sont des amphibiens.","a":"Le mot commence par « amphi »."}
+],
+[
+{"k":"qcm","q":"S'il n'y a plus de mésanges dans un jardin, que risque-t-il d'arriver ?","r":"il y aura plus de chenilles","f":["les feuilles pousseront dans l'eau","les chenilles deviendront des oiseaux"],"e":"Moins de prédateurs, c'est plus de proies, qui mangent alors plus de feuilles.","a":"Qui mange les chenilles d'habitude ?"},
+{"k":"vf","q":"Le manchot ne vole pas, mais c'est un oiseau.","r":true,"e":"Il a des plumes et pond un œuf : c'est un oiseau, même s'il nage au lieu de voler.","a":"Qu'est-ce qui sert à classer : voler, ou ce qui couvre le corps ?","v":"🐧"},
+{"k":"tri","q":"Range selon le squelette.","r":{"Squelette d'os":["le serpent","la carpe","le hibou"],"Pas d'os":["la méduse","le papillon","l'escargot"]},"e":"Le serpent, la carpe et le hibou ont des os ; les autres n'en ont pas.","a":"Une coquille n'est pas un os."},
+{"k":"ordre","q":"Construis la chaîne de la mer.","r":["les algues","l'oursin","la loutre de mer","l'orque"],"e":"L'oursin broute les algues, la loutre de mer mange l'oursin et l'orque peut chasser la loutre.","a":"Pars de ce qui fabrique sa nourriture avec la lumière, finis par le plus gros."},
+{"k":"paires","q":"Relie l'animal à son groupe.","r":[["la salamandre","amphibien"],["la couleuvre","reptile"],["la libellule","insecte"],["la loutre","mammifère"]],"e":"Peau nue, écailles sèches, 6 pattes ou poils : chaque groupe a ses signes.","a":"Qui a une fourrure ?"},
+{"k":"txt","q":"Les animaux avec des poils qui allaitent leurs petits sont des...","r":["mammifères","des mammifères","les mammifères","mammifère","mammiferes"],"e":"Les mammifères ont des poils et nourrissent leurs petits avec du lait.","a":"Pense au groupe de la vache et du chat."}
+],
+[
+{"k":"qcm","q":"L'ornithorynque pond des œufs et allaite ses petits. Il est...","r":"un mammifère","f":["un oiseau","un poisson"],"e":"Il a des poils et du lait : c'est un mammifère, même s'il pond.","a":"Le lait est le signe d'un groupe précis."},
+{"k":"vf","q":"Une araignée a 8 pattes, elle n'est pas un insecte.","r":true,"e":"Les araignées appartiennent aux arachnides.","a":"Combien de pattes a un insecte ?"},
+{"k":"tri","q":"Range selon ce que l'animal possède.","r":{"Des plumes":["l'aigle","le manchot"],"Des écailles":["la carpe","la couleuvre"],"Des poils":["l'ours","la taupe"]},"e":"Plumes, écailles et poils aident à classer les animaux.","a":"Qui est recouvert de fourrure ?"},
+{"k":"ordre","q":"Construis la chaîne de la mare.","r":["plante d'eau","têtard","petit poisson","héron"],"e":"Le têtard broute la plante, le petit poisson mange le têtard, le héron mange le poisson.","a":"Le grand oiseau est au bout."},
+{"k":"qcm","q":"Que font les décomposeurs comme les vers de terre ?","r":"ils transforment les restes","f":["ils chassent les rapaces","ils fabriquent la lumière"],"e":"Vers, champignons et bactéries décomposent les feuilles et les restes, qui nourrissent le sol.","a":"Que deviennent les feuilles mortes ?"},
+{"k":"txt","q":"Comment s'appelle le premier maillon d'une chaîne alimentaire : une...","r":["plante","une plante","la plante","une algue","algue"],"e":"La plante produit sa nourriture grâce à la lumière.","a":"Elle ne mange pas d'autre être vivant."}
+],
+[
+{"k":"qcm","q":"Chaîne herbe → criquet → grenouille → héron. Sans criquets, qui manque d'abord de nourriture ?","r":"la grenouille","f":["l'herbe","le soleil"],"e":"La grenouille mange les criquets ; ensuite le héron pourrait être touché à son tour.","a":"Qui mange directement le criquet ?"},
+{"k":"vf","q":"Un champignon fabrique sa nourriture avec la lumière, comme une plante.","r":false,"e":"Le champignon se nourrit de matière venue d'autres êtres vivants, comme du bois mort.","a":"Un champignon peut-il pousser à l'ombre sur une souche ?","v":"🍄"},
+{"k":"tri","q":"Range ces animaux étonnants.","r":{"Mammifères":["le cachalot","la chauve-souris"],"Oiseaux":["l'autruche","le colibri"],"Reptiles":["la tortue","le crocodile"]},"e":"On classe avec les poils, les plumes ou les écailles, pas avec le lieu de vie.","a":"Regarde ce qui couvre leur corps, pas où ils vivent."},
+{"k":"qcm","q":"Le dauphin et le requin se ressemblent. Qu'est-ce qui les sépare ?","r":"le dauphin allaite son petit","f":["le requin a des plumes","le dauphin n'a pas d'os"],"e":"Le dauphin est un mammifère, le requin un poisson.","a":"Pense à la façon dont chacun nourrit son petit."},
+{"k":"ordre","q":"Construis la chaîne, du producteur au dernier chasseur.","r":["le trèfle","la sauterelle","le lézard","la couleuvre","la buse"],"e":"La sauterelle mange le trèfle, le lézard la mange, la couleuvre mange le lézard et la buse la couleuvre.","a":"La plante d'abord, le rapace à la fin."},
+{"k":"txt","q":"Les êtres vivants comme les vers qui recyclent les feuilles mortes sont des...","r":["décomposeurs","des décomposeurs","les décomposeurs","décomposeur","decomposeurs"],"e":"Les décomposeurs transforment les restes et enrichissent le sol.","a":"Ils défont les restes en tout petits morceaux : quel nom leur donne-t-on ?"}
+]
+]},
+{"id":"corps","titre":"Le corps qui bouge","icone":"🦴","lecon":[{"titre":"Le squelette","texte":"Les os forment le squelette : il soutient le corps et protège les organes. Un adulte a environ 206 os.","exemple":"Le crâne protège le cerveau."},{"titre":"Muscles","texte":"Les muscles sont attachés aux os par des tendons. Quand un muscle se contracte, il tire sur l'os.","exemple":"Le biceps plie le bras."},{"titre":"Articulations","texte":"Une articulation est l'endroit où deux os peuvent bouger l'un par rapport à l'autre.","exemple":"Le genou et le coude."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'est-ce qui soutient notre corps ?","r":"le squelette","f":["la peau seulement","les cheveux"],"e":"Le squelette, fait d'os, soutient et protège le corps.","a":"Pense aux os.","v":"💀"},
+{"k":"vf","q":"Les muscles permettent de bouger.","r":true,"e":"En se contractant, les muscles tirent sur les os.","a":"Que fais-tu fonctionner quand tu cours ?","v":"💪"},
+{"k":"paires","q":"Relie l'os à sa place.","r":[["le crâne","la tête"],["le fémur","la cuisse"],["les côtes","la poitrine"]],"e":"Chaque os a un nom et une place dans le corps.","a":"Le crâne est tout en haut."},
+{"k":"qcm","q":"Où se trouve le coude ?","r":"au milieu du bras","f":["au milieu de la jambe","dans le dos"],"e":"Le coude est l'articulation entre le bras et l'avant-bras.","a":"Plie ton bras."},
+{"k":"vf","q":"Le genou est un muscle.","r":false,"e":"Le genou est une articulation, entre la cuisse et la jambe.","a":"Que se passe-t-il quand tu le plies ?"},
+{"k":"txt","q":"Les os de la tête forment le...","r":["crâne","le crâne","crane"],"e":"Le crâne protège le cerveau.","a":"Le mot commence par « cr »."}
+],
+[
+{"k":"qcm","q":"Avec quoi le corps peut-il se tenir debout ?","r":"avec les os et les muscles","f":["avec les cheveux","avec les ongles"],"e":"Les os soutiennent le corps et les muscles le font tenir et bouger.","a":"Qu'est-ce qui est dur et solide sous la peau ?","v":"🧍"},
+{"k":"vf","q":"Le crâne est dans la tête.","r":true,"e":"Le crâne est fait des os de la tête et protège le cerveau.","a":"Touche le dessus de ta tête."},
+{"k":"tri","q":"Ça se plie ou pas ?","r":{"Ça se plie":["le genou","le coude"],"Ça ne se plie pas":["le front","l’ongle"]},"e":"Le genou et le coude sont des articulations : ils se plient.","a":"Essaie de plier chaque partie."},
+{"k":"qcm","q":"Que plies-tu pour t'asseoir ?","r":"les genoux et les hanches","f":["les ongles","le crâne"],"e":"Pour s'asseoir, on plie les articulations des hanches et des genoux.","a":"Essaie et observe ce qui se plie.","v":"🪑"},
+{"k":"mot","q":"Touche les deux parties du corps qui peuvent se plier.","p":"Il plie le coude et le genou sur la chaise.","r":["coude","genou"],"e":"Le coude et le genou sont des articulations.","a":"Lesquels font partie de ton corps ?"},
+{"k":"vf","q":"Les os sont mous comme de la pâte.","r":false,"e":"Les os sont durs et solides : ils soutiennent le corps.","a":"Appuie sur ton tibia."}
+],
+[
+{"k":"qcm","q":"Que protègent les côtes ?","r":"le cœur et les poumons","f":["le cerveau","les pieds"],"e":"La cage thoracique protège le cœur et les poumons.","a":"Elles forment une cage autour de la poitrine."},
+{"k":"tri","q":"Os ou articulation ?","r":{"Os":["le fémur","le tibia"],"Articulation":["le genou","l'épaule"]},"e":"Le fémur et le tibia sont des os ; le genou et l'épaule sont des articulations.","a":"Qu'est-ce qui permet de plier ?"},
+{"k":"vf","q":"La colonne vertébrale est faite de petits os empilés.","r":true,"e":"Les vertèbres s'empilent et permettent au dos de se courber.","a":"Passe la main sur ton dos.","v":"🦴"},
+{"k":"qcm","q":"Comment s'appelle le muscle qui plie le bras ?","r":"le biceps","f":["le crâne","la rotule"],"e":"Quand le biceps se contracte, l'avant-bras se plie.","a":"On le montre pour paraître fort."},
+{"k":"ordre","q":"Range les os de haut en bas.","r":["le crâne","les côtes","le bassin","le fémur"],"e":"Tête, poitrine, hanches puis cuisse.","a":"Commence par la tête."},
+{"k":"txt","q":"L'os rond devant le genou s'appelle la...","r":["rotule","la rotule"],"e":"La rotule protège l'articulation du genou.","a":"Le mot commence par « ro »."}
+],
+[
+{"k":"qcm","q":"Combien d'articulations permettent de plier ton index ?","r":"plusieurs","f":["aucune","une seule"],"e":"Un doigt a plusieurs petits os, donc plusieurs endroits qui plient.","a":"Replie ton index et compte les plis."},
+{"k":"vf","q":"Les muscles tirent sur les os pour les faire bouger.","r":true,"e":"Un muscle se raccourcit et tire sur l'os, il ne le pousse pas.","a":"Que fait le biceps quand tu plies le bras ?","v":"💪"},
+{"k":"paires","q":"Relie l’os à sa place.","r":[["le tibia","la jambe"],["l’humérus","le bras"],["la mâchoire","la bouche"]],"e":"Chaque os a sa place dans le squelette.","a":"Lequel bouge quand tu manges ?"},
+{"k":"tri","q":"Os ou muscle ?","r":{"Os":["le crâne","la rotule","une côte"],"Muscle":["le biceps","le triceps"]},"e":"Les os sont durs ; les muscles peuvent se contracter.","a":"Lesquels peuvent se contracter ?"},
+{"k":"txt","q":"L'ensemble de tous les os s'appelle le...","r":["squelette","le squelette"],"e":"Le squelette soutient le corps et protège les organes.","a":"On en voit souvent un dessiné à Halloween.","v":"🦴"},
+{"k":"ordre","q":"Range les articulations du bas vers le haut.","r":["la cheville","le genou","la hanche","l'épaule"],"e":"La cheville est près du pied, puis viennent le genou, la hanche et l'épaule.","a":"Pars du pied."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui attache le muscle à l'os ?","r":"le tendon","f":["le cheveu","l'ongle"],"e":"Les tendons relient les muscles aux os.","a":"Le mot commence par « ten »."},
+{"k":"vf","q":"Quand un muscle se contracte, il devient plus court.","r":true,"e":"En raccourcissant, il tire sur l'os et le fait bouger.","a":"Serre ton bras et regarde le biceps."},
+{"k":"paires","q":"Relie l'articulation à sa partie.","r":[["le poignet","la main"],["la cheville","le pied"],["la hanche","la cuisse"],["l'épaule","le bras"]],"e":"Ces articulations relient la main, le pied, la cuisse et le bras.","a":"Laquelle est au bout de la jambe ?"},
+{"k":"tri","q":"Range les aliments selon leur rôle principal.","r":{"Pour bâtir":["la viande","les œufs"],"Pour l'énergie":["le pain","les pâtes"]},"e":"Les protéines (viande, œufs) bâtissent ; les féculents apportent de l'énergie.","a":"Que manger avant un long effort ?"},
+{"k":"qcm","q":"Quel aliment apporte du calcium pour les os ?","r":"le yaourt","f":["la confiture","le soda"],"e":"Les produits laitiers apportent du calcium.","a":"Il est fait avec du lait.","v":"🥛"},
+{"k":"txt","q":"L'endroit où deux os peuvent bouger : une...","r":["articulation","une articulation"],"e":"Une articulation permet le mouvement entre deux os.","a":"Le mot commence par « arti »."}
+],
+[
+{"k":"qcm","q":"Où se trouve le mollet ?","r":"à l'arrière de la jambe","f":["dans le cou","dans la main"],"e":"Le mollet est sous le genou, derrière la jambe : il aide à marcher.","a":"Mets-toi sur la pointe des pieds : où ça durcit ?"},
+{"k":"vf","q":"Les tendons relient les os entre eux, sans aucun muscle.","r":false,"e":"Les tendons attachent les muscles aux os.","a":"Relis la leçon : qu'est-ce qui tient le muscle accroché ?"},
+{"k":"tri","q":"Protège ou fait bouger ?","r":{"Protège":["le crâne","les côtes"],"Fait bouger":["le biceps","les muscles du mollet"]},"e":"Certains os protègent ; les muscles provoquent les mouvements.","a":"Lesquels se contractent ?"},
+{"k":"qcm","q":"Au milieu du dos, que sent-on sous les doigts ?","r":"des vertèbres","f":["le biceps","le crâne"],"e":"La colonne vertébrale passe au milieu du dos.","a":"Pense à ce qui tient ton dos droit."},
+{"k":"paires","q":"Relie le mouvement à l'articulation.","r":[["plier la jambe","le genou"],["plier le bras","le coude"],["plier la main","le poignet"]],"e":"Chaque mouvement se fait au niveau d'une articulation.","a":"Fais les gestes et regarde où ça bouge."},
+{"k":"txt","q":"Quand un muscle raccourcit et durcit, on dit qu'il se...","r":["contracte","se contracte"],"e":"Un muscle qui se contracte raccourcit et tire sur l'os.","a":"C'est le contraire de « se relâcher »."}
+],
+[
+{"k":"qcm","q":"Pour plier le bras puis le tendre, que font les muscles ?","r":"ils travaillent chacun leur tour","f":["ils restent mous","seul l'os bouge tout seul"],"e":"Le biceps plie, le triceps tend : quand l'un se contracte, l'autre se relâche.","a":"Il y a un muscle devant et un derrière."},
+{"k":"vf","q":"Les os d'un enfant grandissent.","r":true,"e":"Les os s'allongent jusqu'à la fin de la croissance.","a":"Pense à ta taille d'il y a un an."},
+{"k":"tri","q":"À manger souvent ou de temps en temps ?","r":{"Souvent":["les légumes","les fruits","l'eau"],"De temps en temps":["les chips","les bonbons","le soda"]},"e":"Les aliments très sucrés ou très salés se consomment avec modération.","a":"Qui contient beaucoup de sucre ou de sel ?"},
+{"k":"ordre","q":"Pour que le bras bouge, mets dans l'ordre.","r":["le cerveau commande","le muscle se contracte","l'os bouge"],"e":"Le cerveau envoie un ordre par les nerfs, le muscle se contracte et tire l'os.","a":"Tout part de la tête."},
+{"k":"qcm","q":"Quel organe commande les mouvements ?","r":"le cerveau","f":["l'estomac","le poumon"],"e":"Le cerveau envoie les ordres aux muscles par les nerfs.","a":"Il est bien protégé dans le crâne.","v":"🧠"},
+{"k":"txt","q":"Le muscle qui bat sans arrêt dans la poitrine : le...","r":["cœur","coeur","le cœur","le coeur"],"e":"Le cœur est un muscle qui fait circuler le sang.","a":"Pose ta main sur ta poitrine."}
+],
+[
+{"k":"qcm","q":"Quelle habitude aide les os à rester solides ?","r":"bouger et manger varié","f":["rester toujours assis","ne manger que du sucre"],"e":"Le sport et une alimentation variée, avec du calcium, renforcent les os.","a":"De quoi les os ont-ils besoin pour grandir ?","v":"🚴"},
+{"k":"vf","q":"Le sommeil aide le corps à récupérer et à grandir.","r":true,"e":"Pendant la nuit, le corps se repose et grandit.","a":"Comment te sens-tu après une nuit trop courte ?","v":"😴"},
+{"k":"tri","q":"Bon ou mauvais pour le dos et les os ?","r":{"Bon":["porter un sac léger","se tenir droit"],"Mauvais":["sauter d'un mur haut","un sac très lourd"]},"e":"Un sac trop lourd ou une grande chute peuvent blesser.","a":"Qu'est-ce qui force beaucoup sur le corps ?"},
+{"k":"qcm","q":"Pourquoi porter un casque à vélo ?","r":"pour protéger le crâne et le cerveau","f":["pour pédaler plus vite","pour faire grandir les os"],"e":"En cas de chute, le casque amortit le choc sur la tête.","a":"Quelle partie fragile est à protéger ?","v":"⛑️"},
+{"k":"ordre","q":"Quand tu lances une balle, mets dans l'ordre.","r":["tu décides de lancer","le cerveau envoie l'ordre","les muscles se contractent","le bras bouge"],"e":"La décision part du cerveau, puis les muscles font bouger le bras.","a":"Le mouvement du bras arrive en dernier.","v":"⚾"},
+{"k":"txt","q":"Les os du haut du corps qui forment une cage sont les...","r":["côtes","les côtes","cotes","des côtes"],"e":"Les côtes entourent le cœur et les poumons.","a":"Tu les sens sur les côtés de la poitrine."}
+],
+[
+{"k":"qcm","q":"Pourquoi s'échauffe-t-on avant le sport ?","r":"pour préparer les muscles","f":["pour raccourcir les os","pour ne plus transpirer"],"e":"L'échauffement prépare les muscles et les articulations, ce qui limite les blessures.","a":"De quoi les muscles ont-ils besoin ?"},
+{"k":"vf","q":"Les muscles sont à l'intérieur des os.","r":false,"e":"Les muscles sont attachés autour des os, pas à l'intérieur.","a":"Que sens-tu quand tu touches ton bras ?"},
+{"k":"paires","q":"Relie le groupe d'aliments à un exemple.","r":[["fruits et légumes","la courgette"],["féculents","le riz"],["produits laitiers","le fromage"],["protéines","le poisson"]],"e":"Une alimentation variée contient des aliments de chaque groupe.","a":"Le riz donne de l'énergie."},
+{"k":"tri","q":"Membre du haut ou du bas ?","r":{"Bras":["l'humérus","le coude","le poignet"],"Jambe":["le tibia","le genou","la cheville"]},"e":"L'humérus est l'os du bras, le tibia celui de la jambe.","a":"Quel membre marche ?"},
+{"k":"qcm","q":"Combien d'os a environ un adulte ?","r":"206","f":["26","2 000"],"e":"Le squelette adulte compte environ 206 os.","a":"C'est un nombre à trois chiffres."},
+{"k":"txt","q":"L'os de la cuisse, le plus long du corps : le...","r":["fémur","le fémur","femur"],"e":"Le fémur est l'os le plus long du corps humain.","a":"Le mot commence par « fé »."}
+],
+[
+{"k":"qcm","q":"Pourquoi le cœur bat-il plus vite quand on court ?","r":"les muscles ont besoin de plus d'oxygène","f":["le cœur veut se reposer","les os deviennent mous"],"e":"Le sang apporte aux muscles l'oxygène et l'énergie ; en courant, il en faut plus.","a":"Que demandent des muscles qui travaillent beaucoup ?","v":"🏃"},
+{"k":"vf","q":"Une entorse touche une articulation.","r":true,"e":"Une entorse est une blessure d'une articulation, souvent à la cheville.","a":"Que se passe-t-il quand on se tord la cheville ?"},
+{"k":"tri","q":"Range les os.","r":{"Dans la jambe":["le fémur","le tibia"],"Dans le tronc":["les vertèbres","les côtes"],"Dans le bras":["l'humérus"]},"e":"Fémur et tibia sont à la jambe, humérus au bras, vertèbres et côtes au tronc.","a":"Le tronc est le corps sans les membres ni la tête."},
+{"k":"paires","q":"Relie l'organe à son rôle.","r":[["le cœur","pousse le sang"],["les poumons","font respirer"],["l'estomac","reçoit les aliments"],["le cerveau","donne les ordres"]],"e":"Chaque organe a son travail dans le corps.","a":"Lequel est dans la tête ?"},
+{"k":"ordre","q":"Le téléphone sonne et tu vas répondre. Mets dans l’ordre.","r":["tes oreilles entendent","le message va au cerveau","le cerveau donne un ordre","tes jambes t’y mènent"],"e":"Des nerfs portent les messages de l’oreille au cerveau, puis du cerveau aux muscles.","a":"Il faut d’abord entendre avant de se déplacer.","v":"📞"},
+{"k":"txt","q":"Les fils du corps qui transportent les messages du cerveau sont les...","r":["nerfs","les nerfs","nerf","des nerfs"],"e":"Les nerfs relient le cerveau au reste du corps.","a":"Ils font passer les ordres du cerveau aux muscles."}
+],
+[
+{"k":"vf","q":"Une fracture est un os cassé.","r":true,"e":"On immobilise l'os, souvent avec un plâtre, pour qu'il se répare.","a":"Pense à un bras dans le plâtre."},
+{"k":"qcm","q":"Un muscle se contracte. Que fait le muscle opposé ?","r":"il se relâche","f":["il se casse","il se transforme en os"],"e":"Les muscles opposés travaillent en alternance.","a":"Pense au biceps et au triceps."},
+{"k":"ordre","q":"Trajet des aliments : remets dans l'ordre.","r":["la bouche","l'œsophage","l'estomac","l'intestin"],"e":"On mâche, l'aliment descend par l'œsophage, puis passe dans l'estomac et l'intestin.","a":"Tout commence quand on croque."},
+{"k":"tri","q":"Qui protège qui ?","r":{"Le crâne protège":["le cerveau","les yeux"],"Les côtes protègent":["le cœur","les poumons"]},"e":"Le crâne et la cage thoracique protègent des organes fragiles.","a":"Qui est dans la tête ?"},
+{"k":"qcm","q":"Pourquoi l'activité physique est-elle utile ?","r":"elle renforce muscles et os","f":["elle remplace le sommeil","elle remplace les repas"],"e":"Bouger fortifie les muscles, les os et le cœur.","a":"Pense à la course."},
+{"k":"txt","q":"Les petits os qui forment le dos sont les...","r":["vertèbres","vertebres","les vertèbres","des vertèbres","vertèbre"],"e":"La colonne vertébrale est faite de vertèbres empilées.","a":"Le mot commence par « vert »."}
+],
+[
+{"k":"qcm","q":"Pourquoi le bras ne plie-t-il pas au milieu de l'avant-bras ?","r":"il n'y a pas d'articulation à cet endroit","f":["la peau l'interdit","le muscle est trop petit"],"e":"Un os ne se plie pas : seules les articulations permettent de plier.","a":"Qu'est-ce qui permet à deux os de bouger ?"},
+{"k":"vf","q":"Un nouveau-né a plus d'os qu'un adulte.","r":true,"e":"Le bébé a environ 300 os ; plusieurs se soudent en grandissant, il en reste environ 206.","a":"Certains petits os peuvent-ils se coller entre eux en grandissant ?","v":"👶"},
+{"k":"tri","q":"Range ce qui se passe quand on plie le bras.","r":{"Se contracte":["le biceps"],"Se relâche":["le triceps"],"Ne change pas":["l'os du bras","l'os de l'avant-bras"]},"e":"Le biceps tire, le triceps se détend, les os ne se déforment pas.","a":"Les os ne changent pas de longueur."},
+{"k":"qcm","q":"Combien de paires de côtes a un être humain en général ?","r":"12","f":["2","50"],"e":"On a 12 paires de côtes, soit 24 côtes.","a":"Touche tes côtes : il y en a beaucoup, mais pas cinquante."},
+{"k":"ordre","q":"Trajet de l'air quand on respire : mets dans l'ordre.","r":["le nez","la trachée","les bronches","les poumons"],"e":"L'air entre par le nez, descend par la trachée et les bronches jusqu'aux poumons.","a":"L'air entre par le visage et finit dans la poitrine."},
+{"k":"mot","q":"Touche les deux os.","p":"Sur l'image, on voit un fémur, un biceps et un tibia.","r":["fémur","tibia"],"e":"Le fémur et le tibia sont des os ; le biceps est un muscle.","a":"Lesquels sont durs et ne se contractent pas ?"}
+]
+]},
+{"id":"matiere","titre":"Eau, air, mélanges","icone":"💨","lecon":[{"titre":"Les états de l'eau","texte":"L'eau peut être solide, liquide ou gazeuse. Elle gèle à 0 °C et bout à 100 °C.","exemple":"La glace, l'eau du robinet, la vapeur."},{"titre":"L'air","texte":"L'air est un gaz invisible qui nous entoure. Il occupe de la place et on peut le sentir quand il bouge.","exemple":"Un ballon gonflé est plein d'air."},{"titre":"Les mélanges","texte":"Certaines substances se dissolvent dans l'eau, d'autres non. On peut parfois les séparer en filtrant.","exemple":"Le sucre se dissout, le sable reste au fond."}],"niveaux":[
+[
+{"k":"qcm","q":"Sous quelle forme est l'eau dans un glaçon ?","r":"solide","f":["liquide","gazeuse"],"e":"Un glaçon garde sa forme : c'est de l'eau solide.","a":"Peux-tu le tenir entre tes doigts ?","v":"🧊"},
+{"k":"vf","q":"L'air est partout autour de nous.","r":true,"e":"L'air remplit l'espace autour de nous, même si on ne le voit pas.","a":"Que respires-tu ?","v":"💨"},
+{"k":"tri","q":"Ça se dissout dans l'eau ou non ?","r":{"Se dissout":["le sucre","le sel"],"Ne se dissout pas":["le sable","le caillou"]},"e":"Le sucre et le sel se dissolvent. Le sable et le caillou restent visibles.","a":"Que se passe-t-il dans une tasse de thé sucré ?"},
+{"k":"qcm","q":"Avec quoi mesure-t-on la température ?","r":"un thermomètre","f":["une règle","une balance"],"e":"Le thermomètre mesure la température.","a":"Le mot contient « thermo ».","v":"🌡️"},
+{"k":"vf","q":"La vapeur d'eau est de l'eau à l'état gazeux.","r":true,"e":"Quand l'eau s'évapore, elle devient un gaz invisible.","a":"Que devient l'eau d'une flaque au soleil ?"},
+{"k":"txt","q":"À quelle température l'eau gèle-t-elle (en °C) ?","r":["0","zéro","0 °C","0°C","0 degré","0 degrés"],"e":"L'eau gèle à 0 °C.","a":"C'est le nombre le plus petit des deux repères."}
+],
+[
+{"k":"qcm","q":"Dans la mer, l'eau est surtout...","r":"liquide","f":["solide","gazeuse"],"e":"L'eau de la mer coule : elle est liquide.","a":"Peux-tu nager dedans ?","v":"🌊"},
+{"k":"vf","q":"La neige est de l'eau solide.","r":true,"e":"La neige est faite de petits cristaux de glace.","a":"Quel temps fait-il quand il neige ?","v":"❄️"},
+{"k":"tri","q":"Liquide ou solide ?","r":{"Liquide":["le lait","le jus"],"Solide":["le bois","la pierre"]},"e":"Un liquide coule ; un solide garde sa forme.","a":"Qu'est-ce qui peut se verser ?"},
+{"k":"qcm","q":"Qu'est-ce qui remplit une bulle de savon ?","r":"de l'air","f":["du sable","du sucre"],"e":"La bulle est une fine peau d'eau savonneuse remplie d'air.","a":"La bulle est-elle pleine de quelque chose de lourd ou de très léger ?","v":"🫧"},
+{"k":"vf","q":"Un caillou fond dans un verre d'eau froide.","r":false,"e":"Le caillou reste solide et intact dans l'eau.","a":"Que retrouve-t-on au fond du verre ?"},
+{"k":"paires","q":"Relie l'eau à sa forme.","r":[["un glaçon","solide"],["l'eau du robinet","liquide"],["la vapeur","gazeuse"]],"e":"L'eau peut exister sous trois états.","a":"Laquelle se tient dans la main ?"}
+],
+[
+{"k":"qcm","q":"À quelle température l'eau bout-elle ?","r":"100 °C","f":["10 °C","40 °C"],"e":"Au niveau de la mer, l'eau bout à 100 °C.","a":"C'est un nombre à trois chiffres.","v":"♨️"},
+{"k":"vf","q":"Une flaque peut disparaître par évaporation.","r":true,"e":"L'eau passe peu à peu dans l'air sous forme de vapeur.","a":"Que se passe-t-il au soleil ?"},
+{"k":"ordre","q":"Du plus froid au plus chaud.","r":["0 °C","20 °C","37 °C","100 °C"],"e":"0 °C l'eau gèle, 20 °C il fait doux, 37 °C c'est le corps, 100 °C l'eau bout.","a":"Range les nombres du plus petit au plus grand."},
+{"k":"paires","q":"Relie le changement à son nom.","r":[["solide → liquide","la fusion"],["liquide → solide","la solidification"],["liquide → gaz","la vaporisation"]],"e":"Fusion, solidification et vaporisation sont les noms des changements d'état.","a":"Fondre et fusion se ressemblent."},
+{"k":"qcm","q":"Que contient un ballon gonflé ?","r":"de l'air","f":["de l'eau","rien du tout"],"e":"L'air est de la matière : il occupe de la place.","a":"Avec quoi le gonfles-tu ?","v":"🎈"},
+{"k":"txt","q":"La glace qui devient liquide : elle...","r":["fond","fondre","elle fond"],"e":"Fondre, c'est passer du solide au liquide.","a":"Ce que fait un glaçon au soleil."}
+],
+[
+{"k":"qcm","q":"Où met-on de l'eau pour obtenir des glaçons ?","r":"au congélateur","f":["sur un radiateur","dans le four"],"e":"Il faut du froid, en dessous de 0 °C, pour que l'eau gèle.","a":"Quel appareil est très froid ?","v":"🧊"},
+{"k":"vf","q":"Un liquide prend la forme du récipient.","r":true,"e":"Un liquide coule et épouse la forme du verre ou de la bouteille.","a":"Que devient l'eau versée d'un verre dans un bol ?"},
+{"k":"tri","q":"Se dissout dans l'eau ou non ?","r":{"Se dissout":["le sirop","le sel fin"],"Ne se dissout pas":["la craie en poudre","des grains de poivre"]},"e":"La craie et le poivre restent visibles ; le sirop et le sel se répartissent dans l'eau.","a":"Lesquels pourrait-on encore voir après avoir remué ?"},
+{"k":"ordre","q":"Pour faire une limonade sucrée.","r":["on coupe le citron","on presse son jus","on ajoute eau et sucre","on remue","on goûte"],"e":"On mélange les ingrédients puis on remue pour dissoudre le sucre.","a":"On ne peut goûter qu'à la fin.","v":"🍋"},
+{"k":"mot","q":"Touche les deux mots qui sont des états de l'eau.","p":"L'eau peut être liquide, froide ou solide.","r":["liquide","solide"],"e":"Liquide, solide et gazeux sont les trois états. « Froide » indique la température.","a":"Lesquels disent si elle coule ou si elle est dure ?"},
+{"k":"txt","q":"Quand l'eau devient de la glace, elle...","r":["gèle","gele","elle gèle","se solidifie"],"e":"Geler, c'est passer du liquide au solide.","a":"Que fait un lac en plein hiver ?"}
+],
+[
+{"k":"qcm","q":"Comment séparer le sable de l'eau ?","r":"en filtrant","f":["en gelant le sable","en soufflant dessus"],"e":"Le filtre retient les grains de sable et laisse passer l'eau.","a":"Pense à une passoire très fine."},
+{"k":"vf","q":"Quand le sucre se dissout, il disparaît pour toujours.","r":false,"e":"Le sucre est toujours là : l'eau est sucrée. On peut le retrouver en faisant évaporer l'eau.","a":"Goûte en pensée l'eau sucrée."},
+{"k":"tri","q":"Quel état de l'eau ?","r":{"Solide":["la neige","le givre"],"Liquide":["la pluie","la rosée"]},"e":"La neige et le givre sont de l'eau gelée ; la pluie et la rosée sont liquides.","a":"Qu'est-ce qui est glacé ?"},
+{"k":"qcm","q":"Que voit-on quand on mélange de l'huile et de l'eau ?","r":"l'huile flotte au-dessus","f":["un seul liquide limpide","l'eau devient solide"],"e":"L'huile ne se mélange pas avec l'eau et reste au-dessus, car elle est moins dense que l'eau.","a":"Pense à une vinaigrette au repos."},
+{"k":"ordre","q":"Pour obtenir du sel à partir de l'eau salée.","r":["on verse dans une assiette","on attend au soleil","l'eau s'évapore","le sel reste"],"e":"L'eau s'évapore et le sel reste au fond : c'est le principe des marais salants.","a":"Qui part, qui reste ?"},
+{"k":"txt","q":"Un mélange d'eau et de sucre dissous est une eau...","r":["sucrée","sucree"],"e":"Le sucre dissous donne son goût à toute l'eau.","a":"Quel goût aura-t-elle ?"}
+],
+[
+{"k":"qcm","q":"Où va l'eau du linge qui sèche ?","r":"dans l'air, en vapeur","f":["elle est détruite","elle devient du tissu"],"e":"L'eau s'évapore : elle part dans l'air sous forme de vapeur invisible.","a":"Qu'arrive-t-il à une flaque au soleil ?","v":"👕"},
+{"k":"vf","q":"Le linge sèche plus vite quand il y a du vent.","r":true,"e":"Le vent emporte l'air humide et favorise l'évaporation.","a":"Préfères-tu étendre le linge un jour venteux ?","v":"🌬️"},
+{"k":"tri","q":"Quel changement ? Fond ou gèle ?","r":{"Fond":["glaçon au soleil","neige au printemps"],"Gèle":["eau au congélateur","mare en hiver"]},"e":"La chaleur fait fondre ; le froid fait geler.","a":"Fait-il chaud ou froid ?"},
+{"k":"paires","q":"Relie le mélange à ce qu'on voit.","r":[["eau et sel","une eau claire"],["eau et sable","des grains au fond"],["eau et huile","deux couches"]],"e":"Certains mélanges paraissent un seul liquide, d'autres non.","a":"Laquelle laisse flotter une couche au-dessus ?"},
+{"k":"ordre","q":"Filtrer de l'eau avec de la terre.","r":["on place un filtre","on verse le mélange","l'eau passe","la terre reste"],"e":"Le filtre laisse passer l'eau et retient les grains.","a":"Il faut le filtre avant de verser."},
+{"k":"txt","q":"Ce qui sert à retenir les grains quand on filtre : un...","r":["filtre","un filtre","le filtre"],"e":"Le filtre a de minuscules trous qui laissent passer l'eau mais pas les grains.","a":"Il y en a dans une cafetière.","v":"☕"}
+],
+[
+{"k":"vf","q":"Un verre qu'on croit vide contient de l'air.","r":true,"e":"Ce verre est rempli d'air, un gaz invisible.","a":"Que verrais-tu si tu le plongeais à l'envers dans l'eau ?"},
+{"k":"qcm","q":"Pourquoi des gouttes apparaissent sur un verre d'eau glacée ?","r":"la vapeur d'eau se condense","f":["le verre fuit","la glace traverse le verre"],"e":"La vapeur d'eau de l'air devient liquide au contact du verre froid.","a":"D'où vient l'eau à l'extérieur du verre ?"},
+{"k":"tri","q":"Chaleur ou froid ?","r":{"Avec de la chaleur":["la fusion","l'évaporation"],"Avec du froid":["la solidification","la condensation"]},"e":"La chaleur fait fondre et évaporer ; le froid fait geler et condenser.","a":"Que fais-tu pour faire fondre ?"},
+{"k":"paires","q":"Relie la technique à son usage.","r":[["filtration","retenir des grains"],["décantation","laisser se déposer"],["évaporation","retrouver le sel"]],"e":"On choisit la méthode selon le mélange.","a":"Laisser reposer permet à la terre de tomber au fond."},
+{"k":"qcm","q":"Quelle température a un corps humain en bonne santé ?","r":"environ 37 °C","f":["environ 20 °C","environ 70 °C"],"e":"Le corps humain est à environ 37 °C.","a":"Un peu moins de 40."},
+{"k":"txt","q":"Le changement d'un gaz en liquide s'appelle la...","r":["condensation","la condensation","liquéfaction","la liquéfaction"],"e":"La condensation forme la buée et les nuages.","a":"Le mot commence par « con »."}
+],
+[
+{"k":"qcm","q":"De quoi sont faits les nuages ?","r":"de gouttelettes d'eau ou de glace","f":["de coton","de fumée de cheminée"],"e":"La vapeur d'eau se refroidit en hauteur et forme de petites gouttes ou des cristaux de glace.","a":"Que tombe-t-il parfois des nuages ?","v":"☁️"},
+{"k":"vf","q":"La buée sur un miroir de salle de bain est faite de gouttes d'eau.","r":true,"e":"La vapeur d'eau chaude devient liquide au contact du miroir froid.","a":"Que sens-tu si tu passes ton doigt sur le miroir ?","v":"🚿"},
+{"k":"tri","q":"Quel état de l'eau ?","r":{"Solide":["un grêlon","un iceberg"],"Liquide":["une rivière","une larme"],"Gazeux":["la vapeur invisible"]},"e":"La grêle et les icebergs sont faits de glace.","a":"Qu'est-ce qui est dur ou qui coule ?"},
+{"k":"qcm","q":"On remue du sirop dans l'eau : la couleur est partout. Qu'est devenu le sirop ?","r":"il est toujours là, mélangé","f":["il a disparu pour de bon","il est devenu un gaz"],"e":"Le sirop s'est réparti dans toute l'eau, on ne le voit plus à part.","a":"Quel goût aura l'eau ?"},
+{"k":"ordre","q":"Le cycle de l'eau.","r":["la mer chauffe","l'eau s'évapore","des nuages se forment","la pluie tombe"],"e":"Le soleil fait évaporer l'eau, qui forme des nuages puis retombe en pluie.","a":"Tout commence avec la chaleur du soleil.","v":"🌦️"},
+{"k":"txt","q":"L'eau de la mer qui devient vapeur : elle s'...","r":["évapore","évaporer","evapore","s'évapore"],"e":"L'évaporation fait passer l'eau du liquide au gaz.","a":"C'est ce que fait une flaque au soleil."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce que le vent ?","r":"de l'air qui se déplace","f":["de l'eau qui monte","une lumière qui bouge"],"e":"Le vent, c'est de l'air en mouvement.","a":"Que fait bouger les feuilles ?","v":"🍃"},
+{"k":"vf","q":"L'eau devient solide quand on la chauffe.","r":false,"e":"Chauffer fait fondre puis évaporer l'eau. C'est le froid qui la rend solide.","a":"Congélateur ou casserole ?"},
+{"k":"tri","q":"Mélange qu'on peut voir en plusieurs parties ou non ?","r":{"On distingue":["eau et sable","eau et huile","eau et gravier"],"Tout se confond":["eau et sel","eau et sirop"]},"e":"Dans une solution (sel, sirop), on ne voit plus qu'un seul liquide.","a":"Verrais-tu des grains ou des couches ?"},
+{"k":"ordre","q":"Le cycle d'un glaçon oublié au soleil.","r":["glace","eau liquide","vapeur d'eau"],"e":"La glace fond, puis l'eau s'évapore.","a":"Le solide vient d'abord."},
+{"k":"qcm","q":"Lequel est une matière gazeuse ?","r":"l'air","f":["le bois","le lait"],"e":"L'air est un mélange de gaz.","a":"On ne peut pas le saisir."},
+{"k":"txt","q":"Le gaz de l'air dont nous avons besoin pour vivre : le...","r":["dioxygène","dioxygene","oxygène","le dioxygène","l'oxygène","du dioxygène"],"e":"En respirant, nous prenons du dioxygène dans l'air.","a":"Le mot contient « oxygène »."}
+],
+[
+{"k":"qcm","q":"Verre plongé à l'envers dans l'eau : qu'est-ce qui montre que l'air prend de la place ?","r":"le fond du verre reste sec","f":["l'eau devient rouge","le verre fond"],"e":"L'air emprisonné dans le verre empêche l'eau d'y entrer.","a":"Qu'est-ce qui se trouve déjà dans le verre « vide » ?"},
+{"k":"vf","q":"L'air a une masse : il pèse quelque chose.","r":true,"e":"L'air est de la matière : un ballon très gonflé est un peu plus lourd qu'à plat.","a":"L'air est-il de la matière ?","v":"⚖️"},
+{"k":"tri","q":"Comment séparer ce mélange ?","r":{"En filtrant":["eau et sable","eau et marc de café"],"En évaporant":["eau et sel","eau et sucre"]},"e":"Le filtre retient les grains ; pour ce qui est dissous, il faut faire évaporer l'eau.","a":"Ce qui est dissous passe-t-il à travers un filtre ?"},
+{"k":"paires","q":"Relie le mot à l'exemple.","r":[["la fusion","le beurre fond"],["la solidification","la cire durcit"],["l'évaporation","la flaque sèche"]],"e":"Les changements d'état existent aussi pour le beurre ou la cire.","a":"Lequel passe de liquide à gaz ?"},
+{"k":"qcm","q":"Une bouteille pleine d'eau mise au congélateur peut éclater. Pourquoi ?","r":"la glace prend plus de place","f":["l'eau devient plus petite","la bouteille se dissout"],"e":"En gelant, l'eau augmente de volume et pousse sur les parois.","a":"Compare la place prise par l'eau et par la glace."},
+{"k":"txt","q":"Laisser reposer pour que la terre tombe au fond, c'est la...","r":["décantation","la décantation","decantation"],"e":"Par décantation, les grains lourds se déposent au fond.","a":"On laisse l'eau boueuse sans bouger : quel nom a cette méthode ?"}
+],
+[
+{"k":"qcm","q":"On fait fondre 100 g de glace. Quelle masse d'eau obtient-on ?","r":"100 g","f":["50 g","200 g"],"e":"Changer d'état ne fait pas perdre de matière : la masse reste la même.","a":"A-t-on ajouté ou enlevé quelque chose ?"},
+{"k":"vf","q":"La glace flotte sur l'eau.","r":true,"e":"La glace est moins dense que l'eau liquide : elle flotte.","a":"Que fait un glaçon dans un verre ?"},
+{"k":"paires","q":"Relie la température à ce qu'on observe.","r":[["-5 °C","l'eau est gelée"],["20 °C","l'eau est liquide"],["100 °C","l'eau bout"]],"e":"Sous 0 °C l'eau gèle, à 100 °C elle bout.","a":"Qu'est-ce qui est négatif ?"},
+{"k":"tri","q":"Rempli d'air ou pas ?","r":{"Utilise l'air":["un pneu","un ballon","une bouée"],"N'utilise pas l'air":["une brique","une pierre","une bille"]},"e":"Le pneu, le ballon et la bouée sont remplis d'air.","a":"Lequel doit-on gonfler ?"},
+{"k":"qcm","q":"Tu mélanges du sel dans l'eau. La masse totale est...","r":"eau plus sel","f":["celle de l'eau seule","plus petite qu'avant"],"e":"Le sel dissous est toujours là, sa masse s'ajoute.","a":"Le sel a-t-il vraiment disparu ?"},
+{"k":"txt","q":"Quand un solide disparaît à l'œil dans l'eau, il se...","r":["dissout","dissoudre","se dissout"],"e":"Se dissoudre : se mélanger si finement qu'on ne le voit plus.","a":"Le mot commence par « dis »."}
+],
+[
+{"k":"qcm","q":"Tu mets 200 g d'eau au congélateur. Quelle masse de glace obtiens-tu ?","r":"200 g","f":["150 g","250 g"],"e":"La glace prend plus de place, mais sa masse ne change pas.","a":"A-t-on ajouté ou retiré de l'eau ?"},
+{"k":"vf","q":"Dans une eau salée, un filtre à café retient tout le sel.","r":false,"e":"Le sel dissous passe à travers le filtre ; il faut évaporer l'eau pour le récupérer.","a":"Le sel dissous forme-t-il encore des grains ?"},
+{"k":"tri","q":"La masse change-t-elle ?","r":{"Masse identique":["un glaçon qui fond","du sucre qu'on dissout"],"Masse différente":["on ajoute de l'eau","on enlève du sable"]},"e":"Changer d'état ou dissoudre ne fait rien disparaître ; ajouter ou enlever change la masse.","a":"A-t-on apporté ou retiré de la matière ?"},
+{"k":"ordre","q":"Nettoyer une eau avec des cailloux, du sable et du sel.","r":["on retire les cailloux","on filtre le sable","on fait évaporer l'eau","on récupère le sel"],"e":"Du plus gros au plus fin : trier, filtrer, puis évaporer pour retrouver le sel.","a":"Quel morceau est le plus facile à enlever à la main ?"},
+{"k":"qcm","q":"Dans une seringue bouchée pleine d'air, on pousse le piston. L'air...","r":"prend moins de place","f":["devient du sable","disparaît"],"e":"L'air peut être comprimé : il se serre dans un espace plus petit.","a":"Où l'air pourrait-il aller si la seringue est bouchée ?","v":"💨"},
+{"k":"mot","q":"Touche les deux mots qui désignent un gaz.","p":"Il y a de la buée, de la vapeur, du givre et de l'air.","r":["vapeur","air"],"e":"La vapeur et l'air sont des gaz. La buée est liquide et le givre solide.","a":"Lesquels sont invisibles et se répandent partout ?"}
+]
+]},
+{"id":"objets","titre":"Objets et électricité","icone":"💡","lecon":[{"titre":"Le circuit","texte":"Une ampoule s'allume si le courant peut faire une boucle fermée. La pile fournit ce courant.","exemple":"Interrupteur ouvert : la lampe est éteinte."},{"titre":"Sécurité","texte":"Le courant de la maison est très dangereux. On fait les expériences seulement avec une pile.","exemple":"Jamais d'objet dans une prise."},{"titre":"Les leviers","texte":"Un levier aide à soulever avec moins de force. Plus on appuie loin du point d'appui, plus c'est facile.","exemple":"La balançoire et le pied-de-biche."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'est-ce qui fournit le courant dans une lampe de poche ?","r":"la pile","f":["le bouton","le verre"],"e":"La pile fournit l'énergie électrique.","a":"On la change quand la lampe faiblit.","v":"🔋"},
+{"k":"vf","q":"On peut mettre un doigt dans une prise électrique.","r":false,"e":"C'est très dangereux : on risque l'électrocution.","a":"La prise donne-t-elle un courant fort ?","v":"⚠️"},
+{"k":"qcm","q":"Quel objet sert à couper du papier ?","r":"des ciseaux","f":["un marteau","une cuillère"],"e":"Les ciseaux sont des outils faits pour couper.","a":"Il a deux lames.","v":"✂️"},
+{"k":"vf","q":"Un interrupteur sert à allumer ou éteindre.","r":true,"e":"Il ferme ou ouvre le circuit.","a":"Que fais-tu en entrant dans ta chambre le soir ?"},
+{"k":"paires","q":"Relie l'outil à son action.","r":[["le marteau","enfoncer un clou"],["la scie","couper le bois"],["le tournevis","serrer une vis"]],"e":"Chaque outil a sa fonction.","a":"Lequel tourne ?"},
+{"k":"txt","q":"L'objet en verre qui s'allume dans un circuit : une...","r":["ampoule","une ampoule","lampe","l'ampoule","une lampe"],"e":"L'ampoule transforme l'électricité en lumière.","a":"Elle se visse dans une lampe."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui donne de la lumière dans la chambre ?","r":"la lampe","f":["l'oreiller","le cahier"],"e":"La lampe utilise l'électricité pour éclairer.","a":"Que faut-il allumer quand il fait nuit ?","v":"🛏️"},
+{"k":"vf","q":"Une télécommande marche souvent avec des piles.","r":true,"e":"Les piles lui fournissent le courant, sans fil à brancher.","a":"A-t-elle un fil relié au mur ?","v":"📺"},
+{"k":"paires","q":"Relie l'objet à son usage.","r":[["l'aiguille","coudre"],["la pelle","creuser"],["la brosse","nettoyer"]],"e":"Chaque objet est fabriqué pour répondre à un besoin.","a":"Lequel sert au jardin ?"},
+{"k":"tri","q":"Objet électrique ou non ?","r":{"Électrique":["une perceuse","un sèche-cheveux"],"Non électrique":["une fourchette","une gomme"]},"e":"La perceuse et le sèche-cheveux ont besoin de courant.","a":"Lesquels ont un fil ou une batterie ?"},
+{"k":"qcm","q":"Où jette-t-on des piles usagées ?","r":"dans un bac de collecte","f":["dans la rivière","dans le jardin"],"e":"Les piles contiennent des produits polluants : on les rapporte à un point de collecte.","a":"Comment éviter de salir la nature ?","v":"♻️"},
+{"k":"vf","q":"On peut jouer avec un fil électrique branché.","r":false,"e":"Un fil branché est dangereux : on n'y touche pas pour jouer.","a":"Que dit la leçon sur le courant de la maison ?","v":"🔌"}
+],
+[
+{"k":"qcm","q":"Pour que l'ampoule s'allume, le circuit doit être...","r":"fermé","f":["ouvert","cassé"],"e":"Le courant ne circule que si la boucle est complète.","a":"La boucle doit-elle avoir un trou ?"},
+{"k":"tri","q":"Marche avec une pile ou avec la prise ?","r":{"Pile":["une télécommande","une montre"],"Prise":["un réfrigérateur","un lave-linge"]},"e":"Les petits objets utilisent des piles ; les gros appareils se branchent.","a":"Qui est énorme et reste branché ?"},
+{"k":"vf","q":"Toucher un appareil branché avec les mains mouillées est dangereux.","r":true,"e":"L'eau favorise le passage du courant dans le corps.","a":"Faut-il mélanger eau et électricité ?","v":"💧"},
+{"k":"qcm","q":"De quoi a besoin un circuit simple ?","r":"une pile, des fils et une ampoule","f":["un fil et du papier","une ampoule seule"],"e":"Il faut une source, des fils et un récepteur.","a":"Qui fournit le courant ?"},
+{"k":"ordre","q":"Pour changer les piles d'un jouet.","r":["j'éteins le jouet","j'ouvre le compartiment","je mets les piles","je referme"],"e":"On éteint d'abord, puis on change les piles et on referme.","a":"On ne change pas les piles d'un objet allumé."},
+{"k":"txt","q":"Le bouton qui ouvre et ferme le circuit : l'...","r":["interrupteur","un interrupteur","l'interrupteur"],"e":"L'interrupteur permet de couper ou laisser passer le courant.","a":"Le mot commence par « inter »."}
+],
+[
+{"k":"qcm","q":"Que faire avant de débrancher un appareil ?","r":"l'éteindre, puis tirer sur la fiche","f":["tirer sur le fil","se mouiller les mains"],"e":"On éteint, puis on tire sur la fiche, jamais sur le fil, avec les mains sèches.","a":"Qu'est-ce qui abîme un fil ?","v":"🔌"},
+{"k":"vf","q":"Un circuit ouvert laisse passer le courant.","r":false,"e":"S'il y a une coupure, le courant ne circule plus.","a":"La boucle est-elle complète ?"},
+{"k":"tri","q":"Fournit le courant ou l'utilise ?","r":{"Fournit":["une pile","une batterie"],"Utilise":["une ampoule","un moteur"]},"e":"La pile et la batterie fournissent ; l'ampoule et le moteur utilisent le courant.","a":"Lesquels font de la lumière ou du mouvement ?"},
+{"k":"mot","q":"Touche les deux objets qui ont besoin de courant.","p":"La radio et le robot sont près du seau.","r":["radio","robot"],"e":"La radio et le robot ont besoin d'électricité ; le seau, non.","a":"Lesquels s'allument ?"},
+{"k":"paires","q":"Relie la partie du circuit à son rôle.","r":[["la pile","donne le courant"],["le fil","transporte le courant"],["l'interrupteur","coupe ou ferme"]],"e":"Chaque élément a sa fonction dans la boucle.","a":"Lequel permet d'éteindre ?"},
+{"k":"txt","q":"La lampe est éteinte : l'interrupteur est...","r":["ouvert","ouverte"],"e":"Un interrupteur ouvert coupe la boucle, et la lampe s'éteint.","a":"La boucle offre-t-elle un passage complet au courant ?"}
+],
+[
+{"k":"qcm","q":"Quel matériau laisse passer le courant ?","r":"le cuivre","f":["le bois sec","le plastique"],"e":"Le cuivre est un métal conducteur, utilisé dans les fils.","a":"Cherche le métal."},
+{"k":"vf","q":"Le plastique autour des fils protège du courant.","r":true,"e":"Le plastique est un isolant : il empêche de toucher le métal.","a":"Pourquoi les fils ne sont-ils pas nus ?"},
+{"k":"tri","q":"Conducteur ou isolant ?","r":{"Conducteur":["une clé en fer","un trombone"],"Isolant":["une règle en plastique","une bûche sèche"]},"e":"Les métaux conduisent ; le plastique et le bois sec isolent.","a":"Qui est en métal ?"},
+{"k":"qcm","q":"Où placer les mains sur un levier pour forcer moins ?","r":"loin du point d'appui","f":["tout près du point d'appui","sur le point d'appui"],"e":"Plus on est loin du point d'appui, moins il faut de force.","a":"Pense à un long bras de levier."},
+{"k":"paires","q":"Relie l'objet à son principe.","r":[["la balançoire","levier"],["la roue","tourner"],["la pile","fournir du courant"]],"e":"Chaque objet repose sur un principe technique.","a":"Laquelle monte d'un côté et descend de l'autre ?"},
+{"k":"txt","q":"Un matériau qui ne laisse pas passer le courant : un...","r":["isolant","un isolant"],"e":"L'isolant protège du courant.","a":"Le plastique en est un."}
+],
+[
+{"k":"qcm","q":"Lequel est un isolant ?","r":"le caoutchouc","f":["l'aluminium","le fer"],"e":"Le caoutchouc ne laisse pas passer le courant ; l'aluminium et le fer sont des métaux.","a":"Lequel des trois n'est pas un métal ?"},
+{"k":"vf","q":"Le verre sec est un isolant.","r":true,"e":"Le verre ne laisse pas passer le courant.","a":"Le verre est-il un métal ?"},
+{"k":"tri","q":"Conducteur ou isolant ?","r":{"Conducteur":["une cuillère en métal","du papier d'aluminium"],"Isolant":["une gomme","une paille en papier"]},"e":"Les métaux conduisent le courant ; la gomme et le papier sec isolent.","a":"Qui brille comme du métal ?"},
+{"k":"qcm","q":"Pour tester si un objet conduit le courant, on le place...","r":"dans la boucle d'un circuit à pile","f":["dans une prise du mur","sous l'eau du robinet"],"e":"On teste avec une pile, sans danger : si l'ampoule s'allume, l'objet conduit.","a":"Avec quelle source fait-on les expériences ?"},
+{"k":"ordre","q":"Tester si une clé conduit le courant.","r":["on monte le circuit","on place la clé","on regarde l'ampoule","on conclut"],"e":"On monte le circuit, on insère l'objet, on observe, puis on conclut.","a":"On ne conclut qu'après avoir observé.","v":"🔑"},
+{"k":"txt","q":"Un métal qui laisse passer le courant est un...","r":["conducteur","un conducteur"],"e":"Un conducteur laisse circuler le courant.","a":"C'est le contraire d'isolant."}
+],
+[
+{"k":"qcm","q":"L'ampoule reste éteinte. Que vérifier d'abord ?","r":"que le circuit est fermé","f":["la couleur des fils","l'heure qu'il est"],"e":"Un fil débranché ou un interrupteur ouvert coupe le courant.","a":"La boucle est-elle complète ?"},
+{"k":"vf","q":"Une pile a deux bornes.","r":true,"e":"Elle a un pôle plus et un pôle moins.","a":"Que vois-tu dessiné sur la pile ?"},
+{"k":"tri","q":"Prudent ou dangereux ?","r":{"Prudent":["brancher avec un adulte","expérimenter à la pile"],"Dangereux":["tirer sur le fil","radio près du bain"]},"e":"Tirer sur un fil l'abîme, et l'eau près du courant électrocute.","a":"Que peut-il arriver avec de l'eau ?"},
+{"k":"qcm","q":"Sur une balançoire, qui monte ?","r":"le plus léger à même distance","f":["le plus lourd","personne jamais"],"e":"À la même distance du milieu, le plus lourd fait descendre son côté.","a":"Qui fait pencher la balance ?"},
+{"k":"ordre","q":"Du plus simple au plus complexe.","r":["un bâton","des ciseaux","une bicyclette","un ordinateur"],"e":"Le bâton n'a qu'une pièce ; l'ordinateur en a des milliers.","a":"Combien de pièces a chacun ?"},
+{"k":"txt","q":"Un outil qui soulève avec un point d'appui : un...","r":["levier","un levier"],"e":"Le levier permet de soulever plus lourd avec moins de force.","a":"Le mot commence par « lev »."}
+],
+[
+{"k":"qcm","q":"Une pince à linge s'ouvre quand on appuie au bout. C'est le principe du...","r":"levier","f":["court-circuit","courant"],"e":"La pince pivote autour d'un point : c'est un levier.","a":"Qu'est-ce qui aide à ouvrir avec peu de force ?","v":"👕"},
+{"k":"vf","q":"On soulève plus facilement un caillou en appuyant sur la barre près du point d'appui.","r":false,"e":"Il faut pousser loin du point d'appui pour forcer moins.","a":"Revois la leçon sur le long bras du levier.","v":"🪨"},
+{"k":"tri","q":"Tout le reste va bien. L’ampoule est allumée ou éteinte ?","r":{"Allumée":["l’interrupteur est fermé","la pile est neuve"],"Éteinte":["un fil est coupé","la pile est vide"]},"e":"Pour briller, l’ampoule a besoin d’une boucle fermée et d’une pile qui fonctionne.","a":"Qu’est-ce qui empêche le courant de circuler ?"},
+{"k":"qcm","q":"La lampe de poche ne s'allume plus, les piles sont neuves. Que vérifier ?","r":"le sens des piles","f":["la couleur de la lampe","la taille de la pièce"],"e":"Si une pile est à l'envers, la lampe peut ne pas s'allumer.","a":"Les bornes plus et moins sont-elles du bon côté ?"},
+{"k":"paires","q":"Relie l'objet à son point d'appui.","r":[["la balançoire","l'axe du milieu"],["la brouette","la roue"],["les ciseaux","la vis centrale"]],"e":"Un levier pivote autour d'un point d'appui.","a":"Où l'objet tourne-t-il ?"},
+{"k":"ordre","q":"Pour soulever une grosse pierre avec une barre.","r":["installer barre et appui","appuyer au bout","la pierre se soulève"],"e":"On met en place la barre et l’appui avant d’appuyer loin de la pierre.","a":"La pierre bouge en dernier."}
+],
+[
+{"k":"qcm","q":"Quel appareil transforme l'électricité en mouvement ?","r":"le ventilateur","f":["une bougie","un livre"],"e":"Le moteur du ventilateur fait tourner les pales.","a":"Qui brasse de l'air ?"},
+{"k":"vf","q":"Les fils d'un appareil abîmés peuvent être utilisés sans risque.","r":false,"e":"Un fil abîmé peut électrocuter ou provoquer un incendie.","a":"Que se passe-t-il si le métal est nu ?"},
+{"k":"tri","q":"À quoi sert l'électricité ?","r":{"Éclairer":["une lampe","un lampadaire"],"Chauffer":["un grille-pain","un fer à repasser"],"Bouger":["un mixeur","un aspirateur"]},"e":"L'électricité peut devenir lumière, chaleur ou mouvement.","a":"Qu'est-ce qui devient très chaud ?"},
+{"k":"paires","q":"Relie au danger ou au geste.","r":[["prise","cache de sécurité"],["fil abîmé","ne pas toucher"],["orage dehors","rentrer s'abriter"]],"e":"Chaque danger électrique a sa précaution.","a":"La foudre est de l'électricité."},
+{"k":"qcm","q":"Pourquoi ne pas mettre un fil directement entre les deux bornes d'une pile ?","r":"la pile chauffe et s'abîme","f":["la pile grandit","la pile devient de l'eau"],"e":"C'est un court-circuit : le courant passe trop fort et chauffe.","a":"Que se passe-t-il sans récepteur ?"},
+{"k":"txt","q":"Relier directement les deux bornes d'une pile fait un...","r":["court-circuit","un court-circuit","court circuit"],"e":"Le court-circuit fait chauffer la pile et le fil.","a":"Le mot contient « circuit »."}
+],
+[
+{"k":"qcm","q":"À quoi sert de mettre deux piles à la suite dans une lampe ?","r":"à avoir plus d'énergie","f":["à couper le courant","à refroidir l'ampoule"],"e":"Bien placées, à la suite, les piles additionnent leur effet.","a":"Une seule pile pousse-t-elle autant que deux ?","v":"🔋"},
+{"k":"vf","q":"L'eau du robinet peut conduire le courant.","r":true,"e":"C'est pourquoi il ne faut jamais mêler eau et électricité de la maison.","a":"Pourquoi garde-t-on les appareils loin du bain ?","v":"🚰"},
+{"k":"tri","q":"Économise-t-on l'électricité ?","r":{"Oui":["éteindre en sortant","fermer le frigo vite"],"Non":["laisser la télé allumée","éclairer en plein jour"]},"e":"Éteindre ce qui ne sert pas évite de gaspiller.","a":"Qu'est-ce qui utilise du courant sans raison ?"},
+{"k":"paires","q":"Relie l'appareil à ce que l'électricité produit.","r":[["le radiateur","de la chaleur"],["le néon","de la lumière"],["le ventilateur","du mouvement"]],"e":"Selon l'appareil, le courant devient chaleur, lumière ou mouvement.","a":"Lequel brasse l'air ?"},
+{"k":"qcm","q":"Pourquoi les outils d'un électricien ont-ils un manche en plastique ?","r":"pour isoler sa main du courant","f":["pour conduire le courant","pour faire plus lourd"],"e":"Le plastique est un isolant qui protège la main.","a":"Le plastique laisse-t-il passer le courant ?","v":"🪛"},
+{"k":"txt","q":"On appuie sur un bouton à la porte d'une maison pour faire sonner la...","r":["sonnette","la sonnette"],"e":"La sonnette transforme le courant en son.","a":"Comment s'appelle ce qui prévient qu'un visiteur est là ?","v":"🚪"}
+],
+[
+{"k":"qcm","q":"Deux ampoules sur la même boucle. On en dévisse une. L'autre...","r":"s'éteint","f":["brille plus fort","change de couleur"],"e":"Sur une seule boucle, dévisser une ampoule ouvre le circuit.","a":"La boucle reste-t-elle complète ?"},
+{"k":"vf","q":"Un long manche permet de desserrer plus facilement un écrou.","r":true,"e":"C'est le principe du levier : plus le manche est long, moins il faut de force.","a":"Pense à une clé à molette longue."},
+{"k":"tri","q":"Le levier : oui ou non ?","r":{"Utilise un levier":["une brouette","un casse-noix","un décapsuleur"],"N'en utilise pas":["un coussin","un verre d'eau"]},"e":"La brouette, le casse-noix et le décapsuleur ont un point d'appui.","a":"Cherche l'objet qui pivote pour soulever."},
+{"k":"ordre","q":"Construis et teste un circuit.","r":["je prends la pile","je relie les fils","je ferme l'interrupteur","l'ampoule s'allume"],"e":"On prépare la source, on relie, puis on ferme le circuit.","a":"L'ampoule ne s'allume qu'à la fin."},
+{"k":"qcm","q":"Que faire si une personne est électrisée ?","r":"couper le courant, appeler un adulte","f":["la toucher tout de suite","lui jeter de l'eau"],"e":"Toucher la personne ferait passer le courant en toi. On coupe d'abord et on alerte.","a":"Ne te mets pas en danger."},
+{"k":"txt","q":"Le point autour duquel un levier tourne : le point d'...","r":["appui","d'appui"],"e":"Le point d'appui est l'endroit sur lequel le levier pivote.","a":"Le mot veut dire ce sur quoi on s'appuie."}
+],
+[
+{"k":"qcm","q":"Deux enfants de même poids sont sur une balançoire. L'un s'assoit plus loin du milieu. Que se passe-t-il ?","r":"son côté descend","f":["son côté monte","rien ne bouge jamais"],"e":"Plus on est loin du point d'appui, plus on a d'effet sur le levier.","a":"Qui a le plus long bras de levier ?"},
+{"k":"vf","q":"Sur un circuit fermé, deux ampoules peuvent être allumées par la même pile.","r":true,"e":"Une pile peut alimenter deux ampoules ; elles peuvent briller moins si elles sont sur la même boucle.","a":"Une boucle peut-elle passer par deux ampoules ?"},
+{"k":"tri","q":"Quel est le rôle principal ?","r":{"Mesurer":["une balance","un mètre ruban"],"Couper":["une scie","un sécateur"],"Assembler":["de la colle","une agrafeuse"]},"e":"Les objets techniques répondent à des fonctions différentes.","a":"À quoi sert chaque objet ?"},
+{"k":"ordre","q":"Fabriquer un objet technique.","r":["on repère un besoin","on dessine une idée","on fabrique","on teste l'objet"],"e":"On part d'un besoin, on imagine, on fabrique, puis on vérifie.","a":"On ne teste que ce qui existe déjà.","v":"🛠️"},
+{"k":"mot","q":"Touche les deux matières isolantes.","p":"Le fil de cuivre est dans du plastique, sur du bois sec.","r":["plastique","bois"],"e":"Le plastique et le bois sec isolent ; le cuivre conduit.","a":"Lesquelles ne sont pas des métaux ?"},
+{"k":"txt","q":"Dans un mixeur, ce qui fait tourner les lames est le...","r":["moteur","un moteur","le moteur"],"e":"Le moteur transforme l'électricité en mouvement.","a":"Une voiture en a un aussi pour avancer.","v":"⚙️"}
+]
+]}
+]}

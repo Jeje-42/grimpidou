@@ -1,0 +1,492 @@
+{"classe":"cm2","matiere":"anglais","sections":[
+{"id":"people","titre":"Décrire les gens","icone":"🧑‍🤝‍🧑","lecon":[{"titre":"Décrire","texte":"Pour le physique : « He is tall. She has got green eyes. » Pour le caractère : kind, funny, shy.","exemple":"My friend is kind and funny."},{"titre":"Le s de he et she","texte":"Au présent, avec he, she ou it, le verbe prend un s.","exemple":"He plays the guitar."},{"titre":"Les possessifs","texte":"My, your, his (à lui), her (à elle), our, their (à eux).","exemple":"His dog is big. Her cat is small."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Comment est cette personne ?","r":"gentille","f":["timide","drôle"],"e":"« Kind » veut dire gentil.","a":"Un ami comme cela t’aide volontiers.","en":"She is kind.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « drôle » ?","r":"funny","f":["sunny","happy"],"e":"« Funny » : drôle. « Fun » : amusement.","a":"Ce mot vient de « fun ».","en":"sunny, funny, happy","v":"😂"},
+{"k":"vf","q":"« His » veut dire « son » pour un garçon.","r":true,"e":"« His » : à lui. « Her » : à elle.","a":"Pense au pronom « he ».","en":"his"},
+{"k":"vf","q":"Écoute. Il s’agit d’un garçon grand.","r":false,"e":"« She is tall » : « she » désigne une fille.","a":"Écoute le premier mot.","en":"She is tall."},
+{"k":"paires","q":"Relie l’adjectif au français.","r":[["shy","timide"],["kind","gentil"],["clever","intelligent"]],"e":"Shy : timide. Kind : gentil. Clever : intelligent.","a":"Un des mots est très court : trois lettres.","en":"shy, kind, clever"},
+{"k":"paires","q":"Relie le possessif au français.","r":[["my","mon"],["your","ton"],["our","notre"]],"e":"My : mon. Your : ton. Our : notre.","a":"« Our » commence par un o.","en":"my, your, our"}
+],
+[
+{"k":"qcm","q":"Comment dit-on « jeune » ?","r":"young","f":["old","long"],"e":"« Young » : jeune. Son contraire est « old », vieux.","a":"Écarte d’abord le mot qui veut dire « vieux ».","v":"👶"},
+{"k":"qcm","q":"Écoute. Quelle est la couleur des yeux ?","r":"bleus","f":["verts","marron"],"e":"« He has got blue eyes » : il a les yeux bleus.","a":"La couleur vient juste avant « eyes ».","en":"He has got blue eyes.","v":"👂"},
+{"k":"vf","q":"« Short » est le contraire de « tall ».","r":true,"e":"« Tall » : grand ; « short » : petit.","a":"Pense à une girafe et à une souris.","en":"tall, short","v":"🦒"},
+{"k":"paires","q":"Relie le mot au dessin.","r":[["glasses","👓"],["beard","🧔"],["hat","🎩"]],"e":"Glasses : lunettes. Beard : barbe. Hat : chapeau.","a":"Repère d’abord ce que l’on met sur la tête.","en":"glasses, beard, hat"},
+{"k":"paires","q":"Relie le pronom à son possessif.","r":[["I","my"],["you","your"],["he","his"],["she","her"]],"e":"I → my, you → your, he → his, she → her.","a":"Cherche d’abord la paire qui parle de toi-même."},
+{"k":"mot","q":"Touche l’adjectif qui décrit le garçon.","p":"The boy is shy.","r":["shy"],"e":"« Shy » : timide. C’est lui qui dit comment est le garçon.","a":"Cherche le mot qui répond à « comment est-il ? ».","en":"The boy is shy."}
+],
+[
+{"k":"qcm","q":"Écoute. Comment est le frère ?","r":"grand et mince","f":["petit et mince","grand et fort"],"e":"« My brother is tall and slim ».","a":"Deux adjectifs à retenir.","en":"My brother is tall and slim.","v":"👂"},
+{"k":"qcm","q":"Complète : « She ___ tennis. »","r":"plays","f":["play","playing"],"e":"Avec « she », le verbe prend un s.","a":"Regarde le sujet : he, she, it demandent quelque chose.","v":"🎾"},
+{"k":"vf","q":"« Her » est le possessif d’une fille.","r":true,"e":"« Her bag » : son sac à elle.","a":"C’est le partenaire de « she ».","en":"her bag","v":"👜"},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle est très gentille. »","r":["She","is","very","kind."],"e":"She + is + very + adjectif.","a":"« Very » précède l’adjectif."},
+{"k":"mot","q":"Touche le mot qui veut dire « leur ».","p":"The boys love their dog.","r":["their"],"e":"« Their » : leur. Ne pas confondre avec « they ».","a":"Il est avant « dog ».","en":"The boys love their dog."},
+{"k":"tri","q":"Range les adjectifs.","r":{"Physique":["tall","short"],"Caractère":["kind","funny"]},"e":"Tall et short parlent du corps ; kind et funny du caractère.","a":"Peut-on le voir sur une photo ?","en":"tall, kind, short, funny"}
+],
+[
+{"k":"qcm","q":"Écoute. Comment sont ses cheveux ?","r":"longs et noirs","f":["courts et noirs","longs et bruns"],"e":"« Long black hair » : de longs cheveux noirs.","a":"Il y a deux mots à repérer : la longueur, puis la couleur.","en":"She has got long black hair.","v":"👂"},
+{"k":"qcm","q":"Complète : « My brother ___ got a new friend. »","r":"has","f":["have","is"],"e":"« My brother » se remplace par « he » : « he has got ».","a":"Remplace le sujet par un pronom."},
+{"k":"vf","q":"« Curly hair » veut dire des cheveux raides.","r":false,"e":"« Curly » : bouclés. Raides se dit « straight ».","a":"« Curly » décrit la forme des cheveux. Sont-ils lisses ou en boucles ?","en":"curly hair"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il a les cheveux courts. »","r":["He","has","got","short","hair."],"e":"He has got + adjectif + hair.","a":"En anglais, l’adjectif se place devant le nom."},
+{"k":"tri","q":"Range : les cheveux ou le caractère ?","r":{"Les cheveux":["curly","straight","blonde"],"Le caractère":["shy","funny","kind"]},"e":"Curly, straight et blonde parlent des cheveux ; shy, funny et kind du caractère.","a":"Pour chaque mot, demande-toi si un coiffeur peut le changer.","en":"curly, shy, straight, funny, blonde, kind"},
+{"k":"mot","q":"Touche le possessif qui veut dire « son » (à elle).","p":"Emma and her dad are funny.","r":["her"],"e":"« Her dad » : son papa, à elle.","a":"Le possessif se place devant le nom de la personne.","en":"Emma and her dad are funny."}
+],
+[
+{"k":"qcm","q":"Écoute. Où habite-t-il ?","r":"à Londres","f":["à Paris","à Dublin"],"e":"« He lives in London » : il habite à Londres.","a":"La ville est à la fin.","en":"He lives in London.","v":"👂"},
+{"k":"qcm","q":"Complète : « Tom loves ___ bike. » (son vélo à lui)","r":"his","f":["her","their"],"e":"Tom est un garçon : « his ».","a":"Le possesseur est un garçon.","v":"🚲"},
+{"k":"vf","q":"Écoute. Cette phrase parle d’une fille aux cheveux blonds.","r":true,"e":"« She has got blonde hair » : cheveux blonds.","a":"Écoute le début puis la couleur.","en":"She has got blonde hair."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon ami joue de la guitare. »","r":["My","friend","plays","the","guitar."],"e":"Sujet, verbe avec s, article, instrument.","a":"« My friend » se comporte comme « he » ou « she »."},
+{"k":"paires","q":"Relie la phrase au dessin.","r":[["He reads a lot.","📚"],["She swims well.","🏊"],["He sings a song.","🎤"]],"e":"Read : lire. Swim : nager. Sing : chanter.","a":"Cherche le verbe, avec son s.","en":"He reads a lot. She swims well. He sings a song."},
+{"k":"mot","q":"Touche le verbe conjugué avec s.","p":"Lucy draws nice pictures.","r":["draws"],"e":"Après « Lucy » (she), « draw » devient « draws ».","a":"C’est l’action de dessiner.","en":"Lucy draws nice pictures."}
+],
+[
+{"k":"qcm","q":"Écoute. Comment est la petite sœur ?","r":"petite et bavarde","f":["petite et timide","grande et bavarde"],"e":"« Small » : petite. « Talkative » : bavarde.","a":"« Talk » veut dire parler.","en":"My little sister is small and talkative.","v":"👂"},
+{"k":"qcm","q":"Complète : « Lucy and Ben love ___ grandma. » (leur)","r":"their","f":["his","her"],"e":"Deux personnes possèdent : on dit « their ».","a":"Compte combien de personnes aiment la mamie.","v":"👵"},
+{"k":"vf","q":"Dans « He reads comics », le s de « reads » vient du sujet « he ».","r":true,"e":"Avec he, she, it, le verbe prend un s au présent.","a":"Essaie la même phrase avec « I ».","en":"He reads comics.","v":"📖"},
+{"k":"txt","q":"Complète : « ___ name is Jack. » (lui)","r":["His"],"e":"« His name » : son nom, pour un garçon.","a":"Jack est un garçon : quel possessif lui va ?","v":"👦"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma cousine a les cheveux roux. »","r":["My","cousin","has","got","red","hair."],"e":"Des cheveux roux se disent « red hair ».","a":"Le verbe « avoir » ici se dit en deux mots."},
+{"k":"paires","q":"Relie le mot de caractère au français.","r":[["brave","courageux"],["lazy","paresseux"],["polite","poli"],["happy","heureux"]],"e":"Brave : courageux. Lazy : paresseux. Polite : poli. Happy : heureux.","a":"Deux mots ressemblent un peu au français.","en":"brave, lazy, polite, happy"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle personne est décrite ?","r":"Une dame aux cheveux gris","f":["Un monsieur aux cheveux gris","Une dame aux cheveux noirs"],"e":"« She has got grey hair » : des cheveux gris.","a":"« Grey » veut dire gris.","en":"She is old and she has got grey hair.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"He likes music.","f":["He like music.","He likes musics."],"e":"He + verbe avec s ; « music » ne prend pas de s.","a":"Regarde le verbe et le nom."},
+{"k":"vf","q":"« They plays football » est correct.","r":false,"e":"Avec « they », pas de s : « They play football ».","a":"Le s n’appartient qu’à he, she, it."},
+{"k":"ordre","q":"Remets dans l’ordre : « Son frère a les yeux marron. » (à elle)","r":["Her","brother","has","got","brown","eyes."],"e":"« Her brother » : le frère de la fille.","a":"Commence par le possessif."},
+{"k":"tri","q":"Range selon le sujet.","r":{"I / they":["play","live"],"He / she":["plays","lives"]},"e":"Avec he et she, le verbe prend un s.","a":"Cherche la lettre finale.","en":"play, lives, plays, live"},
+{"k":"paires","q":"Relie le mot à son contraire.","r":[["quiet","noisy"],["friendly","unfriendly"],["long","short"]],"e":"Quiet : calme / noisy : bruyant. Friendly / unfriendly. Long / short.","a":"« Un » devant un mot donne souvent le contraire.","en":"quiet, noisy, friendly, unfriendly, long, short"}
+],
+[
+{"k":"qcm","q":"Écoute. Qui est paresseux ?","r":"le chat","f":["le chien","le garçon"],"e":"« My cat is lazy » : le chat est paresseux. Le chien est joueur.","a":"Retiens quel animal est cité avec « lazy ».","en":"My dog is playful but my cat is lazy.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"She has got small hands.","f":["She have got small hands.","She has got hands small."],"e":"Avec « she » : « has got ». L’adjectif va devant le nom.","a":"Vérifie le verbe, puis la place de l’adjectif.","v":"✋"},
+{"k":"txt","q":"Complète : « He ___ football on Saturdays. » (jouer)","r":["plays"],"e":"Avec « he », « play » devient « plays ».","a":"Qui fait l’action ? Cela change la fin du verbe.","v":"⚽"},
+{"k":"mot","q":"Touche les deux adjectifs de caractère.","p":"Our neighbour is friendly and calm.","r":["friendly","calm"],"e":"« Friendly » : aimable. « Calm » : calme.","a":"Cherche comment est le voisin.","en":"Our neighbour is friendly and calm."},
+{"k":"tri","q":"Range les possessifs.","r":{"Une seule personne":["my","his","her"],"Plusieurs personnes":["our","their"]},"e":"My, his, her : un seul possesseur. Our, their : plusieurs.","a":"Pour chaque mot, imagine qui possède.","en":"my, our, his, their, her"},
+{"k":"ordre","q":"Remets dans l’ordre : « Leur père est grand et fort. »","r":["Their","dad","is","tall","and","strong."],"e":"Their + nom + is + adjectifs.","a":"Les deux adjectifs suivent le verbe être."}
+],
+[
+{"k":"qcm","q":"Écoute. Que porte-t-il ?","r":"des lunettes et un chapeau rouge","f":["des lunettes et une écharpe rouge","un chapeau bleu"],"e":"« He is wearing glasses and a red hat ».","a":"Écoute les accessoires et la couleur.","en":"He is wearing glasses and a red hat.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Notre professeur est gentil » ?","r":"Our teacher is kind.","f":["Their teacher is kind.","Your teacher is kind."],"e":"« Our » : notre. « Their » : leur. « Your » : votre.","a":"Qui possède ? Nous."},
+{"k":"txt","q":"Complète : « She ___ in Paris. » (habite)","r":["lives"],"e":"« Live » + s avec « she ».","a":"N’oublie pas la lettre finale de he, she, it.","v":"🏠"},
+{"k":"txt","q":"Complète : « ___ name is Emma. » (elle)","r":["Her"],"e":"« Her name » : son nom (à une fille).","a":"Trois lettres, commence par h."},
+{"k":"vf","q":"Écoute. Il regarde la télé le soir.","r":true,"e":"« He watches TV in the evening » : watch devient watches.","a":"Écoute « he » puis le moment.","en":"He watches TV in the evening."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma mère travaille à l’hôpital. »","r":["My","mum","works","at","the","hospital."],"e":"Sujet, verbe avec s, puis le lieu.","a":"Le verbe suit le sujet."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle personne est décrite ?","r":"un vieil homme avec une barbe blanche","f":["un jeune homme avec une barbe noire","un vieil homme avec des cheveux noirs"],"e":"« Old » : vieux. « White beard » : barbe blanche.","a":"Repère l’âge, puis ce qui est blanc.","en":"He is old and he has got a white beard.","v":"👂"},
+{"k":"qcm","q":"Complète : « My aunt ___ English. » (enseigner)","r":"teaches","f":["teach","teachs"],"e":"Après « ch », on ajoute « es » : teaches.","a":"Regarde la fin du verbe : quel son faut-il ajouter ?","v":"👩‍🏫"},
+{"k":"txt","q":"Complète : « We love ___ dog. » (notre)","r":["our"],"e":"« We » → « our » : notre.","a":"Cherche le possessif qui va avec « we ».","v":"🐕"},
+{"k":"txt","q":"Complète : « She ___ got green eyes. »","r":["has"],"e":"Avec « she » : « has got ».","a":"C’est le verbe « avoir », à la troisième personne.","v":"👀"},
+{"k":"vf","q":"Écoute. La fille a les yeux marron et les cheveux raides.","r":false,"e":"On entend « curly hair » : elle a les cheveux bouclés.","a":"Vérifie les deux détails un par un.","en":"She has got brown eyes and curly hair.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Sa sœur à lui porte des lunettes. »","r":["His","sister","wears","glasses."],"e":"« His sister » : la sœur du garçon. « Wears » : porte.","a":"Le possessif dépend de celui qui a une sœur."}
+],
+[
+{"k":"qcm","q":"Écoute le portrait. Qui est-ce ?","r":"Une fille sportive et drôle","f":["Un garçon sportif et drôle","Une fille timide et calme"],"e":"« She is sporty and funny. She plays basketball. »","a":"Le pronom et les deux adjectifs.","en":"She is sporty and funny. She plays basketball every week.","v":"👂"},
+{"k":"qcm","q":"Complète : « He ___ his homework at five. » (faire)","r":"does","f":["do","doing"],"e":"Avec « he », « do » devient « does ».","a":"Forme spéciale pour he et she."},
+{"k":"txt","q":"Complète : « My dad ___ to work by car. » (aller)","r":["goes"],"e":"« Go » devient « goes » avec he ou she.","a":"On ajoute « es » après le o.","v":"🚗"},
+{"k":"txt","q":"Complète : « They love ___ cat. » (leur)","r":["their"],"e":"« Their » : leur.","a":"Cinq lettres, commence par the.","v":"🐈"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon ami a un petit chien. »","r":["My","friend","has","got","a","little","dog."],"e":"My friend has got + a + adjectif + nom.","a":"L’adjectif « little » vient avant « dog »."},
+{"k":"vf","q":"Écoute. Le garçon étudie l’anglais.","r":true,"e":"« He studies English » : study devient studies.","a":"Écoute le sujet et la matière.","en":"He studies English at school."}
+],
+[
+{"k":"qcm","q":"Écoute. Que peut-on dire de Max ?","r":"Il est petit et sportif","f":["Il est grand et sportif","Il est petit et timide"],"e":"« Short but very sporty » : petit mais très sportif.","a":"Le mot « but » (mais) annonce la deuxième information.","en":"Max is short but he is very sporty. He runs every morning.","v":"👂"},
+{"k":"txt","q":"Complète : « She ___ her teeth after lunch. » (brosser)","r":["brushes"],"e":"Après « sh », on ajoute « es » : brushes.","a":"À la fin du verbe, on entend un son qui demande plus qu’un s.","v":"🪥"},
+{"k":"txt","q":"Complète : « Sam has got a new watch. ___ watch is black. »","r":["His"],"e":"Sam est le propriétaire, et on dit « his » pour un garçon.","a":"Demande-toi à qui appartient la montre.","t":"Sam is a boy.","v":"⌚"},
+{"k":"mot","q":"Touche le verbe qui porte le s de he / she.","p":"Anna sings and her brothers dance.","r":["sings"],"e":"Seul « sings » a le s : « Anna » = she. « Brothers » est au pluriel.","a":"Regarde qui fait chaque action.","en":"Anna sings and her brothers dance."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon meilleur ami est drôle mais timide. »","r":["My","best","friend","is","funny","but","shy."],"e":"« Best friend » : meilleur ami. « But » : mais.","a":"L’ordre des adjectifs suit celui de la phrase française."},
+{"k":"vf","q":"« Her parents are kind » parle des parents d’un garçon.","r":false,"e":"« Her » désigne une fille : ses parents à elle.","a":"Regarde bien le premier mot.","en":"Her parents are kind."}
+]
+]},
+{"id":"daily-life","titre":"La vie quotidienne","icone":"🌞","lecon":[{"titre":"Présent simple","texte":"Il sert aux habitudes : « I play », « he plays ».","exemple":"I walk to school every day."},{"titre":"La fréquence","texte":"Always : toujours. Usually : d’habitude. Sometimes : parfois. Never : jamais. Ces mots se placent avant le verbe.","exemple":"I never eat fish."},{"titre":"Lire l’heure","texte":"« Quarter past » : et quart. « Half past » : et demie. « Quarter to » : moins le quart. « Ten past five » : 5 h 10.","exemple":"quarter to eight = 7 h 45"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel mot entends-tu ?","r":"toujours","f":["jamais","parfois"],"e":"« Always » : toujours.","a":"C’est le contraire de « never ».","en":"always","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « jamais » ?","r":"never","f":["always","often"],"e":"« Never » : jamais. « Often » : souvent.","a":"Ce mot commence par « ne », comme une négation."},
+{"k":"vf","q":"« Sometimes » veut dire parfois.","r":true,"e":"Oui : « sometimes » = quelquefois.","a":"Découpe : « some » (quelques) + « times » (fois).","en":"sometimes"},
+{"k":"vf","q":"Écoute. Il est 6 h 15.","r":true,"e":"« Quarter past six » : 6 heures et quart.","a":"« Past » : après.","en":"It's quarter past six.","v":"👂"},
+{"k":"paires","q":"Relie l’action au français.","r":[["wake up","se réveiller"],["get dressed","s’habiller"],["brush my teeth","me brosser les dents"]],"e":"Wake up : se réveiller. Get dressed : s’habiller. Teeth : dents.","a":"« Dress » : la robe, l’habit.","en":"wake up, get dressed, brush my teeth"},
+{"k":"paires","q":"Relie l’heure.","r":[["5 h","five o’clock"],["5 h 15","quarter past five"],["5 h 30","half past five"]],"e":"Quarter past : et quart. Half past : et demie.","a":"« Half » est la moitié, « quarter » le quart.","en":"five o'clock, quarter past five, half past five"}
+],
+[
+{"k":"qcm","q":"Comment dit-on « parfois » ?","r":"sometimes","f":["always","never"],"e":"« Sometimes » : parfois, de temps en temps.","a":"Écarte « toujours » et « jamais ».","v":"🔀"},
+{"k":"qcm","q":"Écoute. Que fait-il ?","r":"Il se réveille","f":["Il se couche","Il mange"],"e":"« I wake up » : je me réveille.","a":"« Up » évoque quelque chose qui monte, qui se lève.","en":"I wake up.","v":"👂"},
+{"k":"vf","q":"« Lunch » est le repas du soir.","r":false,"e":"« Lunch » est le déjeuner, à midi. Le repas du soir se dit « dinner ».","a":"Pense au repas que l’on prend au milieu de la journée.","en":"lunch","v":"🍽️"},
+{"k":"paires","q":"Relie le repas au français.","r":[["breakfast","petit-déjeuner"],["lunch","déjeuner"],["dinner","dîner"]],"e":"Breakfast : matin. Lunch : midi. Dinner : soir.","a":"Range-les d’abord dans l’ordre de la journée.","en":"breakfast, lunch, dinner"},
+{"k":"paires","q":"Relie l’heure.","r":[["2 h","two o’clock"],["3 h","three o’clock"],["11 h","eleven o’clock"]],"e":"« O’clock » s’emploie pour les heures pile.","a":"Repère le nombre anglais dans chaque étiquette.","en":"two o'clock, three o'clock, eleven o'clock"},
+{"k":"mot","q":"Touche le mot qui veut dire « toujours ».","p":"I always wash my hands.","r":["always"],"e":"« Always » : toujours.","a":"C’est le mot placé entre le sujet et l’action.","en":"I always wash my hands."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"7 h 45","f":["8 h 15","7 h 15"],"e":"« Quarter to eight » : 8 h moins le quart.","a":"« To » : on va vers l’heure dite.","en":"It's quarter to eight.","v":"👂"},
+{"k":"qcm","q":"Quelle heure est « ten past nine » ?","r":"9 h 10","f":["10 h 09","8 h 50"],"e":"« Ten past nine » : 9 h et 10 minutes.","a":"Les minutes se disent d’abord.","en":"ten past nine","v":"🕘"},
+{"k":"vf","q":"Écoute. Je vais toujours à l’école à pied.","r":true,"e":"« I always walk to school » : toujours à pied.","a":"Écoute l’adverbe.","en":"I always walk to school.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je mange parfois du poisson. »","r":["I","sometimes","eat","fish."],"e":"L’adverbe se place avant le verbe.","a":"Sujet, fréquence, verbe."},
+{"k":"mot","q":"Touche le mot de fréquence.","p":"We usually play after school.","r":["usually"],"e":"« Usually » : d’habitude.","a":"Il est avant le verbe.","en":"We usually play after school."},
+{"k":"tri","q":"Range du côté « souvent » ou « rarement ».","r":{"Souvent":["always","usually"],"Rarement ou jamais":["rarely","never"]},"e":"Always, usually : fréquent. Rarely, never : presque pas ou pas.","a":"Commence par « always » et « never ».","en":"always, never, usually, rarely"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"3 h 30","f":["3 h 15","2 h 45"],"e":"« Half past three » : trois heures et demie.","a":"« Half » veut dire la moitié.","en":"It's half past three.","v":"👂"},
+{"k":"qcm","q":"Complète : « I ___ my teeth every morning. »","r":"brush","f":["brushes","brushing"],"e":"Avec « I », le verbe ne prend pas de terminaison.","a":"Regarde le sujet de la phrase.","v":"🪥"},
+{"k":"vf","q":"« Five past four » veut dire 4 h 05.","r":true,"e":"Cinq minutes après quatre heures : 4 h 05.","a":"« Past » veut dire après.","en":"five past four"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je prends toujours une douche. »","r":["I","always","have","a","shower."],"e":"« Always » se place avant le verbe.","a":"Sujet, fréquence, puis action.","v":"🚿"},
+{"k":"tri","q":"Range : un repas ou une action ?","r":{"Repas":["breakfast","lunch","dinner"],"Action":["wash","sleep","read"]},"e":"Breakfast, lunch, dinner se mangent ; wash, sleep, read se font.","a":"Demande-toi si on peut le manger.","en":"breakfast, wash, lunch, sleep, dinner, read"},
+{"k":"mot","q":"Touche le mot qui veut dire « jamais ».","p":"Dad never drinks coffee.","r":["never"],"e":"« Never » : jamais.","a":"Le mot se trouve juste avant le verbe.","en":"Dad never drinks coffee."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-il à 8 h ?","r":"Il prend le bus","f":["Il prend son petit-déjeuner","Il dort"],"e":"« He takes the bus at eight o’clock ».","a":"Écoute le verbe.","en":"He takes the bus at eight o'clock.","v":"👂"},
+{"k":"qcm","q":"Complète : « She ___ her homework every evening. »","r":"does","f":["do","is"],"e":"Avec « she » : « does ».","a":"Regarde le sujet.","v":"📚"},
+{"k":"vf","q":"« Quarter to three » veut dire 3 h 15.","r":false,"e":"C’est 2 h 45 : un quart d’heure avant 3 h.","a":"« To » signifie avant l’heure.","en":"quarter to three"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il se couche à neuf heures. »","r":["He","goes","to","bed","at","nine","o’clock."],"e":"He goes to bed + at + heure.","a":"« Go » devient « goes » avec he."},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["I do sport.","⚽"],["I do the dishes.","🍽️"],["I do my homework.","📝"]],"e":"Sport : sport. Dishes : vaisselle. Homework : devoirs.","a":"Le dernier mot est la clé.","en":"I do sport. I do the dishes. I do my homework."},
+{"k":"mot","q":"Touche le mot qui veut dire « chaque ».","p":"I read every night.","r":["every"],"e":"« Every » : chaque, tous les.","a":"Il est avant « night ».","en":"I read every night."}
+],
+[
+{"k":"qcm","q":"Écoute. Quand fait-elle ses devoirs ?","r":"après l’école","f":["avant l’école","après le dîner"],"e":"« After school » : après l’école.","a":"Écoute les deux derniers mots.","en":"She does her homework after school.","v":"👂"},
+{"k":"qcm","q":"Complète : « My mum ___ work at six. » (finir)","r":"finishes","f":["finish","finishs"],"e":"Après « sh », on ajoute « es » : finishes.","a":"« My mum » se remplace par « she ».","v":"💼"},
+{"k":"vf","q":"« Ten past seven » veut dire 6 h 50.","r":false,"e":"C’est 7 h 10 : dix minutes après sept heures.","a":"« Past » : les minutes passées après l’heure.","en":"ten past seven"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il déjeune à midi. »","r":["He","has","lunch","at","twelve","o’clock."],"e":"« Have lunch » : déjeuner. Avec he : « has ».","a":"L’heure vient à la fin de la phrase."},
+{"k":"paires","q":"Relie l’heure.","r":[["6 h 15","quarter past six"],["6 h 45","quarter to seven"],["6 h 30","half past six"]],"e":"6 h 45, c’est 7 h moins le quart : « quarter to seven ».","a":"Sépare d’abord « past » (après) et « to » (avant).","en":"quarter past six, quarter to seven, half past six"},
+{"k":"tri","q":"Range : le matin ou le soir ?","r":{"Le matin":["get up","breakfast"],"Le soir":["dinner","go to bed"]},"e":"On se lève et on petit-déjeune le matin ; on dîne et on se couche le soir.","a":"Imagine ta journée du début à la fin.","en":"get up, dinner, breakfast, go to bed"}
+],
+[
+{"k":"qcm","q":"Écoute. À quelle heure commence la classe ?","r":"à 8 h 45","f":["à 9 h 15","à 8 h 15"],"e":"« School starts at quarter to nine ».","a":"« Quarter to » : avant l’heure.","en":"School starts at quarter to nine.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est bien placée ?","r":"I am always late.","f":["I always am late.","Always I am late."],"e":"Avec « be », l’adverbe vient APRÈS le verbe.","a":"Le verbe être est à part."},
+{"k":"vf","q":"Écoute. Elle ne regarde jamais la télé.","r":true,"e":"« She never watches TV » : jamais.","a":"Écoute l’adverbe.","en":"She never watches TV.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « À quelle heure commences-tu l’école ? »","r":["What","time","do","you","start","school?"],"e":"What time + do + you + verbe.","a":"La question commence par « What time »."},
+{"k":"tri","q":"Range les activités.","r":{"Le matin":["wake up","have breakfast"],"Le soir":["have dinner","go to bed"]},"e":"Le matin on se réveille et déjeune, le soir on dîne et se couche.","a":"Pense au soleil qui se lève.","en":"wake up, have dinner, have breakfast, go to bed"},
+{"k":"mot","q":"Touche le mot qui veut dire « souvent ».","p":"My parents often cook together.","r":["often"],"e":"« Often » : souvent.","a":"C’est un petit mot avant le verbe.","en":"My parents often cook together."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"9 h 20","f":["8 h 40","9 h 40"],"e":"« Twenty past nine » : neuf heures vingt.","a":"Écoute le petit mot entre les deux nombres.","en":"It's twenty past nine.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"He never eats meat.","f":["He eats never meat.","He never eat meat."],"e":"« Never » avant le verbe, et le s avec « he ».","a":"Vérifie deux choses : la place et la fin du verbe.","v":"🥩"},
+{"k":"txt","q":"Complète : « She ___ to bed at eight. » (aller)","r":["goes"],"e":"Avec « she », « go » devient « goes ».","a":"Ce verbe change de façon particulière avec he et she.","v":"🛏️"},
+{"k":"vf","q":"Écoute. Les enfants jouent parfois dans le parc.","r":true,"e":"« Sometimes » : parfois.","a":"Écoute le mot qui dit à quelle fréquence.","en":"The children sometimes play in the park.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Nous dînons à sept heures et demie. »","r":["We","have","dinner","at","half","past","seven."],"e":"« Half past seven » : sept heures et demie.","a":"Pour l’heure, on dit la demie avant le chiffre."},
+{"k":"mot","q":"Touche l’heure, puis le mot qui dit quel jour.","p":"School finishes at four today.","r":["four","today"],"e":"« Four » : quatre heures. « Today » : aujourd’hui.","a":"Cherche un nombre, puis un mot qui veut dire « ce jour-ci ».","en":"School finishes at four today."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-elle le mercredi ?","r":"Elle fait toujours de la danse","f":["Elle fait parfois de la danse","Elle ne fait jamais de danse"],"e":"« On Wednesdays, she always dances ».","a":"Écoute l’adverbe.","en":"On Wednesdays, she always dances.","v":"👂"},
+{"k":"txt","q":"Écris « toujours » en anglais.","r":["always"],"e":"« Always » : un seul l.","a":"Six lettres, commence par al.","v":"🔁"},
+{"k":"txt","q":"Complète : « It’s half ___ two. » (2 h 30)","r":["past"],"e":"« Half past two » : 2 h 30.","a":"Quatre lettres, commence par p.","v":"🕝"},
+{"k":"txt","q":"Complète : « He ___ up at seven. » (se lever)","r":["gets"],"e":"« Get up » + s avec « he ».","a":"N’oublie pas la lettre finale.","v":"⏰"},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle est souvent fatiguée le lundi. »","r":["She","is","often","tired","on","Mondays."],"e":"Avec « be », « often » vient après « is ».","a":"Le verbe être passe avant l’adverbe."},
+{"k":"vf","q":"Écoute. Il est 12 h 05.","r":true,"e":"« Five past twelve » : 12 h 05.","a":"Les minutes sont dites avant « past ».","en":"It's five past twelve."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait Sam le samedi ?","r":"Il va d’habitude nager","f":["Il ne va jamais nager","Il va parfois courir"],"e":"« He usually goes swimming » : d’habitude, il va nager.","a":"Repère la fréquence, puis l’activité.","en":"On Saturdays, Sam usually goes swimming.","v":"👂"},
+{"k":"txt","q":"Écris « parfois » en anglais.","r":["sometimes"],"e":"« Sometimes » : « some » + « times ».","a":"Le mot est formé de « quelques » et de « fois ».","v":"🔀"},
+{"k":"txt","q":"Complète : « It’s quarter ___ ten. » (9 h 45)","r":["to"],"e":"« Quarter to ten » : dix heures moins le quart.","a":"Est-on avant ou après dix heures ?"},
+{"k":"qcm","q":"Quelle heure est « twenty-five past one » ?","r":"1 h 25","f":["12 h 35","1 h 35"],"e":"« Past » : on ajoute vingt-cinq minutes à une heure.","a":"Les minutes viennent d’abord, l’heure à la fin.","en":"twenty-five past one"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ils sont toujours en retard. »","r":["They","are","always","late."],"e":"Avec « be », « always » se place après le verbe.","a":"Le verbe « être » ne fait pas comme les autres."},
+{"k":"vf","q":"« My brother watch TV every day » est correct.","r":false,"e":"« My brother » = he, donc « watches ».","a":"Remplace le sujet par un pronom."}
+],
+[
+{"k":"qcm","q":"Écoute. Qui se lève le plus tôt ?","r":"Ben","f":["Kim","Les deux en même temps"],"e":"« Ben gets up at six. Kim gets up at seven. » Six heures, c’est plus tôt.","a":"Compare les deux heures.","en":"Ben gets up at six. Kim gets up at seven.","v":"👂"},
+{"k":"qcm","q":"Écoute. À quelle heure finit le film ?","r":"à 5 h 20","f":["à 5 h 40","à 4 h 20"],"e":"« The film finishes at twenty past five » : 5 h 20.","a":"Les minutes puis « past » puis l’heure.","en":"The film finishes at twenty past five.","v":"👂"},
+{"k":"txt","q":"Écris « jamais » en anglais.","r":["never"],"e":"« Never » : n, e, v, e, r.","a":"Cinq lettres, commence par ne."},
+{"k":"txt","q":"Complète : « She ___ TV after dinner. » (regarder)","r":["watches"],"e":"Après « ch », on ajoute « es » : watches.","a":"Avec she, ce verbe prend deux lettres de plus.","v":"📺"},
+{"k":"ordre","q":"Remets dans l’ordre : « Nous ne jouons jamais dehors quand il pleut. »","r":["We","never","play","outside","when","it","rains."],"e":"Fréquence avant le verbe, puis « when it rains ».","a":"La condition vient à la fin."},
+{"k":"vf","q":"Écoute. Il va à la piscine deux fois par semaine.","r":true,"e":"« Twice a week » : deux fois par semaine.","a":"« Twice » ressemble à « two ».","en":"He goes to the swimming pool twice a week."}
+],
+[
+{"k":"qcm","q":"Écoute. À quelle heure part le bus ?","r":"à 7 h 50","f":["à 8 h 10","à 7 h 10"],"e":"« Ten to eight » : huit heures moins dix.","a":"« To » : on n’a pas encore atteint l’heure dite.","en":"The bus leaves at ten to eight.","v":"👂"},
+{"k":"qcm","q":"Écoute. Qui ne fait jamais la vaisselle ?","r":"Jack","f":["Lily","les deux"],"e":"« Jack never does the dishes » : c’est Jack.","a":"Écoute la fréquence qui suit chaque prénom.","en":"Lily always does the dishes. Jack never does the dishes.","v":"👂"},
+{"k":"txt","q":"Complète : « She ___ a shower every evening. » (prendre, avec have)","r":["has"],"e":"Avec « she », « have » devient « has ».","a":"Ce verbe change de forme avec he et she.","v":"🚿"},
+{"k":"txt","q":"Complète : « My sister ___ French at school. » (étudier)","r":["studies"],"e":"« Study » : le y devient « ies ».","a":"Attention à ce qui arrive au y final.","v":"📚"},
+{"k":"ordre","q":"Remets dans l’ordre : « Que fais-tu après l’école ? »","r":["What","do","you","do","after","school?"],"e":"What + do + you + do : le premier « do » sert à poser la question.","a":"Il y a deux « do » : l’un pose la question, l’autre veut dire faire."},
+{"k":"vf","q":"« Quarter to one » et « quarter past twelve » sont la même heure.","r":false,"e":"Quarter to one : 12 h 45. Quarter past twelve : 12 h 15.","a":"Écris les deux heures en chiffres pour comparer."}
+]
+]},
+{"id":"now","titre":"En train de, can","icone":"🏃","lecon":[{"titre":"En ce moment","texte":"Pour ce qu’on fait maintenant : « be » + verbe en -ing.","exemple":"I am reading. = Je suis en train de lire."},{"titre":"Can","texte":"« I can swim » : je sais (je peux) nager. Pas de s avec he ou she.","exemple":"She can ride a bike."},{"titre":"Can’t","texte":"La négation est « can’t » (cannot). La question : « Can you…? »","exemple":"Can you sing? Yes, I can."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que fait-il ?","r":"Il court","f":["Il nage","Il chante"],"e":"« He is running » : il court (en ce moment).","a":"« Run » veut dire courir.","en":"He is running.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « nager » ?","r":"swim","f":["sing","ski"],"e":"« Swim » : nager.","a":"Ce mot commence par « sw ».","en":"sing, swim, ski","v":"🏊"},
+{"k":"vf","q":"« I can sing » veut dire « je sais chanter ».","r":true,"e":"« Can » : savoir faire ou pouvoir.","a":"Ce petit mot exprime une capacité.","en":"I can sing."},
+{"k":"vf","q":"Écoute. Cet enfant ne sait pas voler.","r":true,"e":"« I can’t fly » : je ne peux pas voler.","a":"Écoute le « n’t ».","en":"I can't fly.","v":"👂"},
+{"k":"paires","q":"Relie le verbe au français.","r":[["read","lire"],["draw","dessiner"],["jump","sauter"]],"e":"Read : lire. Draw : dessiner. Jump : sauter.","a":"Un verbe ressemble à « jumping ».","en":"read, draw, jump"},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["She is reading.","📖"],["He is sleeping.","😴"],["She is dancing.","💃"]],"e":"Read : lire. Sleep : dormir. Dance : danser.","a":"Le verbe se termine par -ing.","en":"She is reading. He is sleeping. She is dancing."}
+],
+[
+{"k":"qcm","q":"Comment dit-on « dessiner » ?","r":"draw","f":["drink","drive"],"e":"« Draw » : dessiner. « Drink » : boire. « Drive » : conduire.","a":"Écarte ce qui se fait avec un verre ou une voiture.","v":"✏️"},
+{"k":"qcm","q":"Écoute. Que fait-elle ?","r":"Elle mange","f":["Elle dort","Elle saute"],"e":"« She is eating » : elle est en train de manger.","a":"« Eat » : manger.","en":"She is eating.","v":"👂"},
+{"k":"vf","q":"« I can’t » veut dire « je ne peux pas ».","r":true,"e":"« Can’t » est la négation de « can ».","a":"Observe la fin du mot : elle change le sens.","en":"I can't.","v":"🚫"},
+{"k":"paires","q":"Relie le verbe au dessin.","r":[["run","🏃"],["climb","🧗"],["cook","🍳"],["sleep","😴"]],"e":"Run : courir. Climb : grimper. Cook : cuisiner. Sleep : dormir.","a":"Repère d’abord ce que l’on fait dans son lit.","en":"run, climb, cook, sleep"},
+{"k":"paires","q":"Relie le mot au français.","r":[["sing","chanter"],["fly","voler"],["write","écrire"]],"e":"Sing : chanter. Fly : voler. Write : écrire.","a":"Pense à ce que fait un oiseau.","en":"sing, fly, write"},
+{"k":"mot","q":"Touche le mot qui dit ce que la fille sait faire.","p":"My sister can dance.","r":["dance"],"e":"« Dance » : danser. « Can » annonce ce qu’elle sait faire.","a":"Cherche l’action annoncée par « can ».","en":"My sister can dance.","v":"👧"}
+],
+[
+{"k":"qcm","q":"Écoute. Sait-il nager ?","r":"Oui","f":["Non","On ne sait pas"],"e":"« Yes, I can swim » : il sait nager.","a":"Écoute « can » ou « can’t ».","en":"Yes, I can swim.","v":"👂"},
+{"k":"qcm","q":"Complète : « I ___ eating. »","r":"am","f":["is","are"],"e":"Avec « I » : « I am eating ».","a":"C’est le verbe être.","v":"🍴"},
+{"k":"vf","q":"« She cans swim » est correct.","r":false,"e":"« Can » ne prend jamais de s : « She can swim ».","a":"Ce verbe est spécial."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je suis en train de lire un livre. »","r":["I","am","reading","a","book."],"e":"I am + verbe en -ing.","a":"« Am » vient avant le verbe."},
+{"k":"mot","q":"Touche le verbe en -ing.","p":"The baby is crying.","r":["crying"],"e":"« Crying » : en train de pleurer.","a":"Il finit par -ing.","en":"The baby is crying."},
+{"k":"tri","q":"Range les phrases.","r":{"Maintenant":["I am singing","He is running"],"Capacité":["I can sing","He can run"]},"e":"-ing parle du moment présent ; « can » dit ce qu’on sait faire.","a":"Cherche « can ».","en":"I am singing. I can sing. He is running. He can run."}
+],
+[
+{"k":"qcm","q":"Écoute. Que sait faire le bébé ?","r":"marcher","f":["parler","courir"],"e":"« The baby can walk » : le bébé sait marcher.","a":"Le verbe est le dernier mot.","en":"The baby can walk.","v":"👂"},
+{"k":"qcm","q":"Complète : « He ___ sleeping. »","r":"is","f":["am","are"],"e":"Avec « he » : « he is sleeping ».","a":"C’est le verbe être qui va avec « he ».","v":"😴"},
+{"k":"vf","q":"« We are dancing » veut dire « nous sommes en train de danser ».","r":true,"e":"« Be » + verbe en -ing : l’action se passe maintenant.","a":"Observe la forme du verbe.","en":"We are dancing.","v":"💃"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je sais faire du vélo. »","r":["I","can","ride","a","bike."],"e":"I can + verbe.","a":"« Can » vient juste avant l’action.","v":"🚲"},
+{"k":"tri","q":"Range : sait ou ne sait pas ?","r":{"Sait le faire":["I can draw","He can sing"],"Ne sait pas":["I can’t draw","He can’t sing"]},"e":"« Can’t » indique qu’on ne sait pas.","a":"Regarde de près la fin de « can ».","en":"I can draw. I can't draw. He can sing. He can't sing."},
+{"k":"mot","q":"Touche le verbe en -ing.","p":"Grandpa is painting a wall.","r":["painting"],"e":"« Painting » : en train de peindre.","a":"Cherche la terminaison de l’action en cours.","en":"Grandpa is painting a wall."}
+],
+[
+{"k":"qcm","q":"Écoute. Que font les enfants ?","r":"Ils jouent au football","f":["Ils regardent le football","Ils vont à l’école"],"e":"« They are playing football » : en ce moment.","a":"Écoute le verbe.","en":"They are playing football.","v":"👂"},
+{"k":"qcm","q":"Comment demander « Sais-tu faire du vélo ? » ?","r":"Can you ride a bike?","f":["Do you can ride a bike?","Are you ride a bike?"],"e":"La question avec « can » : on le met en premier.","a":"Pas besoin de « do » avec « can »."},
+{"k":"vf","q":"Écoute. Elle ne sait pas faire du ski.","r":true,"e":"« She can’t ski » : elle ne sait pas skier.","a":"Écoute « can’t ».","en":"She can't ski.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Sais-tu jouer du piano ? »","r":["Can","you","play","the","piano?"],"e":"Can + sujet + verbe ?","a":"La question commence par « Can »."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Can you swim?","Yes, I can."],["Are you reading?","Yes, I am."],["Do you like tea?","No, I don’t."]],"e":"La réponse reprend le premier mot : can, am, do.","a":"Repère le premier mot de chaque question.","en":"Can you swim? Are you reading? Do you like tea?"},
+{"k":"mot","q":"Touche le mot qui exprime la capacité.","p":"My dog can open the door.","r":["can"],"e":"« Can » : peut, sait.","a":"Il précède le verbe.","en":"My dog can open the door."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait le chien ?","r":"Il boit de l’eau","f":["Il mange un os","Il joue dans l’eau"],"e":"« The dog is drinking water » : il boit de l’eau.","a":"« Drink » : boire.","en":"The dog is drinking water.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase veut dire « Sait-il cuisiner ? » ?","r":"Can he cook?","f":["He can cook.","Is he cooking?"],"e":"Question sur un savoir-faire : « Can » en premier.","a":"Il faut à la fois une question et un savoir-faire.","v":"🍳"},
+{"k":"vf","q":"« Can she plays chess? » est correct.","r":false,"e":"Après « can », le verbe reste sans s : « Can she play chess? »","a":"Regarde de près le verbe qui suit.","v":"♟️"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ils sont en train de manger une pomme. »","r":["They","are","eating","an","apple."],"e":"They are + verbe en -ing. Devant « apple », on dit « an ».","a":"Sujet, verbe être, action, puis l’objet.","v":"🍎"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Can you dance?","No, I can’t."],["Is he sleeping?","Yes, he is."],["Are they playing?","Yes, they are."]],"e":"La réponse reprend le verbe et le sujet de la question.","a":"Repère « you », « he » et « they ».","en":"Can you dance? Is he sleeping? Are they playing?"},
+{"k":"mot","q":"Touche les deux mots qui forment l’action en cours.","p":"Look, the cat is jumping!","r":["is","jumping"],"e":"Le présent en -ing a deux morceaux : « is » + « jumping ».","a":"Un seul mot ne suffit pas : pense au verbe être.","en":"Look, the cat is jumping!"}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait la maman ?","r":"Elle prépare le dîner","f":["Elle prend le dîner","Elle lave la voiture"],"e":"« My mum is cooking dinner » : elle cuisine.","a":"« Cook » : cuisiner.","en":"My mum is cooking dinner.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase veut dire « Elle est en train d’écrire » ?","r":"She is writing.","f":["She writes.","She can write."],"e":"En ce moment : « is » + verbe en -ing.","a":"Cherche la forme en -ing."},
+{"k":"vf","q":"« Running » s’écrit avec deux n.","r":true,"e":"« Run » → « running » : on double le n.","a":"Certains verbes courts doublent leur consonne.","en":"running","v":"🏃"},
+{"k":"ordre","q":"Remets dans l’ordre : « Qu’est-ce que tu fais ? »","r":["What","are","you","doing?"],"e":"What + are + you + doing ?","a":"La question commence par « What »."},
+{"k":"tri","q":"Range les verbes.","r":{"On ajoute -ing":["play","read"],"On enlève le e":["dance","write"]},"e":"Play → playing, read → reading ; dance → dancing, write → writing.","a":"Regarde la dernière lettre.","en":"play, dance, read, write"},
+{"k":"mot","q":"Touche les deux verbes en -ing.","p":"Tom is singing and Lucy is drawing.","r":["singing","drawing"],"e":"« Singing » : chanter ; « drawing » : dessiner.","a":"Ils finissent par -ing.","en":"Tom is singing and Lucy is drawing."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait le garçon en ce moment ?","r":"Il range sa chambre","f":["Il dort dans sa chambre","Il range son cartable"],"e":"« He is tidying his room » : il range sa chambre.","a":"« Room » veut dire pièce, chambre.","en":"He is tidying his room.","v":"👂"},
+{"k":"qcm","q":"Complète : « Listen! Somebody is ___ the piano. »","r":"playing","f":["play","plays"],"e":"Après « is », pour une action en cours : verbe en -ing.","a":"Le mot « Listen! » montre que c’est maintenant.","v":"🎹"},
+{"k":"vf","q":"« Make » devient « making » : on enlève le e.","r":true,"e":"Le e final de « make » tombe avant -ing.","a":"Compare les lettres des deux mots.","en":"make, making"},
+{"k":"txt","q":"Complète : « She is ___ a book. » (lire)","r":["reading"],"e":"« Read » + -ing : reading.","a":"Ajoute la terminaison de l’action en cours.","v":"📖"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce que tu es en train d’écouter ? »","r":["Are","you","listening?"],"e":"Dans la question, « are » passe avant « you ».","a":"Le verbe être ouvre la question."},
+{"k":"tri","q":"Comment passe-t-on à la forme en -ing ?","r":{"On double la lettre":["run","swim"],"On ajoute juste -ing":["jump","eat"]},"e":"Running, swimming doublent la consonne ; jumping, eating non.","a":"Regarde la voyelle et la consonne à la fin.","en":"run, jump, swim, eat"}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-il et que ne fait-il pas ?","r":"Il lit, il ne dort pas","f":["Il dort, il ne lit pas","Il lit et il dort"],"e":"« He isn’t sleeping, he’s reading ».","a":"Écoute la partie négative.","en":"He isn't sleeping, he's reading.","v":"👂"},
+{"k":"txt","q":"Complète : « She is ___. » (nager)","r":["swimming"],"e":"« Swim » → « swimming » : on double le m.","a":"Huit lettres, avec deux m.","v":"🏊"},
+{"k":"txt","q":"Complète : « I ___ swim. » (je ne sais pas)","r":["can’t","cannot","can not"],"e":"« Can’t » est la forme courte de « cannot ».","a":"Le mot « can » avec une négation."},
+{"k":"txt","q":"Complète : « They ___ playing. » (être, au présent)","r":["are"],"e":"Avec « they » : « are ».","a":"Trois lettres."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon frère ne sait pas cuisiner. »","r":["My","brother","can’t","cook."],"e":"Sujet + can’t + verbe.","a":"La négation est avant le verbe."},
+{"k":"vf","q":"Écoute. Les enfants sont en train de dormir.","r":false,"e":"« The children are not sleeping » : ils ne dorment pas.","a":"Cherche la négation.","en":"The children are not sleeping."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Peux-tu m’aider ?","f":["Veux-tu jouer ?","Que fais-tu ?"],"e":"« Can you help me? » : peux-tu m’aider ?","a":"« Help » veut dire aider.","en":"Can you help me, please?","v":"👂"},
+{"k":"txt","q":"Complète avec « sit » : « The baby is ___ on the floor. »","v":"👶","r":["sitting"],"e":"« Sit » → « sitting » : on double le t.","a":"Le verbe est court : sa dernière lettre change quelque chose."},
+{"k":"txt","q":"Complète : « ___ you speak English? » (sais-tu)","r":["Can"],"e":"« Can you…? » : sais-tu… ?","a":"C’est le mot qui exprime la capacité, placé en premier.","v":"🗣️"},
+{"k":"txt","q":"Complète : « Take your umbrella! It is ___. » (pleuvoir)","r":["raining"],"e":"« Rain » + -ing : it is raining, il pleut.","a":"C’est maintenant : quelle terminaison faut-il au verbe ?","v":"☔"},
+{"k":"ordre","q":"Remets dans l’ordre : « Les oiseaux ne sont pas en train de chanter. »","r":["The","birds","are","not","singing."],"e":"La négation se place après « are ».","a":"« Not » se glisse entre le verbe être et l’action.","v":"🐦"},
+{"k":"vf","q":"« He can swimming » est correct.","r":false,"e":"Après « can », le verbe reste simple : « He can swim ».","a":"« Can » accepte-t-il la forme en -ing ?"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que Léa sait faire ?","r":"Nager mais pas plonger","f":["Plonger mais pas nager","Nager et plonger"],"e":"« Lea can swim but she can’t dive ».","a":"Écoute « can » puis « can’t ».","en":"Lea can swim but she can't dive.","v":"👂"},
+{"k":"qcm","q":"Écoute. Que se passe-t-il en ce moment ?","r":"Il pleut, donc il lit","f":["Il pleut, donc il court","Il fait beau, donc il lit"],"e":"« It’s raining, so he is reading ».","a":"Écoute la météo puis l’action.","en":"It's raining, so he is reading a book.","v":"👂"},
+{"k":"txt","q":"Complète : « He is ___ a letter. » (écrire)","r":["writing"],"e":"« Write » perd son e : « writing ».","a":"Sept lettres, un seul t.","v":"✍️"},
+{"k":"txt","q":"Complète : « What are you ___? » (faire)","r":["doing"],"e":"« Do » → « doing ».","a":"Cinq lettres, commence par do."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je ne peux pas venir parce que je travaille. »","r":["I","can’t","come","because","I","am","working."],"e":"D’abord la négation, puis « because » et la raison.","a":"« Because » relie les deux idées."},
+{"k":"vf","q":"Écoute. Il parle de son chien qui court dans le jardin.","r":true,"e":"« My dog is running in the garden ».","a":"Écoute l’action et le lieu.","en":"My dog is running in the garden."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait Tom maintenant ?","r":"Il dessine","f":["Il joue au football","Il écrit"],"e":"Tom sait jouer au football, mais là, il dessine : « he is drawing ».","a":"Ne confonds pas ce qu’il sait faire et ce qu’il fait.","en":"Tom can play football, but now he is drawing.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase parle d’une habitude, pas du moment présent ?","r":"She swims on Fridays.","f":["She is swimming now.","Look, she is swimming."],"e":"« On Fridays » : une habitude, au présent simple.","a":"Cherche les mots qui disent « maintenant » ou « regarde ».","v":"🏊"},
+{"k":"txt","q":"Complète : « We are ___ lunch. » (prendre, avec have)","r":["having"],"e":"« Have » → « having » : le e disparaît.","a":"Que devient le e final avant -ing ?","v":"🍽️"},
+{"k":"txt","q":"Complète : « My little brother ___ read yet. » (ne sait pas)","r":["can’t","cannot","can not"],"e":"« Can’t read » : ne sait pas lire. « Yet » : encore.","a":"Il faut la négation du mot qui exprime la capacité.","v":"👶"},
+{"k":"ordre","q":"Remets dans l’ordre : « Où est-ce que vous allez ? »","r":["Where","are","you","going?"],"e":"Where + are + you + going ?","a":"Le mot interrogatif, puis le verbe être, puis le sujet."},
+{"k":"mot","q":"Touche ce que la personne sait faire.","p":"I am cooking but I can also ski.","r":["ski"],"e":"« I can ski » : je sais skier. « Cooking » est l’action en cours.","a":"Cherche le verbe qui suit « can ».","en":"I am cooking but I can also ski.","v":"👨‍🍳"}
+]
+]},
+{"id":"world","titre":"Le monde anglophone","icone":"🌍","lecon":[{"titre":"Les pays","texte":"England (Angleterre), Scotland (Écosse), Wales (pays de Galles), Northern Ireland forment le Royaume-Uni.","exemple":"London is in England."},{"titre":"Les nationalités","texte":"I’m from France. I’m French. Elles prennent une majuscule.","exemple":"English, Irish, American"},{"titre":"Ailleurs","texte":"On parle aussi anglais en Irlande, aux États-Unis, au Canada, en Australie et en Nouvelle-Zélande.","exemple":"G’day! (Australie)"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quelle ville entends-tu ?","r":"Londres","f":["Paris","Rome"],"e":"« London » : Londres, capitale de l’Angleterre.","a":"C’est la ville de Big Ben.","en":"London","v":"👂"},
+{"k":"qcm","q":"Quelle est la capitale du Royaume-Uni ?","r":"London","f":["Dublin","New York"],"e":"London (Londres) est la capitale du Royaume-Uni.","a":"On y voit Buckingham Palace."},
+{"k":"vf","q":"Big Ben se trouve à Londres.","r":true,"e":"Big Ben est la célèbre cloche du palais de Westminster, à Londres.","a":"C’est près de la Tamise.","v":"🕰️"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « anglais ».","r":false,"e":"« French » veut dire français. Anglais : « English ».","a":"Le mot commence comme « français ».","en":"French"},
+{"k":"paires","q":"Relie le pays au français.","r":[["England","Angleterre"],["Scotland","Écosse"],["Wales","pays de Galles"]],"e":"England : Angleterre. Scotland : Écosse. Wales : pays de Galles.","a":"« Scot » ressemble à « écossais ».","en":"England, Scotland, Wales"},
+{"k":"paires","q":"Relie le pays à sa nationalité.","r":[["France","French"],["England","English"],["Ireland","Irish"]],"e":"France → French, England → English, Ireland → Irish.","a":"Les trois finissent presque pareil.","en":"France, French, England, English, Ireland, Irish"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel pays entends-tu ?","r":"l’Irlande","f":["l’Écosse","l’Angleterre"],"e":"« Ireland » : l’Irlande.","a":"Prononce le mot : il ressemble au nom français.","en":"Ireland","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « drapeau » ?","r":"flag","f":["map","coin"],"e":"« Flag » : drapeau. « Map » : carte. « Coin » : pièce.","a":"Écarte la carte et la pièce de monnaie.","v":"🚩"},
+{"k":"vf","q":"Londres se trouve en Angleterre.","r":true,"e":"Londres est la capitale de l’Angleterre et du Royaume-Uni.","a":"Pense au pays où coule la Tamise.","v":"💂"},
+{"k":"paires","q":"Relie l’animal au mot anglais.","r":[["🐨","koala"],["🦘","kangaroo"],["🦫","beaver"]],"e":"Koala et kangaroo vivent en Australie ; le castor (beaver) est un symbole du Canada.","a":"Deux mots ressemblent beaucoup au français.","en":"koala, kangaroo, beaver"},
+{"k":"paires","q":"Relie la nationalité au français.","r":[["Scottish","écossais"],["Welsh","gallois"],["Irish","irlandais"]],"e":"Scottish : écossais. Welsh : gallois. Irish : irlandais.","a":"Cherche le nom du pays caché dans chaque mot.","en":"Scottish, Welsh, Irish"},
+{"k":"mot","q":"Touche le mot qui veut dire « reine ».","p":"The queen lives in a castle.","r":["queen"],"e":"« Queen » : reine. « Castle » : château.","a":"Il désigne une personne, pas un bâtiment.","en":"The queen lives in a castle.","v":"👑"}
+],
+[
+{"k":"qcm","q":"Écoute. D’où vient cet enfant ?","r":"d’Écosse","f":["d’Irlande","d’Angleterre"],"e":"« I’m from Scotland » : je viens d’Écosse.","a":"Le pays est à la fin.","en":"I'm from Scotland.","v":"👂"},
+{"k":"qcm","q":"Quelle est la capitale de l’Irlande ?","r":"Dublin","f":["Edinburgh","Cardiff"],"e":"La capitale de la République d’Irlande est Dublin.","a":"Cardiff et Edinburgh sont au Royaume-Uni.","en":"Edinburgh, Dublin, Cardiff","v":"☘️"},
+{"k":"vf","q":"La monnaie du Royaume-Uni est la livre sterling.","r":true,"e":"On paie en « pounds » (livres sterling).","a":"Ce n’est pas l’euro."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je viens de France. »","r":["I","am","from","France."],"e":"I am from + pays.","a":"« From » précède le pays."},
+{"k":"tri","q":"Range : pays ou nationalité ?","r":{"Pays":["Canada","Australia"],"Nationalité":["Canadian","Australian"]},"e":"Canadian et Australian désignent les habitants.","a":"Les nationalités finissent ici par « n ».","en":"Canada, Canadian, Australia, Australian"},
+{"k":"mot","q":"Touche le mot qui est une nationalité.","p":"My friend Sarah is American.","r":["American"],"e":"« American » : américain(e).","a":"Il est à la fin.","en":"My friend Sarah is American."}
+],
+[
+{"k":"qcm","q":"Écoute. D’où vient cette personne ?","r":"d’Australie","f":["d’Autriche","d’Amérique"],"e":"« I’m from Australia » : je viens d’Australie.","a":"Écoute le nom jusqu’au bout : des pays se ressemblent au début.","en":"Hello! I'm from Australia.","v":"👂"},
+{"k":"qcm","q":"De quelles couleurs est le drapeau du Canada ?","r":"red and white","f":["red and blue","green and white"],"e":"Le drapeau canadien est rouge et blanc, avec une feuille d’érable.","a":"Pense à la couleur de la feuille d’érable en automne, puis au fond clair du drapeau."},
+{"k":"vf","q":"En Australie, on parle anglais.","r":true,"e":"L’anglais est la langue principale de l’Australie.","a":"Souviens-toi des pays anglophones de la leçon.","v":"🦘"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je suis irlandais. »","r":["I","am","Irish."],"e":"I am + nationalité.","a":"La nationalité vient après le verbe être."},
+{"k":"tri","q":"Range : à Londres ou à New York ?","r":{"Londres":["Big Ben","Tower Bridge"],"New York":["Statue of Liberty","Central Park"]},"e":"Big Ben et Tower Bridge sont à Londres ; la statue de la Liberté et Central Park à New York.","a":"Place d’abord les monuments que tu connais le mieux.","en":"Big Ben, Statue of Liberty, Tower Bridge, Central Park"},
+{"k":"mot","q":"Touche le mot qui est une nationalité.","p":"Mr Brown is a Canadian teacher.","r":["Canadian"],"e":"« Canadian » : canadien.","a":"Il dit d’où vient le professeur.","en":"Mr Brown is a Canadian teacher."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle capitale cite-t-on ?","r":"Édimbourg","f":["Cardiff","Dublin"],"e":"« Edinburgh » : Édimbourg, capitale de l’Écosse. On dit « èdinbra ».","a":"Le nom finit par un son proche de « bra ».","en":"Edinburgh is the capital of Scotland.","v":"👂"},
+{"k":"qcm","q":"Quel animal vit en Australie ?","r":"a kangaroo","f":["a polar bear","a tiger"],"e":"Le kangourou est un animal typique d’Australie.","a":"Il saute avec ses grandes pattes.","en":"a tiger, a kangaroo, a polar bear"},
+{"k":"vf","q":"Aux États-Unis, la capitale est New York.","r":false,"e":"La capitale des États-Unis est Washington.","a":"La plus grande ville n’est pas toujours la capitale.","v":"🗽"},
+{"k":"ordre","q":"Remets dans l’ordre : « D’où viens-tu ? »","r":["Where","are","you","from?"],"e":"Where + are + you + from ?","a":"« From » est à la fin."},
+{"k":"paires","q":"Relie le pays à sa capitale.","r":[["England","London"],["Wales","Cardiff"],["Ireland","Dublin"],["Scotland","Edinburgh"]],"e":"England : London. Wales : Cardiff. Ireland : Dublin. Scotland : Edinburgh.","a":"Commence par London.","en":"England, Wales, Ireland, Scotland"},
+{"k":"mot","q":"Touche le nom du pays.","p":"Koalas live in Australia.","r":["Australia"],"e":"« Australia » : l’Australie.","a":"Il commence par une majuscule, à la fin.","en":"Koalas live in Australia."}
+],
+[
+{"k":"qcm","q":"Écoute. De quelle couleur est le bus ?","r":"rouge","f":["jaune","vert"],"e":"« London buses are red » : les bus de Londres sont rouges.","a":"La couleur est le dernier mot.","en":"London buses are red.","v":"👂"},
+{"k":"qcm","q":"Dans quel pays se trouve le Loch Ness ?","r":"Scotland","f":["Wales","Ireland"],"e":"Le Loch Ness est un grand lac d’Écosse.","a":"C’est le pays dont la capitale est Edinburgh.","v":"🏞️"},
+{"k":"vf","q":"Aux États-Unis, on paie avec des livres sterling.","r":false,"e":"Aux États-Unis, la monnaie est le dollar.","a":"La livre sterling est la monnaie du Royaume-Uni.","v":"💵"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ils viennent d’Angleterre. »","r":["They","are","from","England."],"e":"« From » précède le pays.","a":"Sujet, verbe être, provenance."},
+{"k":"paires","q":"Relie la fête à sa date.","r":[["Christmas","25 December"],["Halloween","31 October"],["New Year’s Day","1 January"]],"e":"Christmas : Noël. New Year’s Day : le jour de l’An.","a":"Repère d’abord la fête des sapins.","en":"Christmas, Halloween, New Year's Day"},
+{"k":"tri","q":"Range : pays du Royaume-Uni ou non ?","r":{"Au Royaume-Uni":["Scotland","Wales","England"],"Ailleurs":["Canada","Australia"]},"e":"Le Royaume-Uni réunit l’Angleterre, l’Écosse, le pays de Galles et l’Irlande du Nord.","a":"Pense aux pays voisins sur la même grande île.","en":"Scotland, Canada, Wales, Australia, England"}
+],
+[
+{"k":"qcm","q":"Écoute. De quelle fête parle-t-on ?","r":"Halloween, le 31 octobre","f":["Noël, le 25 décembre","le Nouvel An"],"e":"« Halloween is on the thirty-first of October ».","a":"La fête des citrouilles.","en":"Halloween is on the thirty-first of October.","v":"👂"},
+{"k":"qcm","q":"De quel côté de la route roule-t-on au Royaume-Uni ?","r":"on the left","f":["on the right","in the middle"],"e":"Au Royaume-Uni, on roule à gauche.","a":"C’est le contraire de la France.","en":"on the right, on the left"},
+{"k":"vf","q":"La statue de la Liberté se trouve à New York.","r":true,"e":"Elle est à New York ; la France l’a offerte aux États-Unis.","a":"Elle tient une torche."},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle est canadienne. »","r":["She","is","Canadian."],"e":"Sujet + is + nationalité.","a":"La nationalité vient après « is »."},
+{"k":"tri","q":"Range les éléments.","r":{"Royaume-Uni":["Big Ben","Cardiff"],"États-Unis":["New York","Washington"]},"e":"Big Ben et Cardiff sont au Royaume-Uni ; New York et Washington aux États-Unis.","a":"Cardiff est la capitale du pays de Galles.","en":"Big Ben, New York, Cardiff, Washington"},
+{"k":"paires","q":"Relie le pays à son emblème.","r":[["Ireland","☘️ shamrock"],["Canada","🍁 maple leaf"],["England","🌹 rose"]],"e":"Le trèfle pour l’Irlande, la feuille d’érable pour le Canada, la rose pour l’Angleterre.","a":"La feuille d’érable est sur le drapeau canadien.","en":"shamrock, maple leaf, rose"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelles sont les couleurs de ce drapeau ?","r":"rouge, blanc et bleu","f":["rouge, jaune et bleu","vert, blanc et rouge"],"e":"« The Union Jack is red, white and blue ».","a":"Trois couleurs sont citées : écoute jusqu’au bout.","en":"The Union Jack is red, white and blue.","v":"👂"},
+{"k":"qcm","q":"Quel animal est un symbole de la Nouvelle-Zélande ?","r":"the kiwi","f":["the panda","the camel"],"e":"Le kiwi est un oiseau de Nouvelle-Zélande qui ne vole pas.","a":"Cet animal ne vit à l’état sauvage que dans ce pays.","en":"the panda, the kiwi, the camel","v":"🇳🇿"},
+{"k":"vf","q":"Écoute. On dit que Noël tombe en été en Australie.","r":true,"e":"En Australie, les saisons sont inversées : Noël est en été.","a":"« Summer » : été. « Winter » : hiver.","en":"In Australia, Christmas is in summer.","v":"👂"},
+{"k":"txt","q":"Complète : « Paris is in France and London is in ___. »","r":["England","the UK","the United Kingdom","UK","Britain","Great Britain"],"e":"London est en Angleterre, au Royaume-Uni.","a":"Pense au pays dont la rose est l’emblème.","v":"🌹"},
+{"k":"ordre","q":"Remets dans l’ordre : « Quelle est ta nationalité ? »","r":["What","is","your","nationality?"],"e":"What is + your + nom ?","a":"En tête de question, place le mot qui veut dire « quel »."},
+{"k":"paires","q":"Relie le pays à son emblème.","r":[["Scotland","the thistle"],["Wales","the daffodil"],["Ireland","the shamrock"]],"e":"Le chardon (thistle) pour l’Écosse, la jonquille (daffodil) pour le pays de Galles, le trèfle pour l’Irlande.","a":"Cherche d’abord le trèfle que tu connais déjà.","en":"thistle, daffodil, shamrock"}
+],
+[
+{"k":"qcm","q":"Écoute. Quand fête-t-on Boxing Day ?","r":"le 26 décembre","f":["le 25 décembre","le 1er janvier"],"e":"« Boxing Day is the day after Christmas » : le 26 décembre.","a":"« After » veut dire après.","en":"Boxing Day is the day after Christmas.","v":"👂"},
+{"k":"txt","q":"Écris « Londres » en anglais.","r":["London"],"e":"« London » : L majuscule.","a":"Six lettres, commence par L."},
+{"k":"txt","q":"Complète : « I am ___. » (français)","r":["French"],"e":"Les nationalités prennent une majuscule.","a":"Commence par F.","v":"🗼"},
+{"k":"qcm","q":"Quelle ville est la capitale du Canada ?","r":"Ottawa","f":["Toronto","Montreal"],"e":"La capitale du Canada est Ottawa.","a":"Ce n’est pas la plus grande ville.","en":"Toronto, Ottawa, Montreal","v":"🍁"},
+{"k":"vf","q":"Écoute. Il dit venir du pays de Galles.","r":true,"e":"« I’m from Wales » : du pays de Galles.","a":"Le pays dont Cardiff est la capitale.","en":"I'm from Wales.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Londres est au bord de la Tamise. »","r":["London","is","on","the","River","Thames."],"e":"La Tamise se dit « the River Thames ».","a":"La ville vient en premier."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle fête américaine est décrite ?","r":"Thanksgiving","f":["Halloween","Easter"],"e":"Thanksgiving se fête en novembre aux États-Unis, souvent avec une dinde.","a":"« Turkey » veut dire dinde.","en":"In November, American families eat turkey together.","v":"👂"},
+{"k":"qcm","q":"Dans quel pays se trouve l’Opéra de Sydney ?","r":"Australia","f":["Canada","New Zealand"],"e":"Sydney est la plus grande ville d’Australie.","a":"Ce pays occupe presque tout un continent.","v":"🎭"},
+{"k":"txt","q":"Écris « Écosse » en anglais.","r":["Scotland"],"e":"« Scotland » : l’Écosse.","a":"C’est le pays au nord de l’Angleterre, dont la capitale est Edinburgh.","v":"🏞️"},
+{"k":"txt","q":"Complète : « She is from Ireland. She is ___. »","r":["Irish"],"e":"Ireland → Irish.","a":"Il faut le mot de nationalité, avec une majuscule.","v":"☘️"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il habite au Canada. »","r":["He","lives","in","Canada."],"e":"He + lives (avec s) + in + pays.","a":"« In » précède le nom du pays."},
+{"k":"vf","q":"Le français est l’une des langues officielles du Canada.","r":true,"e":"Le Canada a deux langues officielles : l’anglais et le français.","a":"Pense à la région du Québec.","v":"🍁"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel pays est décrit ?","r":"l’Australie","f":["le Canada","l’Écosse"],"e":"Kangourous et capitale Canberra : c’est l’Australie.","a":"Pense à l’animal cité.","en":"This country has got kangaroos. Its capital is Canberra.","v":"👂"},
+{"k":"qcm","q":"Quelle est la capitale de la Nouvelle-Zélande ?","r":"Wellington","f":["Auckland","Sydney"],"e":"La capitale de la Nouvelle-Zélande est Wellington.","a":"Ce n’est pas la plus grande ville du pays.","en":"Auckland, Wellington, Sydney","v":"🥝"},
+{"k":"txt","q":"Écris « anglais » (nationalité) en anglais.","r":["English"],"e":"« English » : majuscule obligatoire.","a":"Commence par E.","v":"🌹"},
+{"k":"txt","q":"Complète : « Where are you ___? » (d’où)","r":["from"],"e":"« From » marque la provenance.","a":"Quatre lettres, commence par f."},
+{"k":"ordre","q":"Remets dans l’ordre : « Le drapeau s’appelle l’Union Jack. »","r":["The","flag","is","called","the","Union Jack."],"e":"Le drapeau du Royaume-Uni s’appelle l’Union Jack. « Called » : appelé.","a":"Commence par « le drapeau »."},
+{"k":"vf","q":"Écoute. On parle d’une école où les élèves portent un uniforme.","r":true,"e":"« Many British pupils wear a school uniform » : beaucoup portent un uniforme.","a":"« Uniform » ressemble au français.","en":"Many British pupils wear a school uniform."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel monument est décrit ?","r":"la statue de la Liberté","f":["Big Ben","Tower Bridge"],"e":"Une dame avec une torche, à New York : la statue de la Liberté.","a":"« Torch » veut dire torche, flambeau.","en":"She is very tall, she holds a torch and she is in New York.","v":"👂"},
+{"k":"qcm","q":"Quelle mer sépare la France de l’Angleterre ?","r":"the English Channel","f":["the Red Sea","the Black Sea"],"e":"La Manche se dit « the English Channel ».","a":"C’est un bras de mer étroit, qu’un tunnel permet de traverser.","v":"⛴️"},
+{"k":"txt","q":"Écris « Irlande » en anglais.","r":["Ireland"],"e":"« Ireland » : l’Irlande.","a":"En anglais, « land » veut dire pays.","v":"🗺️"},
+{"k":"txt","q":"Complète : « He comes from the USA. He is ___. »","r":["American"],"e":"USA → American.","a":"Le mot vient du nom du continent.","v":"🗽"},
+{"k":"ordre","q":"Remets dans l’ordre : « Quelle est la capitale de l’Écosse ? »","r":["What","is","the","capital","of","Scotland?"],"e":"What is the capital of + pays ?","a":"« Of » relie la capitale à son pays."},
+{"k":"vf","q":"La fête de la Saint-Patrick a lieu le 17 mars.","r":true,"e":"Le 17 mars, l’Irlande fête saint Patrick ; on s’habille souvent en vert.","a":"C’est la grande fête irlandaise, célébrée en mars.","v":"💚"}
+]
+]},
+{"id":"grammar","titre":"Grammaire : le défi","icone":"🧠","lecon":[{"titre":"Mots pour questionner","texte":"What (quoi), Who (qui), Where (où), When (quand), Why (pourquoi), How (comment).","exemple":"Where do you live?"},{"titre":"Don’t et doesn’t","texte":"Négation au présent : « don’t » avec I, you, we, they ; « doesn’t » avec he, she, it. Le verbe n’a plus de s.","exemple":"He doesn’t like tea."},{"titre":"Some, any, was, were","texte":"Some dans les affirmations, any dans les questions et négations. Passé de « be » : was, were.","exemple":"I was at home. We were happy."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Où ?","f":["Quand ?","Qui ?"],"e":"« Where » veut dire où.","a":"La réponse sera un lieu.","en":"Where?","v":"👂"},
+{"k":"qcm","q":"Que veut dire « Who » ?","r":"qui","f":["où","quand"],"e":"« Who » : qui. Ne confonds pas avec « where » (où).","a":"C’est pour demander une personne.","en":"Who?"},
+{"k":"vf","q":"« Why » veut dire pourquoi.","r":true,"e":"Oui : « why » demande la raison. Réponse : « because ».","a":"On y répond avec « parce que ».","en":"Why?"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « quand ».","r":true,"e":"« When » veut dire quand.","a":"La réponse serait une date ou une heure.","en":"When?"},
+{"k":"paires","q":"Relie le mot au français.","r":[["what","quoi"],["where","où"],["when","quand"]],"e":"What : quoi. Where : où. When : quand.","a":"Les trois commencent par « wh ».","en":"what, where, when"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Where?","In the garden."],["Who?","My sister."],["When?","On Monday."]],"e":"Where : lieu. Who : personne. When : moment.","a":"Commence par la personne.","en":"Where? Who? When?"}
+],
+[
+{"k":"qcm","q":"Comment dit-on « quoi » ?","r":"what","f":["who","when"],"e":"« What » : quoi. « Who » : qui. « When » : quand.","a":"Écarte le mot des personnes et celui du temps.","v":"❓"},
+{"k":"qcm","q":"Écoute. Quel mot entends-tu ?","r":"comment","f":["pourquoi","où"],"e":"« How » : comment.","a":"Pense à la question « How are you? ».","en":"How?","v":"👂"},
+{"k":"vf","q":"« Where » sert à demander un lieu.","r":true,"e":"« Where » : où.","a":"Imagine la réponse à « Where is my bag? ».","en":"Where is my bag?","v":"🎒"},
+{"k":"paires","q":"Relie le mot au français.","r":[["who","qui"],["why","pourquoi"],["how","comment"]],"e":"Who : qui. Why : pourquoi. How : comment.","a":"Repère d’abord celui que l’on dit dans « How are you? ».","en":"who, why, how"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["What is it?","It’s a pencil."],["Where is it?","On the chair."],["Who is it?","It’s my dad."]],"e":"What : une chose. Where : un lieu. Who : une personne.","a":"Trie les réponses : objet, lieu, personne.","en":"What is it? Where is it? Who is it?"},
+{"k":"mot","q":"Touche le mot qui veut dire « quand ».","p":"When is your birthday?","r":["When"],"e":"« When » : quand.","a":"C’est le mot qui ouvre la question.","en":"When is your birthday?","v":"🎂"}
+],
+[
+{"k":"qcm","q":"Complète : « I ___ like fish. » (je n’aime pas)","r":"don’t","f":["doesn’t","not"],"e":"Avec « I » : « don’t ».","a":"Doesn’t est réservé à he, she, it.","v":"🐟"},
+{"k":"qcm","q":"Écoute. Aime-t-elle le lait ?","r":"Non","f":["Oui","On ne sait pas"],"e":"« She doesn’t like milk » : elle n’aime pas le lait.","a":"Écoute la négation.","en":"She doesn't like milk.","v":"👂"},
+{"k":"vf","q":"« He doesn’t plays » est correct.","r":false,"e":"Après « doesn’t », le verbe reste sans s : « He doesn’t play ».","a":"Le s est déjà dans « doesn’t »."},
+{"k":"ordre","q":"Remets dans l’ordre : « Nous ne jouons pas. »","r":["We","don’t","play."],"e":"Sujet + don’t + verbe.","a":"La négation vient avant le verbe."},
+{"k":"tri","q":"Range selon la négation.","r":{"don’t":["I","they"],"doesn’t":["he","she"]},"e":"« Doesn’t » avec he, she, it.","a":"Pense à la troisième personne du singulier.","en":"I, he, they, she"},
+{"k":"mot","q":"Touche le mot qui veut dire « ne… pas ».","p":"Tom is not a doctor.","r":["not"],"e":"« Not » : ne… pas.","a":"Il suit « is ».","en":"Tom is not a doctor."}
+],
+[
+{"k":"qcm","q":"Écoute. Aime-t-il les carottes ?","r":"Oui","f":["Non","On ne sait pas"],"e":"« He likes carrots » : il les aime, il n’y a pas de négation.","a":"Cherche si tu entends « doesn’t ».","en":"He likes carrots.","v":"👂"},
+{"k":"qcm","q":"Complète : « She ___ like rain. » (elle n’aime pas)","r":"doesn’t","f":["don’t","isn’t"],"e":"Avec « she » : « doesn’t ».","a":"Regarde quel pronom fait l’action.","v":"🌧️"},
+{"k":"vf","q":"« They don’t smoke » est une phrase négative.","r":true,"e":"« Don’t » indique la négation.","a":"Cherche la marque « n’t ».","en":"They don't smoke.","v":"🚭"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas la soupe. »","r":["I","don’t","like","soup."],"e":"I + don’t + verbe.","a":"La négation se place avant le verbe.","v":"🥣"},
+{"k":"tri","q":"Affirmation ou négation ?","r":{"Affirmation":["I sing","she reads"],"Négation":["I don’t sing","she doesn’t read"]},"e":"« Don’t » et « doesn’t » marquent la négation.","a":"Repère les « n’t ».","en":"I sing, she doesn't read, she reads, I don't sing."},
+{"k":"paires","q":"Relie la phrase à sa négation.","r":[["I like","I don’t like"],["he likes","he doesn’t like"],["we play","we don’t play"]],"e":"I, we : « don’t ». He : « doesn’t », et le s disparaît du verbe.","a":"Garde le même sujet et le même verbe des deux côtés.","en":"I like, he likes, we play"}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Qu’est-ce que tu aimes ?","f":["Qui aimes-tu ?","Où habites-tu ?"],"e":"« What do you like? » : qu’est-ce que tu aimes ?","a":"Le premier mot est « What ».","en":"What do you like?","v":"👂"},
+{"k":"qcm","q":"Complète : « ___ do you live? » (où)","r":"Where","f":["Who","What"],"e":"« Where » : où. « Do you live » : habites-tu.","a":"Cherche le mot du lieu.","v":"🏠"},
+{"k":"vf","q":"Dans « I have got some apples », « some » veut dire « des ».","r":true,"e":"« Some » : des, du, quelques.","a":"Il s’emploie dans les phrases affirmatives.","en":"I have got some apples.","v":"🍎"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce qu’elle aime le thé ? »","r":["Does","she","like","tea?"],"e":"Avec « she », la question commence par « Does ».","a":"Le verbe n’a plus de s après « does »."},
+{"k":"tri","q":"Range les phrases.","r":{"Affirmation":["I have some milk.","We want some bread."],"Négation":["I haven’t got any milk.","We don’t want any."]},"e":"Some dans l’affirmation, any dans la négation.","a":"Cherche « n’t ».","en":"I have some milk. I haven't got any milk. We want some bread. We don't want any."},
+{"k":"mot","q":"Touche le mot utilisé dans la question pour « des ».","p":"Have you got any brothers?","r":["any"],"e":"« Any » : dans les questions et négations.","a":"Il est avant « brothers ».","en":"Have you got any brothers?"}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Qui est ton professeur ?","f":["Où est ton professeur ?","Comment va ton professeur ?"],"e":"« Who » : qui.","a":"Le premier mot décide du sens.","en":"Who is your teacher?","v":"👂"},
+{"k":"qcm","q":"Complète : « ___ you like music? »","r":"Do","f":["Does","Are"],"e":"Avec « you », la question commence par « Do ».","a":"La phrase contient déjà un verbe : « like ».","v":"🎵"},
+{"k":"vf","q":"« I have got some friends » est une phrase correcte.","r":true,"e":"« Some » s’emploie dans les affirmations.","a":"La phrase affirme-t-elle ou nie-t-elle ?","en":"I have got some friends."},
+{"k":"ordre","q":"Remets dans l’ordre : « Il ne boit pas de café. »","r":["He","doesn’t","drink","coffee."],"e":"He + doesn’t + verbe sans s.","a":"La négation précède le verbe.","v":"☕"},
+{"k":"paires","q":"Relie le présent au passé.","r":[["I am","I was"],["you are","you were"],["she is","she was"]],"e":"Am et is donnent « was » ; are donne « were ».","a":"Garde le même pronom des deux côtés.","en":"I am, I was, you are, you were, she is, she was"},
+{"k":"mot","q":"Touche le mot qui montre que l’on parle d’hier.","p":"The weather was nice.","r":["was"],"e":"« Was » est le passé de « is ».","a":"C’est le verbe qui indique le temps.","en":"The weather was nice.","v":"☀️"}
+],
+[
+{"k":"qcm","q":"Écoute. Pourquoi est-il content ?","r":"parce que c’est son anniversaire","f":["parce que c’est Noël","parce qu’il a un chien"],"e":"« Because it’s my birthday » : parce que c’est mon anniversaire.","a":"Écoute après « because ».","en":"I'm happy because it's my birthday.","v":"👂"},
+{"k":"qcm","q":"Complète : « There isn’t ___ milk. »","r":"any","f":["some","a"],"e":"Dans une phrase négative : « any ».","a":"La phrase est-elle négative ?","v":"🥛"},
+{"k":"vf","q":"« Does he likes football? » est correct.","r":false,"e":"Après « does », le verbe n’a pas de s : « Does he like…? »","a":"Le s est déjà dans « does »."},
+{"k":"ordre","q":"Remets dans l’ordre : « Pourquoi es-tu triste ? »","r":["Why","are","you","sad?"],"e":"Why + are + you + adjectif ?","a":"Commence par « Why »."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["How old is he?","He is ten."],["How are you?","I’m fine."],["How much is it?","Two pounds."]],"e":"How old : âge. How are you : santé. How much : prix.","a":"Repère le mot après « How ».","en":"How old is he? How are you? How much is it?"},
+{"k":"mot","q":"Touche le mot interrogatif.","p":"What do you want?","r":["What"],"e":"« What » : quoi, qu’est-ce que.","a":"Il commence par « wh ».","en":"What do you want?"}
+],
+[
+{"k":"qcm","q":"Écoute. Y a-t-il du pain ?","r":"Non","f":["Oui","On ne sait pas"],"e":"« There isn’t any bread » : il n’y a pas de pain.","a":"Écoute le début : y a-t-il une négation ?","en":"There isn't any bread.","v":"👂"},
+{"k":"qcm","q":"Complète : « I would like ___ water, please. »","r":"some","f":["any","an"],"e":"Dans une demande affirmative comme celle-ci : « some water ».","a":"La phrase n’est ni une négation ni une question.","v":"💧"},
+{"k":"vf","q":"« Where does she works? » est correct.","r":false,"e":"Après « does », pas de s : « Where does she work? »","a":"Vérifie le verbe qui suit « does she »."},
+{"k":"txt","q":"Complète : « ___ are you? I’m fine. » (comment)","r":["How"],"e":"« How are you? » : comment vas-tu ?","a":"Quel mot interrogatif sert à prendre des nouvelles ?","v":"👋"},
+{"k":"ordre","q":"Remets dans l’ordre : « Où habite ton oncle ? »","r":["Where","does","your","uncle","live?"],"e":"Where + does + sujet + verbe.","a":"Le mot du lieu ouvre la question."},
+{"k":"tri","q":"Range les mots interrogatifs.","r":{"Une personne":["who"],"Un lieu":["where"],"Un moment":["when","what time"]},"e":"Who : qui. Where : où. When et what time : quand.","a":"Imagine une réponse possible pour chacun.","en":"who, where, when, what time"}
+],
+[
+{"k":"qcm","q":"Écoute. Parle-t-on d’aujourd’hui ou du passé ?","r":"du passé","f":["d’aujourd’hui","de demain"],"e":"« I was at school yesterday » : « was » est le passé.","a":"« Yesterday » veut dire hier.","en":"I was at school yesterday.","v":"👂"},
+{"k":"qcm","q":"Complète : « They ___ at home yesterday. »","r":"were","f":["was","are"],"e":"Avec « they » au passé : « were ».","a":"Plusieurs personnes, au passé.","v":"🏠"},
+{"k":"vf","q":"« I were happy » est correct.","r":false,"e":"Avec « I » : « I was happy ».","a":"« Were » va avec you, we, they."},
+{"k":"ordre","q":"Remets dans l’ordre : « Hier, il était malade. »","r":["Yesterday,","he","was","ill."],"e":"Au passé, avec he : « was ».","a":"Commence par « hier »."},
+{"k":"txt","q":"Complète : « She ___ like cats. » (négation, au présent)","r":["doesn’t","does not"],"e":"« She doesn’t like » : elle n’aime pas.","a":"C’est la forme pour he, she, it.","v":"🐈"},
+{"k":"tri","q":"Range selon le passé.","r":{"was":["I","she"],"were":["we","they"]},"e":"Was avec I, he, she, it ; were avec you, we, they.","a":"Pense au singulier et au pluriel.","en":"I, we, she, they"}
+],
+[
+{"k":"qcm","q":"Écoute. Où était la maman hier ?","r":"au travail","f":["à la maison","au marché"],"e":"« My mum was at work » : elle était au travail.","a":"Le lieu vient après « was at ».","en":"Yesterday my mum was at work.","v":"👂"},
+{"k":"txt","q":"Complète : « We ___ in Spain last summer. » (être, passé)","r":["were"],"e":"Avec « we » au passé : « were ».","a":"Le sujet désigne plusieurs personnes.","v":"🇪🇸"},
+{"k":"txt","q":"Complète : « ___ do you go to school? By bus. » (comment)","r":["How"],"e":"« How » : comment. « By bus » : en bus.","a":"La réponse indique un moyen de transport.","v":"🚌"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"She doesn’t eat fish.","f":["She doesn’t eats fish.","She don’t eat fish."],"e":"She + doesn’t + verbe sans s.","a":"Vérifie la négation, puis la fin du verbe.","v":"🐟"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce que tu as des sœurs ? »","r":["Have","you","got","any","sisters?"],"e":"Dans une question : « any ».","a":"Le verbe « avoir » est en deux morceaux, séparés par le sujet."},
+{"k":"vf","q":"« We was very tired » est correct.","r":false,"e":"Avec « we » : « We were very tired ».","a":"« Was » peut-il accompagner plusieurs personnes ?"}
+],
+[
+{"k":"qcm","q":"Écoute. Où étaient-ils hier ?","r":"à la plage","f":["au parc","à la maison"],"e":"« We were at the beach yesterday » : à la plage.","a":"Le lieu est au milieu de la phrase.","en":"We were at the beach yesterday.","v":"👂"},
+{"k":"qcm","q":"Quelle question est correcte ?","r":"Where were you yesterday?","f":["Where you were yesterday?","Where was you yesterday?"],"e":"Avec « you » au passé : « were », placé avant « you ».","a":"Le verbe doit passer avant le sujet."},
+{"k":"txt","q":"Complète : « I ___ tired last night. » (être, passé)","r":["was"],"e":"« Was » : passé de « am ».","a":"Trois lettres, commence par w.","v":"😴"},
+{"k":"txt","q":"Complète : « ___ is your teacher? » (qui)","r":["Who"],"e":"« Who » : qui.","a":"Trois lettres, commence par Wh.","v":"🧑‍🏫"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce que tu étais à l’école lundi ? »","r":["Were","you","at","school","on","Monday?"],"e":"Question au passé : « Were » en premier.","a":"Le verbe ouvre la question."},
+{"k":"vf","q":"Écoute. Il n’y avait pas d’élèves dans la classe.","r":true,"e":"« There weren’t any pupils » : il n’y avait aucun élève.","a":"Écoute « weren’t » puis « any ».","en":"There weren't any pupils in the classroom."}
+],
+[
+{"k":"qcm","q":"Écoute. Pourquoi était-il à l’intérieur ?","r":"parce qu’il pleuvait","f":["parce qu’il était malade","parce qu’il faisait nuit"],"e":"« Because it was raining » : parce qu’il pleuvait.","a":"Écoute ce qui suit « because ».","en":"He was inside because it was raining.","v":"👂"},
+{"k":"txt","q":"Complète : « ___ were you late? Because of the rain. » (pourquoi)","r":["Why"],"e":"« Why » : pourquoi. On répond avec « because ».","a":"La réponse donne une raison avec « Because » : que demandait-on ?","v":"🌧️"},
+{"k":"txt","q":"Complète : « There aren’t ___ biscuits. » (pas de)","r":["any"],"e":"Dans une phrase négative : « any ».","a":"Choisis le mot des négations et des questions.","v":"🍪"},
+{"k":"txt","q":"Complète : « ___ your brother play chess? » (présent)","r":["Does"],"e":"« Your brother » = he, donc « Does ».","a":"Quel petit mot pose la question avec « he » ?","v":"♟️"},
+{"k":"ordre","q":"Remets dans l’ordre : « Pourquoi n’aimes-tu pas l’hiver ? »","r":["Why","don’t","you","like","winter?"],"e":"Why + don’t + you + verbe.","a":"La négation se place avant le sujet dans cette question.","v":"❄️"},
+{"k":"vf","q":"« Were they at home? » est une question au passé.","r":true,"e":"« Were » est le passé de « are ».","a":"Observe le verbe placé au début.","en":"Were they at home?","v":"🏠"}
+]
+]}
+]}

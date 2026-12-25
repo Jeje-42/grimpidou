@@ -1,0 +1,590 @@
+{"classe":"tous","matiere":"italien","sections":[
+{"id":"bonjour","titre":"Ciao ! Dire bonjour","icone":"👋","lecon":[{"titre":"Dire bonjour","texte":"« Ciao » veut dire salut, pour arriver ou pour partir. Avec un adulte, on dit « buongiorno ».","exemple":"Buongiorno, maestra ! = Bonjour, maîtresse !"},{"titre":"Être poli","texte":"« Grazie » veut dire merci et « prego » veut dire de rien. « Per favore » veut dire s'il te plaît.","exemple":"Un gelato, per favore. = Une glace, s'il te plaît."},{"titre":"Se présenter","texte":"« Mi chiamo » sert à dire son prénom. On entend « mi kiamo », car « ch » se prononce « k ».","exemple":"Mi chiamo Luca. = Je m'appelle Luca."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"ciao","r":"Salut","f":["Merci","Pardon"],"a":"Il se prononce comme un mot qu'on entend parfois en France : « tchao ».","e":"« Ciao » veut dire salut. On le prononce « tchao », comme on l'entend parfois en français."},
+{"k":"qcm","q":"Écoute. Que veut dire ce petit mot ?","v":"👂","en":"sì","r":"Oui","f":["Non","Merci"],"a":"Il ressemble à un petit mot français : « si ».","e":"« Sì » veut dire oui. Il ressemble au « si » qu'on dit en français pour répondre oui."},
+{"k":"vf","q":"Écoute. Ce mot veut dire « non ».","en":"no","r":true,"a":"Écoute bien : il ressemble beaucoup au français.","e":"« No » veut dire non. C'est presque le même mot qu'en français."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"grazie","r":"Merci","f":["Bonjour","Au revoir"],"a":"Le début du mot ressemble à « grâce ».","e":"« Grazie » veut dire merci. Pense à « grâce à toi »."},
+{"k":"qcm","q":"Écoute. Touche le mot que tu entends.","en":"buongiorno","r":"buongiorno","f":["buonanotte","grazie"],"a":"Écoute la fin du mot : « djor-no ».","e":"« Buongiorno » veut dire bonjour. « Buon » = bon et « giorno » = jour."},
+{"k":"paires","q":"Associe chaque mot italien à son sens.","en":"ciao, sì, grazie","r":[["ciao","salut"],["sì","oui"],["grazie","merci"]],"a":"Touche Écouter et répète chaque mot dans ta tête.","e":"Ciao = salut, sì = oui, grazie = merci. Trois mots très utiles !"}
+],
+[
+{"k":"qcm","q":"Tu retrouves ton copain italien au parc. Que lui dis-tu pour dire « salut » ?","v":"🌳","r":"Ciao","f":["Prego","Scusa"],"a":"C'est le mot qu'on utilise entre amis, à l'arrivée comme au départ.","e":"Entre copains, on se salue avec « ciao »."},
+{"k":"paires","q":"Associe chaque image au mot italien.","v":"💬","r":[["👍","sì"],["👎","no"],["👋","ciao"]],"a":"Un pouce levé veut dire qu'on est d'accord.","e":"Sì = oui, no = non, ciao = salut."},
+{"k":"vf","q":"Écoute. C'est le mot qu'on dit pour remercier.","en":"grazie","r":true,"a":"Répète le mot, puis repense à la carte « Être poli ».","e":"Oui, « grazie » veut dire merci."},
+{"k":"qcm","q":"Écoute. Quand dit-on ce mot ?","en":"buonasera","r":"Le soir","f":["Au réveil","Pour s'excuser"],"a":"Une partie de ce mot ressemble à un moment de la journée en français.","e":"« Buonasera » veut dire bonsoir."},
+{"k":"qcm","q":"Ton voisin te tend ta gomme. Quel mot italien dis-tu ?","v":"🤝","r":"grazie","f":["buonanotte","arrivederci"],"a":"Il vient de te rendre un service.","e":"Pour remercier, on dit « grazie »."},
+{"k":"tri","q":"On répond « oui » ou « non » ? Range les images et les mots.","r":{"Oui":["sì","✅"],"Non":["no","❌"]},"a":"Une coche verte veut dire qu'on accepte.","e":"« Sì » va avec la coche, « no » avec la croix."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"arrivederci","r":"Au revoir","f":["Bonjour","S'il te plaît"],"a":"Au milieu du mot, on entend « veder » : cela ressemble à « voir ».","e":"« Arrivederci » veut dire au revoir. Dedans, il y a « rivedere » : revoir."},
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","v":"👂","en":"per favore","r":"S'il te plaît","f":["De rien","À demain"],"a":"Le deuxième mot ressemble à « faveur ».","e":"« Per favore » veut dire s'il te plaît. « Favore » ressemble à « faveur »."},
+{"k":"qcm","q":"Écoute. Quand dit-on ce mot ?","en":"buonanotte","r":"Avant d'aller dormir","f":["En arrivant à l'école le matin","Pour remercier"],"a":"Cherche le morceau « notte » : il ressemble à un mot français.","e":"« Buonanotte » veut dire bonne nuit. « Notte » ressemble à « nocturne »."},
+{"k":"vf","q":"Écoute. Ce mot sert à dire merci.","en":"scusa","r":false,"a":"Pense au mot français « excuse ».","e":"« Scusa » veut dire pardon, excuse-moi. Merci se dit « grazie »."},
+{"k":"paires","q":"Associe chaque mot italien à son sens.","en":"buongiorno, buonanotte, arrivederci, scusa","r":[["buongiorno","bonjour"],["buonanotte","bonne nuit"],["arrivederci","au revoir"],["scusa","pardon"]],"a":"« Scusa » ressemble à « excuse ».","e":"« Giorno » c'est le jour, « notte » c'est la nuit."},
+{"k":"tri","q":"On le dit en arrivant ou en partant ?","en":"buongiorno, arrivederci, a domani, piacere","r":{"J'arrive":["buongiorno","piacere"],"Je pars":["arrivederci","a domani"]},"a":"« Domani » veut dire demain ; « piacere » se dit quand on rencontre quelqu'un.","e":"Buongiorno = bonjour, piacere = enchanté. Arrivederci = au revoir, a domani = à demain."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","v":"👂","en":"a presto","r":"À bientôt","f":["De rien","Bonne nuit"],"a":"On la dit au moment de se quitter, quand on compte se revoir vite.","e":"« A presto » veut dire à bientôt."},
+{"k":"paires","q":"Associe chaque mot au bon moment.","en":"buongiorno, buonasera, buonanotte","r":[["buongiorno","🌅"],["buonasera","🌆"],["buonanotte","🛏️"]],"a":"« Giorno » c'est le jour, « notte » c'est la nuit.","e":"Buongiorno le jour, buonasera le soir, buonanotte au coucher."},
+{"k":"qcm","q":"Tu bouscules un camarade sans le faire exprès. Que dis-tu ?","v":"😯","r":"Scusa","f":["Prego","Ciao"],"a":"Tu veux demander pardon.","e":"Pour s'excuser auprès d'un copain, on dit « scusa »."},
+{"k":"vf","q":"« A presto » sert à dire bonjour en arrivant.","en":"a presto","r":false,"a":"Demande-toi ce que veut dire « presto ».","e":"« A presto » veut dire à bientôt : on le dit en partant."},
+{"k":"qcm","q":"Tu demandes un verre à table. Quels mots ajoutes-tu pour être poli ?","v":"🍽️","r":"per favore","f":["a domani","buonanotte"],"a":"En français, tu ajouterais « s'il te plaît ».","e":"« Per favore » veut dire s'il te plaît."},
+{"k":"tri","q":"On arrive ou on s'en va ?","en":"a presto, piacere, buonanotte, buongiorno","r":{"J'arrive":["piacere","buongiorno"],"Je pars":["a presto","buonanotte"]},"a":"On dit « enchanté » quand on rencontre quelqu'un.","e":"Piacere et buongiorno accueillent ; a presto et buonanotte terminent."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","v":"👂","en":"Come ti chiami?","r":"Comment tu t'appelles ?","f":["Quel âge as-tu ?","Où habites-tu ?"],"a":"Tu entends « kiami » : on parle d'appeler.","e":"« Come ti chiami? » veut dire comment tu t'appelles ? « Come » = comment."},
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","v":"👂","en":"Come stai?","r":"Comment vas-tu ?","f":["Comment tu t'appelles ?","Qui est-ce ?"],"a":"La question est très courte et commence par « comment ».","e":"« Come stai? » veut dire comment vas-tu ? On peut répondre « bene », bien."},
+{"k":"vf","q":"Écoute. La personne dit qu'elle va bien.","en":"Sto bene, grazie.","r":true,"a":"« Bene » ressemble à un mot français.","e":"« Sto bene, grazie » veut dire je vais bien, merci. « Bene » = bien."},
+{"k":"qcm","q":"Écoute. Quel est le prénom de cet enfant ?","en":"Ciao, mi chiamo Marco.","r":"Marco","f":["Matteo","Paolo"],"a":"Le prénom arrive à la fin de la phrase.","e":"« Mi chiamo Marco » veut dire je m'appelle Marco."},
+{"k":"paires","q":"Associe la question ou la réponse à son sens.","en":"Come stai? Molto bene. Mi chiamo Sara. Prego.","r":[["Come stai?","Comment vas-tu ?"],["Molto bene.","Très bien."],["Mi chiamo Sara.","Je m'appelle Sara."],["Prego.","De rien."]],"a":"Commence par la phrase qui contient un prénom.","e":"« Molto » veut dire très, « prego » veut dire de rien."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot, quand il répond à « grazie » ?","v":"👂","en":"prego","r":"De rien","f":["Pardon","Bonne nuit"],"a":"C'est la réponse polie à quelqu'un qui te remercie.","e":"« Prego » veut dire de rien. Après « grazie », on répond « prego »."}
+],
+[
+{"k":"qcm","q":"Écoute. Comment va cet enfant ?","en":"Sto male.","r":"Il va mal","f":["Il va très bien","Il a sept ans"],"a":"Le dernier mot ressemble à un petit mot français qui n'est pas joyeux.","e":"« Sto male » veut dire je vais mal. « Male » = mal."},
+{"k":"paires","q":"Associe chaque visage à la réponse.","en":"Molto bene! Così così. Sto male.","r":[["😄","Molto bene!"],["😐","Così così."],["🤒","Sto male."]],"a":"« Bene » c'est bien ; « male » c'est le contraire.","e":"Molto bene = très bien, così così = comme ci comme ça, sto male = je vais mal."},
+{"k":"qcm","q":"On te dit « grazie ». Que réponds-tu ?","v":"🎁","r":"Prego","f":["Scusa","Sì"],"a":"Cherche la façon italienne de dire « de rien ».","e":"Après « grazie », on répond « prego »."},
+{"k":"vf","q":"« Così così » veut dire qu'on va très bien.","en":"così così","r":false,"a":"Imagine quelqu'un qui balance la main d'un côté puis de l'autre.","e":"« Così così » veut dire comme ci comme ça."},
+{"k":"ordre","q":"Remets en ordre la question : « Comment vas-tu, Anna ? »","r":["Come","stai,","Anna?"],"a":"Le mot qui veut dire « comment » ouvre la question, le prénom la termine.","e":"Come stai, Anna? : « come » = comment, « stai » = tu vas."},
+{"k":"qcm","q":"Écoute. Que veut savoir la personne ?","en":"Ciao! Tu come ti chiami?","r":"Ton prénom","f":["Ton âge","Ta couleur préférée"],"a":"Tu entends « kiami » : repense à la carte « Se présenter ».","e":"« Come ti chiami? » sert à demander le prénom."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « Mi chiamo Giulia » ?","en":"Mi chiamo Giulia.","r":"Je m'appelle Giulia","f":["Voici mon amie Giulia","Bonjour Giulia"],"a":"« Mi » veut dire « me ».","e":"« Mi chiamo » = je m'appelle. « Giulia » se dit « djoulia »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Je m'appelle Luca. »","en":"Mi chiamo Luca.","r":["Mi","chiamo","Luca."],"a":"Comme en français, le prénom vient à la fin.","e":"Mi chiamo Luca : « mi » (me), « chiamo » (j'appelle), puis le prénom."},
+{"k":"txt","q":"Tape en italien le mot qui veut dire « oui ».","r":["sì","si"],"a":"Il a deux lettres et commence par s.","e":"Oui se dit « sì », avec un accent sur le i."},
+{"k":"txt","q":"Tape en italien le mot qui veut dire « salut ».","r":["ciao","salve"],"a":"4 lettres ; on entend « tchao ».","e":"Salut se dit « ciao ». Le « ci » italien se prononce « tchi »."},
+{"k":"mot","q":"Touche le mot qui veut dire « merci ».","p":"Ciao Anna, grazie e arrivederci!","en":"Ciao Anna, grazie e arrivederci!","r":["grazie"],"a":"Il commence par « gr ».","e":"« Grazie » = merci. On le prononce « gra-tsié »."},
+{"k":"vf","q":"« Buonasera » se dit le soir.","en":"buonasera","r":true,"a":"« Sera » fait penser à « soirée ».","e":"Oui : « buonasera » veut dire bonsoir. « Sera » = soir."}
+],
+[
+{"k":"txt","q":"Tape en italien le mot qui veut dire « non ».","r":["no"],"a":"Le mot italien ressemble énormément au français.","e":"Non se dit « no »."},
+{"k":"ordre","q":"Remets en ordre : « Merci, à demain ! »","r":["Grazie,","a","domani!"],"a":"D'abord on remercie, ensuite on parle du prochain rendez-vous.","e":"Grazie, a domani! : merci, à demain !"},
+{"k":"qcm","q":"Lis. Comment va Paolo ?","t":"Anna : « Ciao Paolo, come stai? » Paolo : « Molto bene, grazie! »","en":"Ciao Paolo, come stai? Molto bene, grazie!","r":"Très bien","f":["Mal","Comme ci comme ça"],"a":"Lis la réponse de Paolo, mot après mot.","e":"« Molto bene » veut dire très bien."},
+{"k":"mot","q":"Touche le mot qui veut dire « pardon ».","p":"Scusa Marta, ciao e a presto!","en":"Scusa Marta, ciao e a presto!","r":["Scusa"],"a":"Écarte le prénom et les mots pour saluer.","e":"« Scusa » veut dire pardon."},
+{"k":"paires","q":"Associe la situation à ce que tu dis.","r":[["Je remercie","grazie"],["Je m'excuse","scusa"],["Je vais dormir","buonanotte"],["Je dis de rien","prego"]],"a":"Pense au mot qui contient « notte », la nuit.","e":"Grazie, scusa, buonanotte, prego : chacun a son moment."},
+{"k":"vf","q":"Avec une maîtresse, « buongiorno » est plus poli que « ciao ».","r":true,"a":"Pense à la différence entre « salut » et « bonjour ».","e":"« Ciao » est familier ; avec un adulte, on dit « buongiorno »."}
+],
+[
+{"k":"ordre","q":"Écoute et remets en ordre : « Comment tu t'appelles ? »","en":"Come ti chiami?","r":["Come","ti","chiami?"],"a":"La question commence par « comment ».","e":"Come ti chiami? : « come » (comment), « ti » (te), « chiami » (tu appelles)."},
+{"k":"txt","q":"Tape le mot italien qui veut dire « merci ».","r":["grazie"],"a":"Il commence par « gra » et finit par « zie ».","e":"Merci se dit « grazie ». Le z se prononce « ts »."},
+{"k":"txt","q":"Complète : « Mi ___ Paolo. » (Je m'appelle Paolo.)","r":["chiamo"],"a":"Le mot commence par « ch », qui se prononce « k ».","e":"« Mi chiamo » = je m'appelle. On écrit « chi » mais on entend « ki »."},
+{"k":"qcm","q":"Tu rencontres ta maîtresse italienne le matin. Que dis-tu ?","v":"🏫","r":"Buongiorno","f":["Buonanotte","Prego"],"a":"Tu veux dire bonjour poliment.","e":"Le matin, à un adulte, on dit « buongiorno » (bonjour)."},
+{"k":"qcm","q":"Que répondre à « Come stai? »","en":"Come stai?","r":"Bene, grazie.","f":["Mi chiamo Leo.","Buonanotte."],"a":"On te demande comment tu vas.","e":"« Come stai? » = comment vas-tu ? On répond « Bene, grazie » : bien, merci."},
+{"k":"paires","q":"Associe le français à l'italien.","r":[["s'il te plaît","per favore"],["à demain","a domani"],["excuse-moi","scusa"],["de rien","prego"]],"a":"« Scusa » ressemble au français.","e":"Per favore, a domani, scusa, prego : quatre mots de la politesse."}
+],
+[
+{"k":"txt","q":"Tape en italien : « s'il te plaît ».","r":["per favore","per piacere"],"a":"Il faut deux mots ; repense à la carte « Être poli ».","e":"S'il te plaît se dit « per favore »."},
+{"k":"txt","q":"Tu veux demander pardon à un ami. Tape le mot italien.","v":"🙏","r":["scusa","scusami"],"a":"Tu le dis quand tu bouscules un ami.","e":"Pardon se dit « scusa » à un ami."},
+{"k":"ordre","q":"Remets le dialogue dans l'ordre.","r":["Ciao, come ti chiami?","Mi chiamo Elena.","Piacere, Elena!"],"a":"On pose la question, on répond, puis on dit qu'on est ravi.","e":"Comment tu t'appelles ? Je m'appelle Elena. Enchanté, Elena !"},
+{"k":"mot","q":"Touche les deux mots polis pour remercier et répondre « de rien ».","p":"Grazie, signora! Prego, Marco.","en":"Grazie, signora! Prego, Marco.","r":["Grazie","Prego"],"a":"« Signora » veut dire madame et « Marco » est un prénom.","e":"« Grazie » remercie et « prego » répond de rien."},
+{"k":"qcm","q":"Complète : « ___ stai? » (Comment vas-tu ?)","r":"Come","f":["Ciao","Prego"],"a":"Il te manque le mot qui veut dire « comment ».","e":"« Come stai? » : « come » = comment."},
+{"k":"tri","q":"C'est une question ou une réponse ?","en":"Come stai? Molto bene. Come ti chiami? Mi chiamo Ugo.","r":{"Question":["Come stai?","Come ti chiami?"],"Réponse":["Molto bene.","Mi chiamo Ugo."]},"a":"Regarde la ponctuation à la fin de chaque phrase.","e":"Les questions commencent ici par « come » et ont un point d'interrogation."}
+],
+[
+{"k":"ordre","q":"Écoute et remets le dialogue dans l'ordre.","en":"Ciao! Come stai? Bene, grazie. Arrivederci!","r":["Ciao!","Come stai?","Bene, grazie.","Arrivederci!"],"a":"On commence par saluer et on finit par dire au revoir.","e":"Salut ! Comment vas-tu ? Bien, merci. Au revoir !"},
+{"k":"txt","q":"Tape en italien : « bonjour ».","r":["buongiorno","buon giorno","salve"],"a":"« Bon » (buon) puis « jour » (giorno).","e":"Bonjour se dit « buongiorno »."},
+{"k":"txt","q":"Tape en italien : « au revoir ».","r":["arrivederci","ciao","arrivederla"],"a":"Il commence par « arrive » et finit par « derci ».","e":"Au revoir se dit « arrivederci ». Avec les amis, on dit aussi « ciao »."},
+{"k":"mot","q":"Dans cette phrase, touche le mot qui veut dire « bien ».","p":"Io sto molto bene, grazie.","en":"Io sto molto bene, grazie.","r":["bene"],"a":"Il ressemble à « bénéfique ».","e":"« Bene » = bien. « Molto bene » = très bien."},
+{"k":"qcm","q":"Lis. Que dit Sara ?","t":"Ciao, mi chiamo Sara. Sono francese.","en":"Ciao, mi chiamo Sara. Sono francese.","r":"Elle est française","f":["Elle est italienne","Elle va bien"],"a":"Regarde le dernier mot.","e":"« Sono francese » veut dire je suis française (ou français)."},
+{"k":"tri","q":"Range : salutations ou mots de politesse ?","en":"ciao, buonasera, grazie, per favore, arrivederci, prego","r":{"Saluer":["ciao","buonasera","arrivederci"],"Être poli":["grazie","per favore","prego"]},"a":"Les salutations servent à dire bonjour ou au revoir.","e":"Ciao, buonasera, arrivederci saluent. Grazie (merci), per favore (s'il te plaît), prego (de rien)."}
+],
+[
+{"k":"txt","q":"Tape en italien : « à demain ».","r":["a domani"],"a":"Deux mots : un tout petit, puis le mot qui veut dire « demain ».","e":"À demain se dit « a domani »."},
+{"k":"txt","q":"Complète : « Come ti ___? » (Comment tu t'appelles ?)","r":["chiami"],"a":"Pense à « mi chiamo », mais on s'adresse ici à « tu ».","e":"Je m'appelle = mi chiamo ; tu t'appelles = ti chiami."},
+{"k":"ordre","q":"Remets en ordre : « Bonjour, je m'appelle Nina. »","r":["Buongiorno,","mi","chiamo","Nina."],"a":"Salue d'abord, puis présente-toi.","e":"Buongiorno, mi chiamo Nina."},
+{"k":"qcm","q":"Lis. Qui va mal ?","t":"Luca : « Sto bene. » Sara : « Sto male. » Pietro : « Molto bene! »","en":"Sto bene. Sto male. Molto bene!","r":"Sara","f":["Luca","Pietro"],"a":"Cherche le contraire de « bene ».","e":"Sara dit « sto male » : je vais mal."},
+{"k":"paires","q":"Associe la phrase italienne à la phrase française.","en":"Buona giornata! A presto! E tu? Piacere!","r":[["Buona giornata!","Bonne journée !"],["A presto!","À bientôt !"],["E tu?","Et toi ?"],["Piacere!","Enchanté !"]],"a":"« Giornata » ressemble à « giorno », le jour.","e":"Buona giornata, a presto, e tu, piacere : très utiles pour discuter."},
+{"k":"mot","q":"Touche les deux mots qui veulent dire « très bien ».","p":"Ciao Gino, oggi sto molto bene.","en":"Ciao Gino, oggi sto molto bene.","r":["molto","bene"],"a":"Un mot veut dire « très », l'autre « bien ».","e":"« Molto bene » = très bien."}
+]
+]},
+{"id":"nombres-couleurs","titre":"Nombres et couleurs","icone":"🎨","lecon":[{"titre":"Compter jusqu'à 10","texte":"Uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Beaucoup ressemblent au français.","exemple":"quattro = quatre, sette = sept"},{"titre":"Jusqu'à 20","texte":"De 11 à 16, le nombre finit par « dici ». Pour 17, 18 et 19, « dici » passe devant.","exemple":"undici = 11, diciotto = 18, venti = 20"},{"titre":"Les couleurs","texte":"Rosso c'est rouge, blu c'est bleu, verde c'est vert. Giallo, jaune, se dit « djallo ».","exemple":"nero = noir, bianco = blanc"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","v":"👂","en":"uno","r":"1","f":["2","3"],"a":"Il ressemble au français « un ».","e":"« Uno » = un. Comme le jeu de cartes !"},
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","v":"👂","en":"tre","r":"3","f":["5","8"],"a":"Il ressemble beaucoup au français.","e":"« Tre » = trois. Pense à « trio »."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","v":"👂","en":"rosso","r":"Rouge","f":["Vert","Bleu"],"a":"Il commence comme « rose » ou « roux ».","e":"« Rosso » = rouge. Pense à « roux » et « rousse »."},
+{"k":"vf","q":"Écoute. C'est la couleur bleue.","en":"blu","r":true,"a":"Le mot ressemble au français.","e":"« Blu » = bleu. On le prononce « blou »."},
+{"k":"txt","q":"Écoute et tape le nombre en chiffres.","en":"due","r":["2"],"a":"Il ressemble à « duo ».","e":"« Due » = deux, comme dans un duo."},
+{"k":"paires","q":"Associe le mot italien au chiffre.","en":"uno, due, tre","r":[["uno","1"],["due","2"],["tre","3"]],"a":"Compte avec tes doigts en écoutant.","e":"Uno, due, tre : un, deux, trois."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien de doigts faut-il lever ?","en":"cinque","r":"✋ cinq","f":["✌️ deux","☝️ un"],"a":"On entend « tchinn » au début : à quel nombre français cela ressemble-t-il ?","e":"« Cinque » veut dire cinq : toute la main."},
+{"k":"paires","q":"Associe la couleur italienne au rond.","en":"nero, bianco, rosso","r":[["nero","⚫"],["bianco","⚪"],["rosso","🔴"]],"a":"« Rosso » fait penser à « roux ».","e":"Nero = noir, bianco = blanc, rosso = rouge."},
+{"k":"qcm","q":"Compte les étoiles. Quel mot italien convient ?","v":"⭐⭐","r":"due","f":["tre","uno"],"a":"Compte-les, puis récite uno, due, tre.","e":"Il y a deux étoiles : « due »."},
+{"k":"vf","q":"Écoute. C'est la couleur verte.","en":"verde","r":true,"a":"Pense à la « verdure ».","e":"Oui, « verde » veut dire vert."},
+{"k":"qcm","q":"De quelle couleur est ce cœur, en italien ?","v":"💙","r":"blu","f":["giallo","rosso"],"a":"Le mot italien ressemble beaucoup au nom français de cette couleur.","e":"Ce cœur est bleu : « blu »."},
+{"k":"tri","q":"Range : nombre ou couleur ?","en":"uno, giallo, tre, nero","r":{"Nombre":["uno","tre"],"Couleur":["giallo","nero"]},"a":"Récite les nombres italiens à partir de un.","e":"Uno et tre sont des nombres ; giallo et nero sont des couleurs."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","v":"👂","en":"quattro","r":"4","f":["14","6"],"a":"Il commence comme en français.","e":"« Quattro » = quatre. On prononce « kouat-tro »."},
+{"k":"txt","q":"Écoute et tape le nombre en chiffres.","en":"cinque","r":["5"],"a":"Il commence comme « cinq ».","e":"« Cinque » = cinq. On prononce « tchinn-koué »."},
+{"k":"qcm","q":"Écoute. Quelle couleur entends-tu ?","v":"👂","en":"verde","r":"Vert","f":["Noir","Jaune"],"a":"Pense à la « verdure ».","e":"« Verde » = vert, comme la verdure."},
+{"k":"qcm","q":"Écoute. Touche le mot que tu entends.","en":"giallo","r":"giallo","f":["bianco","verde"],"a":"Le mot commence par le son « dj ».","e":"« Giallo » = jaune. « Gi » se prononce « dj »."},
+{"k":"vf","q":"Écoute. Ce nombre est 7.","en":"sei","r":false,"a":"Écoute bien : y a-t-il un « t » dans ce mot ?","e":"« Sei » = six. Sept se dit « sette »."},
+{"k":"paires","q":"Associe le mot italien à la couleur.","en":"rosso, blu, giallo, verde","r":[["rosso","🔴"],["blu","🔵"],["giallo","🟡"],["verde","🟢"]],"a":"Écoute les quatre mots avant de choisir.","e":"Rosso = rouge, blu = bleu, giallo = jaune, verde = vert."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","v":"👂","en":"nove","r":"9","f":["6","19"],"a":"Le mot ressemble au français.","e":"« Nove » veut dire neuf."},
+{"k":"paires","q":"Associe le mot italien au chiffre.","en":"quattro, sei, sette","r":[["quattro","4"],["sei","6"],["sette","7"]],"a":"Compte de uno à sette pour les retrouver.","e":"Quattro 4, sei 6, sette 7."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","en":"arancione","r":"Orange","f":["Violet","Gris"],"a":"Le mot fait penser à un fruit.","e":"« Arancione » veut dire orange, comme le fruit « arancia »."},
+{"k":"vf","q":"« Sette » est plus grand que « cinque ».","en":"sette, cinque","r":true,"a":"Écris chaque mot en chiffre avant de comparer.","e":"Sette = 7 et cinque = 5 : 7 est plus grand."},
+{"k":"qcm","q":"De quelle couleur est ce cercle, en italien ?","v":"🟠","r":"arancione","f":["verde","bianco"],"a":"Quel fruit a la même couleur que ce cercle ?","e":"Orange se dit « arancione »."},
+{"k":"ordre","q":"Compte à l'envers : de 3 jusqu'à 1.","r":["tre","due","uno"],"a":"Comme pour un départ de course : du plus grand au plus petit.","e":"Tre, due, uno... via ! (partez !)"}
+],
+[
+{"k":"txt","q":"Écoute et tape le nombre en chiffres.","en":"otto","r":["8"],"a":"Pense au mot « octogone ».","e":"« Otto » = huit, comme dans « octobre », l'ancien huitième mois."},
+{"k":"txt","q":"Écoute ce nombre et écris-le avec des chiffres.","en":"dieci","r":["10"],"a":"Il ressemble à « dix ».","e":"« Dieci » = dix. On prononce « dié-tchi »."},
+{"k":"qcm","q":"Écoute. Quelle est cette couleur ?","v":"👂","en":"nero","r":"Noir","f":["Blanc","Rose"],"a":"Ce mot commence par la même lettre que la réponse.","e":"« Nero » = noir."},
+{"k":"qcm","q":"Écoute. Quel est ce nombre ?","v":"👂","en":"quindici","r":"15","f":["5","50"],"a":"Il commence comme « quinze ».","e":"« Quindici » = quinze."},
+{"k":"tri","q":"Range les mots : nombres ou couleurs ?","en":"sette, bianco, nove, rosa, venti, viola","r":{"Nombres":["sette","nove","venti"],"Couleurs":["bianco","rosa","viola"]},"a":"Touche Écouter : sept et neuf se reconnaissent bien.","e":"Sette 7, nove 9, venti 20. Bianco blanc, rosa rose, viola violet."},
+{"k":"vf","q":"Écoute. C'est le nombre 20.","en":"venti","r":true,"a":"Il ressemble un peu à « vingt ».","e":"« Venti » = vingt."}
+],
+[
+{"k":"qcm","q":"Écoute. De quelle couleur est le chat ?","v":"🐈","en":"Il gatto è grigio.","r":"Gris","f":["Noir","Jaune"],"a":"Écoute le dernier mot : « gri-djo ».","e":"« Grigio » veut dire gris."},
+{"k":"txt","q":"Écoute et tape le nombre en chiffres.","en":"sette","r":["7"],"a":"Récite les nombres sur tes doigts jusqu'à ce mot.","e":"« Sette » veut dire sept."},
+{"k":"paires","q":"Associe la couleur italienne à l'image.","en":"marrone, giallo, viola","r":[["marrone","🟤"],["giallo","🟡"],["viola","🟣"]],"a":"« Marrone » fait penser au marron qu'on ramasse en automne.","e":"Marrone = marron, giallo = jaune, viola = violet."},
+{"k":"vf","q":"« Zero » veut dire zéro en italien.","en":"zero","r":true,"a":"Lis le mot à voix haute et compare avec le français.","e":"Oui. On le prononce « dzéro »."},
+{"k":"qcm","q":"Quel nombre vient juste après « sei » ?","en":"sei","r":"sette","f":["cinque","nove"],"a":"Traduis « sei » en chiffre, puis ajoute un.","e":"Après six (sei) vient sept (sette)."},
+{"k":"tri","q":"Plus petit ou plus grand que 5 ?","en":"due, otto, tre, nove","r":{"Plus petit que 5":["due","tre"],"Plus grand que 5":["otto","nove"]},"a":"Change chaque mot en chiffre.","e":"Due 2 et tre 3 sont petits ; otto 8 et nove 9 sont plus grands."}
+],
+[
+{"k":"qcm","q":"Lis. Quel nombre est « diciassette » ?","en":"diciassette","r":"17","f":["16","7"],"a":"Trouve « sette » à la fin du mot.","e":"Diciassette = dix + sept = 17."},
+{"k":"ordre","q":"Range ces nombres du plus petit au plus grand.","en":"cinque, due, nove, sette","r":["due","cinque","sette","nove"],"a":"Traduis chaque mot en chiffre dans ta tête.","e":"Due 2, cinque 5, sette 7, nove 9."},
+{"k":"txt","q":"Tape en italien le nombre 3.","v":"3️⃣","r":["tre"],"a":"3 lettres, il ressemble à « trois ».","e":"Trois se dit « tre »."},
+{"k":"txt","q":"Tape en italien la couleur « bleu ».","r":["blu","azzurro"],"a":"C'est presque le français, mais plus court.","e":"Bleu se dit « blu »."},
+{"k":"qcm","q":"Lis. De quelle couleur est « il latte » (le lait) ?","v":"🥛","en":"il latte","r":"bianco","f":["nero","verde"],"a":"Pense à la couleur du lait.","e":"Le lait est blanc : « bianco »."},
+{"k":"paires","q":"Associe le mot italien au nombre.","en":"undici, dodici, tredici, venti","r":[["undici","11"],["dodici","12"],["tredici","13"],["venti","20"]],"a":"Regarde le début : un, do(uze), tre(ize).","e":"Undici 11, dodici 12, tredici 13, venti 20."}
+],
+[
+{"k":"txt","q":"Tape en italien le nombre 1.","v":"1️⃣","r":["uno"],"a":"C'est le premier nombre qu'on dit quand on compte en italien.","e":"Un se dit « uno »."},
+{"k":"txt","q":"Tape en italien le nombre 2.","v":"🚲","r":["due"],"a":"Pense à « duo ».","e":"Deux se dit « due » : comme les deux roues."},
+{"k":"qcm","q":"Combien font « quattro » + « uno » ?","en":"quattro più uno","r":"cinque","f":["sette","tre"],"a":"« Più » veut dire plus.","e":"4 + 1 = 5 : « cinque »."},
+{"k":"mot","q":"Touche le nombre.","p":"Ho tre palloni gialli.","en":"Ho tre palloni gialli.","r":["tre"],"a":"Cherche le mot qui permet de compter les ballons.","e":"« Tre » veut dire trois : j'ai trois ballons jaunes."},
+{"k":"vf","q":"« Sedici » veut dire 16.","en":"sedici","r":true,"a":"On retrouve « sei » transformé, puis « dici ».","e":"Oui : six + dix = seize."},
+{"k":"paires","q":"Associe la couleur à une chose de cette couleur.","en":"rosso, giallo, verde, marrone","r":[["rosso","🍅"],["giallo","🍋"],["verde","🐸"],["marrone","🌰"]],"a":"Traduis d'abord chaque couleur.","e":"La tomate est rouge, le citron jaune, la grenouille verte, la châtaigne marron."}
+],
+[
+{"k":"txt","q":"Tape en italien le nombre 8.","v":"8️⃣","r":["otto"],"a":"Il se lit pareil à l'endroit et à l'envers.","e":"Huit se dit « otto »."},
+{"k":"txt","q":"Tape en italien la couleur « rouge ».","r":["rosso"],"a":"5 lettres, avec deux s.","e":"Rouge se dit « rosso », avec deux s."},
+{"k":"ordre","q":"Écoute et compte dans l'ordre de 11 à 14.","en":"undici, dodici, tredici, quattordici","r":["undici","dodici","tredici","quattordici"],"a":"Commence par le mot qui ressemble à « un ».","e":"Undici 11, dodici 12, tredici 13, quattordici 14."},
+{"k":"qcm","q":"Combien font « due » + « tre » ?","en":"due più tre","r":"cinque","f":["sei","quattro"],"a":"Traduis : deux plus trois.","e":"2 + 3 = 5, et 5 se dit « cinque »."},
+{"k":"qcm","q":"On mélange « blu » et « giallo ». Quelle couleur obtient-on ?","v":"🖌️","en":"blu e giallo","r":"verde","f":["rosso","viola"],"a":"Bleu et jaune : pense à ta peinture.","e":"Bleu et jaune donnent du vert : « verde »."},
+{"k":"mot","q":"Touche les deux couleurs.","p":"Il gatto è nero e bianco.","en":"Il gatto è nero e bianco.","r":["nero","bianco"],"a":"Le petit mot « e » veut dire « et ».","e":"Le chat est noir (nero) et blanc (bianco)."}
+],
+[
+{"k":"txt","q":"Tape en italien le nombre 7.","v":"7️⃣","r":["sette"],"a":"Il ressemble à « sept » et contient une lettre doublée.","e":"Sept se dit « sette »."},
+{"k":"txt","q":"Tape en italien la couleur « noir ».","v":"⬛","r":["nero"],"a":"Le mot italien est proche du français, sur quatre lettres.","e":"Noir se dit « nero »."},
+{"k":"ordre","q":"Range ces nombres du plus petit au plus grand.","en":"sedici, dieci, venti, tredici","r":["dieci","tredici","sedici","venti"],"a":"Change chaque mot en chiffre, puis classe.","e":"Dieci 10, tredici 13, sedici 16, venti 20."},
+{"k":"qcm","q":"On mélange « rosso » et « bianco ». Quelle couleur obtient-on ?","v":"🎨","en":"rosso e bianco","r":"rosa","f":["verde","nero"],"a":"Imagine du rouge que l'on éclaircit.","e":"Du rouge et du blanc donnent du rose : « rosa »."},
+{"k":"mot","q":"Touche les deux couleurs du zèbre.","p":"La zebra è bianca e nera.","en":"La zebra è bianca e nera.","r":["bianca","nera"],"a":"Ces couleurs finissent ici en -a parce que « zebra » est féminin.","e":"Le zèbre est blanc (bianca) et noir (nera)."},
+{"k":"tri","q":"Couleur claire ou foncée ?","en":"bianco, nero, giallo, marrone","r":{"Claire":["bianco","giallo"],"Foncée":["nero","marrone"]},"a":"Imagine chaque couleur sur une feuille de papier.","e":"Blanc et jaune sont clairs ; noir et marron sont foncés."}
+],
+[
+{"k":"txt","q":"Tape en italien le nombre 4.","v":"4️⃣","r":["quattro"],"a":"Il commence par « qua » et a deux t.","e":"Quatre se dit « quattro », avec deux t."},
+{"k":"txt","q":"Tape en italien le nombre 20.","r":["venti"],"a":"5 lettres ; il commence par « ve ».","e":"Vingt se dit « venti »."},
+{"k":"txt","q":"Tape en italien la couleur « vert ».","r":["verde"],"a":"Pense à « verdure ».","e":"Vert se dit « verde »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « J'ai huit ans. »","en":"Ho otto anni.","r":["Ho","otto","anni."],"a":"L'ordre est le même qu'en français.","e":"Ho otto anni : « ho » (j'ai), « otto » (huit), « anni » (ans). Le h ne se prononce pas."},
+{"k":"qcm","q":"Combien font « dieci » + « otto » ?","en":"dieci più otto","r":"diciotto","f":["diciassette","dodici"],"a":"Calcule d'abord en français, puis pense aux nombres en « dici ».","e":"10 + 8 = 18 : « diciotto »."},
+{"k":"vf","q":"« Diciannove » veut dire 19.","en":"diciannove","r":true,"a":"Cherche « nove » à la fin.","e":"Oui : dix + neuf (nove) = 19."}
+],
+[
+{"k":"txt","q":"Tape en italien le résultat : « tre » + « tre ».","v":"➕","r":["sei"],"a":"Fais le calcul en français, puis compte en italien.","e":"3 + 3 = 6, et six se dit « sei »."},
+{"k":"txt","q":"Tape en italien la couleur du soleil sur les dessins d'enfants.","v":"☀️","r":["giallo"],"a":"Le son « dj » au début du mot s'écrit « gi ».","e":"Jaune se dit « giallo »."},
+{"k":"qcm","q":"Combien font « venti » - « cinque » ?","en":"venti meno cinque","r":"quindici","f":["sedici","dodici"],"a":"« Meno » veut dire moins. Calcule, puis traduis.","e":"20 - 5 = 15 : « quindici »."},
+{"k":"ordre","q":"Remets en ordre : « J'ai cinq crayons. »","r":["Ho","cinque","matite."],"a":"Comme en français : le verbe, le nombre, puis les objets.","e":"Ho cinque matite : j'ai cinq crayons."},
+{"k":"vf","q":"« Diciassette » est plus grand que « diciotto ».","en":"diciassette, diciotto","r":false,"a":"Cherche le petit nombre caché dans chacun des deux mots.","e":"Diciassette = 17 et diciotto = 18."},
+{"k":"mot","q":"Touche les deux nombres.","p":"Ho due cani e quattro pesci.","en":"Ho due cani e quattro pesci.","r":["due","quattro"],"a":"« Cani » et « pesci » sont des animaux.","e":"J'ai deux (due) chiens et quatre (quattro) poissons."}
+]
+]},
+{"id":"famille-animaux","titre":"Famille et animaux","icone":"🐶","lecon":[{"titre":"La famille","texte":"La mamma et il papà sont les parents. Il nonno est le grand-père, la nonna la grand-mère.","exemple":"il fratello = le frère, la sorella = la sœur"},{"titre":"Les animaux","texte":"Il gatto, c'est le chat, et il cane, c'est le chien. « Cane » se dit « ka-né ».","exemple":"il cavallo = le cheval"},{"titre":"Le, la ou l' ?","texte":"« Il » va avec beaucoup de mots masculins et « la » avec les mots féminins. Devant une voyelle, on met « l' ».","exemple":"il gatto, la rana, l'orso"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","v":"👂","en":"la mamma","r":"La maman","f":["La sœur","La grand-mère"],"a":"Le mot ressemble au français.","e":"« La mamma » = la maman. On insiste sur les deux m."},
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","v":"👂","en":"il papà","r":"Le papa","f":["Le frère","L'oncle"],"a":"On dit presque pareil en français.","e":"« Il papà » = le papa. L'accent montre qu'on appuie sur la fin."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","v":"👂","en":"il gatto","r":"Le chat","f":["Le chien","Le cheval"],"a":"Écoute « gat » : il ressemble à un mot français de quatre lettres.","e":"« Il gatto » = le chat. Il commence par g au lieu de ch."},
+{"k":"vf","q":"Écoute. Cet animal est un chien.","en":"il cane","r":true,"a":"Pense au mot « canin ».","e":"« Il cane » = le chien, comme dans « canin »."},
+{"k":"qcm","q":"Écoute. Touche l'animal que tu entends.","en":"il pesce","r":"🐟","f":["🐦","🐢"],"a":"On entend « pé-ché » : à quelle activité au bord de l'eau cela te fait-il penser ?","e":"« Il pesce » = le poisson. Pense à la « pêche »."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"il gatto, il cane, la mucca","r":[["il gatto","🐱"],["il cane","🐶"],["la mucca","🐮"]],"a":"Écoute : « mucca » fait « mou » comme son cri.","e":"Gatto = chat, cane = chien, mucca = vache (elle fait « meuh »)."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","en":"la mucca","r":"🐮","f":["🐷","🐴"],"a":"Le début du mot fait penser au cri de l'animal.","e":"« La mucca » veut dire la vache."},
+{"k":"paires","q":"Associe la personne à son image.","en":"la mamma, il nonno, il bambino","r":[["la mamma","👩"],["il nonno","👴"],["il bambino","👶"]],"a":"« Nonno » est le grand-père.","e":"Mamma = maman, nonno = grand-père, bambino = petit enfant."},
+{"k":"qcm","q":"Quel mot italien va avec cette image ?","v":"🐱","r":"il gatto","f":["il cane","il pesce"],"a":"Dis les trois mots : lequel ressemble au nom français de l'animal ?","e":"Le chat se dit « il gatto »."},
+{"k":"vf","q":"Écoute. C'est un éléphant.","en":"l'elefante","r":true,"a":"Le mot italien ressemble beaucoup au français.","e":"Oui, « l'elefante » veut dire l'éléphant."},
+{"k":"qcm","q":"Lis. Qui est « la nonna » ?","en":"la nonna","r":"La grand-mère","f":["Le grand-père","La sœur"],"a":"Regarde la dernière voyelle : monsieur ou madame ?","e":"« La nonna » veut dire la grand-mère."},
+{"k":"tri","q":"Il court sur la terre ou il nage ?","en":"il cane, il pesce, il gatto, la balena","r":{"Sur terre":["il cane","il gatto"],"Dans l'eau":["il pesce","🐳 la balena"]},"a":"Regarde l'image à côté du mot que tu ne connais pas.","e":"Le chien et le chat vivent sur la terre ; le poisson et la baleine nagent."}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","v":"👂","en":"la sorella","r":"La sœur","f":["La tante","La maman"],"a":"Le mot commence comme « sœur ».","e":"« La sorella » = la sœur."},
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","v":"👂","en":"il fratello","r":"Le frère","f":["Le grand-père","Le cousin"],"a":"Pense au mot « fraternité ».","e":"« Il fratello » = le frère, comme dans « fraternel »."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","v":"👂","en":"il cavallo","r":"Le cheval","f":["Le lapin","Le cochon"],"a":"Pense à un « cavalier ».","e":"« Il cavallo » = le cheval. Le cavalier monte à cheval."},
+{"k":"vf","q":"Écoute. On parle d'une souris.","en":"il leone","r":false,"a":"Le mot ressemble au prénom « Léon ». Que veut dire ce prénom ?","e":"« Il leone » = le lion. La souris se dit « il topo »."},
+{"k":"paires","q":"Associe le mot italien au français.","en":"il nonno, la nonna, lo zio, la zia","r":[["il nonno","le grand-père"],["la nonna","la grand-mère"],["lo zio","l'oncle"],["la zia","la tante"]],"a":"Les mots en o sont souvent masculins, en a féminins.","e":"Nonno / nonna, zio / zia : o pour monsieur, a pour madame."},
+{"k":"tri","q":"Famille ou animal ?","en":"la mamma, il topo, il nonno, la rana","r":{"Famille":["la mamma","il nonno"],"Animal":["il topo","la rana"]},"a":"Deux mots désignent des personnes.","e":"Topo = souris, rana = grenouille. Mamma = maman, nonno = grand-père."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","v":"👂","en":"l'asino","r":"L'âne","f":["Le mouton","Le canard"],"a":"Écoute la première et la dernière syllabe : un nom français leur ressemble.","e":"« L'asino » veut dire l'âne."},
+{"k":"paires","q":"Associe l'animal à son image.","en":"la gallina, l'anatra, l'ape","r":[["la gallina","🐔"],["l'anatra","🦆"],["l'ape","🐝"]],"a":"« Ape » fait penser à « apiculteur ».","e":"Gallina = poule, anatra = canard, ape = abeille."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"la figlia","r":"La fille (de ses parents)","f":["La tante","La grand-mère"],"a":"Le mot ressemble à « filiale » ou « filiation ».","e":"« La figlia » veut dire la fille, et « il figlio » le fils."},
+{"k":"vf","q":"« La rana » est la grenouille.","v":"👂","en":"la rana","r":true,"a":"Écoute, puis pense au mot « rainette ».","e":"Oui, « la rana » veut dire la grenouille."},
+{"k":"qcm","q":"Quel mot italien désigne cet animal ?","v":"🦒","r":"la giraffa","f":["la tartaruga","la farfalla"],"a":"Le bon mot ressemble au nom français de l'animal.","e":"La girafe se dit « la giraffa »."},
+{"k":"tri","q":"Une dame ou un monsieur ?","en":"la zia, il papà, la nonna, lo zio","r":{"Une dame":["la zia","la nonna"],"Un monsieur":["il papà","lo zio"]},"a":"Regarde l'article devant chaque mot.","e":"La zia et la nonna sont des femmes ; il papà et lo zio des hommes."}
+],
+[
+{"k":"qcm","q":"Écoute la phrase. De qui parle-t-on ?","v":"👂","en":"Questa è mia nonna.","r":"De sa grand-mère","f":["De sa mère","De sa sœur"],"a":"Écoute le dernier mot.","e":"« Questa è mia nonna » = voici ma grand-mère."},
+{"k":"qcm","q":"Écoute. Quel animal a cet enfant ?","en":"Ho un coniglio.","r":"Un lapin","f":["Un chat","Une tortue"],"a":"Entends-tu « gatto », le chat ? Ou « tartaruga », qui ressemble à « tortue » ?","e":"« Il coniglio » = le lapin. « Gli » se prononce comme dans « million »."},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","v":"👂","en":"la tartaruga","r":"La tortue","f":["La grenouille","La brebis"],"a":"Le mot commence comme « tortue » et il est long.","e":"« La tartaruga » = la tortue."},
+{"k":"txt","q":"Écoute. Combien de chats ? Tape le chiffre.","en":"Ho due gatti.","r":["2"],"a":"Le nombre est juste avant « gatti ».","e":"« Ho due gatti » = j'ai deux chats. Au pluriel, gatto devient gatti."},
+{"k":"vf","q":"Écoute. L'enfant dit qu'il a une sœur.","en":"Ho un fratello.","r":false,"a":"Écoute le dernier mot : finit-il par -o ou par -a ?","e":"« Ho un fratello » = j'ai un frère."},
+{"k":"paires","q":"Associe l'animal à son image.","en":"l'uccello, il maiale, la pecora, l'orso","r":[["l'uccello","🐦"],["il maiale","🐷"],["la pecora","🐑"],["l'orso","🐻"]],"a":"« Orso » ressemble à « ours ».","e":"Uccello = oiseau, maiale = cochon, pecora = brebis, orso = ours."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel animal est-ce ?","en":"la farfalla","r":"Le papillon","f":["La mouche","La coccinelle"],"a":"Des pâtes italiennes portent ce nom : à quoi ressemble leur forme ?","e":"« La farfalla » veut dire le papillon."},
+{"k":"paires","q":"Associe l'animal sauvage à son image.","en":"il lupo, la volpe, lo scoiattolo, la scimmia","r":[["il lupo","🐺"],["la volpe","🦊"],["lo scoiattolo","🐿️"],["la scimmia","🐒"]],"a":"« Lupo » ressemble à « loup » ; l'écureuil porte le nom le plus long.","e":"Lupo = loup, volpe = renard, scoiattolo = écureuil, scimmia = singe."},
+{"k":"qcm","q":"Écoute. Qui l'enfant présente-t-il ?","en":"Questo è mio zio.","r":"Son oncle","f":["Son père","Son frère"],"a":"Écoute le dernier mot et repense aux mots de la famille.","e":"« Questo è mio zio » veut dire voici mon oncle."},
+{"k":"vf","q":"« I genitori » sont les parents.","v":"👂","en":"i genitori","r":true,"a":"Il ressemble à « géniteur », celui qui donne la vie.","e":"Oui, « i genitori » désigne le papa et la maman."},
+{"k":"txt","q":"Tape en italien : « souris » (sans « la »).","v":"🐭","r":["topo"],"a":"Quatre lettres, avec deux fois la même voyelle.","e":"La souris se dit « il topo » : en italien, c'est un mot masculin."},
+{"k":"ordre","q":"Remets en ordre : « Voici ma sœur. »","r":["Questa","è","mia","sorella."],"a":"Le mot qui sert à montrer la personne vient en tête.","e":"Questa è mia sorella : voici ma sœur."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « il topo » ?","en":"il topo","r":"La souris","f":["La taupe","Le taureau"],"a":"Attention au piège : ce mot ressemble à un autre animal français.","e":"« Il topo » = la souris. Attention, il ressemble à « taupe » mais c'est la souris."},
+{"k":"txt","q":"Tape en italien : « maman » (sans « la »).","r":["mamma"],"a":"Il y a deux m au milieu.","e":"Maman se dit « mamma »."},
+{"k":"txt","q":"Tape en italien : « chat » (sans « le »).","r":["gatto"],"a":"Il commence par g et a deux t.","e":"Chat se dit « gatto »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « J'ai un chien. »","en":"Ho un cane.","r":["Ho","un","cane."],"a":"Commence par « j'ai ».","e":"Ho un cane : « ho » (j'ai), « un » (un), « cane » (chien)."},
+{"k":"tri","q":"Range : « il » (masculin) ou « la » (féminin) ?","en":"gatto, mucca, cavallo, rana","r":{"il":["gatto","cavallo"],"la":["mucca","rana"]},"a":"Regarde la dernière lettre : o ou a.","e":"Il gatto, il cavallo (en o) ; la mucca, la rana (en a)."},
+{"k":"vf","q":"« Il nonno » veut dire « le grand-père ».","en":"il nonno","r":true,"a":"C'est le mari de « la nonna ».","e":"Oui, « il nonno » est le grand-père."}
+],
+[
+{"k":"txt","q":"Tape en italien : « grand-mère » (sans « la »).","v":"👵","r":["nonna"],"a":"C'est la femme de « il nonno ».","e":"La grand-mère se dit « la nonna »."},
+{"k":"qcm","q":"Complète : « ___ gallina » (la poule).","r":"la","f":["il","lo"],"a":"Le mot se termine en -a : est-il masculin ou féminin ?","e":"La poule : « la gallina »."},
+{"k":"ordre","q":"Remets en ordre : « J'ai une tortue. »","r":["Ho","una","tartaruga."],"a":"Le verbe d'abord, puis « une », puis l'animal.","e":"Ho una tartaruga : j'ai une tortue."},
+{"k":"mot","q":"Touche les deux animaux de la ferme.","p":"Il nonno ha una mucca e un asino.","en":"Il nonno ha una mucca e un asino.","r":["mucca","asino"],"a":"« Nonno » est une personne de la famille.","e":"Le grand-père a une vache (mucca) et un âne (asino)."},
+{"k":"paires","q":"Associe le masculin à son féminin.","en":"il fratello, lo zio, il figlio, il cugino","r":[["il fratello","la sorella"],["lo zio","la zia"],["il figlio","la figlia"],["il cugino","la cugina"]],"a":"Trois paires changent seulement la dernière lettre.","e":"Frère et sœur, oncle et tante, fils et fille, cousin et cousine."},
+{"k":"vf","q":"« La volpe » est le loup.","v":"👂","en":"la volpe","r":false,"a":"Repense aux animaux sauvages : quelle image allait avec « volpe » ?","e":"« La volpe » est le renard ; le loup se dit « il lupo »."}
+],
+[
+{"k":"txt","q":"Tape en italien : « chien » (sans « le »).","r":["cane"],"a":"4 lettres, comme dans « canin ».","e":"Chien se dit « cane »."},
+{"k":"txt","q":"Complète : « la ___ » (la sœur).","r":["sorella"],"a":"Il commence par « so » et a deux l.","e":"La sœur se dit « la sorella »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Voici mon frère. »","en":"Questo è mio fratello.","r":["Questo","è","mio","fratello."],"a":"Commence par « ceci ».","e":"Questo è mio fratello : ceci est mon frère."},
+{"k":"qcm","q":"Complète : « ___ zio » (l'oncle).","r":"lo","f":["il","la"],"a":"Devant un z, l'article change.","e":"Devant un z, « il » devient « lo » : lo zio."},
+{"k":"mot","q":"Touche les deux animaux.","p":"La nonna ha un gatto e un cane.","en":"La nonna ha un gatto e un cane.","r":["gatto","cane"],"a":"« Nonna » est une personne.","e":"La grand-mère a un chat (gatto) et un chien (cane)."},
+{"k":"qcm","q":"Lis. Qui est « il padre di mio padre » ?","en":"il padre di mio padre","r":"il nonno","f":["lo zio","il fratello"],"a":"« Padre » veut dire père. Lis la phrase morceau par morceau.","e":"Le père de mon père est mon grand-père : « il nonno »."}
+],
+[
+{"k":"txt","q":"Tape en italien : « poisson » (sans « le »).","v":"🐠","r":["pesce"],"a":"Pense à la « pêche » ; le son « ch » s'écrit avec « sc ».","e":"Poisson se dit « pesce »."},
+{"k":"txt","q":"Tape en italien : « oiseau » (sans article).","v":"🐦","r":["uccello"],"a":"Le « u » se dit « ou » ; il y a deux consonnes doublées.","e":"L'oiseau se dit « l'uccello »."},
+{"k":"ordre","q":"Remets en ordre : « Mon frère a un chien. »","r":["Mio","fratello","ha","un","cane."],"a":"Qui ? Puis « a », puis quoi ?","e":"Mio fratello ha un cane."},
+{"k":"qcm","q":"Lis. Quel animal a la cousine ?","t":"Mia cugina Lisa ha un cavallo. Mio cugino Ugo ha una rana.","en":"Mia cugina Lisa ha un cavallo. Mio cugino Ugo ha una rana.","r":"Un cheval","f":["Une grenouille","Un lapin"],"a":"« Cugina » avec un a désigne la fille.","e":"La cousine Lisa a un cheval : « un cavallo »."},
+{"k":"tri","q":"Range : « il » ou « la » ?","en":"lupo, volpe, maiale, pecora, coniglio, gallina","r":{"il":["lupo","maiale","coniglio"],"la":["volpe","pecora","gallina"]},"a":"Souvent o pour « il » et a pour « la » ; souviens-toi des deux mots en e.","e":"Il lupo, il maiale, il coniglio ; la volpe, la pecora, la gallina."},
+{"k":"mot","q":"Touche les deux personnes de la famille.","p":"La figlia e il papà guardano un lupo.","en":"La figlia e il papà guardano un lupo.","r":["figlia","papà"],"a":"Le loup n'est pas de la famille !","e":"Figlia = fille, papà = papa."}
+],
+[
+{"k":"txt","q":"Tape en italien : « cheval » (sans « le »).","r":["cavallo"],"a":"Pense à « cavalier » ; il y a deux l.","e":"Cheval se dit « cavallo »."},
+{"k":"txt","q":"Tape en italien : « frère » (sans « le »).","r":["fratello"],"a":"Il commence par « fra » comme « fraternel ».","e":"Frère se dit « fratello »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Ma sœur a un lapin. »","en":"Mia sorella ha un coniglio.","r":["Mia","sorella","ha","un","coniglio."],"a":"Qui ? Puis « a », puis quoi ?","e":"Mia sorella (ma sœur) ha (a) un coniglio (un lapin)."},
+{"k":"qcm","q":"Lis. Qu'a Matteo ?","t":"Mi chiamo Matteo. Ho una sorella e una tartaruga.","en":"Mi chiamo Matteo. Ho una sorella e una tartaruga.","r":"Une sœur et une tortue","f":["Un frère et une tortue","Une sœur et une grenouille"],"a":"Regarde les mots après « una ».","e":"« Sorella » = sœur, « tartaruga » = tortue."},
+{"k":"qcm","q":"Complète : « ___ orso » (l'ours).","r":"l'","f":["il","lo"],"a":"Le mot commence par une voyelle.","e":"Devant une voyelle, on écrit « l' » : l'orso."},
+{"k":"mot","q":"Touche les personnes de la famille.","p":"La zia e il cugino guardano un pesce.","en":"La zia e il cugino guardano un pesce.","r":["zia","cugino"],"a":"L'un ressemble à « cousin ».","e":"Zia = tante, cugino = cousin. Le poisson (pesce) est un animal."}
+],
+[
+{"k":"txt","q":"Tape en italien : « grand-père » (sans « le »).","r":["nonno"],"a":"C'est le mari de « la nonna ».","e":"Le grand-père se dit « il nonno »."},
+{"k":"txt","q":"Tape en italien : « lapin » (sans « le »).","v":"🐇","r":["coniglio"],"a":"Le son mouillé du milieu s'écrit « gli ».","e":"Lapin se dit « coniglio »."},
+{"k":"ordre","q":"Remets en ordre : « Ma grand-mère a deux chats noirs. »","r":["Mia","nonna","ha","due","gatti","neri."],"a":"En italien, la couleur vient après l'animal.","e":"Mia nonna ha due gatti neri."},
+{"k":"qcm","q":"Lis. Qui est « la sorella di mia mamma » ?","en":"la sorella di mia mamma","r":"la zia","f":["la nonna","la cugina"],"a":"La sœur de ta maman : qu'est-elle pour toi ?","e":"La sœur de ta maman est ta tante : « la zia »."},
+{"k":"paires","q":"Associe le singulier au pluriel.","en":"il gatto, il cane, la mucca, la rana","r":[["il gatto","i gatti"],["il cane","i cani"],["la mucca","le mucche"],["la rana","le rane"]],"a":"« Il » devient « i » et « la » devient « le ».","e":"Au pluriel : i gatti, i cani, le mucche, le rane."},
+{"k":"mot","q":"Touche l'animal qui vole et celui qui nage.","p":"L'uccello vola e il pesce nuota.","en":"L'uccello vola e il pesce nuota.","r":["uccello","pesce"],"a":"« Vola » veut dire vole, « nuota » veut dire nage.","e":"L'oiseau (uccello) vole, le poisson (pesce) nage."}
+]
+]},
+{"id":"ecole-corps","titre":"L'école et le corps","icone":"🎒","lecon":[{"titre":"Dans le cartable","texte":"Lo zaino est le cartable. Dedans, il y a il libro, il quaderno et la matita.","exemple":"la penna = le stylo, la gomma = la gomme"},{"titre":"Le corps","texte":"La testa c'est la tête, la mano la main, il piede le pied. Attention : « la mano » est féminin.","exemple":"il naso = le nez, la bocca = la bouche"},{"titre":"Les consignes","texte":"En classe, on entend : « ascolta » (écoute), « guarda » (regarde), « scrivi » (écris). Fais le geste en répétant !","exemple":"Apri il libro. = Ouvre le livre."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel objet est-ce ?","v":"👂","en":"il libro","r":"Le livre","f":["Le stylo","La règle"],"a":"Il ressemble au mot « librairie ».","e":"« Il libro » = le livre, comme dans « librairie »."},
+{"k":"qcm","q":"Écoute. Touche la partie du corps.","en":"il naso","r":"👃","f":["👂","👄"],"a":"Le mot ressemble au français.","e":"« Il naso » = le nez. Pense à « nasal »."},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","v":"👂","en":"la mano","r":"La main","f":["Le pied","La tête"],"a":"Pense au mot « manuel ».","e":"« La mano » = la main, comme dans « manuel »."},
+{"k":"vf","q":"Écoute. C'est la bouche.","en":"la bocca","r":true,"a":"Le mot commence comme en français.","e":"« La bocca » = la bouche."},
+{"k":"qcm","q":"Écoute. Que demande la maîtresse ?","v":"👂","en":"Ascolta!","r":"Écoute !","f":["Écris !","Assieds-toi !"],"a":"Pense au médecin qui « ausculte ».","e":"« Ascolta! » = écoute ! Le médecin ausculte avec ses oreilles."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"il libro, la matita, le forbici","r":[["il libro","📕"],["la matita","✏️"],["le forbici","✂️"]],"a":"« Libro » : librairie.","e":"Libro = livre, matita = crayon, forbici = ciseaux."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle image correspond au mot ?","en":"la matita","r":"✏️","f":["📕","✂️"],"a":"La carte « Dans le cartable » de la leçon contient ce mot.","e":"« La matita » veut dire le crayon."},
+{"k":"paires","q":"Associe la partie du corps à son image.","en":"la bocca, il naso, l'occhio","r":[["la bocca","👄"],["il naso","👃"],["l'occhio","👁️"]],"a":"« Naso » fait penser à « nasal ».","e":"Bocca = bouche, naso = nez, occhio = œil."},
+{"k":"qcm","q":"Quel mot italien va avec cette image ?","v":"🎒","r":"lo zaino","f":["la sedia","il libro"],"a":"On le porte sur le dos pour aller à l'école.","e":"Le cartable se dit « lo zaino »."},
+{"k":"vf","q":"« La mano » veut dire la main.","v":"👂","en":"la mano","r":true,"a":"Pense à « manuel ».","e":"Oui, « la mano » veut dire la main."},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","en":"la pancia","r":"Le ventre","f":["Le dos","Le genou"],"a":"Pense à la « panse » bien remplie après un bon repas.","e":"« La pancia » veut dire le ventre."},
+{"k":"tri","q":"Dans le cartable ou sur ton visage ?","en":"il libro, il naso, la gomma, la bocca","r":{"Cartable":["il libro","la gomma"],"Visage":["il naso","la bocca"]},"a":"Deux de ces choses servent à travailler.","e":"Le livre et la gomme vont dans le cartable."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel objet est-ce ?","v":"👂","en":"la penna","r":"Le stylo","f":["Le cahier","La colle"],"a":"Autrefois, on écrivait avec une plume.","e":"« La penna » = le stylo. Autrefois, on écrivait avec une plume, une « penne »."},
+{"k":"qcm","q":"Écoute. Quel objet est-ce ?","v":"👂","en":"lo zaino","r":"Le cartable","f":["Le tableau","La chaise"],"a":"Il commence par le son « dz » : la carte « Dans le cartable » le cite.","e":"« Lo zaino » = le sac à dos, le cartable. Devant z, on dit « lo »."},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","v":"👂","en":"il piede","r":"Le pied","f":["Le bras","La jambe"],"a":"Le mot commence comme en français.","e":"« Il piede » = le pied."},
+{"k":"vf","q":"Écoute. C'est la tête.","en":"la gamba","r":false,"a":"Pense à « gambader ».","e":"« La gamba » = la jambe, comme « gambader ». La tête se dit « la testa »."},
+{"k":"qcm","q":"Écoute. Que demande la maîtresse ?","v":"👂","en":"Scrivi!","r":"Écris !","f":["Regarde !","Répète !"],"a":"Pense au mot « scribe ».","e":"« Scrivi! » = écris ! Le scribe écrivait."},
+{"k":"paires","q":"Associe le mot italien au français.","en":"la testa, il braccio, la gomma, il quaderno","r":[["la testa","la tête"],["il braccio","le bras"],["la gomma","la gomme"],["il quaderno","le cahier"]],"a":"Commence par le mot qui ressemble à « gomme ».","e":"Braccio = bras (pense à « bracelet »), quaderno = cahier."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet objet ?","v":"👂","en":"la lavagna","r":"Le tableau","f":["La fenêtre","La trousse"],"a":"C'est une chose accrochée au mur, que toute la classe regarde.","e":"« La lavagna » veut dire le tableau."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"i denti, i capelli, la lingua","r":[["i denti","🦷"],["i capelli","💇"],["la lingua","👅"]],"a":"« Denti » ressemble à « dentiste ».","e":"Denti = dents, capelli = cheveux, lingua = langue."},
+{"k":"qcm","q":"Écoute. Que demande la maîtresse ?","en":"Canta!","r":"Chante !","f":["Compte !","Dessine !"],"a":"Le mot fait penser à une « cantatrice ».","e":"« Canta! » veut dire chante !"},
+{"k":"vf","q":"« La finestra » est la fenêtre.","v":"🏠","en":"la finestra","r":true,"a":"Compare les deux mots lettre à lettre.","e":"Oui, « la finestra » veut dire la fenêtre."},
+{"k":"qcm","q":"Quel mot italien va avec cette image ?","v":"✂️","r":"le forbici","f":["la colla","il righello"],"a":"Écarte d'abord le mot qui ressemble à « colle ».","e":"Les ciseaux se disent « le forbici »."},
+{"k":"tri","q":"Cela sert à écrire ou à découper et coller ?","en":"la penna, le forbici, la matita, la colla","r":{"Écrire":["la penna","la matita"],"Découper, coller":["le forbici","la colla"]},"a":"Imagine chaque objet dans ta main.","e":"On écrit avec la penna et la matita ; on découpe avec le forbici et on colle avec la colla."}
+],
+[
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","v":"👂","en":"Apri il libro.","r":"Ouvrir le livre","f":["Fermer le livre","Prendre le stylo"],"a":"La carte « Les consignes » de la leçon donne cette phrase en exemple.","e":"« Apri il libro » = ouvre le livre."},
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","v":"👂","en":"Chiudi la porta.","r":"Fermer la porte","f":["Ouvrir la porte","Ouvrir la fenêtre"],"a":"« Porta » veut dire porte. « Chiudi » est de la même famille que « clore ».","e":"« Chiudi la porta » = ferme la porte."},
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","v":"👂","en":"Disegna una casa.","r":"Dessiner une maison","f":["Colorier un arbre","Lire un livre"],"a":"« Disegna » ressemble à « dessine ».","e":"« Disegna una casa » = dessine une maison."},
+{"k":"vf","q":"Écoute. La maîtresse demande de se lever.","en":"Siediti!","r":false,"a":"Pense au mot « siège ».","e":"« Siediti! » = assieds-toi ! Se lever se dit « alzati »."},
+{"k":"paires","q":"Associe la consigne à son sens.","en":"Guarda! Leggi! Ripeti! Colora!","r":[["Guarda!","Regarde !"],["Leggi!","Lis !"],["Ripeti!","Répète !"],["Colora!","Colorie !"]],"a":"Deux consignes ressemblent beaucoup au français.","e":"Guarda = regarde, leggi = lis, ripeti = répète, colora = colorie."},
+{"k":"tri","q":"Objet de la classe ou partie du corps ?","en":"la colla, l'orecchio, il banco, il dito","r":{"Classe":["la colla","il banco"],"Corps":["l'orecchio","il dito"]},"a":"« Dito » fait penser à « digital » : ce sont les doigts.","e":"Colla = colle, banco = table d'élève ; orecchio = oreille, dito = doigt."}
+],
+[
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","en":"Conta fino a dieci.","r":"Compter jusqu'à dix","f":["Chanter dix chansons","Dessiner dix ronds"],"a":"Le premier mot ressemble à « compte ».","e":"« Conta fino a dieci » veut dire compte jusqu'à dix."},
+{"k":"paires","q":"Associe le mot italien à l'objet.","en":"l'astuccio, il temperino, il foglio, la colla","r":[["l'astuccio","la trousse"],["il temperino","le taille-crayon"],["il foglio","la feuille"],["la colla","la colle"]],"a":"« Foglio » ressemble à « folio », une page.","e":"Astuccio = trousse, temperino = taille-crayon, foglio = feuille."},
+{"k":"qcm","q":"Écoute. Où a-t-il mal ?","en":"Mi fa male il ginocchio.","r":"Au genou","f":["Au coude","Au pied"],"a":"Écoute le début du dernier mot et compare avec les trois réponses.","e":"« Il ginocchio » veut dire le genou."},
+{"k":"vf","q":"« La spalla » est l'épaule.","en":"la spalla","r":true,"a":"Prononce-le lentement et compare avec le mot français.","e":"Oui, « la spalla » veut dire l'épaule."},
+{"k":"txt","q":"Tape en italien : « gomme » (sans « la »).","v":"🧽","r":["gomma"],"a":"C'est presque le mot français, avec une autre voyelle à la fin.","e":"La gomme se dit « la gomma »."},
+{"k":"ordre","q":"Remets en ordre : « Regarde le tableau. »","r":["Guarda","la","lavagna."],"a":"Le verbe de la consigne se place avant l'objet.","e":"Guarda la lavagna : regarde le tableau."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « il righello » ?","en":"il righello","r":"La règle","f":["La gomme","La craie"],"a":"Il sert à tracer des « righe », des lignes droites.","e":"« Il righello » = la règle : elle sert à tracer des lignes."},
+{"k":"txt","q":"Tape en italien : « livre » (sans « le »).","r":["libro"],"a":"5 lettres, comme dans « librairie ».","e":"Livre se dit « libro »."},
+{"k":"txt","q":"Tape en italien : « nez » (sans « le »).","v":"👃","r":["naso"],"a":"4 lettres, comme dans « nasal ».","e":"Nez se dit « naso »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Ouvre le cahier. »","en":"Apri il quaderno.","r":["Apri","il","quaderno."],"a":"La consigne commence par le verbe.","e":"Apri il quaderno : ouvre le cahier."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"l'occhio, l'orecchio, la mano, il piede","r":[["l'occhio","👁️"],["l'orecchio","👂"],["la mano","✋"],["il piede","🦶"]],"a":"« Occhio » ressemble à « oculaire ».","e":"Occhio = œil, orecchio = oreille."},
+{"k":"vf","q":"« La sedia » est une chaise.","en":"la sedia","r":true,"a":"Pense à « siège ».","e":"Oui, « la sedia » = la chaise."}
+],
+[
+{"k":"txt","q":"Tape en italien : « bouche » (sans « la »).","v":"👄","r":["bocca"],"a":"Il ressemble à « bouche » et contient deux c.","e":"La bouche se dit « la bocca »."},
+{"k":"qcm","q":"Complète : « ___ astuccio » (la trousse).","r":"l'","f":["il","lo"],"a":"Ce mot démarre-t-il par une voyelle ou par une consonne ?","e":"Devant une voyelle, on met « l' » : l'astuccio."},
+{"k":"ordre","q":"Remets en ordre : « Prends la colle. »","r":["Prendi","la","colla."],"a":"Comme en français : le verbe, puis l'article, puis l'objet.","e":"Prendi la colla : prends la colle."},
+{"k":"mot","q":"Touche les deux objets posés sur la table.","p":"Sul banco ci sono una penna e un quaderno.","en":"Sul banco ci sono una penna e un quaderno.","r":["penna","quaderno"],"a":"« Banco » est la table : cherche ce qui est posé dessus.","e":"Sur la table, il y a un stylo (penna) et un cahier (quaderno)."},
+{"k":"paires","q":"Associe la consigne au geste.","en":"Taglia! Incolla! Conta! Canta!","r":[["Taglia!","✂️"],["Incolla!","🧴"],["Conta!","🔢"],["Canta!","🎤"]],"a":"« Incolla » contient le mot « colla ».","e":"Taglia = découpe, incolla = colle, conta = compte, canta = chante."},
+{"k":"vf","q":"« Il dente » est le doigt.","v":"👂","en":"il dente","r":false,"a":"Un mot français de la même famille lui ressemble : lequel ?","e":"« Il dente » est la dent ; le doigt se dit « il dito »."}
+],
+[
+{"k":"txt","q":"Tape en italien : « main » (sans « la »).","v":"✋","r":["mano"],"a":"4 lettres, comme dans « manuel ».","e":"Main se dit « mano » : c'est un mot féminin, « la mano »."},
+{"k":"txt","q":"Tape en italien : « stylo » (sans « le »).","v":"🖊️","r":["penna","biro"],"a":"Deux n au milieu.","e":"Stylo se dit « penna »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « J'ai un stylo rouge. »","en":"Ho una penna rossa.","r":["Ho","una","penna","rossa."],"a":"En italien, la couleur se place après l'objet.","e":"Ho una penna rossa. « Rosso » devient « rossa » car « penna » est féminin."},
+{"k":"qcm","q":"Complète : « ___ zaino » (le cartable).","r":"lo","f":["il","la"],"a":"Le mot commence par un z.","e":"Devant un z, on dit « lo » : lo zaino."},
+{"k":"mot","q":"Touche les deux parties du corps.","p":"Lava le mani e la faccia.","en":"Lava le mani e la faccia.","r":["mani","faccia"],"a":"« Lava » veut dire lave.","e":"Lave les mains (mani) et la figure (faccia)."},
+{"k":"tri","q":"Au singulier ou au pluriel ?","en":"la mano, le mani, il piede, i piedi","r":{"Un seul":["la mano","il piede"],"Plusieurs":["le mani","i piedi"]},"a":"« Le » et « i » annoncent plusieurs choses.","e":"La mano devient le mani ; il piede devient i piedi."}
+],
+[
+{"k":"txt","q":"Tape en italien : « pied » (sans « le »).","v":"🦶","r":["piede"],"a":"Il contient deux voyelles qui se suivent, comme en français.","e":"Le pied se dit « il piede »."},
+{"k":"txt","q":"Tape en italien : « colle » (sans « la »).","r":["colla"],"a":"C'est le mot français avec une autre dernière voyelle.","e":"La colle se dit « la colla »."},
+{"k":"ordre","q":"Remets en ordre : « J'ai un cahier bleu. »","r":["Ho","un","quaderno","blu."],"a":"La couleur se place après l'objet.","e":"Ho un quaderno blu : j'ai un cahier bleu."},
+{"k":"qcm","q":"Lis. De quelle couleur sont les cheveux de Gina ?","t":"Gina ha i capelli neri e gli occhi verdi.","en":"Gina ha i capelli neri e gli occhi verdi.","r":"Noirs","f":["Verts","Marron"],"a":"Cherche la couleur placée juste après « capelli ».","e":"« I capelli neri » : les cheveux noirs. Ses yeux sont verts."},
+{"k":"tri","q":"Range : « il » ou « la » ?","en":"foglio, finestra, ginocchio, pancia, banco, spalla","r":{"il":["foglio","ginocchio","banco"],"la":["finestra","pancia","spalla"]},"a":"Regarde la dernière voyelle de chaque mot.","e":"Il foglio, il ginocchio, il banco ; la finestra, la pancia, la spalla."},
+{"k":"mot","q":"Touche les deux consignes.","p":"Nina, ascolta bene e poi scrivi.","en":"Nina, ascolta bene e poi scrivi.","r":["ascolta","scrivi"],"a":"La maîtresse parle à Nina : cherche les deux choses à faire.","e":"Ascolta = écoute, scrivi = écris."}
+],
+[
+{"k":"txt","q":"Tape en italien : « tête » (sans « la »).","r":["testa","capo"],"a":"5 lettres ; il commence par « te ».","e":"Tête se dit « testa »."},
+{"k":"txt","q":"Tape en italien : « cahier » (sans « le »).","v":"📓","r":["quaderno"],"a":"Il commence par « qua » et finit par « derno ».","e":"Cahier se dit « quaderno »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Ferme le livre, s'il te plaît. »","en":"Chiudi il libro, per favore.","r":["Chiudi","il","libro,","per","favore."],"a":"La politesse vient à la fin.","e":"Chiudi il libro, per favore : ferme le livre, s'il te plaît."},
+{"k":"qcm","q":"Lis. Qu'y a-t-il dans le cartable ?","t":"Nel mio zaino ci sono un libro e una gomma.","en":"Nel mio zaino ci sono un libro e una gomma.","r":"Un livre et une gomme","f":["Un cahier et une gomme","Un livre et une règle"],"a":"Regarde les mots après « un » et « una ».","e":"« Ci sono » = il y a. Libro = livre, gomma = gomme."},
+{"k":"qcm","q":"Complète : « Ho due ___. » (J'ai deux yeux.)","en":"Ho due","r":"occhi","f":["occhio","orecchie"],"a":"Deux yeux : le mot est au pluriel.","e":"Un occhio, due occhi : au pluriel, le mot finit par i."},
+{"k":"mot","q":"Touche la consigne qui veut dire « lis ».","p":"Guarda, ascolta e poi leggi.","en":"Guarda, ascolta e poi leggi.","r":["leggi"],"a":"Pense à « légende » : un petit texte qu'on lit.","e":"« Leggi » = lis. « Poi » veut dire ensuite."}
+],
+[
+{"k":"txt","q":"Tape en italien : « crayon » (sans « le »).","v":"✏️","r":["matita"],"a":"Trois syllabes ; repense à la carte « Dans le cartable ».","e":"Le crayon se dit « la matita »."},
+{"k":"txt","q":"Complète : « gli ___ » (les yeux).","v":"👀","r":["occhi"],"a":"Pense à « un occhio » et mets-le au pluriel.","e":"Un occhio, gli occhi."},
+{"k":"ordre","q":"Remets en ordre : « Dessine un chat sur la feuille. »","r":["Disegna","un gatto","sul","foglio."],"a":"Que faire ? Quoi ? Puis où ?","e":"Disegna un gatto sul foglio."},
+{"k":"qcm","q":"Lis. Qu'est-ce qui manque à Ugo ?","t":"Ugo ha una matita e un foglio. Non ha il temperino.","en":"Ugo ha una matita e un foglio. Non ha il temperino.","r":"Le taille-crayon","f":["Le crayon","La feuille"],"a":"Le petit mot « non » annonce ce qu'il n'a pas.","e":"« Non ha il temperino » : il n'a pas de taille-crayon."},
+{"k":"paires","q":"Associe le singulier au pluriel.","en":"il libro, la penna, il foglio, la matita","r":[["il libro","i libri"],["la penna","le penne"],["il foglio","i fogli"],["la matita","le matite"]],"a":"Retrouve à chaque fois le début du mot.","e":"Au pluriel, « il » devient « i » et « la » devient « le »."},
+{"k":"mot","q":"Touche l'objet pour découper et l'objet pour coller.","p":"Prendo le forbici, il foglio e la colla.","en":"Prendo le forbici, il foglio e la colla.","r":["forbici","colla"],"a":"La feuille, c'est ce qu'on découpe : elle n'est pas un outil.","e":"Forbici = ciseaux, colla = colle."}
+]
+]},
+{"id":"manger-temps","titre":"Manger, jours et météo","icone":"🍕","lecon":[{"titre":"J'aime, je n'aime pas","texte":"« Mi piace » veut dire j'aime. « Non mi piace » veut dire je n'aime pas.","exemple":"Mi piace il gelato. = J'aime la glace."},{"titre":"Les jours","texte":"Lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Les cinq premiers finissent par « dì », qui veut dire jour.","exemple":"Oggi è lunedì. = Aujourd'hui, c'est lundi."},{"titre":"La météo","texte":"« C'è il sole » veut dire il y a du soleil. « Piove » veut dire il pleut.","exemple":"Fa caldo (il fait chaud), fa freddo (il fait froid)"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel aliment est-ce ?","v":"👂","en":"il pane","r":"Le pain","f":["Le lait","Le riz"],"a":"Le mot ressemble au français.","e":"« Il pane » = le pain."},
+{"k":"qcm","q":"Écoute. Touche l'aliment.","en":"la mela","r":"🍎","f":["🍌","🍓"],"a":"Ce fruit est rond et on le croque.","e":"« La mela » = la pomme. Ce n'est pas le melon !"},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"il latte","r":"Le lait","f":["La salade","Le beurre"],"a":"Pense à « laitage ».","e":"« Il latte » = le lait."},
+{"k":"vf","q":"Écoute. C'est une glace.","en":"il gelato","r":true,"a":"Pense à « gelé ».","e":"« Il gelato » = la glace, quelque chose de gelé."},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","v":"👂","en":"Piove.","r":"Il pleut","f":["Il neige","Il fait chaud"],"a":"Pense à « pluvieux ».","e":"« Piove » = il pleut, comme « pluie »."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"la banana, la fragola, l'acqua","r":[["la banana","🍌"],["la fragola","🍓"],["l'acqua","💧"]],"a":"« Acqua » fait penser à « aquarium ».","e":"Banana = banane, fragola = fraise, acqua = eau."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel aliment entends-tu ?","en":"la banana","r":"🍌","f":["🍐","🍊"],"a":"Le mot ressemble beaucoup au français.","e":"« La banana » veut dire la banane."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"il pane, il formaggio, il gelato","r":[["il pane","🥖"],["il formaggio","🧀"],["il gelato","🍦"]],"a":"« Gelato » fait penser à « gelé ».","e":"Pane = pain, formaggio = fromage, gelato = glace."},
+{"k":"qcm","q":"Quel mot italien va avec cette image ?","v":"🍕","r":"la pizza","f":["la mela","il riso"],"a":"Le mot français vient directement de l'italien.","e":"La pizza se dit « la pizza »."},
+{"k":"vf","q":"« Il limone » est le citron.","v":"👂","en":"il limone","r":true,"a":"Pense à la « limonade ».","e":"Oui, « il limone » veut dire le citron."},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","en":"C'è il sole.","r":"☀️","f":["🌧️","❄️"],"a":"Le dernier mot fait penser à « solaire ».","e":"« C'è il sole » veut dire il y a du soleil."},
+{"k":"tri","q":"Fruit ou boisson ?","en":"la mela, il latte, la fragola, l'acqua","r":{"Fruit":["la mela","la fragola"],"Boisson":["il latte","l'acqua"]},"a":"Repense aux mots que tu as reliés à des images.","e":"La pomme et la fraise sont des fruits ; le lait et l'eau se boivent."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"il formaggio","r":"Le fromage","f":["La viande","Le gâteau"],"a":"Le mot commence presque comme en français.","e":"« Il formaggio » = le fromage."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"l'uovo","r":"L'œuf","f":["Le raisin","Le jus"],"a":"Pense au mot « ovale » : c'est sa forme.","e":"« L'uovo » = l'œuf. Pense à « ovale »."},
+{"k":"qcm","q":"Écoute. Que dit l'enfant ?","en":"Mi piace la pizza.","r":"J'aime la pizza","f":["Je n'aime pas la pizza","Je veux de la pizza"],"a":"Écoute le début : il n'y a pas « non ».","e":"« Mi piace » = j'aime."},
+{"k":"vf","q":"Écoute. L'enfant aime le riz.","en":"Non mi piace il riso.","r":false,"a":"Écoute le tout premier mot.","e":"« Non mi piace » = je n'aime pas. Il riso = le riz."},
+{"k":"paires","q":"Associe la météo à l'image.","en":"C'è il sole. Piove. Nevica. C'è vento.","r":[["C'è il sole.","☀️"],["Piove.","🌧️"],["Nevica.","❄️"],["C'è vento.","💨"]],"a":"« Vento » ressemble à « vent ».","e":"Sole = soleil, piove = il pleut, nevica = il neige, vento = vent."},
+{"k":"tri","q":"On le mange ou on le boit ?","en":"il pane, il latte, la torta, il succo","r":{"Je mange":["il pane","la torta"],"Je bois":["il latte","il succo"]},"a":"« Torta » est un gâteau.","e":"Pane = pain, torta = gâteau ; latte = lait, succo = jus."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"la pasta","r":"Les pâtes","f":["La soupe","La purée"],"a":"Le mot italien ressemble au français.","e":"« La pasta » veut dire les pâtes."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"l'uva, il pomodoro, la carota","r":[["l'uva","🍇"],["il pomodoro","🍅"],["la carota","🥕"]],"a":"« Carota » se devine facilement ; « pomodoro » est une « pomme d'or ».","e":"Uva = raisin, pomodoro = tomate, carota = carotte."},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","v":"👂","en":"il miele","r":"Le miel","f":["Le lait","Le sel"],"a":"Il ressemble beaucoup au français.","e":"« Il miele » veut dire le miel."},
+{"k":"vf","q":"« La ciliegia » est la cerise.","v":"👂","en":"la ciliegia","r":true,"a":"Touche Lentement et répète : « tchi-lié-dja ».","e":"Oui, « la ciliegia » veut dire la cerise."},
+{"k":"qcm","q":"Quel mot italien correspond à ce temps ?","v":"❄️","r":"Nevica.","f":["Piove.","C'è il sole."],"a":"Écarte d'abord le temps que tu reconnais.","e":"« Nevica » veut dire il neige."},
+{"k":"tri","q":"Il fait beau, ou bien quelque chose tombe du ciel ?","en":"C'è il sole. Piove. Fa bello. Nevica.","r":{"Il fait beau":["C'è il sole.","Fa bello."],"Quelque chose tombe":["Piove.","Nevica."]},"a":"« Bello » ressemble à « beau ».","e":"Soleil et beau temps d'un côté ; la pluie et la neige tombent du ciel."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour est-ce ?","v":"👂","en":"lunedì","r":"Lundi","f":["Mardi","Samedi"],"a":"Le début ressemble à « lune ».","e":"« Lunedì » = lundi, le jour de la Lune."},
+{"k":"qcm","q":"Écoute. Quel jour est-ce ?","v":"👂","en":"sabato","r":"Samedi","f":["Dimanche","Vendredi"],"a":"Le mot commence comme en français.","e":"« Sabato » = samedi."},
+{"k":"qcm","q":"Écoute. Quel jour est-ce ?","v":"👂","en":"domenica","r":"Dimanche","f":["Mercredi","Jeudi"],"a":"C'est un jour du week-end.","e":"« Domenica » = dimanche."},
+{"k":"vf","q":"Écoute. C'est le jour « jeudi ».","en":"giovedì","r":true,"a":"En italien, Jupiter se dit « Giove » : quel jour porte son nom ?","e":"« Giovedì » = jeudi."},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","v":"👂","en":"Fa freddo.","r":"Il fait froid","f":["Il fait chaud","Il pleut"],"a":"« Freddo » commence comme un mot français.","e":"« Fa freddo » = il fait froid. « Fa caldo » = il fait chaud."},
+{"k":"paires","q":"Associe le jour italien au jour français.","en":"martedì, mercoledì, venerdì","r":[["martedì","mardi"],["mercoledì","mercredi"],["venerdì","vendredi"]],"a":"Regarde les premières lettres.","e":"Martedì (Mars), mercoledì (Mercure), venerdì (Vénus) : comme en français."}
+],
+[
+{"k":"qcm","q":"Écoute. Que boit l'enfant ?","en":"Bevo il latte.","r":"Du lait","f":["De l'eau","Du jus"],"a":"Écoute le dernier mot : pense à « laitage ».","e":"« Bevo il latte » veut dire je bois du lait."},
+{"k":"paires","q":"Associe le mot italien au français.","en":"il burro, la marmellata, la zuppa, la colazione","r":[["il burro","le beurre"],["la marmellata","la confiture"],["la zuppa","la soupe"],["la colazione","le petit-déjeuner"]],"a":"« Zuppa » et « marmellata » ressemblent à des mots français.","e":"Burro = beurre, marmellata = confiture, colazione = petit-déjeuner."},
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","en":"Oggi è martedì.","r":"Aujourd'hui, c'est mardi","f":["Aujourd'hui, c'est mercredi","Demain, c'est mardi"],"a":"« Oggi » parle du jour présent ; « Marte » est la planète Mars.","e":"« Oggi è martedì » : aujourd'hui, c'est mardi."},
+{"k":"vf","q":"« C'è la nebbia » veut dire qu'il y a du brouillard.","v":"👂","en":"C'è la nebbia.","r":true,"a":"Il ressemble à « nébuleux », quand tout est flou.","e":"Oui, « la nebbia » est le brouillard."},
+{"k":"txt","q":"Tape en italien : « pomme » (sans « la »).","v":"🍏","r":["mela"],"a":"Ne confonds pas avec le melon : le mot italien est plus court.","e":"La pomme se dit « la mela »."},
+{"k":"ordre","q":"Range la fin de la semaine, à partir de jeudi.","en":"sabato, giovedì, domenica, venerdì","r":["giovedì","venerdì","sabato","domenica"],"a":"Récite la semaine en français, puis traduis.","e":"Giovedì, venerdì, sabato, domenica."}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « Fa caldo » ?","en":"Fa caldo.","r":"Il fait chaud","f":["Il fait froid","Il y a du vent"],"a":"Attention, ce n'est pas ce que le mot a l'air de dire.","e":"« Caldo » veut dire chaud ! Pense à « calorie » : la chaleur."},
+{"k":"ordre","q":"Range les jours de lundi à jeudi.","en":"martedì, lunedì, giovedì, mercoledì","r":["lunedì","martedì","mercoledì","giovedì"],"a":"Lunedì est le premier.","e":"Lunedì, martedì, mercoledì, giovedì."},
+{"k":"txt","q":"Tape en italien : « pain » (sans « le »).","v":"🍞","r":["pane"],"a":"4 lettres, il commence par « pa ».","e":"Pain se dit « pane »."},
+{"k":"txt","q":"Tape en italien : « lait » (sans « le »).","v":"🥛","r":["latte"],"a":"Deux t au milieu.","e":"Lait se dit « latte »."},
+{"k":"tri","q":"Fruit ou autre aliment ?","en":"la pera, il formaggio, l'arancia, la carne","r":{"Fruit":["la pera","l'arancia"],"Autre":["il formaggio","la carne"]},"a":"« Arancia » ressemble à « orange ».","e":"Pera = poire, arancia = orange ; formaggio = fromage, carne = viande."},
+{"k":"vf","q":"« Mi piace » veut dire « je n'aime pas ».","en":"Mi piace.","r":false,"a":"Il manque le mot « non ».","e":"« Mi piace » = j'aime. Je n'aime pas se dit « non mi piace »."}
+],
+[
+{"k":"txt","q":"Tape en italien : « riz » (sans « le »).","v":"🍚","r":["riso"],"a":"Quatre lettres ; il ressemble beaucoup au français.","e":"Le riz se dit « il riso »."},
+{"k":"qcm","q":"Complète : « ___ uva » (le raisin).","r":"l'","f":["il","lo"],"a":"Ce mot démarre-t-il par une voyelle ou par une consonne ?","e":"Devant une voyelle, on met « l' » : l'uva."},
+{"k":"ordre","q":"Remets en ordre : « Il fait chaud aujourd'hui. »","r":["Oggi","fa","caldo."],"a":"Ici, on dit d'abord quand cela se passe.","e":"Oggi fa caldo : aujourd'hui, il fait chaud."},
+{"k":"mot","q":"Touche les deux jours.","p":"Lunedì vado a scuola, sabato gioco.","en":"Lunedì vado a scuola, sabato gioco.","r":["Lunedì","sabato"],"a":"« Scuola » est l'école et « gioco » veut dire je joue.","e":"Lunedì = lundi, sabato = samedi."},
+{"k":"paires","q":"Associe la phrase italienne au français.","en":"Ho fame. Ho sete. Mi piace. Non mi piace.","r":[["Ho fame.","J'ai faim."],["Ho sete.","J'ai soif."],["Mi piace.","J'aime ça."],["Non mi piace.","Je n'aime pas ça."]],"a":"Cherche le petit mot « non » pour la phrase négative.","e":"Fame = faim, sete = soif. « Non » transforme « mi piace »."},
+{"k":"vf","q":"« Fa freddo » veut dire « il fait chaud ».","en":"Fa freddo.","r":false,"a":"Compare « freddo » avec un mot français.","e":"« Fa freddo » = il fait froid."}
+],
+[
+{"k":"txt","q":"Tape en italien : « lundi ».","r":["lunedì","lunedi"],"a":"Commence par « lune » et finis par « dì ».","e":"Lundi se dit « lunedì », avec un accent sur le i."},
+{"k":"txt","q":"Tape en italien : « eau » (sans article).","v":"💧","r":["acqua"],"a":"5 lettres : a, c, puis q.","e":"Eau se dit « acqua », avec « cq »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « J'aime la glace. »","en":"Mi piace il gelato.","r":["Mi","piace","il","gelato."],"a":"Commence par « mi ».","e":"Mi piace il gelato. En italien, la glace est masculine : il gelato."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Je n'aime pas le lait. »","en":"Non mi piace il latte.","r":["Non","mi","piace","il","latte."],"a":"La négation se place tout au début.","e":"Non mi piace il latte : « non » se met devant."},
+{"k":"qcm","q":"Si aujourd'hui c'est « venerdì », demain c'est...","en":"Oggi è venerdì.","r":"sabato","f":["giovedì","domenica"],"a":"Venerdì = vendredi.","e":"Après vendredi vient samedi : « sabato »."},
+{"k":"mot","q":"Touche le mot qui veut dire « aujourd'hui ».","p":"Oggi c'è il sole.","en":"Oggi c'è il sole.","r":["Oggi"],"a":"C'est le premier ou le dernier mot ? « Sole » est le soleil.","e":"« Oggi » = aujourd'hui."}
+],
+[
+{"k":"txt","q":"Tape en italien : « samedi ».","r":["sabato"],"a":"Trois syllabes ; il n'a pas « dì » à la fin, contrairement à la semaine d'école.","e":"Samedi se dit « sabato »."},
+{"k":"txt","q":"Tape en italien : « fraise » (sans « la »).","v":"🍓","r":["fragola"],"a":"Trois syllabes ; pense à « fragrance », une bonne odeur.","e":"La fraise se dit « la fragola »."},
+{"k":"ordre","q":"Remets en ordre : « Je n'aime pas la soupe. »","r":["Non","mi","piace","la","zuppa."],"a":"La négation passe devant tout le reste.","e":"Non mi piace la zuppa."},
+{"k":"qcm","q":"Lis. Qu'est-ce que Leo n'aime pas ?","t":"Mi piace la pasta. Mi piace il miele. Non mi piace il burro.","en":"Mi piace la pasta. Mi piace il miele. Non mi piace il burro.","r":"Le beurre","f":["Le miel","Les pâtes"],"a":"Cherche la phrase qui contient « non ».","e":"« Non mi piace il burro » : je n'aime pas le beurre."},
+{"k":"tri","q":"Range : « il » ou « la » ?","en":"burro, pasta, miele, marmellata, limone, carota","r":{"il":["burro","miele","limone"],"la":["pasta","marmellata","carota"]},"a":"Les mots en a sont féminins ; les autres ici sont masculins.","e":"Il burro, il miele, il limone ; la pasta, la marmellata, la carota."},
+{"k":"mot","q":"Touche les deux fruits.","p":"Mangio una pera, il pane e una ciliegia.","en":"Mangio una pera, il pane e una ciliegia.","r":["pera","ciliegia"],"a":"Un des trois aliments vient de chez le boulanger.","e":"Pera = poire, ciliegia = cerise. « Il pane » est le pain."}
+],
+[
+{"k":"txt","q":"Tape en italien : « glace » (à manger, sans « la »).","v":"🍨","r":["gelato"],"a":"Pense à « gelé ».","e":"La glace se dit « il gelato »."},
+{"k":"txt","q":"Tape en italien : « il pleut ».","v":"🌧️","r":["piove"],"a":"5 lettres ; il commence par « pio ».","e":"Il pleut se dit « piove » : un seul mot !"},
+{"k":"ordre","q":"Écoute et remets en ordre : « J'aime les fraises. »","en":"Mi piacciono le fragole.","r":["Mi","piacciono","le","fragole."],"a":"Commence par « mi » ; le verbe suit.","e":"Avec plusieurs choses, on dit « mi piacciono »."},
+{"k":"qcm","q":"Lis. Quel temps fait-il dimanche ?","t":"Sabato piove. Domenica c'è il sole.","en":"Sabato piove. Domenica c'è il sole.","r":"Il y a du soleil","f":["Il pleut","Il neige"],"a":"Lis la phrase qui commence par « Domenica ».","e":"« Domenica c'è il sole » = dimanche, il y a du soleil."},
+{"k":"qcm","q":"Complète : « Vorrei un bicchiere d'___. » (un verre d'eau)","v":"🚰","en":"Vorrei un bicchiere","r":"acqua","f":["pane","uovo"],"a":"Qu'est-ce qu'on boit dans ce verre ?","e":"« Vorrei un bicchiere d'acqua » = je voudrais un verre d'eau."},
+{"k":"mot","q":"Touche les deux aliments.","p":"A colazione mangio pane e una mela.","en":"A colazione mangio pane e una mela.","r":["pane","mela"],"a":"« Colazione » est le petit-déjeuner.","e":"Au petit-déjeuner, je mange du pain (pane) et une pomme (mela)."}
+],
+[
+{"k":"txt","q":"Tape en italien : « vendredi ».","r":["venerdì","venerdi"],"a":"C'est le jour de Vénus ; pense au « dì » de la fin.","e":"Vendredi se dit « venerdì »."},
+{"k":"txt","q":"Complète : « Mi piace il ___. » (J'aime le fromage.)","v":"🧀","r":["formaggio"],"a":"Pense à « fromage », mais attention à l'ordre des lettres.","e":"Le fromage se dit « il formaggio »."},
+{"k":"ordre","q":"Remets en ordre : « J'aime le pain avec le beurre. »","r":["Mi","piace","il pane","con","il burro."],"a":"« Con » veut dire avec ; le pain vient avant ce qu'on met dessus.","e":"Mi piace il pane con il burro."},
+{"k":"qcm","q":"Si hier c'était « domenica », aujourd'hui c'est...","en":"Ieri era domenica.","r":"lunedì","f":["sabato","martedì"],"a":"« Ieri » veut dire hier : avance d'un jour.","e":"Après dimanche vient lundi : « lunedì »."},
+{"k":"paires","q":"Associe le temps à ce que tu prends pour sortir.","en":"Piove. C'è il sole. Fa freddo.","r":[["Piove.","☂️"],["C'è il sole.","🕶️"],["Fa freddo.","🧣"]],"a":"Traduis chaque phrase, puis imagine-toi dehors.","e":"Parapluie s'il pleut, lunettes au soleil, écharpe s'il fait froid."},
+{"k":"mot","q":"Touche le mot pour le froid et le mot pour la neige.","p":"Oggi fa freddo e nevica.","en":"Oggi fa freddo e nevica.","r":["freddo","nevica"],"a":"« Oggi » veut dire aujourd'hui : il ne décrit pas le temps.","e":"Freddo = froid, nevica = il neige."}
+]
+]},
+{"id":"phrases","titre":"Mes petites phrases","icone":"💬","lecon":[{"titre":"J'ai, je suis","texte":"« Ho » veut dire j'ai et « sono » veut dire je suis. Le h de « ho » ne se prononce pas.","exemple":"Ho sette anni. Sono in classe."},{"titre":"Où est... ?","texte":"Pour chercher, on demande « Dov'è ? », c'est-à-dire « où est ? ». On répond avec « su » (sur), « sotto » (sous) ou « in » (dans).","exemple":"Dov'è il gatto? È sotto il letto."},{"titre":"L'Italie","texte":"L'Italie a la forme d'une botte et sa capitale est Rome. Son drapeau est vert, blanc et rouge.","exemple":"A Roma c'è il Colosseo. (À Rome, il y a le Colisée.)"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que dit l'enfant ?","en":"Ho sette anni.","r":"J'ai 7 ans","f":["J'ai 6 ans","J'ai 17 ans"],"a":"Écoute le nombre du milieu.","e":"« Ho sette anni » = j'ai sept ans."},
+{"k":"qcm","q":"Écoute. Que dit l'enfant ?","en":"Ho un gatto.","r":"J'ai un chat","f":["Je suis un chat","J'ai un gâteau"],"a":"« Gatto » est un animal.","e":"« Ho un gatto » = j'ai un chat."},
+{"k":"vf","q":"La capitale de l'Italie est Rome.","v":"🇮🇹","en":"Roma","r":true,"a":"C'est là que se trouve le Colisée.","e":"Oui, Rome (Roma en italien) est la capitale de l'Italie."},
+{"k":"qcm","q":"Quelle forme a l'Italie sur une carte ?","v":"🗺️","en":"l'Italia","r":"Une botte","f":["Un rond","Un carré"],"a":"Repense à la carte « L'Italie » de la leçon.","e":"L'Italie ressemble à une botte : facile à retrouver sur la carte !"},
+{"k":"qcm","q":"Écoute. Où est-on ?","en":"Sono a scuola.","r":"À l'école","f":["À la maison","Au parc"],"a":"« Scuola » ressemble à « scolaire ».","e":"« Sono a scuola » = je suis à l'école."},
+{"k":"paires","q":"Associe la phrase à son sens.","en":"Ho fame. Ho sete. Ho sonno.","r":[["Ho fame.","J'ai faim."],["Ho sete.","J'ai soif."],["Ho sonno.","J'ai sommeil."]],"a":"« Fame » fait penser à « famine ».","e":"Fame = faim, sete = soif, sonno = sommeil."}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit l'enfant ?","en":"Ho un cane.","r":"J'ai un chien","f":["J'ai un chat","J'ai un lapin"],"a":"Le dernier mot fait penser à « canin ».","e":"« Ho un cane » veut dire j'ai un chien."},
+{"k":"paires","q":"Associe le lieu à son image.","en":"la casa, la scuola, il parco","r":[["la casa","🏠"],["la scuola","🏫"],["il parco","🌳"]],"a":"« Scuola » ressemble à « scolaire ».","e":"Casa = maison, scuola = école, parco = parc."},
+{"k":"vf","q":"Sur une carte, l'Italie s'avance dans la mer.","v":"🗺️","r":true,"a":"Repense à sa forme et à ce qui l'entoure.","e":"Oui, l'Italie est une longue presqu'île : la mer l'entoure sur trois côtés."},
+{"k":"qcm","q":"Écoute. Où est l'enfant ?","en":"Sono a casa.","r":"À la maison","f":["À l'école","Au parc"],"a":"Pense à la « case », un petit logement.","e":"« Sono a casa » veut dire je suis à la maison."},
+{"k":"qcm","q":"Dans quelle ville se trouve le Colisée ?","v":"🏟️","r":"Rome","f":["Paris","Londres"],"a":"Repense à la carte « L'Italie » de la leçon.","e":"Le Colisée (Colosseo) est à Rome."},
+{"k":"tri","q":"C'est un lieu ou un animal ?","en":"la casa, il gatto, il parco, il cane","r":{"Lieu":["la casa","il parco"],"Animal":["il gatto","il cane"]},"a":"Deux de ces mots désignent des endroits où l'on peut aller.","e":"Casa et parco sont des lieux ; gatto et cane des animaux."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","en":"Dov'è il libro?","r":"Où est le livre ?","f":["Qu'est-ce que ce livre ?","À qui est le livre ?"],"a":"La question commence par « dov'è ».","e":"« Dov'è il libro? » = où est le livre ?"},
+{"k":"qcm","q":"Écoute. Où est le chat ?","en":"Il gatto è sotto la sedia.","r":"Sous la chaise","f":["Sur la chaise","Sous la table"],"a":"Écoute le petit mot avant « la sedia ».","e":"« Sotto » = sous, « la sedia » = la chaise."},
+{"k":"vf","q":"Écoute. Le livre est sous la table.","en":"Il libro è sul tavolo.","r":false,"a":"« Sul » veut dire « sur le ».","e":"« Sul tavolo » = sur la table. Sous se dit « sotto »."},
+{"k":"qcm","q":"Quelles sont les couleurs du drapeau italien ?","v":"🇮🇹","en":"la bandiera italiana","r":"Vert, blanc, rouge","f":["Bleu, blanc, rouge","Jaune, vert, rouge"],"a":"Il ressemble au drapeau français, avec une autre couleur.","e":"Le drapeau italien est vert (verde), blanc (bianco) et rouge (rosso)."},
+{"k":"tri","q":"La phrase parle de « moi » avec « ho » ou avec « sono » ?","en":"Ho un cane. Sono francese. Ho sete. Sono Marco.","r":{"J'ai":["Ho un cane.","Ho sete."],"Je suis":["Sono francese.","Sono Marco."]},"a":"Regarde le premier mot de chaque phrase.","e":"« Ho » = j'ai, « sono » = je suis."},
+{"k":"paires","q":"Associe le petit mot italien à son sens.","en":"sopra, sotto, dentro","r":[["sopra","au-dessus"],["sotto","en dessous"],["dentro","à l'intérieur"]],"a":"« Sopra » fait penser à « supérieur ».","e":"Sopra = dessus, sotto = dessous, dentro = dedans."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est la balle ?","en":"La palla è sotto il letto.","r":"Sous le lit","f":["Sur le lit","Sous la chaise"],"a":"Écoute le petit mot avant « letto », le lit.","e":"« Sotto il letto » veut dire sous le lit."},
+{"k":"paires","q":"Associe le mot italien à l'image.","en":"il letto, la palla, la scatola","r":[["il letto","🛏️"],["la palla","⚽"],["la scatola","📦"]],"a":"« Palla » fait penser à la « balle ».","e":"Letto = lit, palla = balle, scatola = boîte."},
+{"k":"vf","q":"Écoute. L'enfant dit qu'il a soif.","en":"Ho sete.","r":true,"a":"Repense à « Ho fame » et « Ho sete » : lequel entends-tu ?","e":"Oui, « ho sete » veut dire j'ai soif."},
+{"k":"qcm","q":"Tu cherches ta balle. Que demandes-tu ?","v":"⚽","r":"Dov'è la palla?","f":["Come stai?","Quanti anni hai?"],"a":"Il te faut la question qui veut dire « où est ? ».","e":"« Dov'è la palla? » : où est la balle ?"},
+{"k":"qcm","q":"Quelle langue parle-t-on le plus en Italie ?","v":"🗣️","r":"L'italien","f":["L'espagnol","L'allemand"],"a":"Le nom de la langue ressemble au nom du pays.","e":"En Italie, on parle italien."},
+{"k":"ordre","q":"Remets en ordre : « J'ai un chat et un chien. »","r":["Ho","un","gatto","e","un","cane."],"a":"Cherche d'abord le mot qui veut dire « j'ai ».","e":"Ho un gatto e un cane : « e » veut dire et."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu'est-ce que l'enfant voudrait ?","en":"Vorrei un gelato, per favore.","r":"Une glace","f":["Un gâteau","Un jus"],"a":"Pense à « gelé ».","e":"« Vorrei un gelato » = je voudrais une glace."},
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","en":"Quanti anni hai?","r":"Ton âge","f":["Ton prénom","Ton adresse"],"a":"« Anni » veut dire années.","e":"« Quanti anni hai? » = quel âge as-tu ?"},
+{"k":"qcm","q":"Dans quelle ville italienne circule-t-on en gondole sur les canaux ?","v":"🚣","en":"la gondola","r":"Venise","f":["Rome","Milan"],"a":"C'est une ville construite sur l'eau.","e":"À Venise (Venezia), on circule sur les canaux en bateau et en gondole."},
+{"k":"vf","q":"La tour penchée se trouve à Pise.","v":"🏛️","en":"la torre di Pisa","r":true,"a":"On dit « la tour de... ».","e":"Oui, la célèbre tour penchée est à Pise (Pisa)."},
+{"k":"txt","q":"Écoute. Quel âge a l'enfant ? Tape le chiffre.","en":"Ho nove anni.","r":["9"],"a":"Le mot ressemble à « neuf ».","e":"« Ho nove anni » = j'ai neuf ans."},
+{"k":"paires","q":"Associe la question à la bonne réponse.","en":"Come ti chiami? Quanti anni hai? Come stai?","r":[["Come ti chiami?","Mi chiamo Leo."],["Quanti anni hai?","Ho otto anni."],["Come stai?","Bene, grazie."]],"a":"La question qui contient « anni » va avec la réponse qui le contient aussi.","e":"Prénom, âge, santé : trois questions pour faire connaissance."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est la maman ?","en":"La mamma è in cucina.","r":"Dans la cuisine","f":["Dans la chambre","Dans le jardin"],"a":"Le dernier mot ressemble à « cuisine ».","e":"« In cucina » veut dire dans la cuisine."},
+{"k":"paires","q":"Associe le petit mot italien à son sens.","en":"su, davanti, dietro, in","r":[["su","sur"],["davanti","devant"],["dietro","derrière"],["in","dans"]],"a":"« Davanti » ressemble à « devant ».","e":"Su = sur, davanti = devant, dietro = derrière, in = dans."},
+{"k":"qcm","q":"Écoute. Où est le chien ?","en":"Il cane è davanti alla porta.","r":"Devant la porte","f":["Derrière la porte","Sous la table"],"a":"« Davanti » ressemble à un mot français.","e":"« Davanti alla porta » veut dire devant la porte."},
+{"k":"vf","q":"« Nella scatola » veut dire « dans la boîte ».","v":"📦","en":"nella scatola","r":true,"a":"« Nella » est « in » et « la » réunis.","e":"Oui, « nella scatola » veut dire dans la boîte."},
+{"k":"ordre","q":"Remets en ordre : « J'ai six ans. »","r":["Ho","sei","anni."],"a":"En italien aussi, on « a » son âge.","e":"Ho sei anni : j'ai six ans."},
+{"k":"txt","q":"Tape en italien le nom de la capitale de l'Italie.","v":"🏛️","r":["Roma"],"a":"C'est le nom français avec une autre dernière lettre.","e":"Rome se dit « Roma » en italien."}
+],
+[
+{"k":"ordre","q":"Écoute et remets en ordre : « Où est le chat ? »","en":"Dov'è il gatto?","r":["Dov'è","il","gatto?"],"a":"La question commence par « où est ».","e":"Dov'è il gatto? : où est le chat ?"},
+{"k":"qcm","q":"Complète : « ___ mela » (la pomme).","r":"la","f":["il","lo"],"a":"« Mela » est un mot féminin qui finit par a.","e":"La pomme : « la mela »."},
+{"k":"qcm","q":"Complète : « ___ cane » (le chien).","r":"il","f":["la","lo"],"a":"Le chien est un mot masculin qui commence par c.","e":"Le chien : « il cane »."},
+{"k":"txt","q":"Complète : « ___ sette anni. » (J'ai sept ans.)","en":"sette anni","r":["ho"],"a":"Deux lettres ; la première ne se prononce pas.","e":"J'ai se dit « ho », avec un h muet."},
+{"k":"qcm","q":"Lis. Où est le stylo ?","t":"La penna è nello zaino.","en":"La penna è nello zaino.","r":"Dans le cartable","f":["Sur le cartable","Sur la table"],"a":"« Nello » veut dire « dans le ».","e":"« La penna è nello zaino » = le stylo est dans le cartable."},
+{"k":"vf","q":"« Sono italiano » veut dire « je suis italien ».","en":"Sono italiano.","r":true,"a":"« Sono » parle de ce que je suis.","e":"Oui. Une fille dit « sono italiana », avec un a."}
+],
+[
+{"k":"txt","q":"Complète : « ___ un fratello. » (J'ai un frère.)","r":["ho"],"a":"C'est le verbe « avoir » avec « je » ; une de ses lettres est muette.","e":"J'ai se dit « ho »."},
+{"k":"qcm","q":"Complète : « Il gatto è ___ tavolo. » (sous la table)","v":"🐈","r":"sotto il","f":["sul","nel"],"a":"Cherche le petit mot qui veut dire « sous ».","e":"« Sotto il tavolo » : sous la table."},
+{"k":"ordre","q":"Remets en ordre : « La balle est sur le lit. »","r":["La palla","è","sul","letto."],"a":"Qu'est-ce qui est quelque part ? Puis « est », puis le lieu.","e":"La palla è sul letto."},
+{"k":"mot","q":"Touche le mot qui veut dire « derrière ».","p":"La bambina è dietro la casa.","en":"La bambina è dietro la casa.","r":["dietro"],"a":"« Bambina » est la petite fille et « casa » la maison.","e":"« Dietro » veut dire derrière."},
+{"k":"paires","q":"Associe la question à la réponse.","en":"Dov'è Roma? Quanti anni hai? Come ti chiami?","r":[["Dov'è Roma?","In Italia."],["Quanti anni hai?","Ho dieci anni."],["Come ti chiami?","Mi chiamo Gino."]],"a":"« Dov'è » demande un lieu.","e":"Où, quel âge, quel nom : chaque question attend sa réponse."},
+{"k":"vf","q":"L'Italie est un pays voisin de la France.","v":"🗺️","r":true,"a":"Pense aux montagnes des Alpes sur une carte.","e":"Oui, la France et l'Italie ont une frontière commune, dans les Alpes."}
+],
+[
+{"k":"ordre","q":"Écoute et remets en ordre : « Je voudrais un verre d'eau. »","en":"Vorrei un bicchiere d'acqua.","r":["Vorrei","un","bicchiere","d'acqua."],"a":"Commence par « je voudrais ».","e":"Vorrei un bicchiere d'acqua. Très utile au restaurant !"},
+{"k":"txt","q":"Complète : « ___ francese. » (Je suis français.)","en":"francese","r":["sono"],"a":"4 lettres ; c'est « je suis ».","e":"Je suis se dit « sono »."},
+{"k":"qcm","q":"Complète : « ___ acqua » (l'eau).","r":"l'","f":["il","lo"],"a":"Le mot commence par une voyelle.","e":"Devant une voyelle : « l' ». L'acqua, comme « l'eau » en français."},
+{"k":"mot","q":"Touche le mot qui veut dire « sous ».","p":"Il cane dorme sotto il tavolo.","en":"Il cane dorme sotto il tavolo.","r":["sotto"],"a":"Il commence par « so ».","e":"« Sotto » = sous. Le chien dort sous la table."},
+{"k":"ordre","q":"Écoute et remets le dialogue dans l'ordre.","en":"Buongiorno! Vorrei un gelato. Ecco il gelato. Grazie mille!","r":["Buongiorno!","Vorrei un gelato.","Ecco il gelato.","Grazie mille!"],"a":"On salue, on demande, on reçoit, on remercie.","e":"Bonjour ! Je voudrais une glace. Voici la glace. Merci beaucoup !"},
+{"k":"qcm","q":"De quelle ville italienne la pizza est-elle célèbre ?","v":"🍕","en":"la pizza","r":"Naples","f":["Venise","Pise"],"a":"C'est une grande ville du sud, près du volcan Vésuve.","e":"Naples (Napoli) est la ville célèbre pour la pizza."}
+],
+[
+{"k":"txt","q":"Complète : « Il papà è ___ camera. » (dans la chambre)","v":"🛏️","r":["in"],"a":"C'est le tout petit mot qui veut dire « dans ».","e":"« In camera » veut dire dans la chambre."},
+{"k":"txt","q":"Tape en italien : « maison » (sans « la »).","v":"🏡","r":["casa"],"a":"Quatre lettres ; pense à une « case ».","e":"La maison se dit « la casa »."},
+{"k":"ordre","q":"Remets en ordre : « Je suis dans le jardin avec papa. »","r":["Sono","in","giardino","con","papà."],"a":"D'abord « je suis », puis le lieu, puis avec qui.","e":"Sono in giardino con papà."},
+{"k":"qcm","q":"Lis. Où est le ballon ?","t":"Marco cerca la palla. Non è sotto il letto. È nella scatola.","en":"Marco cerca la palla. Non è sotto il letto. È nella scatola.","r":"Dans la boîte","f":["Sous le lit","Sur le lit"],"a":"La phrase avec « non » dit où il n'est pas.","e":"« È nella scatola » : il est dans la boîte."},
+{"k":"tri","q":"Dehors ou à l'intérieur ?","en":"nel parco, in cucina, in giardino, in camera","r":{"Dehors":["nel parco","in giardino"],"À l'intérieur":["in cucina","in camera"]},"a":"« Camera » est la chambre.","e":"Parc et jardin sont dehors ; cuisine et chambre sont dans la maison."},
+{"k":"mot","q":"Touche le mot qui veut dire « j'ai ».","p":"Oggi ho fame e sono contento.","en":"Oggi ho fame e sono contento.","r":["ho"],"a":"Ne confonds pas avec « je suis », qui est aussi dans la phrase.","e":"« Ho » = j'ai. « Ho fame » : j'ai faim."}
+],
+[
+{"k":"txt","q":"Complète : « ___ il libro? » (Où est le livre ?)","en":"il libro","r":["dov'è","dov'e","dove è"],"a":"C'est « dove » (où) collé à « è » (est).","e":"Où est se dit « dov'è »."},
+{"k":"ordre","q":"Écoute et remets en ordre : « Le chien est dans le jardin. »","en":"Il cane è in giardino.","r":["Il cane","è","in","giardino."],"a":"Qui ? Puis « est », puis le lieu.","e":"Il cane è in giardino : « in » = dans."},
+{"k":"qcm","q":"Lis. Quel âge a Chiara ?","t":"Ciao! Mi chiamo Chiara. Ho dieci anni. Il mio gatto ha due anni.","en":"Ciao! Mi chiamo Chiara. Ho dieci anni. Il mio gatto ha due anni.","r":"10 ans","f":["2 ans","12 ans"],"a":"Deux âges sont donnés : cherche celui de Chiara.","e":"« Ho dieci anni » = j'ai dix ans. Le chat, lui, en a deux."},
+{"k":"qcm","q":"Complète : « ___ amico » (l'ami).","r":"l'","f":["il","lo"],"a":"Regarde la première lettre du mot.","e":"Devant une voyelle, on met « l' » : l'amico."},
+{"k":"mot","q":"Touche le mot qui veut dire « je suis ».","p":"Sono a casa con la mia famiglia.","en":"Sono a casa con la mia famiglia.","r":["Sono"],"a":"Il est tout au début ou tout à la fin ?","e":"« Sono » = je suis. « Sono a casa » : je suis à la maison."},
+{"k":"tri","q":"Quel article va devant : il ou la ?","en":"pane, pizza, gelato, scuola, libro, casa","r":{"il":["pane","gelato","libro"],"la":["pizza","scuola","casa"]},"a":"En o : souvent masculin ; en a : souvent féminin. « Pane » est comme le pain.","e":"Il pane, il gelato, il libro ; la pizza, la scuola, la casa."}
+],
+[
+{"k":"txt","q":"Complète : « La palla è ___ la sedia. » (sous la chaise)","v":"⚽","r":["sotto"],"a":"C'est le contraire de « sopra ».","e":"Sous se dit « sotto »."},
+{"k":"txt","q":"Complète : « Io ___ di Napoli. » (Je suis de Naples.)","r":["sono"],"a":"Ici, on dit « je suis » et non « j'ai ».","e":"Je suis se dit « sono » : sono di Napoli."},
+{"k":"ordre","q":"Remets le dialogue dans l'ordre.","r":["Dov'è il mio libro?","È nello zaino?","Sì, eccolo!","Che bello!"],"a":"On cherche, on propose un endroit, on trouve, puis on se réjouit.","e":"Où est mon livre ? Dans le cartable ? Oui, le voilà ! Super !"},
+{"k":"qcm","q":"Lis. Que sait-on de Giorgia ?","t":"Mi chiamo Giorgia. Ho otto anni. Sono di Roma e ho un coniglio.","en":"Mi chiamo Giorgia. Ho otto anni. Sono di Roma e ho un coniglio.","r":"Elle vient de Rome","f":["Elle a dix ans","Elle a un chat"],"a":"Vérifie chaque réponse dans le texte, phrase par phrase.","e":"« Sono di Roma » : je suis de Rome. Elle a 8 ans et un lapin."},
+{"k":"paires","q":"Associe la phrase à l'image du lieu.","en":"Sono in cucina. Sono in camera. Sono nel parco. Sono a scuola.","r":[["Sono in cucina.","🍳"],["Sono in camera.","🛏️"],["Sono nel parco.","🌳"],["Sono a scuola.","🏫"]],"a":"Regarde le dernier mot de chaque phrase : il donne le lieu.","e":"Cucina = cuisine, camera = chambre, parco = parc, scuola = école."},
+{"k":"mot","q":"Touche le mot « derrière » et le mot « sur le ».","p":"Il gatto è dietro la porta e il libro è sul banco.","en":"Il gatto è dietro la porta e il libro è sul banco.","r":["dietro","sul"],"a":"Cherche ce qui veut dire « derrière » et « sur le ».","e":"Dietro = derrière, sul = sur le."}
+]
+]}
+]}

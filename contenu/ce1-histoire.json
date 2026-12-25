@@ -1,0 +1,198 @@
+{"classe":"ce1","matiere":"histoire","sections":[
+{"id":"temps","titre":"Le temps qui passe","icone":"📅","lecon":[{"titre":"Jours et mois","texte":"Une semaine compte 7 jours. Une année compte 12 mois.","exemple":"Après lundi vient mardi."},{"titre":"Les saisons","texte":"Il y a 4 saisons. Elles reviennent toujours dans le même ordre.","exemple":"Printemps, été, automne, hiver."},{"titre":"Les durées","texte":"Certaines actions sont courtes, d'autres sont longues. On mesure le temps en minutes, heures, jours ou années.","exemple":"Se laver les mains dure moins qu'une nuit."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel jour vient juste après lundi ?","r":"mardi","f":["jeudi","dimanche"],"e":"Les jours se suivent : lundi, mardi, mercredi. Après lundi vient donc mardi.","a":"Récite les jours de la semaine depuis lundi."},
+{"k":"vf","q":"Une semaine compte 7 jours.","r":true,"e":"Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche : cela fait 7 jours.","a":"Compte les jours sur tes doigts."},
+{"k":"ordre","q":"Remets ces moments de la journée dans l'ordre.","r":["matin","midi","soir"],"v":"🌅","e":"La journée commence le matin, puis vient midi, et enfin le soir.","a":"Quand te lèves-tu ? Quand te couches-tu ?"},
+{"k":"qcm","q":"En quelle saison fait-il souvent le plus chaud en France ?","r":"l'été","f":["l'hiver","l'automne"],"v":"☀️","e":"L'été est la saison la plus chaude : le Soleil est haut et les journées sont longues.","a":"Pense à la saison des grandes vacances."},
+{"k":"paires","q":"Relie chaque moment à ce que l'on fait souvent.","r":[["le matin","petit-déjeuner"],["le midi","déjeuner"],["la nuit","dormir"]],"e":"Le petit-déjeuner se prend le matin, le déjeuner à midi, et on dort la nuit.","a":"Pense à ta propre journée."},
+{"k":"txt","q":"Écris le jour qui vient juste après samedi.","r":["dimanche"],"e":"Après samedi vient dimanche, le dernier jour de la semaine.","a":"C'est un jour où il n'y a pas école."}
+],
+[
+{"k":"qcm","q":"Quel moment de la journée vient juste après la nuit ?","r":"le matin","f":["le soir","l'après-midi"],"v":"🛏️","e":"Après la nuit, le jour se lève : c'est le matin, le moment de se réveiller.","a":"Que se passe-t-il quand tu te réveilles ?"},
+{"k":"vf","q":"En hiver, il peut neiger.","r":true,"v":"❄️","e":"L'hiver est la saison la plus froide : la neige peut alors tomber.","a":"Pense au temps qu'il fait quand on met des gants."},
+{"k":"ordre","q":"Range ce que tu fais un matin de classe.","r":["je me réveille","je m'habille","je pars à l'école"],"e":"On se réveille d'abord, puis on s'habille, et ensuite on part.","a":"Peux-tu partir à l'école encore en pyjama ?"},
+{"k":"qcm","q":"En quelle saison les arbres perdent-ils souvent leurs feuilles ?","r":"l'automne","f":["le printemps","l'été"],"v":"🍂","e":"En automne, les feuilles jaunissent puis tombent. Au printemps, elles repoussent.","a":"C'est la saison qui suit les grandes chaleurs."},
+{"k":"tri","q":"Le jour ou la nuit ?","r":{"Le jour":["le Soleil brille","la récréation"],"La nuit":["on voit des étoiles","on dort au lit"]},"e":"Le jour, le Soleil éclaire et on va à l'école. La nuit, il fait noir et on dort.","a":"Quand fait-il noir dehors ?"},
+{"k":"txt","q":"Quel jour vient juste après jeudi ?","r":["vendredi"],"e":"L'ordre est mercredi, jeudi, vendredi.","a":"Récite la semaine depuis lundi."}
+],
+[
+{"k":"qcm","q":"Quel mois vient juste après mars ?","r":"avril","f":["mai","février"],"e":"L’ordre est : janvier, février, mars, puis avril.","a":"Récite les mois depuis le début de l’année."},
+{"k":"vf","q":"Septembre vient avant juin dans l'année.","r":false,"e":"Juin est le 6e mois et septembre le 9e. Juin vient donc avant septembre.","a":"Récite les mois depuis janvier."},
+{"k":"ordre","q":"Range les saisons en commençant par le printemps.","r":["printemps","été","automne","hiver"],"e":"Les saisons tournent toujours ainsi : printemps, été, automne, hiver.","a":"Après les fleurs vient la chaleur, puis les feuilles tombent."},
+{"k":"txt","q":"Combien y a-t-il de mois dans une année ?","r":["12","douze"],"e":"De janvier à décembre, il y a 12 mois.","a":"Compte les mois sur un calendrier."},
+{"k":"tri","q":"Range les mots : jour ou mois ?","r":{"Jour":["jeudi","vendredi"],"Mois":["avril","octobre"]},"e":"Jeudi et vendredi sont des jours de la semaine. Avril et octobre sont des mois de l'année.","a":"Une semaine est faite de jours, une année est faite de mois."},
+{"k":"qcm","q":"Hier, c'était mercredi. Quel jour sommes-nous ?","r":"jeudi","f":["mardi","vendredi"],"e":"Aujourd'hui est le jour qui suit hier. Après mercredi vient jeudi.","a":"Aujourd'hui vient juste après hier."}
+],
+[
+{"k":"qcm","q":"Quels sont les deux jours du week-end ?","r":"samedi et dimanche","f":["lundi et mardi","mercredi et jeudi"],"e":"Le week-end, c'est la fin de la semaine : samedi et dimanche.","a":"Pense aux derniers jours de la semaine."},
+{"k":"vf","q":"Le mois de mai vient après le mois d'avril.","r":true,"e":"On dit : mars, avril, mai, juin. Mai suit bien avril.","a":"Récite les mois à partir de mars."},
+{"k":"txt","q":"Combien y a-t-il de saisons dans une année ?","r":["4","quatre","4 saisons","quatre saisons"],"e":"Il y a 4 saisons : le printemps, l'été, l'automne et l'hiver.","a":"Cite-les et compte sur tes doigts."},
+{"k":"ordre","q":"Remets ces jours dans l'ordre de la semaine.","r":["lundi","mercredi","vendredi","dimanche"],"e":"Lundi ouvre la semaine, mercredi vient ensuite, puis vendredi, et dimanche la termine.","a":"Récite toute la semaine et repère ces quatre jours."},
+{"k":"paires","q":"Relie chaque saison à ce que l'on peut voir.","r":[["printemps","les bourgeons"],["été","on se baigne dehors"],["automne","les champignons"],["hiver","le givre"]],"e":"Les bourgeons sortent au printemps, et le givre se forme quand il gèle en hiver.","a":"Cherche d'abord la saison où il fait très froid."},
+{"k":"qcm","q":"Demain, ce sera samedi. Quel jour sommes-nous ?","r":"vendredi","f":["dimanche","jeudi"],"e":"Aujourd'hui est le jour juste avant demain. Avant samedi, il y a vendredi.","a":"Demain n'est pas encore là : recule d'un jour."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui dure le plus longtemps ?","r":"les grandes vacances","f":["une récréation","un repas"],"e":"Les grandes vacances durent plusieurs semaines. Une récréation ou un repas durent moins d'une heure.","a":"L'une de ces durées se compte en semaines."},
+{"k":"ordre","q":"Range de la durée la plus courte à la plus longue.","r":["une minute","une heure","un jour","un mois","un an"],"e":"Une heure contient 60 minutes, un jour 24 heures, un mois environ 30 jours et un an 12 mois.","a":"Pense à ce qui tient dans quoi."},
+{"k":"vf","q":"Demain vient avant aujourd'hui.","r":false,"e":"L'ordre est : hier, aujourd'hui, demain. Demain n'est pas encore arrivé.","a":"Demain, est-ce passé ou à venir ?"},
+{"k":"txt","q":"Nous sommes vendredi. Quel jour étions-nous hier ?","r":["jeudi"],"e":"Hier est le jour juste avant aujourd'hui. Avant vendredi, il y a jeudi.","a":"Récite la semaine et arrête-toi avant vendredi."},
+{"k":"paires","q":"Relie chaque mois à sa saison.","r":[["janvier","hiver"],["juillet","été"],["octobre","automne"],["avril","printemps"]],"e":"Janvier est en hiver, avril au printemps, juillet en été et octobre en automne.","a":"Pense au temps qu'il fait pendant ces mois."},
+{"k":"tri","q":"Qu'est-ce qui dure peu ou longtemps ?","r":{"Très court":["éternuer","claquer des mains"],"Très long":["grandir","la vie d'un chêne"]},"e":"Éternuer ou claquer des mains dure une seconde. Grandir ou vivre comme un chêne prend des années.","a":"Peux-tu le faire en une seconde ?"}
+],
+[
+{"k":"qcm","q":"Quel outil mesure le temps avec du sable qui coule ?","r":"le sablier","f":["la balance","le thermomètre"],"v":"⏳","e":"Dans un sablier, le sable descend pendant une durée toujours égale.","a":"Son nom ressemble à ce qu'il y a dedans."},
+{"k":"tri","q":"Cela se compte en minutes ou en années ?","r":{"Minutes":["se brosser les dents","mettre ses chaussures"],"Années":["faire toute l'école","devenir adulte"]},"e":"Se brosser les dents prend quelques minutes. Devenir adulte demande des années.","a":"Est-ce fini avant le goûter ?"},
+{"k":"vf","q":"Il faut plus de temps pour faire un long voyage en avion que pour se moucher.","r":true,"e":"Se moucher dure quelques secondes, un long voyage en avion dure des heures.","a":"Compare les deux actions dans ta tête."},
+{"k":"ordre","q":"Range ces durées de la plus courte à la plus longue.","r":["une seconde","une journée","une semaine","une année"],"e":"Une journée contient beaucoup de secondes, une semaine 7 jours, une année 12 mois.","a":"Qu'est-ce qui tient dans un claquement de doigts ?"},
+{"k":"txt","q":"Tom part un lundi et revient le lundi d'après. Combien de jours est-il parti ?","r":["7","sept","7 jours","sept jours","une semaine"],"e":"D'un lundi au lundi suivant, il se passe une semaine, donc 7 jours.","a":"Compte les jours sur tes doigts en partant du lundi."},
+{"k":"paires","q":"Relie chaque outil à ce qu'il sert à repérer.","r":[["horloge","l'heure"],["calendrier","le jour et le mois"],["chronomètre","le temps d'une course"]],"e":"L'horloge donne l'heure, le calendrier la date, le chronomètre mesure une durée précise.","a":"Lequel utilise-t-on au sport ?"}
+],
+[
+{"k":"qcm","q":"Quel mois vient juste avant mars ?","r":"février","f":["avril","janvier"],"e":"L'ordre est janvier, février, mars. Juste avant mars, c'est février.","a":"Récite les premiers mois de l'année."},
+{"k":"txt","q":"Quel mois vient juste après juillet ?","r":["août","aout"],"e":"Après juillet vient août, le deuxième mois des grandes vacances.","a":"C'est aussi un mois de vacances d'été."},
+{"k":"vf","q":"Le mois de février est le plus court de l'année.","r":true,"e":"Février a 28 jours, ou 29 certaines années. Les autres mois en ont 30 ou 31.","a":"Un mois a moins de 30 jours. Lequel ?"},
+{"k":"ordre","q":"Remets ces mois dans l'ordre du calendrier.","r":["mars","mai","septembre","décembre"],"e":"Mars est le 3e mois, mai le 5e, septembre le 9e et décembre le 12e.","a":"Cherche d'abord lequel vient en premier après janvier."},
+{"k":"qcm","q":"À quoi sert un calendrier ?","r":"à se repérer dans les jours et les mois","f":["à mesurer une longueur","à peser des objets"],"v":"📅","e":"Le calendrier range les jours, les semaines et les mois de l'année.","a":"Qu'est-ce qui est écrit dessus ?"},
+{"k":"mot","q":"Touche le mot qui dit que l'action est déjà passée.","p":"Hier, nous avons fait un gâteau.","r":["Hier"],"e":"« Hier » désigne le jour d'avant : l'action est déjà terminée.","a":"Cherche le mot qui parle du temps."}
+],
+[
+{"k":"qcm","q":"Combien de minutes y a-t-il dans une heure ?","r":"60","f":["10","100"],"v":"🕐","e":"La grande aiguille fait un tour complet en 60 minutes, c'est-à-dire une heure.","a":"Regarde les petits traits autour d'une horloge."},
+{"k":"vf","q":"Midi est au milieu de la journée.","r":true,"e":"Midi sépare la matinée de l'après-midi.","a":"Quel moment vient avant et après midi ?"},
+{"k":"ordre","q":"Remets ces mois dans l'ordre de l'année.","r":["février","avril","août","novembre"],"e":"Février est le 2e mois, avril le 4e, août le 8e et novembre le 11e.","a":"Récite l'année entière depuis janvier."},
+{"k":"txt","q":"Quel mois vient juste après septembre ?","r":["octobre"],"e":"Après septembre, mois de la rentrée, vient octobre.","a":"C'est le mois qui suit celui de la rentrée."},
+{"k":"mot","q":"Touche le mot qui dit quel jour on ira à la piscine.","p":"Demain, nous irons à la piscine.","r":["Demain"],"e":"« Demain » désigne le jour qui vient : la sortie est à venir.","a":"Cherche le mot qui indique quand."},
+{"k":"tri","q":"Passé ou futur ?","r":{"Passé":["hier","la semaine dernière"],"Futur":["demain","l'an prochain"]},"e":"Ce qui est passé est déjà arrivé. Le futur n'est pas encore là.","a":"Est-ce déjà arrivé ?"}
+],
+[
+{"k":"qcm","q":"Combien de jours y a-t-il dans une année ordinaire ?","r":"365","f":["100","300"],"e":"Une année ordinaire dure 365 jours. Les années bissextiles en ont 366.","a":"C'est plus de 350."},
+{"k":"txt","q":"Combien d'heures y a-t-il dans une journée entière (jour et nuit) ?","r":["24","vingt-quatre","24 heures"],"e":"Une journée entière compte 24 heures : le jour et la nuit ensemble.","a":"L'aiguille des heures fait deux tours d'horloge en une journée."},
+{"k":"vf","q":"Une semaine dure plus longtemps qu'un mois.","r":false,"e":"Un mois contient environ 4 semaines. Il est donc plus long qu'une semaine.","a":"Combien de semaines vois-tu sur une page de calendrier ?"},
+{"k":"ordre","q":"Remets dans l'ordre la vie d'une personne.","r":["bébé","enfant","adulte","personne âgée"],"e":"On naît bébé, on grandit, on devient adulte puis on vieillit.","a":"Commence par la naissance."},
+{"k":"paires","q":"Relie chaque fête à son mois.","r":[["Jour de l'an","janvier"],["Fête nationale","juillet"],["Noël","décembre"]],"e":"Le Jour de l'an est le 1er janvier, la fête nationale le 14 juillet et Noël le 25 décembre.","a":"Pense au temps qu'il fait pendant ces fêtes."},
+{"k":"qcm","q":"Léa est née en 2018 et Tom en 2020. Qui est le plus âgé ?","r":"Léa","f":["Tom","ils ont le même âge"],"e":"Léa est née avant Tom : elle a vécu plus longtemps, elle est donc plus âgée.","a":"Celui qui est né en premier est le plus âgé."}
+],
+[
+{"k":"qcm","q":"Zoé a 7 ans aujourd'hui. Quel âge aura-t-elle dans 2 ans ?","r":"9 ans","f":["5 ans","8 ans"],"v":"🎂","e":"On vieillit d'un an à chaque anniversaire : 7 + 2 = 9.","a":"Avec le temps, l'âge augmente."},
+{"k":"txt","q":"Nous sommes en mars. Dans deux mois, quel mois sera-t-on ?","r":["mai","en mai"],"e":"Un mois après mars, c'est avril. Deux mois après, c'est mai.","a":"Avance de deux mois, un par un."},
+{"k":"vf","q":"Le mois de juillet a 31 jours.","r":true,"e":"Juillet fait partie des mois longs, qui comptent 31 jours.","a":"Utilise la méthode des bosses sur tes poings."},
+{"k":"ordre","q":"Remets ces dates de juin dans l'ordre.","r":["2 juin","9 juin","18 juin","27 juin"],"e":"Dans un même mois, le numéro le plus petit vient en premier.","a":"Compare les numéros des jours."},
+{"k":"paires","q":"Aujourd'hui, c'est mardi. Relie chaque mot au bon jour.","r":[["avant-hier","dimanche"],["hier","lundi"],["demain","mercredi"],["après-demain","jeudi"]],"e":"On recule d'un ou deux jours pour le passé, on avance pour le futur.","a":"Place-toi sur mardi et compte les pas."},
+{"k":"qcm","q":"Nous sommes le 30 avril. Quelle date serons-nous demain ?","r":"le 1er mai","f":["le 31 avril","le 1er avril"],"e":"Avril n'a que 30 jours : après le 30 avril, on passe au 1er mai.","a":"Combien de jours compte le mois d'avril ?"}
+],
+[
+{"k":"txt","q":"Nous sommes le dimanche 3 mai. Quelle date sera-t-on dans une semaine ?","r":["10 mai","dimanche 10 mai","10"],"e":"Une semaine, c'est 7 jours. 3 + 7 = 10 : ce sera le 10 mai.","a":"Ajoute 7 à la date."},
+{"k":"qcm","q":"Après le mois de décembre, quel mois revient ?","r":"janvier","f":["novembre","février"],"e":"Après décembre, une nouvelle année commence avec janvier.","a":"Le cycle des mois recommence au début."},
+{"k":"vf","q":"Une année bissextile a un jour de plus, en février.","r":true,"e":"Tous les 4 ans en général, février compte 29 jours au lieu de 28.","a":"Pense au 29 de certains mois de février."},
+{"k":"ordre","q":"Remets cette histoire dans l'ordre.","r":["On sème une graine","Une petite pousse sort","La plante grandit","La fleur s'ouvre"],"e":"La graine germe d'abord, puis la plante grandit et la fleur apparaît à la fin.","a":"Qu'y a-t-il au tout début ?"},
+{"k":"tri","q":"Avant ou après la rentrée de septembre ?","r":{"Avant":["juillet","août"],"Après":["octobre","novembre"]},"e":"Juillet et août précèdent septembre. Octobre et novembre viennent après.","a":"Récite les mois autour de septembre."},
+{"k":"qcm","q":"Si aujourd'hui est lundi, quel jour sera après-demain ?","r":"mercredi","f":["mardi","dimanche"],"e":"Demain sera mardi et après-demain mercredi.","a":"Avance de deux jours."}
+],
+[
+{"k":"qcm","q":"Combien de jours y a-t-il dans deux semaines ?","r":"14","f":["12","20"],"e":"Une semaine a 7 jours : 7 + 7 = 14.","a":"Ajoute deux fois le nombre de jours d'une semaine."},
+{"k":"txt","q":"Un film commence à 2 heures et finit à 4 heures. Combien d'heures dure-t-il ?","r":["2","deux","2 heures","deux heures"],"e":"De 2 heures à 3 heures, puis de 3 heures à 4 heures : cela fait 2 heures.","a":"Compte les heures qui passent entre le début et la fin."},
+{"k":"vf","q":"Six mois, c'est la moitié d'une année.","r":true,"e":"Une année a 12 mois et 6 + 6 = 12.","a":"Combien de fois six mois pour faire une année ?"},
+{"k":"ordre","q":"Range ces durées de la plus courte à la plus longue.","r":["90 secondes","10 minutes","2 heures","3 jours"],"e":"90 secondes font un peu plus d'une minute, et 3 jours contiennent bien plus de 2 heures.","a":"Regarde les unités avant les nombres."},
+{"k":"qcm","q":"Max est né en 2019, sa sœur en 2016. Combien d'années les séparent ?","r":"3 ans","f":["1 an","6 ans"],"e":"De 2016 à 2019, il y a 2017, 2018, 2019 : 3 années.","a":"Compte les années de la plus petite à la plus grande."},
+{"k":"tri","q":"Range les mois selon leur nombre de jours.","r":{"31 jours":["janvier","août"],"30 jours":["avril","juin"]},"e":"Janvier et août ont 31 jours, avril et juin en ont 30.","a":"Utilise les bosses et les creux de tes poings."}
+]
+]},
+{"id":"autrefois","titre":"La vie d'autrefois","icone":"🕰️","lecon":[{"titre":"Il y a 100 ans","texte":"La vie était différente de la nôtre. Il y avait moins de machines à la maison et beaucoup de travaux se faisaient à la main.","exemple":"On lavait souvent le linge au lavoir."},{"titre":"Les générations","texte":"Tes parents sont nés avant toi. Tes grands-parents sont nés avant tes parents.","exemple":"La maman de ta maman est ta grand-mère."}],"niveaux":[
+[
+{"k":"qcm","q":"Qui est le plus âgé dans une famille ?","r":"l'arrière-grand-mère","f":["la maman","le petit frère"],"v":"👵","e":"L'arrière-grand-mère est la maman d'un grand-parent : elle est née bien avant les autres.","a":"Qui est née en premier ?"},
+{"k":"vf","q":"Tes parents sont nés avant toi.","r":true,"e":"Les parents sont toujours nés avant leurs enfants.","a":"Qui est le plus vieux, toi ou tes parents ?"},
+{"k":"paires","q":"Relie l'objet d'autrefois à l'objet d'aujourd'hui.","r":[["bougie","ampoule"],["plume","stylo"],["charrette","camion"]],"e":"La bougie éclairait, la plume servait à écrire et la charrette à transporter.","a":"Cherche les objets qui servent à la même chose."},
+{"k":"ordre","q":"Range du plus âgé au plus jeune.","r":["grand-père","papa","enfant"],"e":"Le grand-père est né avant le papa, et le papa avant son enfant.","a":"Qui est le père de qui ?"},
+{"k":"qcm","q":"Avec quoi les écoliers écrivaient-ils il y a 100 ans ?","r":"une plume et de l'encre","f":["une tablette","un stylo-feutre"],"v":"🖋️","e":"On trempait la plume dans un encrier. Les tablettes et les feutres n'existaient pas.","a":"Il y avait un petit pot d'encre sur la table."},
+{"k":"vf","q":"Il y a 100 ans, les enfants avaient des tablettes à l'école.","r":false,"e":"Les tablettes sont des objets récents. Les écoliers utilisaient des cahiers, des plumes et des ardoises.","a":"Les tablettes sont-elles anciennes ou récentes ?"}
+],
+[
+{"k":"qcm","q":"Dans ta famille, qui est né le plus récemment ?","r":"le nouveau bébé","f":["le grand-père","la maman"],"v":"👶","e":"Le bébé vient de naître : c'est le plus jeune de la famille.","a":"Qui est le plus petit et le plus jeune ?"},
+{"k":"vf","q":"Ta grand-mère a été une petite fille autrefois.","r":true,"v":"👧","e":"Tous les adultes ont d'abord été des enfants.","a":"Les grandes personnes ont-elles toujours été grandes ?"},
+{"k":"tri","q":"Objet ancien ou objet récent ?","r":{"Ancien":["diligence à chevaux","lanterne à bougie"],"Récent":["tablette tactile","casque sans fil"]},"e":"La diligence et la lanterne à bougie servaient autrefois. La tablette et le casque sans fil sont récents.","a":"Lesquels ont besoin d'une batterie ?"},
+{"k":"qcm","q":"Avant le réfrigérateur, où gardait-on des aliments au frais ?","r":"à la cave","f":["près du poêle","en plein soleil"],"e":"La cave est sous la maison : il y fait frais même en été.","a":"Cherche l'endroit où il fait le moins chaud."},
+{"k":"paires","q":"Relie l'objet d'hier à celui qui l'a remplacé.","r":[["charrue à bœufs","tracteur"],["boulier","calculatrice"],["balai de paille","aspirateur"]],"e":"On labourait avec des bœufs, on comptait avec un boulier et on balayait à la main.","a":"Cherche les objets qui font le même travail."},
+{"k":"vf","q":"Autrefois, les rois et les reines avaient des téléphones portables.","r":false,"e":"Le téléphone portable est une invention très récente.","a":"Ton arrière-grand-père en avait-il un quand il était petit ?"}
+],
+[
+{"k":"qcm","q":"Où lavait-on souvent le linge autrefois ?","r":"au lavoir","f":["au lave-vaisselle","au musée"],"e":"Le lavoir était un bassin d'eau où l'on frottait et rinçait le linge à la main.","a":"Le nom de ce lieu ressemble au verbe « laver »."},
+{"k":"tri","q":"Objet d'autrefois ou d'aujourd'hui ?","r":{"Autrefois":["encrier","lampe à huile"],"Aujourd'hui":["smartphone","four à micro-ondes"]},"e":"L'encrier et la lampe à huile sont anciens. Le smartphone et le micro-ondes sont récents.","a":"Lesquels vois-tu chez toi aujourd'hui ?"},
+{"k":"vf","q":"Autrefois, des chevaux tiraient souvent les charrettes.","r":true,"v":"🐴","e":"Avant que les moteurs soient partout, les chevaux aidaient à transporter et à labourer.","a":"Comment transporter sans moteur ?"},
+{"k":"txt","q":"Comment appelle-t-on la maman de ton papa ?","r":["grand-mère","grand mère","mamie","mémé","la grand-mère"],"e":"La mère de ton père ou de ta mère est ta grand-mère.","a":"On l'appelle souvent avec un petit nom doux."},
+{"k":"paires","q":"Relie chaque métier à son travail.","r":[["forgeron","travaille le fer"],["meunier","fait la farine"],["porteur d'eau","apporte l'eau"]],"e":"Le forgeron façonne le fer, le meunier moud le grain et le porteur d'eau livrait l'eau.","a":"Pense au fer, au moulin et à l'eau."},
+{"k":"qcm","q":"Comment s'éclairait-on quand il n'y avait pas d'électricité ?","r":"avec des bougies ou des lampes à huile","f":["avec des lampes de poche à piles","avec des néons"],"v":"🕯️","e":"Sans électricité, on utilisait une flamme : bougie, lampe à huile ou à pétrole.","a":"Il fallait souvent allumer une flamme."}
+],
+[
+{"k":"qcm","q":"Qui fabriquait et réparait les chaussures ?","r":"le cordonnier","f":["le boulanger","le maçon"],"v":"👞","e":"Le cordonnier travaille le cuir pour faire et réparer des chaussures.","a":"Pense à l'artisan qui travaille le cuir."},
+{"k":"txt","q":"Comment appelle-t-on les chaussures en bois que portaient des paysans ?","r":["sabots","des sabots","les sabots","sabot"],"e":"Les sabots étaient taillés dans le bois : ils protégeaient de la boue.","a":"On les taillait dans un morceau de bois, et ils faisaient du bruit en marchant."},
+{"k":"vf","q":"Pour avoir de l'eau, certaines familles allaient la chercher avec des seaux.","r":true,"v":"🪣","e":"Beaucoup de maisons n'avaient pas de robinet : il fallait porter l'eau.","a":"L'eau arrivait-elle partout dans les maisons ?"},
+{"k":"paires","q":"Relie chaque artisan à ce qu'il fabriquait ou faisait.","r":[["sabotier","des sabots"],["potier","des pots en terre"],["rémouleur","aiguise les couteaux"],["tisserand","du tissu"]],"e":"Chaque artisan avait son savoir-faire : le bois, la terre, les lames ou le fil.","a":"Cherche le mot caché dans le nom du métier."},
+{"k":"tri","q":"Se fait à la main ou avec un moteur ?","r":{"À la main":["faucher à la faux","coudre à l'aiguille"],"Avec un moteur":["tondeuse à essence","moissonneuse"]},"e":"La faux et l'aiguille demandent seulement les bras. La tondeuse et la moissonneuse ont un moteur.","a":"Lesquels font du bruit et consomment du carburant ?"},
+{"k":"qcm","q":"Qui est la sœur de ta maman ?","r":"ta tante","f":["ta cousine","ta grand-mère"],"e":"La sœur ou le frère de tes parents sont ta tante ou ton oncle.","a":"Elle est de la même génération que ta maman."}
+],
+[
+{"k":"qcm","q":"Comment chauffait-on beaucoup de maisons autrefois ?","r":"avec une cheminée ou un poêle","f":["avec des panneaux solaires","avec une pompe à chaleur"],"e":"On brûlait du bois ou du charbon dans la cheminée ou le poêle.","a":"Il fallait aller chercher du bois."},
+{"k":"vf","q":"Il y a 100 ans, toutes les maisons avaient une salle de bains.","r":false,"e":"Beaucoup de maisons n'avaient pas de salle de bains. On se lavait souvent dans une bassine.","a":"L'eau courante n'était pas partout."},
+{"k":"ordre","q":"Comment s'est-on éclairé ? Range du plus ancien au plus récent.","r":["feu de bois","bougie","ampoule électrique"],"e":"Le feu est connu depuis la Préhistoire, la bougie est venue bien plus tard, puis l'ampoule.","a":"Commence par ce que les premiers hommes connaissaient."},
+{"k":"paires","q":"Relie chaque objet ancien à son usage.","r":[["ardoise","écrire et effacer"],["baratte","faire le beurre"],["fer à repasser","lisser le linge"]],"e":"On écrivait à la craie sur l'ardoise, on battait la crème dans la baratte.","a":"Une baratte s'utilise avec de la crème."},
+{"k":"qcm","q":"Qu'est-ce qu'un musée peut nous montrer sur autrefois ?","r":"de vrais objets anciens","f":["les objets du futur","le temps de demain"],"e":"Le musée garde des objets anciens qui nous aident à comprendre la vie d'avant.","a":"Un musée conserve ce qui vient du passé."},
+{"k":"mot","q":"Touche les deux objets anciens.","p":"Mamie garde une plume et un encrier près de son ordinateur.","r":["plume","encrier"],"e":"La plume et l'encrier servaient à écrire autrefois. L'ordinateur est récent.","a":"Cherche ce qui servait à écrire avant."}
+],
+[
+{"k":"qcm","q":"Avec quoi beaucoup de paysans coupaient-ils le blé il y a longtemps ?","r":"avec une faucille ou une faux","f":["avec une tronçonneuse","avec une tondeuse électrique"],"v":"🌾","e":"La faucille et la faux sont des outils à lame recourbée, maniés à la main.","a":"Il n'y avait ni prise ni moteur dans les champs."},
+{"k":"vf","q":"Une glacière d'autrefois gardait le frais grâce à des blocs de glace.","r":true,"v":"🧊","e":"On mettait de la glace dans un meuble fermé pour refroidir les aliments.","a":"Regarde le nom de ce meuble."},
+{"k":"ordre","q":"Range du plus âgé au plus jeune.","r":["arrière-grand-mère","grand-mère","maman","fillette"],"e":"Chaque maman est née avant sa fille.","a":"Qui a mis au monde qui ?"},
+{"k":"txt","q":"Comment appelle-t-on l'enfant de ton oncle ou de ta tante, si c'est un garçon ?","r":["cousin","mon cousin","un cousin","le cousin"],"e":"Les enfants de ton oncle ou de ta tante sont tes cousins et cousines.","a":"Vous avez les mêmes grands-parents."},
+{"k":"paires","q":"Relie l'objet ancien à son usage.","r":[["moulin à café","moudre les grains"],["bassine","se laver ou rincer"],["soufflet","ranimer le feu"]],"e":"Le moulin écrasait les grains de café et le soufflet envoyait de l'air sur les braises.","a":"Lequel sert près de la cheminée ?"},
+{"k":"qcm","q":"Comment les moulins d'autrefois pouvaient-ils tourner ?","r":"grâce au vent ou à l'eau","f":["grâce à des piles","grâce à Internet"],"e":"Les ailes du moulin à vent et la roue du moulin à eau faisaient tourner la meule.","a":"Pense aux forces que l'on trouve dans la nature."}
+],
+[
+{"k":"qcm","q":"Qui peut te raconter comment était la vie quand il était petit ?","r":"tes grands-parents","f":["un bébé","ton petit cousin"],"e":"Les grands-parents ont connu une époque plus ancienne : leurs souvenirs nous informent.","a":"Choisis des personnes qui ont vécu longtemps."},
+{"k":"vf","q":"Une vieille photo peut nous renseigner sur la vie d'autrefois.","r":true,"v":"📷","e":"Les photos montrent les vêtements, les maisons et les objets du passé.","a":"Que voit-on sur une vieille photo ?"},
+{"k":"tri","q":"Transport ancien ou récent ?","r":{"Déjà il y a 100 ans":["calèche","train à vapeur"],"Plus récent":["TGV","trottinette électrique"]},"e":"La calèche et le train à vapeur existaient déjà. Le TGV et la trottinette électrique sont récents.","a":"Lesquels roulent à l'électricité de nos jours ?"},
+{"k":"txt","q":"Comment appelle-t-on le papa de ta grand-mère : ton arrière-...","r":["grand-père","grand père","arrière-grand-père"],"e":"Le père d'un grand-parent est un arrière-grand-père.","a":"C'est le père d'un grand-parent."},
+{"k":"ordre","q":"Range ces générations de la plus ancienne à la plus récente.","r":["arrière-grands-parents","grands-parents","parents","enfants"],"e":"Chaque génération est née avant la suivante.","a":"Les enfants sont les derniers arrivés."},
+{"k":"qcm","q":"Sur les anciennes photos d'école, que voit-on souvent ?","r":"les élèves portent des blouses","f":["les élèves ont des casques audio","les élèves tiennent des téléphones"],"e":"La blouse protégeait les habits des taches, surtout des taches d'encre.","a":"Que porte-t-on pour ne pas se tacher ?"}
+],
+[
+{"k":"qcm","q":"Comment les gens envoyaient-ils souvent des nouvelles à un parent éloigné ?","r":"par une lettre","f":["par un SMS","par une vidéo"],"v":"✉️","e":"On écrivait une lettre que le facteur portait, parfois après plusieurs jours.","a":"Choisis ce qui existait sans écran."},
+{"k":"vf","q":"Autrefois, des maîtres donnaient des bons points aux élèves.","r":true,"e":"Les bons points récompensaient le travail et la bonne conduite.","a":"Demande-toi si les récompenses à l'école sont une idée récente."},
+{"k":"tri","q":"Range selon l'usage : s'éclairer ou se chauffer ?","r":{"S'éclairer":["lampe à pétrole","chandelle"],"Se chauffer":["poêle à bois","brasero"]},"e":"La lampe et la chandelle donnent de la lumière. Le poêle et le brasero donnent de la chaleur.","a":"Lequel réchauffe une pièce entière ?"},
+{"k":"mot","q":"Touche les deux mots qui désignent des personnes de la famille.","p":"Mon oncle montre à sa nièce un vieux phonographe.","r":["oncle","nièce"],"e":"L'oncle et la nièce font partie de la même famille. Le phonographe est un objet.","a":"Cherche les mots qui parlent de personnes."},
+{"k":"txt","q":"Quel travailleur apporte les lettres dans les maisons ?","r":["facteur","le facteur","un facteur","factrice","la factrice"],"v":"📮","e":"Le facteur ou la factrice distribue le courrier, hier comme aujourd'hui.","a":"Il passe devant les boîtes aux lettres."},
+{"k":"qcm","q":"Sur quoi le maître écrivait-il devant toute la classe ?","r":"un tableau noir","f":["un écran tactile","un vidéoprojecteur"],"e":"Le maître écrivait à la craie sur un grand tableau noir.","a":"Il se servait d'une craie blanche."}
+],
+[
+{"k":"qcm","q":"Pourquoi les enfants portaient-ils souvent une blouse à l'école ?","r":"pour protéger leurs habits","f":["pour aller nager","pour se déguiser"],"e":"L'encre tachait facilement : la blouse protégeait les vêtements.","a":"Pense à l'encre et aux plumes."},
+{"k":"vf","q":"Autrefois, filles et garçons étaient souvent dans des écoles séparées.","r":true,"e":"Il y avait souvent une école de filles et une école de garçons. Aujourd'hui les classes sont mixtes.","a":"Certaines vieilles écoles ont deux entrées."},
+{"k":"paires","q":"Relie ce qu'on faisait autrefois à ce qu'on fait aujourd'hui.","r":[["laver au lavoir","machine à laver"],["puiser au puits","ouvrir le robinet"],["écrire une lettre","envoyer un message"]],"e":"Le but reste le même, mais les moyens ont changé.","a":"Cherche l'action qui remplace l'ancienne."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["plume d'oie","plume en métal","stylo à bille"],"e":"On a d'abord écrit avec des plumes d'oiseaux, puis des plumes en métal, puis le stylo à bille.","a":"La première venait d'un animal."},
+{"k":"qcm","q":"Ta mamie dit : « Petite, je n'avais pas Internet. » Pourquoi ?","r":"Internet n'était pas encore dans les maisons","f":["elle ne savait pas lire","Internet est interdit aux mamies"],"e":"Internet est arrivé dans les maisons assez récemment, après l'enfance de beaucoup de grands-parents.","a":"Internet est-il ancien ou récent ?"},
+{"k":"tri","q":"Qu'est-ce qui marche avec ou sans électricité ?","r":{"Sans électricité":["bougie","moulin à café à main"],"Avec électricité":["aspirateur","télévision"]},"e":"La bougie et le moulin à main fonctionnent sans prise. L'aspirateur et la télévision ont besoin de courant.","a":"Lesquels faut-il brancher ?"}
+],
+[
+{"k":"qcm","q":"Dans une rue, on se déplace en charrette à cheval, sans aucune voiture. C'est une scène...","r":"d'autrefois","f":["sur une autoroute","dans le futur"],"e":"Les chevaux servaient autrefois à transporter : ce détail aide à reconnaître une époque passée.","a":"Observe comment les gens se déplacent."},
+{"k":"ordre","q":"Comment a-t-on écouté de la musique chez soi ? Du plus ancien au plus récent.","r":["phonographe à manivelle","lecteur de CD","musique sur téléphone"],"e":"Le phonographe est très ancien, le disque CD est venu bien après, puis le téléphone.","a":"Lequel fallait-il remonter à la main ?"},
+{"k":"vf","q":"Autrefois, des machines à coudre fonctionnaient avec une pédale.","r":true,"v":"🧵","e":"En actionnant la pédale avec les pieds, on faisait bouger l'aiguille sans électricité.","a":"On peut faire tourner une machine sans la brancher."},
+{"k":"tri","q":"Source de renseignements : objet ou parole ?","r":{"Un objet":["vieux cartable","ancienne monnaie"],"Une parole":["souvenir de mamie","conte raconté"]},"e":"Un objet se touche et s'observe. Une parole s'écoute.","a":"Peux-tu le prendre dans la main ?"},
+{"k":"paires","q":"Relie chaque métier disparu ou rare à son travail.","r":[["allumeur","allume les réverbères"],["lavandière","lave le linge"],["crieur","annonce les nouvelles"]],"e":"Des machines et de nouveaux moyens ont remplacé ces métiers.","a":"Cherche le mot qui ressemble à l'action."},
+{"k":"qcm","q":"Ton papi avait 60 ans quand tu es né. Tu as maintenant 7 ans. Quel âge a-t-il ?","r":"67 ans","f":["53 ans","60 ans"],"e":"Ton papi vieillit en même temps que toi : 60 + 7 = 67.","a":"Depuis ta naissance, ton papi a-t-il vieilli lui aussi ?"}
+],
+[
+{"k":"qcm","q":"Qui sont les parents de tes grands-parents ?","r":"tes arrière-grands-parents","f":["tes cousins","tes petits-enfants"],"e":"Les parents d'un grand-père ou d'une grand-mère sont des arrière-grands-parents.","a":"Ils sont d'une génération encore plus ancienne."},
+{"k":"txt","q":"Combien d'années y a-t-il dans un siècle ?","r":["100","cent","100 ans","cent ans"],"e":"Un siècle dure 100 ans, comme « il y a 100 ans ».","a":"C'est un nombre rond à trois chiffres."},
+{"k":"ordre","q":"Range ces moyens de garder un souvenir, du plus ancien au plus récent.","r":["dessin peint","photo en noir et blanc","vidéo sur téléphone"],"e":"La peinture est très ancienne, la photo est venue au 19e siècle, la vidéo sur téléphone est récente.","a":"Lequel n'a besoin d'aucune machine ?"},
+{"k":"vf","q":"Il y a 100 ans, il n'existait encore aucune voiture.","r":false,"e":"Les voitures existaient déjà, mais elles étaient bien moins nombreuses qu'aujourd'hui.","a":"Des photos anciennes montrent parfois de drôles d'automobiles."},
+{"k":"tri","q":"Quel témoignage du passé est-ce ?","r":{"On l'écoute":["récit de papi","vieille chanson"],"On le regarde":["carte postale ancienne","outil ancien"]},"e":"Le passé se découvre par des paroles, des sons, des images et des objets.","a":"Faut-il les oreilles ou les yeux ?"},
+{"k":"qcm","q":"Un fer à repasser ancien, sans fil, comment le chauffait-on ?","r":"en le posant sur le poêle chaud","f":["en le branchant à une prise","en le mettant au frigo"],"e":"Le fer en métal chauffait sur le poêle, puis on repassait tant qu'il restait chaud.","a":"Qu'est-ce qui était chaud dans la maison ?"}
+],
+[
+{"k":"qcm","q":"Combien d'années font deux siècles ?","r":"200 ans","f":["20 ans","102 ans"],"e":"Un siècle dure 100 ans, donc deux siècles durent 200 ans.","a":"Ajoute un siècle à un autre siècle."},
+{"k":"vf","q":"La télévision existait dans toutes les maisons il y a 100 ans.","r":false,"e":"Il y a 100 ans, on n'avait pas la télévision à la maison : elle s'est répandue bien plus tard.","a":"Que faisaient les familles le soir, près du feu ?"},
+{"k":"ordre","q":"Range ces façons de laver le linge, de la plus ancienne à la plus récente.","r":["frotter à la rivière","machine à tourner à la main","machine électrique"],"e":"On a d'abord frotté à la main, puis tourné une manivelle, puis l'électricité a fait le travail.","a":"Qui fournit la force à chaque étape ?"},
+{"k":"txt","q":"Ta maman a 2 parents, ton papa aussi. Combien cela te fait-il de grands-parents ?","r":["4","quatre"],"e":"Ta maman a deux parents et ton papa aussi : cela fait 4 grands-parents.","a":"Compte les parents de ta mère, puis ceux de ton père."},
+{"k":"tri","q":"Autrefois ou aujourd'hui : quelle scène est-ce ?","r":{"Autrefois":["écrire à la plume","traire à la main"],"Aujourd'hui":["robot de traite","payer avec un téléphone"]},"e":"La plume et la traite à la main sont anciennes. Le robot et le paiement par téléphone sont récents.","a":"Lesquels ont besoin d'un ordinateur ?"},
+{"k":"qcm","q":"Pourquoi les grands travaux des champs demandaient-ils beaucoup de monde ?","r":"il y avait peu de machines","f":["les champs étaient sous la mer","les outils marchaient tout seuls"],"e":"Sans grosses machines, il fallait beaucoup de bras pour moissonner et ramasser.","a":"Qui faisait le travail à la place des moteurs ?"}
+]
+]}
+]}

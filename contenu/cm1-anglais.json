@@ -1,0 +1,492 @@
+{"classe":"cm1","matiere":"anglais","sections":[
+{"id":"me-family","titre":"Moi et ma famille","icone":"👨‍👩‍👧","lecon":[{"titre":"He ou she ?","texte":"« He » désigne un garçon ou un homme, « she » une fille ou une femme.","exemple":"This is Tom. He is nine."},{"titre":"Have got","texte":"« I have got » : j’ai. Avec he ou she, on dit « has got ».","exemple":"She has got blue eyes."},{"titre":"Décrire","texte":"L’adjectif se place avant le nom : « long hair », « green eyes ». Il ne prend jamais de s.","exemple":"He has got short brown hair."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Qui est-ce ?","r":"sa tante","f":["son oncle","sa cousine"],"e":"« Aunt » veut dire tante. On dit « ânt ».","a":"C’est une femme de la famille.","en":"This is my aunt.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « l’oncle » ?","r":"uncle","f":["aunt","cousin"],"e":"« Uncle » : oncle. Les deux mots se ressemblent !","a":"Le mot ressemble au français.","v":"👨"},
+{"k":"vf","q":"« He » désigne une fille.","r":false,"e":"« He » désigne un garçon, « she » une fille.","a":"Pense à un papa et à une maman : quel mot va avec qui ?","en":"he"},
+{"k":"vf","q":"Écoute. Cette phrase parle d’une femme ou d’une fille.","r":true,"e":"« She » désigne une femme ou une fille.","a":"Écoute le premier mot.","en":"She is my cousin."},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["mother","mère"],["sister","sœur"],["brother","frère"]],"e":"Mother : mère. Sister : sœur. Brother : frère.","a":"« Mother » commence comme « mère ».","en":"mother, sister, brother"},
+{"k":"paires","q":"Relie le mot au français.","r":[["hair","cheveux"],["eyes","yeux"],["glasses","lunettes"]],"e":"Hair : cheveux. Eyes : yeux. Glasses : lunettes.","a":"« Glasses » ressemble à « glace », comme le verre.","en":"hair, eyes, glasses"}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle cet enfant ?","r":"de son père","f":["de son frère","de son grand-père"],"e":"« Dad » veut dire papa.","a":"C’est un mot court et familier pour un homme de la famille.","en":"This is my dad.","v":"👂"},
+{"k":"qcm","q":"Quelle image montre « a baby » ?","r":"👶","f":["👴","👩"],"e":"« Baby » veut dire bébé.","a":"Le mot ressemble au français.","en":"a baby"},
+{"k":"vf","q":"« Parents » désigne le père et la mère.","r":true,"e":"Oui : « parents » désigne la maman et le papa.","a":"Ce mot existe aussi en français : compare.","en":"parents"},
+{"k":"vf","q":"« Brother » veut dire « sœur ».","r":false,"e":"« Brother » veut dire frère. La sœur se dit « sister ».","a":"Compare avec « sister » : lequel est le garçon ?","en":"brother"},
+{"k":"paires","q":"Relie l’anglais au français.","r":[["grandma","mamie"],["grandpa","papi"],["aunt","tante"]],"e":"Grandma : mamie. Grandpa : papi. Aunt : tante.","a":"« Ma » et « pa » à la fin t’aident.","en":"grandma, grandpa, aunt"},
+{"k":"tri","q":"Range les personnes.","r":{"He":["grandpa","brother"],"She":["grandma","sister"]},"e":"He pour les hommes et les garçons, she pour les femmes et les filles.","a":"Traduis chaque mot dans ta tête.","en":"grandpa, grandma, brother, sister"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’a ce garçon ?","r":"les yeux bleus","f":["les yeux verts","les cheveux bruns"],"e":"« He has got blue eyes » : il a les yeux bleus.","a":"La couleur vient avant la partie du corps.","en":"He has got blue eyes.","v":"👂"},
+{"k":"qcm","q":"Complète : « ___ is my mum. »","r":"She","f":["He","It"],"e":"Maman est une femme : on emploie « she ».","a":"Choisis selon la personne : homme ou femme ?","v":"👩"},
+{"k":"vf","q":"« Grandparents » veut dire « grands-parents ».","r":true,"e":"Oui : « grand » + « parents ».","a":"Découpe le mot en deux.","en":"grandparents"},
+{"k":"tri","q":"Range les personnes.","r":{"He":["dad","uncle"],"She":["aunt","mum"]},"e":"He pour les hommes (dad, uncle), she pour les femmes (aunt, mum).","a":"Pense à chaque personne : homme ou femme ?","en":"dad, aunt, uncle, mum"},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle a les cheveux longs. »","r":["She","has","got","long","hair."],"e":"Sujet + has got + adjectif + nom.","a":"L’adjectif vient avant « hair »."},
+{"k":"mot","q":"Touche le mot qui veut dire « court ».","p":"He has got short black hair.","r":["short"],"e":"« Short » : court. « Long » : long.","a":"C’est le premier des deux adjectifs.","en":"He has got short black hair."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’a cette fille ?","r":"les yeux verts","f":["les yeux gris","les cheveux verts"],"e":"« She has got green eyes » : elle a les yeux verts.","a":"Écoute la couleur puis la partie du visage.","en":"She has got green eyes.","v":"👂"},
+{"k":"qcm","q":"Complète : « ___ is my grandpa. »","r":"He","f":["She","They"],"e":"Grand-père est un homme : on dit « he ».","a":"« Grandpa » désigne un homme ou une femme ?","v":"👴"},
+{"k":"vf","q":"« A son » veut dire « un fils ».","r":true,"e":"Oui : « son » est le fils, « daughter » la fille.","a":"Attention, ce mot anglais ne veut pas dire la même chose qu’en français.","en":"a son"},
+{"k":"paires","q":"Relie le mot au français.","r":[["son","fils"],["daughter","fille"],["family","famille"],["pet","animal de compagnie"]],"e":"Son : fils. Daughter : fille. Family : famille. Pet : animal de compagnie.","a":"Trouve d’abord le mot qui ressemble au français.","en":"son, daughter, family, pet"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il a les yeux marron. »","r":["He","has","got","brown","eyes."],"e":"He has got + la couleur + eyes.","a":"La couleur se place avant le nom."},
+{"k":"mot","q":"Touche le mot qui veut dire « cheveux ».","p":"My mum has got brown hair.","r":["hair"],"e":"« Hair » : les cheveux. Il n’a pas de s.","a":"Il vient après la couleur.","en":"My mum has got brown hair."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle personne est décrite ?","r":"un homme avec des lunettes","f":["une femme avec des lunettes","un homme avec une barbe"],"e":"« He has got glasses » : il a des lunettes.","a":"Écoute le premier mot et le dernier.","en":"He has got glasses.","v":"👂"},
+{"k":"qcm","q":"Complète : « He ___ got a sister. »","r":"has","f":["have","is"],"e":"Avec he, she ou it, on dit « has got ».","a":"La forme change avec he et she.","v":"👧"},
+{"k":"vf","q":"« I have got » et « she has got » expriment la possession.","r":true,"e":"Les deux veulent dire « avoir » : j’ai, elle a.","a":"En français, c’est le verbe « avoir ».","en":"I have got, she has got"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai deux frères. »","r":["I","have","got","two","brothers."],"e":"I have got + nombre + nom au pluriel.","a":"Commence par « je »."},
+{"k":"paires","q":"Relie le mot à son contraire.","r":[["tall","short"],["young","old"],["happy","sad"]],"e":"Tall/short : grand/petit (taille). Young/old : jeune/vieux. Happy/sad : content/triste.","a":"« Young » veut dire jeune.","en":"tall, short, young, old, happy, sad"},
+{"k":"mot","q":"Touche l’adjectif qui décrit la taille.","p":"My father is very tall.","r":["tall"],"e":"« Tall » : grand (de taille).","a":"C’est le dernier mot.","en":"My father is very tall."}
+],
+[
+{"k":"qcm","q":"Écoute. Comment est le grand-père ?","r":"vieux et gentil","f":["jeune et gentil","vieux et fâché"],"e":"« Old and kind » : âgé et gentil.","a":"Deux adjectifs sont reliés par « and ».","en":"My grandpa is old and kind.","v":"👂"},
+{"k":"qcm","q":"Complète : « My parents ___ got a dog. »","r":"have","f":["has","is"],"e":"Avec « they » (plusieurs personnes), on dit « have got ».","a":"« My parents » : une seule personne ou plusieurs ?","v":"🐕"},
+{"k":"vf","q":"« He has got a beard » veut dire « il a des lunettes ».","r":false,"e":"« A beard » est une barbe. Les lunettes : « glasses ».","a":"Cela pousse sur le menton ou se pose sur le nez ?","en":"He has got a beard."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai trois cousins. »","r":["I","have","got","three","cousins."],"e":"I have got + le nombre + le nom.","a":"Le verbe « avoir » se dit ici en deux mots."},
+{"k":"tri","q":"Range les mots.","r":{"La couleur des cheveux":["blond","brown"],"L’âge":["young","old"]},"e":"Blond et brown (brun) disent la couleur des cheveux. Young (jeune) et old (vieux) disent l’âge.","a":"Demande-toi ce que chaque mot décrit chez une personne.","en":"blond, young, brown, old"},
+{"k":"mot","q":"Touche l’adjectif qui veut dire « jeune ».","p":"My aunt is very young.","r":["young"],"e":"« Young » : jeune. « Very » : très.","a":"Il vient après « very ».","en":"My aunt is very young."}
+],
+[
+{"k":"qcm","q":"Écoute. Comment est Anna ?","r":"petite, aux cheveux blonds","f":["grande, aux cheveux blonds","petite, aux cheveux noirs"],"e":"« Anna is short and she has got blonde hair ».","a":"Deux informations : la taille puis les cheveux.","en":"Anna is short and she has got blonde hair.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"She has got green eyes.","f":["She has got eyes green.","She have got green eyes."],"e":"Avec she : « has got ». La couleur se place avant « eyes ».","a":"Regarde le verbe, puis la place de la couleur."},
+{"k":"vf","q":"Écoute. Il n’a pas de sœur.","r":true,"e":"« He hasn’t got a sister » : il n’a pas de sœur. « Hasn’t » est négatif.","a":"Écoute le petit « n’t ».","en":"He hasn't got a sister."},
+{"k":"tri","q":"Range les mots.","r":{"Pour les cheveux":["curly","straight"],"Pour la famille":["cousin","uncle"]},"e":"Curly (bouclés) et straight (raides) décrivent les cheveux.","a":"Deux mots décrivent une forme.","en":"curly, cousin, straight, uncle"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon père est très grand. »","r":["My","dad","is","very","tall."],"e":"« Very » (très) se place juste avant l’adjectif « tall ».","a":"Commence par « mon ». « Très » précède le mot qu’il renforce."},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["She has got a baby.","👶"],["He has got a beard.","🧔"],["She has got glasses.","👓"]],"e":"Baby : bébé. Beard : barbe. Glasses : lunettes.","a":"Le dernier mot est la clé.","en":"She has got a baby. He has got a beard. She has got glasses."}
+],
+[
+{"k":"qcm","q":"Écoute. Qui porte des lunettes ?","r":"la grand-mère","f":["le grand-père","la mère"],"e":"« My grandma has got glasses » : c’est mamie qui a des lunettes.","a":"Écoute le début de la phrase.","en":"My grandma has got glasses.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"He has got short hair.","f":["He have got short hair.","He has got hair short."],"e":"Avec « he » : has got. L’adjectif se place avant le nom.","a":"Vérifie le verbe, puis la place de l’adjectif."},
+{"k":"vf","q":"Dans « her brother », « her » veut dire que c’est le frère d’une fille.","r":true,"e":"Oui : « her » = son, sa (à elle). « His » = son, sa (à lui).","a":"Rappelle-toi à qui va « her » : à lui ou à elle ?","en":"her brother"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ma cousine a de longs cheveux noirs. »","r":["My","cousin","has","got","long","black","hair."],"e":"La longueur avant la couleur : long black hair.","a":"La longueur se dit avant la couleur."},
+{"k":"paires","q":"Relie la description à l’image.","r":[["He is old.","👴"],["She is a baby.","👶"],["He is sad.","😢"],["She is happy.","😄"]],"e":"Old : vieux. Sad : triste. Happy : content.","a":"Lis d’abord « he » ou « she », puis l’adjectif.","en":"He is old. She is a baby. He is sad. She is happy."},
+{"k":"tri","q":"Range les phrases.","r":{"Un garçon":["He is ten.","His name is Max."],"Une fille":["She is nine.","Her name is Eva."]},"e":"« He » et « his » pour un garçon, « she » et « her » pour une fille.","a":"Regarde le premier mot de chaque phrase."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien de cousins a-t-elle ?","r":"quatre","f":["deux","quatorze"],"e":"« She has got four cousins » : quatre cousins.","a":"Écoute le nombre : « teen » ou pas ?","en":"She has got four cousins.","v":"👂"},
+{"k":"qcm","q":"Comment demander « As-tu un frère ? » ?","r":"Have you got a brother?","f":["Has you got a brother?","Are you got a brother?"],"e":"Avec « you » : « Have you got…? ».","a":"La question commence par le verbe avoir."},
+{"k":"vf","q":"Écoute. La fille décrite a les yeux marron.","r":true,"e":"« Her eyes are brown » : ses yeux (à elle) sont marron.","a":"« Brown » : marron.","en":"This is Lucy. Her eyes are brown."},
+{"k":"ordre","q":"Remets dans l’ordre : « As-tu un animal ? »","r":["Have","you","got","a","pet?"],"e":"Have + you + got + la chose ?","a":"La question commence par « Have »."},
+{"k":"mot","q":"Touche le mot qui veut dire « son » (à une fille).","p":"This is Kate and her dog.","r":["her"],"e":"« Her » : son, sa, ses d’une fille. « His » : ceux d’un garçon.","a":"Il est juste avant « dog ».","en":"This is Kate and her dog."},
+{"k":"txt","q":"Complète : « ___ is my dad. » (il)","r":["He"],"e":"« He » : il, pour un homme.","a":"Deux lettres, commence par h.","v":"👨"}
+],
+[
+{"k":"qcm","q":"Écoute. Combien de frères et de sœurs a-t-il ?","r":"un frère et deux sœurs","f":["deux frères et une sœur","un frère et une sœur"],"e":"« One brother and two sisters » : un frère, deux sœurs.","a":"Associe chaque nombre au mot qui le suit.","en":"I have got one brother and two sisters.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Elle n’a pas d’animal » ?","r":"She hasn’t got a pet.","f":["She has got a pet.","She isn’t a pet."],"e":"« Hasn’t got » : n’a pas.","a":"Cherche la forme négative du verbe avoir.","v":"🐾"},
+{"k":"txt","q":"Comment dit-on « frère » en anglais ?","r":["brother"],"e":"« Brother » : b, r, o, t, h, e, r.","a":"On y entend le son « th », comme dans « mother ».","v":"👦"},
+{"k":"txt","q":"Complète : « ___ is my grandma. » (elle)","r":["She"],"e":"« She » veut dire elle.","a":"C’est le pronom des femmes et des filles.","v":"👵"},
+{"k":"mot","q":"Touche le mot qui veut dire « son » (à un garçon).","p":"Leo is with his mum.","r":["his"],"e":"« His » : son, sa, quand on parle d’un garçon.","a":"C’est le petit mot qui montre que la maman est celle de Leo.","en":"Leo is with his mum."},
+{"k":"vf","q":"Écoute. La personne décrite a les cheveux blonds.","r":false,"e":"« He has got dark hair » : il a les cheveux foncés.","a":"Écoute le mot qui est avant « hair ».","en":"He has got dark hair.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Qui est le garçon décrit ?","r":"Grand, cheveux roux et lunettes","f":["Petit, cheveux roux et lunettes","Grand, cheveux bruns et lunettes"],"e":"« He is tall, he has got red hair and glasses ».","a":"Trois indices : taille, cheveux, accessoire.","en":"He is tall. He has got red hair and glasses.","v":"👂"},
+{"k":"txt","q":"Complète : « She ___ got blue eyes. »","r":["has"],"e":"Avec « she », on dit « has got ».","a":"Trois lettres, commence par h.","v":"👁️"},
+{"k":"txt","q":"Comment dit-on « sœur » en anglais ?","r":["sister"],"e":"« Sister » : s, i, s, t, e, r.","a":"Il commence par « si ».","v":"👧"},
+{"k":"txt","q":"Complète : « ___ name is Paul. » (son, à un garçon)","r":["His"],"e":"« His » : son, pour un garçon. « Her » : pour une fille.","a":"Trois lettres, commence par h."},
+{"k":"ordre","q":"Remets dans l’ordre la description.","r":["My","sister","has","got","short","curly","hair."],"e":"On dit d’abord la longueur (short) puis la forme (curly).","a":"La longueur vient avant la forme."},
+{"k":"vf","q":"Écoute. La tante de Sam a deux enfants.","r":true,"e":"« Sam’s aunt has got two children » : sa tante a deux enfants.","a":"« Children » est le pluriel de « child » (enfant).","en":"Sam's aunt has got two children."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel portrait correspond ?","r":"Une fille grande aux cheveux courts","f":["Une fille petite aux cheveux courts","Une fille grande aux cheveux longs"],"e":"« Tall with short hair » : grande, les cheveux courts.","a":"Note la taille, puis la longueur des cheveux.","en":"My sister is tall and she has got short hair.","v":"👂"},
+{"k":"txt","q":"Complète : « I have ___ two sisters. » (j’ai)","r":["got"],"e":"« Have got » veut dire avoir : les deux mots vont ensemble.","a":"C’est le petit mot qui accompagne « have »."},
+{"k":"txt","q":"Comment dit-on « oncle » en anglais ?","r":["uncle","an uncle"],"e":"« Uncle » : u, n, c, l, e.","a":"Il ressemble beaucoup au mot français : dis-le dans ta tête.","v":"👨"},
+{"k":"txt","q":"Complète : « Tom has got a cat. ___ cat is black. » (son)","r":["His"],"e":"Tom est un garçon : on dit « his cat ».","a":"Le choix dépend de la personne qui possède le chat.","v":"🐈‍⬛"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce qu’il a une sœur ? »","r":["Has","he","got","a","sister?"],"e":"Dans la question, « has » passe devant « he ».","a":"Dans la question, le verbe passe avant le pronom."},
+{"k":"vf","q":"« My mother’s father » désigne mon grand-père.","r":true,"e":"Oui : le père de ma mère est mon grand-père.","a":"Traduis : « le père de ma mère ».","en":"my mother's father"}
+]
+]},
+{"id":"time-routine","titre":"L’heure et ma journée","icone":"⏰","lecon":[{"titre":"L’heure pile","texte":"« It’s three o’clock » : il est trois heures.","exemple":"It’s eight o’clock."},{"titre":"L’heure et demie","texte":"« Half past three » : trois heures et demie. Le nombre est celui de l’heure passée.","exemple":"Half past seven = 7 h 30"},{"titre":"Ma journée","texte":"I get up, I have breakfast, I go to school, I have lunch, I go to bed.","exemple":"I get up at seven o’clock."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"3 h","f":["2 h","8 h"],"e":"« It’s three o’clock » : il est 3 heures.","a":"Écoute le nombre avant « o’clock ».","en":"It's three o'clock.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « I get up » ?","r":"je me lève","f":["je me couche","je mange"],"e":"« Get up » : se lever. « Up » : en haut.","a":"« Up » indique un mouvement vers le haut.","en":"I get up."},
+{"k":"vf","q":"« Breakfast » est le petit-déjeuner.","r":true,"e":"Oui : « breakfast » est le repas du matin.","a":"C’est le premier repas de la journée.","en":"breakfast"},
+{"k":"vf","q":"Écoute. Il est 5 heures.","r":false,"e":"« It’s nine o’clock » : il est 9 heures.","a":"« Five » et « nine » riment : écoute le début.","en":"It's nine o'clock.","v":"👂"},
+{"k":"paires","q":"Relie l’action à l’image.","r":[["I get up.","⏰"],["I have lunch.","🍽️"],["I go to bed.","🛏️"]],"e":"Get up : se lever. Lunch : déjeuner. Go to bed : se coucher.","a":"« Bed » veut dire lit.","en":"I get up. I have lunch. I go to bed."},
+{"k":"paires","q":"Relie l’heure à l’horloge.","r":[["one o’clock","🕐"],["four o’clock","🕓"],["six o’clock","🕕"]],"e":"One : 1. Four : 4. Six : 6.","a":"Traduis d’abord le nombre.","en":"one o'clock, four o'clock, six o'clock"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"2 h","f":["12 h","10 h"],"e":"« Two o’clock » : deux heures.","a":"Retiens le nombre avant « o’clock ».","en":"It's two o'clock.","v":"👂"},
+{"k":"qcm","q":"Quelle image montre « I brush my teeth » ?","r":"🪥","f":["🛏️","🍽️"],"e":"« Brush my teeth » : me brosser les dents.","a":"Lis toute la phrase et imagine le geste, matin et soir.","en":"I brush my teeth."},
+{"k":"vf","q":"« I play in the park » veut dire « je joue au parc ».","r":true,"e":"Oui : « play » veut dire jouer.","a":"Cherche le verbe qui veut dire jouer.","en":"I play in the park.","v":"🌳"},
+{"k":"vf","q":"« It’s seven o’clock » veut dire qu’il est 11 h.","r":false,"e":"« Seven » veut dire sept : il est 7 h.","a":"Compte en anglais jusqu’à ce nombre.","en":"It's seven o'clock."},
+{"k":"paires","q":"Relie l’action à l’image.","r":[["I have a shower.","🚿"],["I read a book.","📖"],["I watch TV.","📺"]],"e":"Shower : douche. Read : lire. Watch : regarder.","a":"Cherche le mot que tu connais dans chaque phrase.","en":"I have a shower. I read a book. I watch TV."},
+{"k":"paires","q":"Relie la phrase à l’horloge.","r":[["It’s five o’clock.","🕔"],["It’s nine o’clock.","🕘"],["It’s eleven o’clock.","🕚"]],"e":"Five : 5. Nine : 9. Eleven : 11.","a":"Regarde la petite aiguille.","en":"It's five o'clock. It's nine o'clock. It's eleven o'clock."}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"7 h 30","f":["8 h 30","7 h"],"e":"« Half past seven » : 7 h et demie.","a":"« Half » veut dire moitié.","en":"It's half past seven.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « Il est dix heures » ?","r":"It’s ten o’clock.","f":["It’s ten past.","I’m ten o’clock."],"e":"Pour l’heure : « It’s » + nombre + « o’clock ».","a":"La phrase commence par « It’s », pas par « I’m ».","v":"🕙"},
+{"k":"vf","q":"« Half past two » veut dire 1 h 30.","r":false,"e":"« Half past two » : 2 h 30. On ajoute la moitié APRÈS l’heure dite.","a":"« Past » signifie « après ».","en":"half past two"},
+{"k":"ordre","q":"Range les moments de la journée dans l’ordre.","r":["I get up.","I have breakfast.","I go to school.","I go to bed."],"e":"On se lève, on déjeune, on part, puis on se couche.","a":"Pense à ta matinée.","en":"I go to school. I get up. I go to bed. I have breakfast."},
+{"k":"mot","q":"Touche le verbe qui veut dire « aller ».","p":"I go to school by bus.","r":["go"],"e":"« Go » : aller. « By bus » : en bus.","a":"Deux lettres, juste après « I ».","en":"I go to school by bus."},
+{"k":"tri","q":"Range les activités.","r":{"Le matin":["get up","have breakfast"],"Le soir":["have dinner","go to bed"]},"e":"On se lève et déjeune le matin ; on dîne et se couche le soir.","a":"« Dinner » est le repas du soir.","en":"get up, have dinner, have breakfast, go to bed"}
+],
+[
+{"k":"qcm","q":"Écoute. Quelle heure est-il ?","r":"4 h 30","f":["4 h","5 h 30"],"e":"« Half past four » : quatre heures et demie.","a":"« Half past » ajoute une demi-heure à l’heure nommée.","en":"It's half past four.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « Il est six heures et demie » ?","r":"It’s half past six.","f":["It’s six o’clock.","It’s half past seven."],"e":"On dit « half past » puis l’heure déjà passée.","a":"Il faut le mot « half » et l’heure déjà passée.","v":"🕡"},
+{"k":"vf","q":"« I do my homework » veut dire « je fais mes devoirs ».","r":true,"e":"Oui : « homework » désigne les devoirs.","a":"Le mot contient « home » (maison) et « work » (travail).","en":"I do my homework.","v":"📚"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je me lève à six heures. »","r":["I","get","up","at","six","o’clock."],"e":"« Get up » : se lever. « At » introduit l’heure.","a":"Le verbe « se lever » est en deux mots."},
+{"k":"tri","q":"Range chaque phrase.","r":{"Une heure":["It’s one o’clock.","It’s half past three."],"Une action":["I get dressed.","I go home."]},"e":"« It’s… » donne l’heure. « I… » raconte ce que je fais.","a":"Regarde qui est le sujet : « it » ou « I » ?"},
+{"k":"mot","q":"Touche le mot qui veut dire « demie ».","p":"It is half past eight.","r":["half"],"e":"« Half » : la moitié, la demie.","a":"C’est le mot qui ajoute trente minutes à l’heure.","en":"It is half past eight."}
+],
+[
+{"k":"qcm","q":"Écoute. À quelle heure se lève-t-il ?","r":"à 7 h","f":["à 11 h","à 7 h 30"],"e":"« I get up at seven o’clock » : à 7 heures.","a":"L’heure est à la fin.","en":"I get up at seven o'clock.","v":"👂"},
+{"k":"qcm","q":"Comment demander l’heure ?","r":"What time is it?","f":["What’s your name?","How are you?"],"e":"« What time is it? » : quelle heure est-il ?","a":"Cherche le mot « time »."},
+{"k":"vf","q":"Écoute. Elle va à l’école à 8 h 30.","r":true,"e":"« I go to school at half past eight ».","a":"Écoute l’heure avec « half past ».","en":"I go to school at half past eight."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je me brosse les dents. »","r":["I","brush","my","teeth."],"e":"I + brush + my + teeth. « Teeth » : dents.","a":"Commence par « je »."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["What time is it?","It’s two o’clock."],["Do you play tennis?","Yes, I do."],["When do you get up?","At seven."]],"e":"What time : l’heure. Do you : oui/non. When : quand.","a":"« When » attend un moment.","en":"What time is it? Do you play tennis? When do you get up?"},
+{"k":"mot","q":"Touche le mot qui veut dire « déjeuner » (repas de midi).","p":"We have lunch at school.","r":["lunch"],"e":"« Lunch » : le repas de midi.","a":"Il est après « have ».","en":"We have lunch at school."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait cet enfant à 8 h ?","r":"Il prend son petit-déjeuner","f":["Il va à l’école","Il se lève"],"e":"« I have breakfast at eight o’clock » : petit-déjeuner à 8 h.","a":"Écoute le nom du repas.","en":"I have breakfast at eight o'clock.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « I get dressed » ?","r":"je m’habille","f":["je me lève","je me lave"],"e":"« Get dressed » : s’habiller. « A dress » est une robe.","a":"On entend le mot « dress », une robe.","en":"I get dressed."},
+{"k":"vf","q":"« Half past nine » veut dire 9 h 30.","r":true,"e":"Oui : une demi-heure après neuf heures.","a":"« Past » veut dire « après ».","en":"half past nine"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je rentre à la maison à cinq heures. »","r":["I","go","home","at","five","o’clock."],"e":"« Go home » : rentrer à la maison, sans « to ».","a":"L’heure se place à la fin, après « at »."},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["When do you go to bed?","At half past eight."],["Do you read at night?","Yes, I do."],["Is it six o’clock?","No, it isn’t."]],"e":"When : quand. Do you… : Yes, I do. Is it… : No, it isn’t.","a":"La réponse reprend souvent le premier mot de la question."},
+{"k":"mot","q":"Touche le mot qui veut dire « après ».","p":"I play football after lunch.","r":["after"],"e":"« After » : après.","a":"C’est le mot qui dit à quel moment, par rapport au repas.","en":"I play football after lunch."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-il à 4 h 30 ?","r":"Il fait ses devoirs","f":["Il joue au foot","Il prend le bain"],"e":"« I do my homework at half past four » : ses devoirs.","a":"Écoute le début de la phrase.","en":"I do my homework at half past four.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Tu prends ton petit-déjeuner » ?","r":"You have breakfast.","f":["You has breakfast.","You having breakfast."],"e":"Avec « you », le verbe reste « have », sans s.","a":"Au présent, on n’ajoute pas de s avec « you »."},
+{"k":"vf","q":"« I watch TV in the evening » : je regarde la télé le matin.","r":false,"e":"« In the evening » veut dire le soir. Le matin : « in the morning ».","a":"« Evening » n’est pas « morning ».","en":"I watch TV in the evening."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je joue dans le jardin après l’école. »","r":["I","play","in","the","garden","after","school."],"e":"Sujet, verbe, lieu, puis moment.","a":"« After school » (après l’école) finit la phrase."},
+{"k":"tri","q":"Range les heures.","r":{"Heure pile":["two o’clock","five o’clock"],"Et demie":["half past two","half past five"]},"e":"« O’clock » : heure pile. « Half past » : et demie.","a":"Cherche le mot « half ».","en":"two o'clock, half past two, five o'clock, half past five"},
+{"k":"mot","q":"Touche le mot qui veut dire « avant ».","p":"I wash my hands before dinner.","r":["before"],"e":"« Before » : avant. « After » : après.","a":"Il est juste avant « dinner ».","en":"I wash my hands before dinner."}
+],
+[
+{"k":"qcm","q":"Écoute. À quelle heure finit l’école ?","r":"à 3 h 30","f":["à 3 h","à 4 h 30"],"e":"« School finishes at half past three » : à 3 h 30.","a":"Écoute s’il y a « half past ».","en":"School finishes at half past three.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase veut dire « Je dîne à sept heures » ?","r":"I have dinner at seven o’clock.","f":["I have lunch at seven o’clock.","I have dinner at six o’clock."],"e":"« Dinner » est le repas du soir, « seven » veut dire sept.","a":"Vérifie le repas, puis le nombre.","v":"🍲"},
+{"k":"vf","q":"« In the afternoon » veut dire « le matin ».","r":false,"e":"« Afternoon » : l’après-midi, après « noon » (midi).","a":"« After » veut dire après.","en":"in the afternoon"},
+{"k":"ordre","q":"Range la journée dans l’ordre.","r":["I get up.","I have lunch.","I have dinner.","I go to bed."],"e":"Lever, repas de midi, repas du soir, puis coucher.","a":"« Lunch » se prend à midi, « dinner » le soir."},
+{"k":"tri","q":"Range les actions.","r":{"À la salle de bains":["have a shower","brush my teeth"],"Pour s’amuser":["play a game","ride my bike"]},"e":"Douche et dents à la salle de bains. Jouer et faire du vélo pour s’amuser.","a":"Laquelle a besoin d’eau ?","en":"have a shower, play a game, brush my teeth, ride my bike"},
+{"k":"mot","q":"Touche les deux noms de repas.","p":"I eat breakfast at home and lunch at school.","r":["breakfast","lunch"],"e":"« Breakfast » : petit-déjeuner. « Lunch » : déjeuner.","a":"L’un est le matin, l’autre à midi.","en":"I eat breakfast at home and lunch at school."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait-elle le samedi ?","r":"Elle joue au tennis","f":["Elle va à l’école","Elle fait de la danse"],"e":"« On Saturday, I play tennis » : le samedi, je joue au tennis.","a":"Écoute le sport.","en":"On Saturday, I play tennis.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Je ne joue pas » ?","r":"I don’t play.","f":["I not play.","I’m not play."],"e":"Au présent, la négation est « don’t » + verbe.","a":"Le petit mot de la négation vient avant le verbe."},
+{"k":"vf","q":"Écoute. Il est 12 heures.","r":true,"e":"« It’s twelve o’clock » : il est 12 heures.","a":"Écoute le nombre.","en":"It's twelve o'clock.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce que tu aimes l’école ? »","r":["Do","you","like","school?"],"e":"Do + you + like + chose ?","a":"La question commence par « Do »."},
+{"k":"paires","q":"Relie le mot au moment.","r":[["morning","matin"],["afternoon","après-midi"],["evening","soir"],["night","nuit"]],"e":"Morning : matin. Afternoon : après-midi. Evening : soir. Night : nuit.","a":"« After » veut dire après, « noon » midi.","en":"morning, afternoon, evening, night"},
+{"k":"mot","q":"Touche le mot qui veut dire « soir ».","p":"I read a book in the evening.","r":["evening"],"e":"« Evening » : le soir.","a":"C’est le dernier mot.","en":"I read a book in the evening."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait cet enfant le dimanche matin ?","r":"Il fait du vélo","f":["Il joue au football","Il fait ses devoirs"],"e":"« On Sunday morning, I ride my bike » : du vélo.","a":"La fin de la phrase donne l’activité.","en":"On Sunday morning, I ride my bike.","v":"👂"},
+{"k":"qcm","q":"Comment demander « À quelle heure te couches-tu ? » ?","r":"What time do you go to bed?","f":["What time is it?","What time do you get up?"],"e":"« Go to bed » : aller se coucher.","a":"Cherche le mot qui veut dire lit.","v":"🌙"},
+{"k":"txt","q":"Complète : « It’s six ___. » (six heures pile)","r":["o’clock"],"e":"« O’clock » s’emploie pour les heures pile.","a":"C’est un mot avec une apostrophe.","v":"🕕"},
+{"k":"txt","q":"Complète : « I ___ to school. » (je vais)","r":["go","walk"],"e":"« Go » veut dire aller.","a":"C’est le verbe qui dit qu’on se déplace vers un lieu.","v":"🎒"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je regarde la télé après le dîner. »","r":["I","watch","TV","after","dinner."],"e":"« After dinner » : après le dîner.","a":"Le moment se place à la fin."},
+{"k":"vf","q":"Écoute. Il dîne à 7 h 30.","r":true,"e":"« I have dinner at half past seven » : à 7 h 30.","a":"Repère l’heure après « half past ».","en":"I have dinner at half past seven.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Dans quel ordre fait-il ces actions ?","r":"se lever, se laver, manger","f":["manger, se lever, se laver","se laver, se lever, manger"],"e":"« I get up, I have a shower, then I have breakfast. »","a":"« Then » veut dire ensuite.","en":"I get up, I have a shower, then I have breakfast.","v":"👂"},
+{"k":"txt","q":"Complète : « It’s ___ past four. » (et demie)","r":["half"],"e":"« Half past four » : 4 h 30.","a":"Quatre lettres, commence par h.","v":"🕟"},
+{"k":"txt","q":"Complète : « I ___ up at seven. » (je me lève)","r":["get"],"e":"« Get up » : se lever.","a":"Trois lettres, commence par g.","v":"⏰"},
+{"k":"txt","q":"Écoute et écris le mot manquant : « I go to ___. »","r":["bed"],"e":"« Go to bed » : aller au lit.","a":"Trois lettres, commence par b.","en":"I go to bed."},
+{"k":"vf","q":"Écoute. Il est 12 h 30.","r":true,"e":"« Half past twelve » : 12 h 30.","a":"Écoute bien « twelve » ou « two ».","en":"It's half past twelve."},
+{"k":"ordre","q":"Remets dans l’ordre : « À quelle heure dînes-tu ? »","r":["What","time","do","you","have","dinner?"],"e":"What time + do + you + verbe ?","a":"La question commence par « What time »."}
+],
+[
+{"k":"qcm","q":"Écoute. Que fait cet enfant avant de se coucher ?","r":"Il lit","f":["Il regarde la télé","Il prend une douche"],"e":"« Before I go to bed, I read » : avant de me coucher, je lis.","a":"Écoute le dernier mot.","en":"Before I go to bed, I read.","v":"👂"},
+{"k":"txt","q":"Complète : « I have ___ at eight. » (petit-déjeuner)","r":["breakfast"],"e":"« Breakfast » : le petit-déjeuner.","a":"C’est le premier repas de la journée.","v":"🥣"},
+{"k":"txt","q":"Complète la question : « What ___ is it? » (heure)","r":["time"],"e":"« What time is it? » : quelle heure est-il ?","a":"C’est le mot qui désigne le temps de l’horloge.","v":"⌚"},
+{"k":"txt","q":"Écris en anglais le nombre de cette horloge : 🕙","r":["ten"],"e":"La petite aiguille est sur le 10 : « ten ».","a":"Lis la petite aiguille, puis dis le nombre en anglais."},
+{"k":"ordre","q":"Remets dans l’ordre : « Le samedi, je me lève à neuf heures. »","r":["On","Saturday,","I","get","up","at","nine."],"e":"« On Saturday » : le samedi.","a":"La phrase s’ouvre par le jour."},
+{"k":"vf","q":"« Half past twelve » vient une demi-heure après midi ou minuit.","r":true,"e":"Oui : « half past twelve » est 12 h 30, ou 0 h 30.","a":"Traduis « twelve », puis ajoute une demi-heure.","en":"half past twelve"}
+]
+]},
+{"id":"food-shopping","titre":"Courses et nombres","icone":"🛒","lecon":[{"titre":"Les grands nombres","texte":"Thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.","exemple":"forty-five = 45"},{"titre":"Demander","texte":"« Can I have…, please? » : puis-je avoir… ? « Here you are » : voici.","exemple":"Can I have a cake, please?"},{"titre":"Les prix","texte":"« How much is it? » : combien ça coûte ? La monnaie britannique est la livre (pound).","exemple":"It’s two pounds."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"30","f":["13","40"],"e":"« Thirty » : trente. La voix appuie au début.","a":"La fin est « ty » ou « teen » ?","en":"Thirty","v":"👂"},
+{"k":"qcm","q":"Comment dit-on 50 ?","r":"fifty","f":["fifteen","five"],"e":"« Fifty » : cinquante. Les dizaines finissent en « ty ».","a":"La fin du mot est « ty »."},
+{"k":"vf","q":"« One hundred » veut dire cent.","r":true,"e":"Oui : « hundred » : cent.","a":"C’est un grand nombre rond.","en":"one hundred"},
+{"k":"vf","q":"Écoute. Ce nombre est 14.","r":false,"e":"« Forty » : quarante. Quatorze : « fourteen ».","a":"Écoute la fin du mot.","en":"Forty"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["20","twenty"],["60","sixty"],["80","eighty"]],"e":"Twenty : 20. Sixty : 60. Eighty : 80.","a":"Cherche le petit nombre caché : six, eight.","en":"twenty, sixty, eighty"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["bread","🍞"],["cheese","🧀"],["ice cream","🍦"]],"e":"Bread : pain. Cheese : fromage. Ice cream : glace.","a":"« Cream » : crème.","en":"bread, cheese, ice cream"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"70","f":["17","60"],"e":"« Seventy » : 70. « Seventeen » : 17.","a":"Écoute la fin : « ty » ou « teen » ?","en":"seventy","v":"👂"},
+{"k":"qcm","q":"Comment dit-on 40 ?","r":"forty","f":["fourteen","four"],"e":"« Forty » : 40. « Fourteen » : 14.","a":"Les dizaines se terminent par « ty ».","v":"🔢"},
+{"k":"vf","q":"« Ten » plus « ten » font « twenty ».","r":true,"e":"Oui : 10 plus 10 égale 20, « twenty ».","a":"Traduis en chiffres, puis calcule.","en":"ten, ten, twenty"},
+{"k":"vf","q":"« Sweets » veut dire « soupe ».","r":false,"e":"« Sweets » veut dire bonbons. La soupe : « soup ».","a":"« Sweet » veut dire sucré.","en":"sweets"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["chocolate","🍫"],["biscuit","🍪"],["kite","🪁"]],"e":"Chocolate : chocolat. Biscuit : biscuit. Kite : cerf-volant.","a":"Deux mots ressemblent au français.","en":"chocolate, biscuit, kite"},
+{"k":"tri","q":"Range les nombres.","r":{"Des dizaines":["fifty","ninety"],"De 13 à 19":["fifteen","nineteen"]},"e":"Les dizaines finissent par « ty », les nombres de 13 à 19 par « teen ».","a":"Regarde la fin de chaque mot.","en":"fifty, fifteen, ninety, nineteen"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce qu’on demande ?","r":"le prix","f":["l’heure","le chemin"],"e":"« How much is it? » : combien ça coûte ?","a":"« How much » parle de quantité d’argent.","en":"How much is it?","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « voici » quand on tend un objet ?","r":"Here you are.","f":["Where are you?","How are you?"],"e":"« Here you are » : tenez, voici.","a":"La phrase commence par le mot « ici »."},
+{"k":"vf","q":"Écoute. Le prix est de 20 pence.","r":true,"e":"« Twenty pence » : 20 pence, petites pièces britanniques.","a":"« Twenty » : vingt.","en":"It's twenty pence."},
+{"k":"tri","q":"Range les nombres.","r":{"Moins de 50":["twenty","forty"],"Plus de 50":["sixty","ninety"]},"e":"20 et 40 sont sous 50 ; 60 et 90 sont au-dessus.","a":"Traduis chaque nombre.","en":"twenty, sixty, forty, ninety"},
+{"k":"ordre","q":"Remets dans l’ordre : « Puis-je avoir un jus, s’il te plaît ? »","r":["Can","I","have","a","juice,","please?"],"e":"Can I have + article + chose + please.","a":"La question commence par « Can »."},
+{"k":"mot","q":"Touche le mot qui veut dire « livres » (argent).","p":"It costs ten pounds.","r":["pounds"],"e":"« Pound » : la livre, monnaie britannique.","a":"C’est le dernier mot.","en":"It costs ten pounds."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande le client ?","r":"un gâteau au chocolat","f":["une glace au chocolat","un gâteau à la fraise"],"e":"« A chocolate cake » : un gâteau au chocolat.","a":"Il y a le parfum, puis le dessert.","en":"Can I have a chocolate cake, please?","v":"👂"},
+{"k":"qcm","q":"Comment demander le prix ?","r":"How much is it?","f":["How old is it?","What is it?"],"e":"« How much » veut dire combien (pour un prix).","a":"Il faut le mot qui veut dire « combien »."},
+{"k":"vf","q":"« Twenty-five » s’écrit 25.","r":true,"e":"Oui : twenty (20) et five (5).","a":"Lis les deux parties l’une après l’autre.","en":"twenty-five"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ça coûte six livres. »","r":["It","costs","six","pounds."],"e":"It costs + le nombre + pounds.","a":"D’abord « ça coûte », ensuite le prix.","v":"💷"},
+{"k":"paires","q":"Relie le nombre au mot.","r":[["33","thirty-three"],["47","forty-seven"],["58","fifty-eight"],["69","sixty-nine"]],"e":"On dit la dizaine, puis l’unité, avec un trait d’union.","a":"Regarde d’abord la dizaine.","en":"thirty-three, forty-seven, fifty-eight, sixty-nine"},
+{"k":"mot","q":"Touche le mot qui veut dire « s’il vous plaît ».","p":"Two comics, please.","r":["please"],"e":"« Please » : s’il vous plaît. « Comic » : une bande dessinée.","a":"C’est le mot de la politesse.","en":"Two comics, please."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien ça coûte ?","r":"3 livres","f":["13 livres","30 livres"],"e":"« Three pounds » : 3 livres.","a":"Écoute la fin du nombre.","en":"It's three pounds.","v":"👂"},
+{"k":"qcm","q":"Quel nombre fait « seventy-five » ?","r":"75","f":["57","65"],"e":"« Seventy » : 70, « five » : 5. Donc 75.","a":"On lit la dizaine puis l’unité.","en":"seventy-five"},
+{"k":"vf","q":"« Ninety-two » est 29.","r":false,"e":"« Ninety-two » : 92. La dizaine vient d’abord.","a":"Lis les deux mots dans l’ordre.","en":"ninety-two"},
+{"k":"paires","q":"Relie le prix.","r":[["two pounds","2 £"],["twelve pounds","12 £"],["twenty pounds","20 £"]],"e":"Two : 2. Twelve : 12. Twenty : 20.","a":"Les trois mots commencent par « tw ».","en":"two pounds, twelve pounds, twenty pounds"},
+{"k":"ordre","q":"Remets dans l’ordre : « Combien coûte la pomme ? »","r":["How","much","is","the","apple?"],"e":"How much is + article + objet ?","a":"« How much » ouvre la question."},
+{"k":"mot","q":"Touche le mot qui veut dire « bouteille ».","p":"I want a bottle of water.","r":["bottle"],"e":"« Bottle » : bouteille.","a":"Il ressemble au mot français.","en":"I want a bottle of water."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien coûte le jus ?","r":"50 pence","f":["15 pence","50 livres"],"e":"« Fifty pence » : 50 pence.","a":"Écoute le nombre, puis la monnaie.","en":"The juice is fifty pence.","v":"👂"},
+{"k":"qcm","q":"Que dit un vendeur pour proposer son aide ?","r":"Can I help you?","f":["Can I have a cake?","How old are you?"],"e":"« Can I help you? » : puis-je vous aider ?","a":"« Help » veut dire aider.","v":"🏪"},
+{"k":"vf","q":"Dans « four pounds », « pounds » désigne de l’argent.","r":true,"e":"Oui : la livre est la monnaie britannique.","a":"Pense à ce qu’on donne au magasin.","en":"four pounds"},
+{"k":"ordre","q":"Remets dans l’ordre : « Voici votre monnaie. »","r":["Here","is","your","change."],"e":"« Here is » : voici. « Change » : la monnaie rendue.","a":"Le mot qui veut dire « ici » ouvre la phrase.","v":"🪙"},
+{"k":"tri","q":"Range les phrases.","r":{"Le client":["Can I have a pen?","How much is it?"],"Le vendeur":["Can I help you?","It’s one pound."]},"e":"Le client demande un objet et son prix. Le vendeur propose son aide et annonce le prix.","a":"Imagine qui est derrière le comptoir."},
+{"k":"mot","q":"Touche les deux nombres.","p":"I want thirty sweets and two cakes.","r":["thirty","two"],"e":"« Thirty » : 30. « Two » : 2.","a":"L’un est une dizaine, l’autre est tout petit.","en":"I want thirty sweets and two cakes."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut acheter la cliente ?","r":"une glace à la fraise","f":["une glace à la vanille","un gâteau à la fraise"],"e":"« A strawberry ice cream » : une glace à la fraise.","a":"Le parfum vient avant « ice cream ».","en":"Can I have a strawberry ice cream, please?","v":"👂"},
+{"k":"qcm","q":"Que répond le vendeur à « How much is it? » ?","r":"It’s two pounds.","f":["I’m ten.","It’s two o’clock."],"e":"On demande un prix : on répond en « pounds ».","a":"La réponse parle d’argent.","en":"How much is it?"},
+{"k":"vf","q":"Écoute. Le client dit merci.","r":true,"e":"« Here you are. » « Thank you. » : voici. Merci.","a":"Écoute la deuxième réplique.","en":"Here you are. Thank you."},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Hello!","Can I have a cake?","Here you are.","Thank you!"],"e":"On salue, on demande, le vendeur donne, on remercie.","a":"Commence par la salutation."},
+{"k":"tri","q":"Range les mots.","r":{"Boissons":["milk","orange juice"],"Aliments":["bread","sandwich"]},"e":"Milk (lait) et orange juice se boivent ; bread (pain) et sandwich se mangent.","a":"Qu’est-ce que l’on boit dans un verre ?","en":"milk, bread, orange juice, sandwich"},
+{"k":"mot","q":"Touche les deux aliments.","p":"I would like some ham and some bread.","r":["ham","bread"],"e":"« Ham » : jambon. « Bread » : pain. « I would like » : je voudrais.","a":"Ils viennent après « some ».","en":"I would like some ham and some bread."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien de pommes veut-elle ?","r":"six","f":["seize","soixante"],"e":"« Six apples » : six pommes. « Sixteen » : 16, « sixty » : 60.","a":"Le nombre a-t-il une fin en « teen » ou « ty » ?","en":"I would like six apples, please.","v":"👂"},
+{"k":"qcm","q":"Tu as 10 livres. Tu achètes un livre à « six pounds ». Que te reste-t-il ?","r":"four pounds","f":["six pounds","five pounds"],"e":"10 moins 6 égale 4 : « four pounds ».","a":"Traduis le prix, puis fais la soustraction.","v":"📕"},
+{"k":"vf","q":"« Eighty-six » est 68.","r":false,"e":"« Eighty » : 80, « six » : 6. C’est 86.","a":"Le premier mot donne la dizaine.","en":"eighty-six"},
+{"k":"ordre","q":"Remets dans l’ordre : « Combien coûtent les bananes ? »","r":["How","much","are","the","bananas?"],"e":"Au pluriel : « How much are…? ».","a":"Il y a plusieurs bananes : le verbe est au pluriel.","v":"🍌"},
+{"k":"paires","q":"Relie le prix à sa valeur.","r":[["thirty pence","30 p"],["thirteen pence","13 p"],["three pounds","3 £"],["thirty pounds","30 £"]],"e":"Thirty : 30. Thirteen : 13. Pence et pounds sont deux unités.","a":"Vérifie le nombre, puis l’unité.","en":"thirty pence, thirteen pence, three pounds, thirty pounds"},
+{"k":"mot","q":"Touche le mot qui désigne la petite monnaie.","p":"The sweet costs ten pence.","r":["pence"],"e":"On dit un « penny », des « pence » : il en faut 100 pour faire une livre.","a":"Ce n’est pas un objet qu’on achète : c’est de l’argent.","en":"The sweet costs ten pence."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien paies-tu en tout ?","r":"7 livres","f":["12 livres","3 livres"],"e":"« The book is five pounds and the pen is two pounds » : 5 + 2 = 7.","a":"Additionne les deux prix entendus.","en":"The book is five pounds and the pen is two pounds.","v":"👂"},
+{"k":"qcm","q":"Comment dire poliment « Je voudrais » ?","r":"I would like","f":["I want to like","I am like"],"e":"« I would like » est plus poli que « I want ».","a":"La forme polie contient « would »."},
+{"k":"vf","q":"Écoute. La tarte coûte 45 pence.","r":false,"e":"« Fifty-five pence » : 55 pence.","a":"Écoute la dizaine : « forty » ou « fifty » ?","en":"The tart is fifty-five pence."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je voudrais deux pommes, s’il vous plaît. »","r":["I","would","like","two","apples,","please."],"e":"I would like + quantité + aliment + please.","a":"« Please » termine la phrase."},
+{"k":"paires","q":"Relie la réplique à sa réponse.","r":[["Can I help you?","Yes, please."],["How much is it?","One pound."],["Here you are.","Thank you."]],"e":"Can I help you : puis-je vous aider. How much : prix.","a":"Quand on te tend une chose, tu remercies.","en":"Can I help you? How much is it? Here you are."},
+{"k":"mot","q":"Touche le nombre qui vaut 80.","p":"I have got eighty pence in my bag.","r":["eighty"],"e":"« Eighty » : 80. « Pence » : des petites pièces.","a":"Il commence comme « eight ».","en":"I have got eighty pence in my bag."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce qui coûte deux livres ?","r":"la balle","f":["le stylo","le livre"],"e":"« The ball is two pounds » : c’est la balle qui coûte 2 £.","a":"Associe chaque objet à son prix.","en":"The pen is one pound and the ball is two pounds.","v":"👂"},
+{"k":"qcm","q":"Deux gâteaux à « three pounds » chacun coûtent…","r":"six pounds","f":["five pounds","three pounds"],"e":"2 fois 3 égale 6 : « six pounds ».","a":"Il y a deux gâteaux au même prix.","v":"🧁🧁"},
+{"k":"txt","q":"Écris 60 en lettres, en anglais.","r":["sixty"],"e":"« Sixty » : six + ty.","a":"Pars du mot anglais pour 6 et ajoute la fin des dizaines."},
+{"k":"txt","q":"Complète : « ___ you are. » (voici)","r":["Here"],"e":"« Here you are » : tiens, voici.","a":"C’est le mot qui veut dire « ici ».","v":"🤲"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je voudrais un cerf-volant rouge. »","r":["I","would","like","a","red","kite."],"e":"I would like + a + couleur + objet.","a":"La couleur se place avant l’objet.","v":"🪁"},
+{"k":"vf","q":"Écoute. Le prix annoncé est de 80 pence.","r":false,"e":"« Eighteen pence » : 18 pence, pas 80.","a":"Écoute bien la fin du nombre.","en":"It's eighteen pence.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’achète Tom et pour combien ?","r":"une balle à 4 livres","f":["une balle à 14 livres","un bol à 4 livres"],"e":"« Tom buys a ball for four pounds » : une balle à 4 livres.","a":"L’objet puis le prix.","en":"Tom buys a ball for four pounds.","v":"👂"},
+{"k":"txt","q":"Écris 40 en lettres.","r":["forty"],"e":"« Forty » : pas de u, contrairement à « four » !","a":"Cinq lettres, commence par f.","v":"4️⃣"},
+{"k":"txt","q":"Comment dit-on « pain » en anglais ?","r":["bread"],"e":"« Bread » : b, r, e, a, d.","a":"Cinq lettres, commence par br.","v":"🍞"},
+{"k":"txt","q":"Complète : « How ___ is it? » (combien)","r":["much"],"e":"« How much » : combien (prix).","a":"Quatre lettres, commence par m.","v":"💰"},
+{"k":"ordre","q":"Remets dans l’ordre : « Ces chaussures coûtent trente livres. »","r":["These","shoes","are","thirty","pounds."],"e":"« These shoes » (ces chaussures) + are + prix.","a":"Au pluriel, on emploie « are »."},
+{"k":"vf","q":"Écoute. Il a 90 pence.","r":false,"e":"« Nineteen pence » : 19 pence. 90 se dit « ninety ».","a":"La voix appuie-t-elle sur la fin ?","en":"I have got nineteen pence."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien paie-t-on pour les deux objets ?","r":"9 livres","f":["5 livres","4 livres"],"e":"5 livres et 4 livres font 9 livres.","a":"Retiens les deux prix, puis additionne.","en":"The kite is five pounds and the comic is four pounds.","v":"👂"},
+{"k":"txt","q":"Comment dit-on 100 en anglais ? (en deux mots)","r":["one hundred","a hundred"],"e":"« One hundred » ou « a hundred » : cent.","a":"On dit « un » puis le mot qui veut dire cent.","v":"💯"},
+{"k":"txt","q":"Comment dit-on « fromage » en anglais ?","r":["cheese"],"e":"« Cheese » : c, h, e, e, s, e.","a":"C’est un aliment fait avec du lait.","v":"🧀"},
+{"k":"txt","q":"Tu donnes 20 livres pour un jeu à 12 livres. Écris en anglais le nombre de livres rendues.","r":["eight"],"e":"20 moins 12 égale 8 : « eight ».","a":"Fais la soustraction, puis traduis le résultat.","v":"💷"},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Can I help you?","I’d like a comic.","Here you are.","Thank you."],"e":"Le vendeur propose, le client demande (« I’d like » = « I would like »), on donne, on remercie.","a":"Qui parle en premier dans un magasin ?"},
+{"k":"tri","q":"Range les prix.","r":{"Plus de 50 p":["sixty pence","ninety pence"],"Moins de 50 p":["twenty pence","forty-five pence"]},"e":"Sixty (60) et ninety (90) dépassent 50. Twenty (20) et forty-five (45) sont en dessous.","a":"Traduis chaque nombre en chiffres.","en":"sixty pence, twenty pence, ninety pence, forty-five pence"}
+]
+]},
+{"id":"places","titre":"En ville","icone":"🗺️","lecon":[{"titre":"Les lieux","texte":"School, park, library (bibliothèque), bakery (boulangerie), station (gare), museum (musée).","exemple":"The park is near the school."},{"titre":"There is, there are","texte":"« There is » + un seul. « There are » + plusieurs.","exemple":"There are two shops."},{"titre":"Les directions","texte":"Turn left : tourne à gauche. Turn right : à droite. Go straight on : tout droit.","exemple":"Turn left, please."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel lieu entends-tu ?","r":"le parc","f":["la gare","le musée"],"e":"« Park » : parc. Il ressemble au français.","a":"Ce mot ressemble beaucoup au français.","en":"the park","v":"👂"},
+{"k":"qcm","q":"Que veut dire « library » ?","r":"bibliothèque","f":["librairie","laboratoire"],"e":"Attention, faux ami : « library » est la bibliothèque. La librairie : « bookshop ».","a":"C’est un lieu où l’on emprunte des livres ou où on les achète ?","en":"library","v":"📚"},
+{"k":"vf","q":"« Left » veut dire gauche.","r":true,"e":"Oui : « left » : gauche, « right » : droite.","a":"C’est le contraire de « right ».","en":"left"},
+{"k":"vf","q":"Écoute. On te dit d’aller à gauche.","r":false,"e":"« Turn right » : tourne à droite.","a":"Écoute le dernier mot.","en":"Turn right.","v":"👂"},
+{"k":"paires","q":"Relie le lieu à son image.","r":[["school","🏫"],["hospital","🏥"],["station","🚉"]],"e":"School : école. Hospital : hôpital. Station : gare.","a":"Deux mots ressemblent au français.","en":"school, hospital, station"},
+{"k":"paires","q":"Relie la direction à sa flèche.","r":[["turn left","⬅️"],["turn right","➡️"],["go straight on","⬆️"]],"e":"Left : gauche. Right : droite. Straight on : tout droit.","a":"« Straight » veut dire droit.","en":"turn left, turn right, go straight on"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel lieu entends-tu ?","r":"l’hôpital","f":["l’hôtel","l’école"],"e":"« Hospital » : hôpital.","a":"Le mot ressemble au français : écoute la fin.","en":"the hospital","v":"👂"},
+{"k":"qcm","q":"Quelle image montre « a school » ?","r":"🏫","f":["🏰","🏨"],"e":"« School » veut dire école.","a":"Revois les lieux de la leçon, puis dis le mot tout bas.","en":"a school"},
+{"k":"vf","q":"« A shop » veut dire « un magasin ».","r":true,"e":"Oui : « shop » est un magasin.","a":"Pense au mot « shopping », qu’on emploie aussi en français.","en":"a shop"},
+{"k":"vf","q":"« A station » est une boulangerie.","r":false,"e":"« Station » veut dire gare. La boulangerie : « bakery ».","a":"Repense au mot anglais pour « boulangerie », dans la leçon.","en":"a station"},
+{"k":"paires","q":"Relie le mot à l’image.","r":[["hotel","🏨"],["stadium","🏟️"],["airport","✈️"]],"e":"Hotel : hôtel. Stadium : stade. Airport : aéroport.","a":"« Air » est au début d’un des mots.","en":"hotel, stadium, airport"},
+{"k":"tri","q":"Range les mots.","r":{"Un lieu":["park","museum"],"Une direction":["left","right"]},"e":"Park (parc) et museum (musée) sont des lieux. Left et right sont des directions.","a":"Peut-on entrer dedans ?","en":"park, left, museum, right"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’y a-t-il dans la ville ?","r":"un musée","f":["deux musées","une gare"],"e":"« There is a museum » : il y a un musée.","a":"« There is » annonce une seule chose.","en":"There is a museum.","v":"👂"},
+{"k":"qcm","q":"Complète : « There ___ three shops. »","r":"are","f":["is","am"],"e":"Plusieurs magasins : « there are ».","a":"Combien de magasins ? Un seul ou plusieurs ?","v":"🏪"},
+{"k":"vf","q":"« Bakery » veut dire boulangerie.","r":true,"e":"Oui : « bakery » vient de « bake » (cuire au four).","a":"On y achète du pain.","en":"bakery"},
+{"k":"tri","q":"Range chaque mot.","r":{"There is":["a park","a bank"],"There are":["two shops","three cafés"]},"e":"« There is » avec un seul, « there are » avec plusieurs.","a":"Compte : un ou plusieurs ?","en":"a park, two shops, a bank, three cafés"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a un parc près de l’école. »","r":["There","is","a","park","near","the","school."],"e":"There is + chose + near (près de) + lieu.","a":"Commence par « il y a »."},
+{"k":"mot","q":"Touche le mot qui veut dire « près de ».","p":"The bank is near the station.","r":["near"],"e":"« Near » : près de.","a":"Il est avant « the station ».","en":"The bank is near the station."}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’y a-t-il près de chez lui ?","r":"une piscine","f":["une plage","un stade"],"e":"« A swimming pool » : une piscine.","a":"On y entend le verbe « swim », nager.","en":"There is a swimming pool near my house.","v":"👂"},
+{"k":"qcm","q":"Complète : « There ___ a cinema. »","r":"is","f":["are","am"],"e":"Un seul cinéma : « there is ».","a":"Compte les cinémas.","v":"🎦"},
+{"k":"vf","q":"« A playground » est une aire de jeux.","r":true,"e":"Oui : « play » (jouer) et « ground » (terrain).","a":"Cherche le verbe « play » dans le mot.","en":"a playground"},
+{"k":"paires","q":"Relie le mot au français.","r":[["swimming pool","piscine"],["castle","château"],["farm","ferme"],["shop","magasin"]],"e":"Swimming pool : piscine. Castle : château. Farm : ferme. Shop : magasin.","a":"Trouve d’abord le lieu où l’on nage.","en":"swimming pool, castle, farm, shop"},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a quatre cafés. »","r":["There","are","four","cafés."],"e":"Plusieurs cafés : « there are ».","a":"« Il y a » se dit en deux mots.","v":"☕"},
+{"k":"mot","q":"Touche le mot qui veut dire « gare ».","p":"My house is near the station.","r":["station"],"e":"« Station » : gare.","a":"Cherche le lieu où passent les trains.","en":"My house is near the station."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est la banque ?","r":"à côté de la boulangerie","f":["devant la boulangerie","derrière la boulangerie"],"e":"« Next to » : à côté de.","a":"Écoute les deux mots avant « the bakery ».","en":"The bank is next to the bakery.","v":"👂"},
+{"k":"qcm","q":"Comment demander « Où est la gare ? » ?","r":"Where is the station?","f":["What is the station?","Who is the station?"],"e":"« Where » : où. « What » : quoi. « Who » : qui.","a":"Cherche le mot qui veut dire « où »."},
+{"k":"vf","q":"Écoute. Il n’y a pas de cinéma.","r":true,"e":"« There isn’t a cinema » : il n’y a pas de cinéma.","a":"Écoute le petit « n’t ».","en":"There isn't a cinema.","v":"👂"},
+{"k":"ordre","q":"Remets dans l’ordre : « Tourne à gauche à la banque. »","r":["Turn","left","at","the","bank."],"e":"Verbe, direction, puis lieu avec « at ».","a":"La consigne commence par le verbe."},
+{"k":"paires","q":"Relie le mot au français.","r":[["next to","à côté de"],["behind","derrière"],["between","entre"],["opposite","en face de"]],"e":"Next to : à côté. Behind : derrière. Between : entre. Opposite : en face.","a":"« Opposite » ressemble à « opposé ».","en":"next to, behind, between, opposite"},
+{"k":"mot","q":"Touche le mot qui veut dire « entre ».","p":"The cafe is between the bank and the park.","r":["between"],"e":"« Between » : entre deux choses.","a":"Il précède les deux lieux.","en":"The cafe is between the bank and the park."}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le musée ?","r":"en face de la gare","f":["à côté de la gare","derrière la gare"],"e":"« Opposite » veut dire en face de.","a":"Écoute le mot placé avant « the station ».","en":"The museum is opposite the station.","v":"👂"},
+{"k":"qcm","q":"Que veut dire « next to the bank » ?","r":"à côté de la banque","f":["loin de la banque","en face de la banque"],"e":"« Next to » : à côté de.","a":"« Next » évoque ce qui vient juste après.","en":"next to the bank","v":"🏦"},
+{"k":"vf","q":"« Go straight on » veut dire « tourne à droite ».","r":false,"e":"« Go straight on » : va tout droit.","a":"Cherche le mot « right » : est-il là ?","en":"go straight on"},
+{"k":"ordre","q":"Remets dans l’ordre : « La poste est près de la banque. »","r":["The","post","office","is","near","the","bank."],"e":"« Post office » (poste) s’écrit en deux mots.","a":"Le nom de la poste est en deux mots.","v":"🏤"},
+{"k":"tri","q":"Range les lieux.","r":{"On y fait du sport":["stadium","swimming pool"],"On y mange":["restaurant","cafe"]},"e":"Stadium (stade) et swimming pool (piscine) pour le sport, restaurant et cafe pour manger.","a":"Traduis chaque lieu avant de le ranger.","en":"stadium, restaurant, swimming pool, cafe"},
+{"k":"mot","q":"Touche le mot qui veut dire « derrière ».","p":"The park is behind the church.","r":["behind"],"e":"« Behind » : derrière. « Church » : église.","a":"C’est un petit mot de lieu, comme « between » ou « near ».","en":"The park is behind the church."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien y a-t-il d’écoles ?","r":"deux","f":["une","douze"],"e":"« There are two schools » : deux écoles.","a":"Le nombre vient avant « schools ».","en":"In my town there are two schools.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"There is a library.","f":["There are a library.","There is libraries."],"e":"Un seul lieu : « there is » + « a ».","a":"Vérifie que le verbe et le nom sont au même nombre."},
+{"k":"vf","q":"Écoute. La poste est en face du parc.","r":true,"e":"« Opposite » : en face de.","a":"Écoute le mot de lieu.","en":"The post office is opposite the park."},
+{"k":"ordre","q":"Remets dans l’ordre : « Allez tout droit puis tournez à droite. »","r":["Go","straight","on","then","turn","right."],"e":"Go straight on + then (puis) + turn right.","a":"« Then » relie les deux consignes."},
+{"k":"tri","q":"Range les lieux.","r":{"On y achète":["bakery","supermarket"],"On y apprend":["school","library"]},"e":"On achète à la boulangerie et au supermarché ; on apprend à l’école et à la bibliothèque.","a":"Où dépense-t-on de l’argent ?","en":"bakery, school, supermarket, library"},
+{"k":"mot","q":"Touche les deux lieux.","p":"I go from the station to the museum.","r":["station","museum"],"e":"« From… to… » : de… à…","a":"Ils viennent après « the ».","en":"I go from the station to the museum."}
+],
+[
+{"k":"qcm","q":"Écoute. Que doit-on faire ?","r":"tourner à gauche à l’école","f":["tourner à droite à l’école","aller tout droit à l’école"],"e":"« Turn left at the school » : à gauche à l’école.","a":"Retiens la direction dite après « turn ».","en":"Turn left at the school.","v":"👂"},
+{"k":"qcm","q":"Comment dire « Il n’y a pas de parc » ?","r":"There isn’t a park.","f":["There is a park.","It isn’t the park."],"e":"« There isn’t » : il n’y a pas.","a":"Il faut « il y a » à la forme négative.","v":"🌳"},
+{"k":"vf","q":"« The bank is between the cafe and the hotel » : la banque est au milieu.","r":true,"e":"Oui : « between » veut dire entre.","a":"Traduis « between ».","en":"The bank is between the cafe and the hotel."},
+{"k":"ordre","q":"Remets dans l’ordre : « Le zoo est à côté du parc. »","r":["The","zoo","is","next","to","the","park."],"e":"« Next to » : à côté de.","a":"« À côté de » se dit en deux mots.","v":"🦒"},
+{"k":"paires","q":"Relie la question à la réponse.","r":[["Where is the school?","It’s near the park."],["Is there a zoo?","No, there isn’t."],["How many banks?","Two."]],"e":"Where : où. Is there : y a-t-il. How many : combien.","a":"Trouve d’abord la réponse qui donne un nombre."},
+{"k":"mot","q":"Touche les deux mots de direction.","p":"Turn left, then turn right.","r":["left","right"],"e":"« Left » : gauche. « Right » : droite.","a":"Ce sont deux contraires.","en":"Turn left, then turn right."}
+],
+[
+{"k":"qcm","q":"Écoute. Où va la famille ?","r":"au zoo","f":["à la plage","au cinéma"],"e":"« We are going to the zoo » : nous allons au zoo.","a":"Le lieu est le dernier mot.","en":"We are going to the zoo.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la rue » ?","r":"street","f":["straight","square"],"e":"« Street » : rue. « Straight » : tout droit.","a":"Ce mot contient « ee », un « i » long.","v":"🛣️"},
+{"k":"vf","q":"Écoute. La boulangerie est derrière l’école.","r":true,"e":"« Behind » : derrière.","a":"Écoute le mot de lieu.","en":"The bakery is behind the school."},
+{"k":"ordre","q":"Remets dans l’ordre : « Il y a deux ponts. »","r":["There","are","two","bridges."],"e":"Plusieurs : « there are ».","a":"Commence par « il y a »."},
+{"k":"paires","q":"Relie le lieu à son image.","r":[["church","⛪"],["bridge","🌉"],["castle","🏰"],["market","🧺"]],"e":"Church : église. Bridge : pont. Castle : château. Market : marché.","a":"« Castle » ressemble à « castel ».","en":"church, bridge, castle, market"},
+{"k":"mot","q":"Touche le mot qui veut dire « à droite ».","p":"Turn right at the church.","r":["right"],"e":"« Right » : droite.","a":"Il suit « Turn ».","en":"Turn right at the church."}
+],
+[
+{"k":"qcm","q":"Écoute. Quel lieu est entre la banque et le café ?","r":"la bibliothèque","f":["la boulangerie","la librairie"],"e":"« Library » : bibliothèque. Ce n’est pas une librairie.","a":"Écoute le lieu nommé avant « is between ».","en":"The library is between the bank and the cafe.","v":"👂"},
+{"k":"qcm","q":"Tu veux voir des tableaux et des statues. Où vas-tu ?","r":"to the museum","f":["to the bakery","to the airport"],"e":"« Museum » : musée.","a":"Traduis les trois lieux.","v":"🖼️"},
+{"k":"txt","q":"Comment dit-on « parc » en anglais ?","r":["park"],"e":"« Park » : avec un k à la fin.","a":"Il ressemble au français, mais une lettre change.","v":"🌳"},
+{"k":"txt","q":"Complète : « Turn ___. » ➡️","r":["right"],"e":"« Turn right » : tourne à droite.","a":"Regarde le sens de la flèche."},
+{"k":"ordre","q":"Remets dans l’ordre : « Où est l’aéroport, s’il vous plaît ? »","r":["Where","is","the","airport,","please?"],"e":"Where is + le lieu + please.","a":"La politesse se place à la fin.","v":"✈️"},
+{"k":"vf","q":"Écoute. Le cinéma est en face du restaurant.","r":false,"e":"« The cinema is next to the restaurant » : à côté.","a":"Repère les mots entre les deux lieux.","en":"The cinema is next to the restaurant.","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute et imagine. Où arrive-t-on ?","r":"au musée, à droite","f":["au musée, à gauche","à la gare, à droite"],"e":"« Go straight on » : tout droit. « On your right » : à ta droite.","a":"Écoute le lieu et le côté.","en":"Go straight on. The museum is on your right.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase demande poliment son chemin ?","r":"Excuse me, where is the park?","f":["Goodbye, where is the park?","Thank you, where is the park?"],"e":"« Excuse me » : pardon, excusez-moi.","a":"On attire l’attention avec une formule de politesse."},
+{"k":"txt","q":"Comment dit-on « à gauche » (un mot) ?","r":["left"],"e":"« Left » : l, e, f, t.","a":"Quatre lettres, commence par l.","v":"⬅️"},
+{"k":"txt","q":"Complète : « There ___ a bank. »","r":["is"],"e":"Un seul : « there is ».","a":"Deux lettres.","v":"🏦"},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce qu’il y a un cinéma ici ? »","r":["Is","there","a","cinema","here?"],"e":"Dans la question, « is » passe avant « there ».","a":"La question commence par le verbe."},
+{"k":"vf","q":"Écoute. Pour aller à la gare, on tourne à gauche.","r":false,"e":"« For the station, turn right » : on tourne à droite.","a":"Écoute bien la direction.","en":"For the station, turn right."}
+],
+[
+{"k":"qcm","q":"Écoute. Où arrive-t-on en suivant ces indications ?","r":"à l’hôtel, à gauche","f":["à l’hôtel, à droite","à l’hôpital, à gauche"],"e":"« The hotel is on your left » : l’hôtel est à ta gauche.","a":"Retiens le lieu, puis le côté.","en":"Go straight on, then turn left. The hotel is on your left.","v":"👂"},
+{"k":"txt","q":"Complète : « There ___ two cinemas. »","r":["are"],"e":"Deux cinémas : « there are ».","a":"Observe le nombre et le s à la fin.","v":"🎬"},
+{"k":"txt","q":"Comment dit-on « école » en anglais ?","r":["school","a school"],"e":"« School » : s, c, h, o, o, l.","a":"Il y a deux voyelles identiques au milieu.","v":"🏫"},
+{"k":"txt","q":"Complète : « Go ___ on. » (tout droit)","r":["straight"],"e":"« Straight » veut dire droit, sans tourner.","a":"C’est un mot long où « gh » ne se prononce pas.","v":"⬆️"},
+{"k":"ordre","q":"Remets dans l’ordre : « La piscine est derrière le stade. »","r":["The","swimming","pool","is","behind","the","stadium."],"e":"« Swimming pool » (piscine) reste en deux mots, devant « is ».","a":"On nomme d’abord le lieu que l’on cherche.","v":"🏊"},
+{"k":"vf","q":"Si la banque est « opposite » la poste, la poste est aussi « opposite » la banque.","r":true,"e":"Oui : être en face marche dans les deux sens.","a":"Imagine les deux bâtiments de chaque côté de la rue.","en":"opposite"}
+]
+]},
+{"id":"grammar","titre":"La grammaire facile","icone":"🧩","lecon":[{"titre":"A ou an ?","texte":"« A » devant une consonne, « an » devant un son voyelle (a, e, i, o, u).","exemple":"a dog, an apple"},{"titre":"Le pluriel","texte":"On ajoute souvent un s. Exceptions : child → children, man → men, mouse → mice.","exemple":"one cat, two cats"},{"titre":"Le verbe être","texte":"I am, you are, he/she/it is, we are, they are.","exemple":"She is happy."}],"niveaux":[
+[
+{"k":"qcm","q":"Complète : « ___ apple »","r":"an","f":["a","two"],"e":"« Apple » commence par une voyelle : « an apple ».","a":"Regarde la première lettre du mot.","en":"apple","v":"🍎"},
+{"k":"qcm","q":"Complète : « ___ dog »","r":"a","f":["an","two"],"e":"« Dog » commence par une consonne : « a dog ».","a":"La première lettre est-elle une voyelle ?","en":"dog","v":"🐶"},
+{"k":"vf","q":"On dit « an egg ».","r":true,"e":"« Egg » commence par une voyelle : « an ».","a":"Regarde la première lettre.","en":"an egg","v":"🥚"},
+{"k":"vf","q":"Écoute. On parle de plusieurs chats.","r":true,"e":"« Cats » : avec un s, il y en a plusieurs.","a":"Écoute la fin du mot.","en":"cats","v":"👂"},
+{"k":"paires","q":"Relie le pronom au français.","r":[["I","je"],["he","il"],["we","nous"]],"e":"I : je. He : il. We : nous.","a":"« I » est toujours en majuscule.","en":"I, he, we"},
+{"k":"paires","q":"Relie le singulier au pluriel.","r":[["cat","cats"],["box","boxes"],["child","children"]],"e":"Cat → cats, box → boxes, child → children.","a":"L’un des pluriels change complètement de forme.","en":"cat, box, child"}
+],
+[
+{"k":"qcm","q":"Complète : « ___ cat »","r":"a","f":["an","two"],"e":"« Cat » commence par le son d’une consonne : « a cat ».","a":"Écoute le premier son du mot.","v":"🐱"},
+{"k":"qcm","q":"Complète : « ___ elephant »","r":"an","f":["a","two"],"e":"« Elephant » commence par un son voyelle : « an elephant ».","a":"Écoute le premier son : voyelle ou consonne ?","v":"🐘"},
+{"k":"vf","q":"« Three dogs » désigne plusieurs chiens.","r":true,"e":"Oui : le nombre et le s montrent le pluriel.","a":"Regarde le nombre et la fin du mot.","en":"three dogs"},
+{"k":"vf","q":"« She » veut dire « nous ».","r":false,"e":"« She » veut dire elle. Nous se dit « we ».","a":"Pense à « she is my sister ».","en":"she"},
+{"k":"paires","q":"Relie le pronom au français.","r":[["you","tu"],["she","elle"],["they","ils"]],"e":"You : tu ou vous. She : elle. They : ils ou elles.","a":"Cherche d’abord le mot que tu connais le mieux.","en":"you, she, they"},
+{"k":"tri","q":"Un seul ou plusieurs ?","r":{"Un seul":["a book","a girl"],"Plusieurs":["books","girls"]},"e":"« A » annonce un seul. Le s à la fin annonce plusieurs.","a":"Regarde la dernière lettre et le petit mot avant.","en":"a book, books, a girl, girls"}
+],
+[
+{"k":"qcm","q":"Complète : « I ___ ten. »","r":"am","f":["is","are"],"e":"Avec « I » : « am ».","a":"Chaque sujet a sa forme du verbe être.","v":"🎂"},
+{"k":"qcm","q":"Écoute. Qui est content ?","r":"une femme ou une fille","f":["un homme ou un garçon","plusieurs personnes"],"e":"« She is happy » : « she » désigne une femme.","a":"Écoute le premier mot.","en":"She is happy."},
+{"k":"vf","q":"Le pluriel de « mouse » est « mouses ».","r":false,"e":"C’est « mice » : un pluriel irrégulier.","a":"Certains mots changent au milieu.","v":"🐭"},
+{"k":"tri","q":"Range les mots.","r":{"A":["banana","pen"],"An":["orange","umbrella"]},"e":"« An » devant un son voyelle : orange, umbrella.","a":"Écoute le premier son de chaque mot.","en":"banana, orange, pen, umbrella"},
+{"k":"ordre","q":"Remets dans l’ordre : « Nous sommes amis. »","r":["We","are","friends."],"e":"Sujet + are + nom.","a":"Commence par « nous »."},
+{"k":"mot","q":"Touche le pronom qui veut dire « ils ».","p":"They are in the garden.","r":["They"],"e":"« They » : ils ou elles.","a":"C’est le premier mot.","en":"They are in the garden."}
+],
+[
+{"k":"qcm","q":"Écoute. Combien y en a-t-il ?","r":"plusieurs stylos","f":["un seul stylo","plusieurs livres"],"e":"« Pens » avec un s : plusieurs stylos.","a":"Écoute le son à la fin du mot.","en":"pens","v":"👂"},
+{"k":"qcm","q":"Complète : « You ___ my friend. »","r":"are","f":["is","am"],"e":"Avec « you », on dit « are ».","a":"Récite le verbe être : I am, you…","v":"🤝"},
+{"k":"vf","q":"On dit « a banana ».","r":true,"e":"Oui : « banana » commence par une consonne, donc « a ».","a":"Le premier son est-il une voyelle ?","en":"a banana","v":"🍌"},
+{"k":"paires","q":"Relie le singulier au pluriel.","r":[["man","men"],["woman","women"],["mouse","mice"],["cat","cats"]],"e":"Man, men. Woman, women. Mouse, mice. Cat, cats.","a":"Repère d’abord le pluriel formé avec un simple s.","en":"man, woman, mouse, cat"},
+{"k":"ordre","q":"Remets dans l’ordre : « Elle est mon amie. »","r":["She","is","my","friend."],"e":"Sujet + is + my friend.","a":"Commence la phrase avec la personne dont on parle."},
+{"k":"mot","q":"Touche le pronom qui veut dire « nous ».","p":"We are in the classroom.","r":["We"],"e":"« We » : nous. « Classroom » : la classe.","a":"C’est le sujet de la phrase.","en":"We are in the classroom."}
+],
+[
+{"k":"qcm","q":"Complète : « They ___ happy. »","r":"are","f":["is","am"],"e":"Avec « they » : « are ».","a":"« They » désigne plusieurs personnes."},
+{"k":"qcm","q":"Quel pronom remplace « the cat » ?","r":"it","f":["we","they"],"e":"Un seul animal : « it ».","a":"Un seul ou plusieurs ?","en":"the cat","v":"🐱"},
+{"k":"vf","q":"Écoute. La question demande l’âge.","r":false,"e":"« Are you happy? » demande si tu es content.","a":"L’âge se demande avec « How old ».","en":"Are you happy?"},
+{"k":"ordre","q":"Remets dans l’ordre la question : « Es-tu prêt ? »","r":["Are","you","ready?"],"e":"À la question, « are » passe avant « you ».","a":"La question commence par le verbe."},
+{"k":"paires","q":"Relie le sujet à son verbe.","r":[["I","am"],["he","is"],["they","are"]],"e":"I am, he is, they are.","a":"Commence par « I ».","en":"I am, he is, they are"},
+{"k":"mot","q":"Touche la forme du verbe être.","p":"My friends are very kind.","r":["are"],"e":"Plusieurs amis : « are ».","a":"Il est juste après « friends ».","en":"My friends are very kind."}
+],
+[
+{"k":"qcm","q":"Complète : « He ___ my cousin. »","r":"is","f":["are","am"],"e":"Avec he, she, it : « is ».","a":"« He » désigne une seule personne.","v":"👦"},
+{"k":"qcm","q":"Quel pronom remplace « my sister and I » ?","r":"we","f":["they","she"],"e":"« Ma sœur et moi », c’est « nous » : « we ».","a":"Traduis en français, puis remplace par un seul mot.","v":"👭"},
+{"k":"vf","q":"« I is happy » est correct.","r":false,"e":"Avec « I », on dit « am » : « I am happy ».","a":"Récite le verbe être avec « I »."},
+{"k":"ordre","q":"Remets dans l’ordre : « C’est une vieille maison. »","r":["It","is","an","old","house."],"e":"On dit « an » parce que « old » commence par une voyelle.","a":"L’adjectif se place avant le nom.","v":"🏚️"},
+{"k":"tri","q":"Quel verbe va avec ce sujet ?","r":{"is":["he","the dog"],"are":["you","the girls"]},"e":"Un seul (he, the dog) : is. You et plusieurs (the girls) : are.","a":"Une seule personne ou plusieurs ? Attention à « you ».","en":"he, you, the dog, the girls"},
+{"k":"mot","q":"Touche le mot qui veut dire « un » devant une voyelle.","p":"I have got an umbrella.","r":["an"],"e":"« An » s’emploie devant un son voyelle.","a":"C’est un tout petit mot qui annonce une seule chose.","en":"I have got an umbrella."}
+],
+[
+{"k":"qcm","q":"Complète : « Two ___ » (deux enfants)","r":"children","f":["childs","childrens"],"e":"Pluriel irrégulier : child → children.","a":"Ce pluriel est spécial.","v":"👦"},
+{"k":"qcm","q":"Comment répondre « Oui » à « Are you French? » ?","r":"Yes, I am.","f":["Yes, I do.","Yes, I is."],"e":"Question avec « are » : réponse avec « am ».","a":"La réponse reprend le verbe de la question.","en":"Are you French?"},
+{"k":"vf","q":"« He are my friend » est correct.","r":false,"e":"Avec « he » : « He is my friend ».","a":"Pense à la forme pour he, she, it."},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-il ton frère ? »","r":["Is","he","your","brother?"],"e":"Is + he + your + brother ?","a":"La question commence par le verbe."},
+{"k":"tri","q":"Range les phrases.","r":{"Affirmation":["I am ten.","We are here."],"Question":["Are you ten?","Is she here?"]},"e":"Dans la question, le verbe passe avant le sujet.","a":"Cherche le point d’interrogation.","en":"I am ten. Are you ten? We are here. Is she here?"},
+{"k":"mot","q":"Touche le nom au pluriel.","p":"The man has three dogs.","r":["dogs"],"e":"« Dogs » : des chiens, avec un s.","a":"Cherche le mot après « three ».","en":"The man has three dogs."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette phrase ?","r":"Ils sont fatigués","f":["Il est fatigué","Nous sommes fatigués"],"e":"« They are tired » : ils ou elles sont fatigués.","a":"Écoute le premier mot.","en":"They are tired.","v":"👂"},
+{"k":"qcm","q":"Comment répondre « Non » à « Is she a teacher? » ?","r":"No, she isn’t.","f":["No, she aren’t.","No, she don’t."],"e":"Avec she, la négation est « isn’t ».","a":"Reprends le verbe de la question, à la forme négative.","v":"👩‍🏫"},
+{"k":"vf","q":"« Two womans » est correct.","r":false,"e":"Le pluriel de « woman » est « women ».","a":"Ce mot suit le même changement que « man ».","v":"👩👩"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je ne suis pas triste. »","r":["I","am","not","sad."],"e":"La négation « not » vient après « am ».","a":"Le petit mot de la négation suit le verbe."},
+{"k":"tri","q":"A ou an ?","r":{"a":["car","house"],"an":["ice cream","apple"]},"e":"Devant une voyelle : an. Devant une consonne : a.","a":"Écoute le premier son de chaque mot.","en":"car, ice cream, house, apple"},
+{"k":"mot","q":"Touche les deux noms au pluriel.","p":"The children have got two kites.","r":["children","kites"],"e":"« Children » est le pluriel de « child ». « Kites » prend un s.","a":"L’un d’eux ne finit pas par un s."}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Où est ton sac ?","f":["Est-ce ton sac ?","Qu’y a-t-il dans ton sac ?"],"e":"« Where is your bag? » : où est ton sac ?","a":"Le premier mot indique le lieu.","en":"Where is your bag?","v":"👂"},
+{"k":"qcm","q":"Quelle réponse va avec « Is it a dog? » ?","r":"No, it isn’t.","f":["No, I’m not.","No, they aren’t."],"e":"La question utilise « it » : on répond avec « it ».","a":"Reprends le pronom de la question.","en":"Is it a dog?"},
+{"k":"vf","q":"Le pluriel de « man » est « men ».","r":true,"e":"Man → men, woman → women.","a":"La voyelle change."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ils ne sont pas à l’école. »","r":["They","are","not","at","school."],"e":"Sujet + are + not + lieu.","a":"« Not » se place après le verbe être."},
+{"k":"paires","q":"Relie le nom à son pronom.","r":[["my dad","he"],["my mum","she"],["my parents","they"]],"e":"Un homme : he. Une femme : she. Plusieurs : they.","a":"Commence par le pluriel.","en":"my dad, my mum, my parents"},
+{"k":"mot","q":"Touche le mot qui montre la négation.","p":"She is not my sister.","r":["not"],"e":"« Not » : ne… pas.","a":"Il suit « is ».","en":"She is not my sister."}
+],
+[
+{"k":"qcm","q":"Écoute. De quoi parle-t-on ?","r":"de plusieurs souris","f":["d’une seule souris","de plusieurs maisons"],"e":"« Mice » est le pluriel de « mouse ».","a":"Le verbe « are » annonce le pluriel : quel est le nom ?","en":"The mice are small.","v":"👂"},
+{"k":"qcm","q":"Quelle phrase est correcte ?","r":"The children are at school.","f":["The children is at school.","The childs are at school."],"e":"« Children » est un pluriel : on dit « are ».","a":"Vérifie le pluriel, puis le verbe."},
+{"k":"txt","q":"Complète : « I ___ French. » (je suis)","r":["am"],"e":"Avec « I », le verbe être est « am ».","a":"C’est la forme réservée à « I ».","v":"🇫🇷"},
+{"k":"txt","q":"Écris le pluriel de « man ».","r":["men"],"e":"« One man, two men » : la voyelle change.","a":"Ce pluriel ne prend pas de s : une lettre change.","v":"👨👨"},
+{"k":"ordre","q":"Remets dans l’ordre la question : « Sont-ils tes amis ? »","r":["Are","they","your","friends?"],"e":"Dans la question, « are » passe devant « they ».","a":"Le verbe passe devant le sujet."},
+{"k":"vf","q":"Écoute. La phrase est une question.","r":true,"e":"« Is it an orange? » : le verbe est placé en premier, c’est une question.","a":"Écoute l’ordre des mots et la voix qui monte.","en":"Is it an orange?","v":"👂"}
+],
+[
+{"k":"qcm","q":"Écoute. Combien d’animaux, et lesquels ?","r":"deux souris","f":["une souris","deux maisons"],"e":"« Two mice » : deux souris. « Mice » est le pluriel de « mouse ».","a":"Le pluriel change le son au milieu.","en":"I have got two mice.","v":"👂"},
+{"k":"txt","q":"Complète : « ___ orange » (une)","r":["an"],"e":"Devant une voyelle : « an ».","a":"Deux lettres.","v":"🍊"},
+{"k":"txt","q":"Écris le pluriel de « child ».","r":["children"],"e":"« Child » → « children ».","a":"Il commence comme child et finit par ren.","v":"👧"},
+{"k":"txt","q":"Complète : « We ___ ten years old. »","r":["are"],"e":"Avec « we » : « are ».","a":"Trois lettres, commence par a."},
+{"k":"ordre","q":"Remets dans l’ordre : « Est-ce que tes parents sont à la maison ? »","r":["Are","your","parents","at","home?"],"e":"Are + sujet + lieu ?","a":"Le verbe ouvre la question."},
+{"k":"vf","q":"« An house » est correct.","r":false,"e":"Le h de « house » se prononce : on dit « a house ».","a":"Prononce « house » : entends-tu le « h » soufflé ?"}
+],
+[
+{"k":"qcm","q":"Écoute. Choisis le bon sens.","r":"Elle n’est pas ma mère","f":["Elle est ma mère","Est-elle ma mère ?"],"e":"« She isn’t my mum » : la négation est « isn’t ».","a":"Écoute bien la fin du verbe.","en":"She isn't my mum.","v":"👂"},
+{"k":"txt","q":"Complète : « Tom and Lisa ___ twins. » (sont)","r":["are"],"e":"Deux personnes : « are ». « Twins » veut dire jumeaux.","a":"Compte les personnes du sujet.","v":"👫"},
+{"k":"txt","q":"Remplace « my mum » par un pronom : « ___ is at work. »","r":["She"],"e":"« My mum » est une femme : « she ».","a":"Est-ce un homme ou une femme ?","v":"💼"},
+{"k":"txt","q":"Écris le pluriel de « mouse ».","r":["mice"],"e":"« One mouse, two mice ».","a":"Ce pluriel est irrégulier : il ne garde pas le « ou ».","v":"🐭🐭"},
+{"k":"ordre","q":"Remets dans l’ordre : « Les femmes ne sont pas au magasin. »","r":["The","women","are","not","at","the","shop."],"e":"The women (pluriel) + are not + lieu.","a":"Sujet, verbe, négation, puis le lieu."},
+{"k":"tri","q":"Correct ou incorrect ?","r":{"Correct":["two children","an old man"],"Incorrect":["two mouses","a orange"]},"e":"Le pluriel de mouse est mice, et on dit « an orange ».","a":"Cherche les pluriels irréguliers et les voyelles."}
+]
+]}
+]}

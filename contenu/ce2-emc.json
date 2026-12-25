@@ -1,0 +1,198 @@
+{"classe":"ce2","matiere":"emc","sections":[
+{"id":"ensemble","titre":"Droits et entraide","icone":"🤝","lecon":[{"titre":"Droits et devoirs","texte":"Un droit est ce qu'on peut faire ou recevoir. Un devoir est ce qu'on doit faire pour respecter les autres.","exemple":"Droit d'apprendre, devoir d'écouter."},{"titre":"Coopérer","texte":"Coopérer, c'est travailler ensemble vers un même but. Chacun apporte quelque chose.","exemple":"Un exposé préparé à trois."},{"titre":"Égalité","texte":"Tous les êtres humains ont la même valeur et les mêmes droits. Nos différences nous enrichissent.","exemple":"Filles et garçons peuvent devenir pompiers."}],"niveaux":[
+[
+{"k":"qcm","q":"Lequel est un droit de l'enfant ?","r":"aller à l'école","f":["frapper les autres","voler des jouets"],"e":"Chaque enfant a le droit d'aller à l'école et d'apprendre.","a":"Qu'est-ce qui aide à grandir ?","v":"🏫"},
+{"k":"vf","q":"Les filles et les garçons ont les mêmes droits.","r":true,"e":"La loi garantit l'égalité entre filles et garçons.","a":"Y a-t-il des droits réservés aux uns ?"},
+{"k":"tri","q":"Droit ou devoir ?","r":{"Droit":["être soigné","jouer"],"Devoir":["respecter les autres","ranger ses affaires"]},"e":"Un droit est ce qu'on reçoit ; un devoir ce qu'on doit faire.","a":"Est-ce quelque chose qu'on te donne ou que tu fais pour les autres ?"},
+{"k":"qcm","q":"Travailler à plusieurs vers le même but, c'est...","r":"coopérer","f":["se disputer","s'isoler"],"e":"Coopérer, c'est unir ses efforts.","a":"Le mot commence par « co »."},
+{"k":"vf","q":"On peut se moquer de quelqu'un parce qu'il porte des lunettes.","r":false,"e":"Se moquer d'une différence blesse. Chacun mérite le respect.","a":"Est-ce respectueux ?","v":"👓"},
+{"k":"txt","q":"S'aider les uns les autres, c'est l'...","r":["entraide","l'entraide"],"e":"L'entraide rend le groupe plus fort.","a":"Le mot contient « aide »."}
+],
+[
+{"k":"qcm","q":"Lequel est un devoir d'élève ?","r":"écouter quand un autre parle","f":["pousser dans le rang","crier en classe"],"e":"Écouter les autres est une façon de les respecter.","a":"Qu'est-ce qui permet à chacun d'être entendu ?","v":"👂"},
+{"k":"vf","q":"Un enfant a le droit de jouer.","r":true,"e":"Jouer et se reposer font partie des droits de l'enfant.","a":"Pense à ce qui aide un enfant à grandir.","v":"🪁"},
+{"k":"tri","q":"Geste gentil ou geste qui blesse ?","r":{"Gentil":["prêter sa gomme","consoler un ami"],"Qui blesse":["pincer","se moquer"]},"e":"Un geste gentil aide ; un geste qui blesse fait du mal au corps ou au cœur.","a":"Comment te sentirais-tu si on te le faisait ?"},
+{"k":"qcm","q":"Tu bouscules un camarade sans le vouloir. Que dis-tu ?","r":"« Pardon ! »","f":["« Bien fait ! »","« Pousse-toi ! »"],"e":"S'excuser montre qu'on se soucie de l'autre.","a":"Quel mot répare une maladresse ?"},
+{"k":"vf","q":"Couper sans cesse la parole aide le groupe.","r":false,"e":"Quand on coupe la parole, les idées des autres se perdent.","a":"Peut-on finir sa phrase dans ce cas ?"},
+{"k":"mot","q":"Touche les deux mots polis.","p":"Bonjour, peux-tu m'aider ? Merci !","r":["Bonjour","Merci"],"e":"« Bonjour » et « merci » sont des mots de politesse.","a":"Lesquels dit-on pour saluer ou remercier ?"}
+],
+[
+{"k":"qcm","q":"Un camarade ne comprend pas l'exercice. Tu as fini. Que fais-tu ?","r":"je l'aide sans donner la réponse","f":["je me moque de lui","je fais son travail à sa place"],"e":"Expliquer aide vraiment à apprendre.","a":"Comment peut-il apprendre ?"},
+{"k":"paires","q":"Relie le droit au devoir qui va avec.","r":[["parler en classe","écouter les autres"],["jouer dans la cour","ne pas bousculer"],["emprunter un livre","le rendre"]],"e":"Chaque droit s'accompagne souvent d'un devoir.","a":"Que fais-tu d'un livre emprunté ?"},
+{"k":"vf","q":"Chaque enfant a le droit d'être protégé.","r":true,"e":"Les enfants ont droit à la protection contre la violence.","a":"Qui veille sur les enfants ?"},
+{"k":"ordre","q":"Organiser un travail de groupe.","r":["on lit la consigne","on se répartit les tâches","chacun travaille","on met en commun"],"e":"On comprend d'abord, on partage le travail, puis on rassemble.","a":"Avant de partager, il faut comprendre."},
+{"k":"qcm","q":"Que veut dire « être tous égaux » ?","r":"avoir les mêmes droits","f":["être tous identiques","avoir la même taille"],"e":"On est différents, mais on a la même valeur et les mêmes droits.","a":"Est-ce la taille qui compte ?"},
+{"k":"txt","q":"Ce qu'on doit faire pour respecter les autres : un...","r":["devoir","un devoir","le devoir"],"e":"Un devoir est une obligation envers les autres.","a":"Le contraire d'un droit, dans la paire droit et..."}
+],
+[
+{"k":"qcm","q":"Une règle de la classe sert surtout à...","r":"bien vivre ensemble","f":["embêter les élèves","faire perdre du temps"],"e":"Les règles protègent chacun et permettent d'apprendre au calme.","a":"Que se passerait-il sans aucune règle ?","v":"📋"},
+{"k":"paires","q":"Relie la situation au mot de politesse.","r":[["on arrive le matin","bonjour"],["on reçoit un cadeau","merci"],["on demande une chose","s'il te plaît"],["on quitte la classe","au revoir"]],"e":"Chaque moment a sa formule de politesse.","a":"Lequel dit-on en partant ?"},
+{"k":"vf","q":"Un enfant a le droit d'être soigné quand il est malade.","r":true,"e":"Le droit à la santé est un droit de l'enfant.","a":"De quoi a-t-on besoin quand on a de la fièvre ?","v":"🩺"},
+{"k":"ordre","q":"Pour demander la parole en classe.","r":["je lève la main","j'attends mon tour","je parle"],"e":"Lever la main et attendre permet à chacun de parler.","a":"Que fais-tu avant d'ouvrir la bouche ?","v":"✋"},
+{"k":"txt","q":"Quand on fait quelque chose à plusieurs, on fait un travail d'...","r":["équipe","d'équipe","equipe"],"e":"En équipe, chacun apporte sa part.","a":"Au sport, comment appelle-t-on un groupe de joueurs ?"},
+{"k":"tri","q":"Bon ou mauvais camarade de travail ?","r":{"Bon camarade":["il prête ses feutres","il explique"],"Mauvais camarade":["il déchire le dessin","il refuse tout"]},"e":"Un bon camarade aide le groupe à avancer.","a":"Qui fait progresser le travail commun ?"}
+],
+[
+{"k":"qcm","q":"Un enfant parle une autre langue à la maison. C'est...","r":"une richesse","f":["une faute","interdit"],"e":"Parler plusieurs langues est un atout.","a":"Qu'apporte une autre langue ?"},
+{"k":"tri","q":"Coopère ou ne coopère pas ?","r":{"Coopère":["partager ses idées","attendre son tour"],"Ne coopère pas":["tout garder pour soi","couper la parole"]},"e":"Coopérer, c'est partager et écouter.","a":"Qu'est-ce qui aide le groupe ?"},
+{"k":"vf","q":"Un métier peut être exercé par une femme comme par un homme.","r":true,"e":"Les métiers sont ouverts à tous.","a":"Connais-tu une femme pompier ?"},
+{"k":"qcm","q":"La classe doit choisir un jeu. Comment faire de façon juste ?","r":"on vote","f":["le plus fort décide","on se bat"],"e":"Le vote permet à chacun de donner son avis.","a":"Comment chacun peut-il s'exprimer ?","v":"🗳️"},
+{"k":"paires","q":"Relie la personne à la façon de l'inclure.","r":[["un nouveau","lui montrer l'école"],["un malade absent","lui garder le travail"],["un enfant timide","lui proposer de jouer"]],"e":"Chacun peut avoir besoin d'une attention différente.","a":"Qui n'a pas pu venir en classe ?"},
+{"k":"txt","q":"Accepter que les autres soient différents, c'est les...","r":["respecter","les respecter","tolérer"],"e":"Le respect s'adresse à tous, quelles que soient les différences.","a":"Le mot commence par « resp »."}
+],
+[
+{"k":"qcm","q":"Une rampe à côté d'un escalier sert surtout à...","r":"laisser passer un fauteuil roulant","f":["faire des glissades","ranger les vélos"],"e":"La rampe permet à tous d'entrer, même sans pouvoir monter les marches.","a":"Qui ne peut pas monter des marches ?","v":"♿"},
+{"k":"vf","q":"Un enfant handicapé a le droit d'aller à l'école.","r":true,"e":"Le droit d'apprendre vaut pour tous les enfants.","a":"Le droit à l'instruction a-t-il des exceptions ?"},
+{"k":"paires","q":"Relie le camarade à l'aide qui convient.","r":[["il a un bras cassé","porter son cartable"],["il a perdu sa trousse","l'aider à chercher"],["il pleure","l'écouter"]],"e":"On aide selon le besoin de chacun.","a":"Qui ne peut pas porter de choses lourdes ?"},
+{"k":"tri","q":"Cela protège-t-il un enfant ?","r":{"Protège":["mettre sa ceinture","traverser avec un adulte"],"Met en danger":["jouer sur la route","toucher des médicaments"]},"e":"Les règles de sécurité protègent notre vie et notre santé.","a":"Lesquels peuvent causer un accident ?"},
+{"k":"txt","q":"Celui qui est témoin d'une bagarre doit prévenir un...","r":["adulte","un adulte","adultes","grand","professeur","maître","un maître"],"e":"Un adulte peut arrêter la bagarre sans que tu te mettes en danger.","a":"Qui a le pouvoir de séparer les enfants ?"},
+{"k":"mot","q":"Touche les deux verbes qui montrent qu'on coopère.","p":"Nous partageons la colle et nous aidons Sami.","r":["partageons","aidons"],"e":"Partager et aider, c'est coopérer.","a":"Quelles actions profitent aux autres ?"}
+],
+[
+{"k":"qcm","q":"Que dit la Convention des droits de l'enfant ?","r":"les enfants ont des droits","f":["seuls les adultes ont des droits","les enfants doivent travailler"],"e":"La Convention internationale, adoptée en 1989, donne des droits aux enfants.","a":"Elle parle des enfants."},
+{"k":"vf","q":"En France, un enfant doit recevoir une instruction.","r":true,"e":"L'instruction est obligatoire de 3 à 16 ans.","a":"Pense à l'école."},
+{"k":"tri","q":"Besoin de l'enfant ou simple envie ?","r":{"Besoin":["manger","dormir","être soigné"],"Envie":["un jouet neuf","une console"]},"e":"Les besoins sont indispensables pour grandir ; les envies ne le sont pas.","a":"Sans quoi ne peut-on pas vivre ?"},
+{"k":"qcm","q":"Ton groupe n'est pas d'accord. Que faire ?","r":"écouter chacun puis décider","f":["crier plus fort","quitter le groupe"],"e":"Écouter permet de trouver une solution commune.","a":"Comment tenir compte de tous ?"},
+{"k":"ordre","q":"Pour un vote en classe.","r":["on propose des idées","on explique","on vote","on compte les voix"],"e":"D'abord on propose et explique, puis on vote et on compte.","a":"On compte à la fin."},
+{"k":"txt","q":"Année de la Convention des droits de l'enfant :","r":["1989"],"e":"L'ONU a adopté la Convention le 20 novembre 1989.","a":"C'est à la fin des années 1980."}
+],
+[
+{"k":"qcm","q":"Des élèves se moquent tous les jours du même enfant. C'est...","r":"du harcèlement","f":["un jeu normal","de la coopération"],"e":"Des moqueries répétées contre un même enfant font très mal : il faut prévenir un adulte.","a":"Est-ce un jeu quand un seul souffre, chaque jour ?"},
+{"k":"vf","q":"Si on t'embête souvent, il vaut mieux garder cela pour toi.","r":false,"e":"Parle à un adulte de confiance : il peut t'aider et te protéger.","a":"Qui peut arrêter ce qui te fait du mal ?"},
+{"k":"qcm","q":"Quel numéro gratuit aide un enfant en danger ?","t":"Le 119 est un numéro gratuit pour l'enfance en danger. On peut l'appeler de jour comme de nuit.","r":"le 119","f":["le 36","le 911"],"e":"Le 119 écoute et aide les enfants en danger.","a":"Relis le petit texte.","v":"📞"},
+{"k":"ordre","q":"Un camarade est mis à l'écart. Que faire ?","r":["je remarque qu'il est seul","je vais lui parler","je l'invite à jouer"],"e":"On observe, on va vers lui, puis on l'invite.","a":"Il faut d'abord s'en apercevoir."},
+{"k":"tri","q":"Droit de l'enfant ou non ?","r":{"C'est un droit":["avoir un nom","être nourri","se reposer"],"Ce n'en est pas un":["veiller toute la nuit","ne manger que du sucre"]},"e":"Les droits répondent aux besoins pour bien grandir.","a":"Qu'est-ce qui est bon pour la santé et la vie ?"},
+{"k":"txt","q":"Le contraire de « permis » : insulter quelqu'un est...","r":["interdit","interdite","défendu","defendu"],"e":"Une insulte blesse : la liberté s'arrête là où l'on fait du mal.","a":"Cherche le mot qui veut dire qu'on n'a pas le droit."}
+],
+[
+{"k":"vf","q":"La liberté d'un élève permet d'empêcher les autres d'apprendre.","r":false,"e":"Chaque liberté s'arrête là où elle nuit aux autres.","a":"Les autres ont-ils des droits aussi ?"},
+{"k":"qcm","q":"Le 20 novembre, on célèbre la journée...","r":"des droits de l'enfant","f":["de la musique","des arbres"],"e":"Le 20 novembre est la journée internationale des droits de l'enfant.","a":"C'est la date de la Convention."},
+{"k":"tri","q":"Discrimination ou égalité ?","r":{"Égalité":["mêmes règles pour tous","chacun peut jouer"],"Discrimination":["exclure pour sa couleur","refuser une fille au jeu"]},"e":"Rejeter quelqu'un pour ce qu'il est, c'est de la discrimination.","a":"Qui est mis à l'écart injustement ?"},
+{"k":"paires","q":"Relie la valeur à un geste.","r":[["solidarité","aider les démunis"],["politesse","dire merci"],["honnêteté","rendre un objet trouvé"]],"e":"Les valeurs se voient dans nos actes.","a":"Qui rend ce qui n'est pas à lui ?"},
+{"k":"qcm","q":"Traiter quelqu'un moins bien pour sa couleur de peau, c'est...","r":"du racisme","f":["de la politesse","de la coopération"],"e":"Le racisme est une discrimination interdite par la loi.","a":"C'est injuste et puni."},
+{"k":"txt","q":"Rejeter une personne pour ses différences est une...","r":["discrimination","une discrimination","la discrimination"],"e":"La discrimination est injuste et interdite.","a":"Le mot commence par « discri »."}
+],
+[
+{"k":"qcm","q":"Dans un exposé à trois, quelle répartition est juste ?","r":"chacun fait une partie","f":["un seul fait tout","le plus jeune fait tout"],"e":"Coopérer, c'est partager le travail de façon équitable.","a":"Comment faire pour que personne ne soit seul à travailler ?"},
+{"k":"vf","q":"Être d'un avis différent autorise à être impoli.","r":false,"e":"On peut ne pas être d'accord tout en restant poli et calme.","a":"Le respect dépend-il de l'accord ?"},
+{"k":"paires","q":"Relie le droit de l'enfant à un exemple.","r":[["santé","voir un médecin"],["instruction","apprendre à lire"],["loisirs","jouer au ballon"],["identité","avoir un prénom"]],"e":"Ces droits figurent parmi ceux que l'on reconnaît à tous les enfants.","a":"Lequel concerne la façon dont on t'appelle ?"},
+{"k":"ordre","q":"Régler une dispute pour un ballon.","r":["on se calme","chacun explique","on cherche un accord","on rejoue"],"e":"D'abord le calme, puis l'écoute, puis l'accord.","a":"Peut-on bien s'expliquer en étant très fâché ?","v":"⚽"},
+{"k":"qcm","q":"Un nouvel élève mange autrement que toi. Que fais-tu ?","r":"je respecte sa façon de faire","f":["je me moque de son repas","je jette son repas"],"e":"Les familles ont des habitudes différentes, et cela mérite le respect.","a":"Comment aimerais-tu qu'on regarde tes habitudes ?"},
+{"k":"mot","q":"Touche les deux mots qui désignent un défaut de respect.","p":"Les insultes et les moqueries blessent nos camarades.","r":["insultes","moqueries"],"e":"Insulter et se moquer, c'est manquer de respect.","a":"Qu'est-ce qui fait de la peine aux camarades ?"}
+],
+[
+{"k":"qcm","q":"On propose à la classe de collecter des livres. Que montre ce geste ?","r":"la solidarité","f":["la jalousie","l'égoïsme"],"e":"La solidarité, c'est aider les autres ensemble.","a":"Qui profite des livres ?"},
+{"k":"vf","q":"Un droit est le même pour tous les enfants, riches ou pauvres.","r":true,"e":"Les droits ne dépendent pas de l'argent.","a":"Les droits s'achètent-ils ?"},
+{"k":"ordre","q":"Si tu vois une injustice.","r":["je vois une injustice","je préviens un adulte","l'adulte écoute chacun","on cherche une solution"],"e":"On reste calme et on demande de l'aide à un adulte, qui écoute tout le monde.","a":"La violence ne règle rien."},
+{"k":"tri","q":"Rôle de l'élève ou du maître ?","r":{"L'élève":["apprendre ses leçons","écouter"],"Le maître":["enseigner","corriger les cahiers"]},"e":"Chacun a un rôle dans la classe.","a":"Qui fait la leçon ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["droit","ce qu'on peut faire"],["devoir","ce qu'on doit faire"],["coopérer","agir ensemble"],["égalité","mêmes droits"]],"e":"Ces mots sont les bases de la vie en société.","a":"Le mot « devoir » oblige."},
+{"k":"txt","q":"Le mot de la devise française qui veut dire mêmes droits pour tous :","r":["égalité","l'égalité","egalité","egalite"],"e":"L'égalité fait partie de la devise de la France.","a":"C'est un mot de la devise qui commence par « é »."}
+],
+[
+{"k":"vf","q":"Les adultes ont le devoir de protéger les enfants.","r":true,"e":"Parents, enseignants et tous les adultes doivent veiller sur les enfants.","a":"Un enfant peut-il se défendre seul de tous les dangers ?"},
+{"k":"qcm","q":"Toute la classe est privée de ballon pour la faute d’un seul. C’est...","r":"injuste pour les autres","f":["une récompense","un droit de l'enfant"],"e":"Il est juste que chacun réponde de ses propres actes.","a":"Les autres ont-ils fait quelque chose ?"},
+{"k":"tri","q":"Range chaque phrase.","r":{"Liberté":["choisir son dessin","dire son avis"],"Égalité":["même règle pour tous","chacun a un tour"],"Fraternité":["aider un camarade","consoler un ami"]},"e":"Les trois mots de la devise se vivent aussi en classe.","a":"Choisir, être traité pareil ou s'entraider ?"},
+{"k":"paires","q":"Relie le numéro au service.","t":"Le 15 appelle le SAMU, le 17 la police, le 18 les pompiers.","r":[["15","SAMU"],["17","police"],["18","pompiers"]],"e":"15 : SAMU, 17 : police, 18 : pompiers.","a":"Aide-toi du petit texte."},
+{"k":"txt","q":"Quel numéro d'urgence fonctionne dans toute l'Union européenne ?","t":"En cas d'urgence, on peut appeler le 112 en France et dans les autres pays de l'Union européenne.","r":["112","le 112"],"e":"Le 112 est le numéro d'urgence européen.","a":"La réponse est dans le texte : c'est un numéro à trois chiffres.","v":"🚑"},
+{"k":"ordre","q":"Tu vois un accident. Remets dans l'ordre.","r":["je me mets à l’abri","je préviens un adulte","l'adulte appelle les secours","on attend les secours"],"e":"On se protège, on alerte, puis on attend les secours.","a":"Ta sécurité passe avant tout."}
+]
+]},
+{"id":"republique","titre":"La République","icone":"🇫🇷","lecon":[{"titre":"Les symboles","texte":"Le drapeau est bleu, blanc, rouge. L'hymne est la Marseillaise et la fête nationale le 14 juillet.","exemple":"Marianne représente la République."},{"titre":"La devise","texte":"La devise de la France est « Liberté, Égalité, Fraternité ». On la lit sur les mairies.","exemple":"Regarde le fronton de ta mairie."},{"titre":"La commune","texte":"Une commune est dirigée par le maire et le conseil municipal. La mairie gère les écoles et les routes du village.","exemple":"Le conseil municipal est élu par les habitants."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelles sont les couleurs du drapeau français ?","r":"bleu, blanc, rouge","f":["vert, blanc, rouge","noir, jaune, rouge"],"e":"Le drapeau tricolore est bleu, blanc, rouge.","a":"Pense aux maillots de l'équipe de France.","v":"🇫🇷"},
+{"k":"vf","q":"La fête nationale est le 14 juillet.","r":true,"e":"Le 14 juillet est la fête nationale de la France.","a":"Il y a des feux d'artifice en été.","v":"🎆"},
+{"k":"ordre","q":"Remets la devise de la France dans l'ordre.","r":["Liberté","Égalité","Fraternité"],"e":"La devise est Liberté, Égalité, Fraternité.","a":"Elle commence par la liberté."},
+{"k":"qcm","q":"Comment s'appelle l'hymne national français ?","r":"la Marseillaise","f":["la Parisienne","la Bretonne"],"e":"La Marseillaise est notre hymne national.","a":"Son nom vient d'une grande ville du Sud.","v":"🎵"},
+{"k":"vf","q":"Le maire dirige la commune.","r":true,"e":"Le maire est à la tête de la commune, avec le conseil municipal.","a":"Qui travaille à la mairie ?"},
+{"k":"txt","q":"La femme qui représente la République s'appelle...","r":["Marianne","marianne"],"e":"Marianne symbolise la République française.","a":"Son prénom commence par « Ma »."}
+],
+[
+{"k":"qcm","q":"Quels ronds montrent les couleurs du drapeau de la France ?","r":"🔵⚪🔴","f":["🟢⚪🔴","⚫🟡🔴"],"e":"Le drapeau français est bleu, blanc et rouge.","a":"Cherche les trois bonnes couleurs."},
+{"k":"vf","q":"On trouve souvent un buste de Marianne dans les mairies.","r":true,"e":"Le buste de Marianne rappelle que la mairie est un lieu de la République.","a":"Marianne est un symbole : dans quel bâtiment le montrer ?"},
+{"k":"tri","q":"Couleur du drapeau français ou non ?","r":{"Sur le drapeau":["bleu","rouge"],"Pas sur le drapeau":["vert","jaune"]},"e":"Le drapeau est bleu, blanc et rouge.","a":"Revois le drapeau tricolore dans ta tête."},
+{"k":"qcm","q":"Un village avec son maire et sa mairie forme...","r":"une commune","f":["une classe","une planète"],"e":"Chaque ville ou village forme une commune.","a":"Quel mot désigne le territoire dont s'occupe la mairie ?","v":"🏘️"},
+{"k":"vf","q":"On joue la Marseillaise lors de cérémonies officielles.","r":true,"e":"L'hymne national accompagne les grandes cérémonies.","a":"L'hymne représente le pays : à quels moments l'entend-on ?","v":"🎶"},
+{"k":"mot","q":"Touche les trois mots de la devise.","p":"Ici on lit Liberté, Égalité, Fraternité.","r":["Liberté","Égalité","Fraternité"],"e":"La devise est Liberté, Égalité, Fraternité.","a":"Elle compte trois mots qui parlent des valeurs."}
+],
+[
+{"k":"qcm","q":"Où travaille le maire ?","r":"à la mairie","f":["à la gare","au cinéma"],"e":"La mairie est la maison de la commune.","a":"Un drapeau flotte souvent devant ce bâtiment.","v":"🏛️"},
+{"k":"paires","q":"Relie le symbole à sa description.","r":[["drapeau","bleu, blanc, rouge"],["hymne","la Marseillaise"],["devise","trois mots"],["Marianne","une femme"]],"e":"Ce sont les symboles de la République.","a":"Lequel se chante ?"},
+{"k":"vf","q":"La Marseillaise est une chanson.","r":true,"e":"C'est un chant, devenu l'hymne national.","a":"On la chante avant les matchs."},
+{"k":"qcm","q":"Que porte souvent Marianne sur la tête ?","r":"un bonnet phrygien","f":["une couronne de roi","un casque de moto"],"e":"Le bonnet phrygien est un symbole de liberté.","a":"C'est un bonnet rouge ancien."},
+{"k":"tri","q":"Symbole de la France ou non ?","r":{"Symbole":["le drapeau tricolore","la Marseillaise","Marianne"],"Pas un symbole":["une pizza","un ballon"]},"e":"Les symboles de la République sont officiels.","a":"Lesquels représentent le pays ?"},
+{"k":"txt","q":"Quel jour de juillet est la fête nationale ?","r":["14","le 14","14 juillet"],"e":"La fête nationale a lieu le 14 juillet.","a":"C'est juste après le 13."}
+],
+[
+{"k":"qcm","q":"Sur quel bâtiment lit-on souvent la devise ?","r":"la mairie","f":["la boulangerie","le cinéma"],"e":"La devise figure sur de nombreuses mairies et écoles publiques.","a":"Lequel est un bâtiment public ?","v":"🏛️"},
+{"k":"ordre","q":"Les couleurs du drapeau, en partant du mât.","r":["bleu","blanc","rouge"],"e":"Le bleu est côté mât, puis viennent le blanc et le rouge.","a":"On dit ces trois couleurs toujours dans le même ordre."},
+{"k":"vf","q":"La fête nationale française est au mois de décembre.","r":false,"e":"La fête nationale est le 14 juillet.","a":"Pense aux feux d'artifice : en quelle saison ?"},
+{"k":"txt","q":"Le 14 juillet, à Paris, les soldats font un grand...","r":["défilé","un défilé","defile"],"e":"Le défilé du 14 juillet est une tradition de la fête nationale.","a":"Comment appelle-t-on une longue marche en rangs, devant le public ?","v":"🎖️"},
+{"k":"paires","q":"Relie la personne à sa place.","r":[["le maire","la mairie"],["la maîtresse","la classe"],["le pompier","la caserne"]],"e":"Chacun sert la population à sa place.","a":"Où gare-t-on les camions rouges ?"},
+{"k":"tri","q":"Symbole de la République ou objet ordinaire ?","r":{"Symbole":["la devise","le 14 juillet"],"Objet ordinaire":["une chaise","un cartable"]},"e":"La devise et la fête nationale sont des symboles de la République.","a":"Qu'est-ce qui représente tout le pays ?"}
+],
+[
+{"k":"qcm","q":"Que rappelle le 14 juillet 1789 ?","r":"la prise de la Bastille","f":["la fin de l'école","la découverte de l'Amérique"],"e":"Le peuple de Paris prend la Bastille le 14 juillet 1789.","a":"La Bastille était une prison."},
+{"k":"vf","q":"La devise de la France est écrite sur de nombreuses mairies.","r":true,"e":"On la voit sur les frontons des mairies et des écoles.","a":"Regarde les bâtiments publics."},
+{"k":"tri","q":"La mairie s'en occupe-t-elle ?","r":{"La mairie":["les écoles primaires","les rues de la commune"],"Pas la mairie":["juger les crimes","battre la monnaie"]},"e":"La commune s'occupe des écoles primaires et de la voirie communale.","a":"Ce qui est proche de chez toi."},
+{"k":"qcm","q":"Qui élit le conseil municipal ?","r":"les électeurs de la commune","f":["le facteur","les élèves seuls"],"e":"Les adultes électeurs votent pour le conseil municipal.","a":"Qui peut voter ?"},
+{"k":"ordre","q":"Du plus petit au plus grand territoire.","r":["la commune","le département","la région","la France"],"e":"La France est divisée en régions, départements et communes.","a":"Ton village est le plus petit."},
+{"k":"txt","q":"Le conseil qui décide avec le maire est le conseil...","r":["municipal","conseil municipal"],"e":"Le conseil municipal prend les décisions de la commune.","a":"Le mot commence par « muni »."}
+],
+[
+{"k":"qcm","q":"Que porte le maire en bandoulière lors des cérémonies ?","r":"une écharpe tricolore","f":["une cape noire","un tablier vert"],"e":"L'écharpe bleu, blanc, rouge montre qu'il représente la commune et la République.","a":"Pense aux couleurs de la France."},
+{"k":"vf","q":"Le maire peut célébrer des mariages.","r":true,"e":"Les mariages civils se font à la mairie, devant le maire ou un adjoint.","a":"Où les couples se marient-ils avant la fête ?","v":"💍"},
+{"k":"txt","q":"Le chef de l'État est le Président de la...","r":["République","la République","republique"],"e":"La France est une République dirigée par un Président élu.","a":"C'est le nom de notre régime politique."},
+{"k":"paires","q":"Relie chaque élu à ceux qu'il représente.","r":[["le maire","la commune"],["le Président","tout le pays"],["le délégué","sa classe"]],"e":"Chaque élu représente un groupe plus ou moins grand.","a":"Qui est choisi par des élèves ?"},
+{"k":"ordre","q":"Du début à la fin d'une élection de délégué.","r":["des élèves se présentent","chacun vote","on compte les voix","le gagnant est annoncé"],"e":"Sans candidats, il n'y a personne à choisir.","a":"Qui faut-il connaître avant de voter ?"},
+{"k":"tri","q":"Se trouve-t-il à la mairie ?","r":{"À la mairie":["le bureau du maire","l'état civil"],"Ailleurs":["les avions","les vagues de la mer"]},"e":"L'état civil enregistre les naissances et les mariages à la mairie.","a":"Que trouve-t-on dans un bâtiment de la commune ?"}
+],
+[
+{"k":"qcm","q":"À partir de quel âge vote-t-on en France ?","r":"18 ans","f":["10 ans","15 ans"],"e":"Le droit de vote est donné à 18 ans.","a":"C'est la majorité."},
+{"k":"vf","q":"Les femmes peuvent voter en France.","r":true,"e":"Les Françaises ont le droit de vote depuis 1944.","a":"Le vote est pour tous les adultes citoyens."},
+{"k":"qcm","q":"Qui choisit le maire ?","r":"le conseil municipal","f":["le boulanger seul","le Président seul"],"e":"Le conseil municipal, élu par les habitants, élit le maire.","a":"Il est élu par des élus."},
+{"k":"tri","q":"Devise ou autre mot ?","r":{"Dans la devise":["Liberté","Fraternité","Égalité"],"Pas dans la devise":["Vitesse","Richesse"]},"e":"La devise contient Liberté, Égalité et Fraternité.","a":"Trois mots officiels."},
+{"k":"paires","q":"Relie le lieu à ce qu'on y fait.","r":[["mairie","on se marie"],["bureau de vote","on élit"],["école","on apprend"]],"e":"Chaque lieu a son rôle dans la vie de la commune.","a":"Où met-on un bulletin ?"},
+{"k":"txt","q":"Le papier que l'on glisse dans l'urne est un...","r":["bulletin","un bulletin","bulletin de vote","le bulletin"],"e":"Le bulletin de vote porte le choix de l'électeur.","a":"Le mot commence par « bull »."}
+],
+[
+{"k":"qcm","q":"Où déclare-t-on la naissance d'un bébé ?","r":"à la mairie","f":["à l'école","à la poste"],"e":"La mairie tient le registre de l'état civil.","a":"Quel bâtiment s’occupe des papiers des habitants ?","v":"👶"},
+{"k":"vf","q":"Le Président de la République est choisi par les électeurs.","r":true,"e":"Les électeurs français votent pour élire le Président.","a":"Comment obtient-il sa place ?"},
+{"k":"txt","q":"La boîte transparente qui reçoit les bulletins est l'...","r":["urne","une urne","l'urne"],"e":"L'urne est transparente pour que tout le monde voie ce qui s'y passe.","a":"Après l’isoloir, on y glisse son bulletin."},
+{"k":"tri","q":"Ces Français ont-ils l'âge de voter ?","r":{"Peut voter":["Léa, 35 ans","Paul, 70 ans"],"Pas encore":["Hugo, 9 ans","Inès, 15 ans"]},"e":"Il faut avoir 18 ans pour voter.","a":"Qui est majeur ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["élire","choisir en votant"],["citoyen","membre d'un pays"],["devise","phrase de valeurs"]],"e":"Ces mots servent à parler de la République.","a":"Lequel est une action ?"},
+{"k":"mot","q":"Touche les deux mots qui désignent des élus.","p":"Le maire et le député parlent au boulanger.","r":["maire","député"],"e":"Le maire et le député sont élus ; le boulanger exerce un métier.","a":"Qui obtient sa place par un vote ?"}
+],
+[
+{"k":"qcm","q":"Qui a composé la Marseillaise ?","r":"Rouget de Lisle","f":["Victor Hugo","Napoléon"],"e":"Rouget de Lisle l'a écrite et composée en 1792.","a":"Son nom commence par « Rou »."},
+{"k":"vf","q":"Une commune est dirigée par le préfet seul.","r":false,"e":"La commune est dirigée par le maire et le conseil municipal.","a":"Qui est à la mairie ?"},
+{"k":"ordre","q":"Comment vote-t-on ?","r":["on prend les bulletins","on passe à l'isoloir","on glisse dans l'urne","on signe la liste"],"e":"On prend les bulletins, on s'isole, on vote puis on signe la liste d'émargement.","a":"Le choix se fait à l'abri des regards."},
+{"k":"tri","q":"Symbole ou fête ?","r":{"Symbole":["le drapeau","la devise"],"Jour férié":["le 14 juillet","le 1er mai"]},"e":"Un symbole représente la nation ; un jour férié est un jour spécial inscrit au calendrier.","a":"Lesquels sont des dates ?"},
+{"k":"qcm","q":"Pourquoi le vote est-il secret ?","r":"pour choisir librement","f":["pour voter deux fois","pour aller plus vite"],"e":"Le secret empêche qu'on fasse pression sur l'électeur.","a":"Peut-on être influencé si on te regarde ?"},
+{"k":"txt","q":"La petite cabine où l'on prépare son vote : l'...","r":["isoloir","un isoloir","l'isoloir"],"e":"L'isoloir garantit le secret du vote.","a":"Le mot contient « isol »."}
+],
+[
+{"k":"qcm","q":"Quand les Françaises ont-elles voté pour la première fois ?","r":"en 1945","f":["en 1789","en 2010"],"e":"Elles ont obtenu ce droit en 1944 et ont voté pour la première fois en 1945.","a":"C'est à la fin de la Seconde Guerre mondiale."},
+{"k":"vf","q":"Les conseillers municipaux sont élus pour toute leur vie.","r":false,"e":"Ils sont élus pour 6 ans, puis les habitants votent à nouveau.","a":"Les électeurs peuvent-ils changer d'avis un jour ?"},
+{"k":"tri","q":"Qui s'en occupe ?","r":{"La commune":["la cantine du primaire","l'éclairage des rues"],"Une famille":["ton cartable","le repas du soir"]},"e":"La commune gère des services utiles à tous les habitants.","a":"Qu'est-ce qui sert à tout le village ?"},
+{"k":"ordre","q":"Dans une année, remets ces jours fériés dans l'ordre.","r":["le 1er mai","le 14 juillet","le 11 novembre"],"e":"Mai vient avant juillet, et juillet avant novembre.","a":"Récite les mois de l'année."},
+{"k":"txt","q":"Les élus qui aident le maire s'appellent les...","r":["adjoints","adjoint","les adjoints"],"e":"Les adjoints secondent le maire et s'occupent chacun de certains sujets.","a":"Ce mot désigne une personne qui seconde un chef."},
+{"k":"qcm","q":"Être citoyen, c'est notamment...","r":"respecter la loi","f":["faire ce qu'on veut","ne penser qu'à soi"],"e":"La loi s'applique à tous et permet de vivre ensemble.","a":"Qu'est-ce qui permet à tout un pays de vivre en paix ?"}
+],
+[
+{"k":"qcm","q":"Comment s'appelle un habitant qui peut voter ?","r":"un électeur","f":["un locataire","un touriste"],"e":"L'électeur est inscrit sur la liste électorale.","a":"Le mot ressemble à « élection »."},
+{"k":"vf","q":"Le drapeau français a trois bandes verticales.","r":true,"e":"Bleu, blanc et rouge en bandes verticales, le bleu près du mât.","a":"Sont-elles debout ou couchées ?"},
+{"k":"paires","q":"Relie la date à l'événement.","r":[["1789","prise de la Bastille"],["1792","la Marseillaise"],["1944","vote des femmes"]],"e":"Trois dates clés de l'histoire de la République.","a":"La plus ancienne est celle de la Bastille."},
+{"k":"tri","q":"Élu par qui ?","r":{"Par les électeurs":["conseillers municipaux","le Président"],"Par le conseil":["le maire","les adjoints"]},"e":"Les électeurs élisent les conseillers municipaux et le Président ; le conseil élit le maire et les adjoints.","a":"On ne vote pas directement pour le maire."},
+{"k":"qcm","q":"Que représente la devise ?","r":"les valeurs de la République","f":["le nom du pays","la météo"],"e":"Liberté, Égalité, Fraternité sont des valeurs communes.","a":"Pense à ce qu'on doit partager."},
+{"k":"txt","q":"Le mot de la devise qui désigne l'amitié entre citoyens :","r":["fraternité","la fraternité","fraternite"],"e":"La fraternité invite à s'entraider.","a":"Il commence par « frat »."}
+],
+[
+{"k":"qcm","q":"La Marseillaise est née à Strasbourg. Pourquoi ce nom ?","t":"En 1792, Rouget de Lisle écrit un chant à Strasbourg. Des volontaires venus de Marseille le chantent en arrivant à Paris.","r":"des Marseillais l'ont fait connaître","f":["son auteur habitait un bateau","elle parle d'une recette"],"e":"Les volontaires marseillais l'ont chantée à Paris, d'où son nom.","a":"Relis la fin du texte."},
+{"k":"vf","q":"La loi s'applique aussi au maire.","r":true,"e":"Dans la République, tout le monde doit respecter la loi, même les élus.","a":"Y a-t-il des personnes au-dessus de la loi ?"},
+{"k":"paires","q":"Relie l'échelon à un exemple.","r":[["une commune","Lyon"],["un département","le Cantal"],["une région","la Bretagne"],["un pays","la France"]],"e":"La France est découpée en régions, départements et communes.","a":"Quel nom est celui d'une ville ?"},
+{"k":"ordre","q":"Comment une commune a-t-elle un maire ? Mets dans l’ordre.","r":["les électeurs votent","le conseil est élu","il choisit le maire"],"e":"Les électeurs élisent le conseil municipal, puis le conseil choisit le maire.","a":"Les habitants agissent en premier."},
+{"k":"tri","q":"Vrai symbole national ou non ?","r":{"Symbole national":["le bonnet phrygien","le drapeau tricolore"],"Autre chose":["un panneau stop","une enseigne de magasin"]},"e":"Le bonnet phrygien de Marianne rappelle la liberté.","a":"Qu'est-ce qui évoque la République ?"},
+{"k":"txt","q":"La carte qui montre qu'on est français : la carte d'...","r":["identité","d'identité","identite"],"e":"La carte nationale d'identité indique le nom et la nationalité.","a":"Elle dit qui tu es, avec ta photo.","v":"🪪"}
+]
+]}
+]}

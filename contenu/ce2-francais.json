@@ -1,0 +1,688 @@
+{"classe":"ce2","matiere":"francais","sections":[
+{"id":"phrase","titre":"La phrase","icone":"💬","lecon":[{"titre":"Les types de phrases","texte":"La phrase déclarative raconte, l’interrogative questionne, l’impérative donne un ordre ou un conseil. L’exclamation montre une émotion.","exemple":"Il pleut. Pleut-il ? Prends ton parapluie. Quelle pluie !"},{"titre":"Les formes","texte":"La forme affirmative dit oui. La forme négative utilise ne et pas, plus, jamais ou rien.","exemple":"Je ne mange jamais de navet."},{"titre":"Le dialogue","texte":"On écrit les paroles entre guillemets ou après un tiret. Deux points annoncent souvent ce qui va être dit.","exemple":"Papa dit : « À table ! »"}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle phrase donne un ordre ?","r":"Ferme la porte.","f":["La porte est fermée.","Est-ce fermé ?"],"v":"🚪","e":"La phrase impérative donne un ordre ou un conseil, souvent sans sujet.","a":"Laquelle demande de faire quelque chose ?"},
+{"k":"tri","q":"Déclarative ou interrogative ?","r":{"Déclarative":["Il fait froid.","Le lac est gelé."],"Interrogative":["As-tu froid ?","Où est le lac ?"]},"e":"L’interrogative pose une question et finit par « ? ».","a":"Regarde le signe final."},
+{"k":"qcm","q":"Quel signe suit « Que cette vue est belle » ?","r":"!","f":["?",","],"v":"🏔️","e":"C’est une exclamation de joie : on met un point d’exclamation.","a":"La personne s’émerveille."},
+{"k":"vf","q":"La forme négative peut utiliser « ne … jamais ».","r":true,"e":"« jamais » est l’un des mots de la négation.","a":"Pense à : je ne pleure …"},
+{"k":"mot","q":"Touche les deux mots de la négation.","p":"Le berger ne perd jamais ses brebis.","r":["ne","jamais"],"v":"🐑","e":"La négation est « ne … jamais ».","a":"Ils entourent le verbe « perd »."},
+{"k":"ordre","q":"Remets dans l’ordre.","r":["Les","cloches","des","vaches","tintent."],"v":"🐄","e":"Les cloches des vaches tintent.","a":"Qui tinte ? Commence par la majuscule."}
+],
+[
+{"k":"qcm","q":"Quelle phrase pose une question ?","r":"Aimes-tu la soupe ?","f":["J’aime la soupe.","Mange ta soupe."],"e":"La phrase interrogative demande quelque chose et se termine avec « ? ».","a":"Cherche celle qui attend une réponse.","v":"🍲"},
+{"k":"vf","q":"« Le bébé dort. » est une phrase déclarative.","r":true,"e":"Elle raconte ce qui se passe : c’est une phrase déclarative.","a":"Demande-toi si elle raconte, questionne ou ordonne.","v":"👶"},
+{"k":"mot","q":"Touche les deux mots de la négation.","p":"La porte ne ferme pas.","r":["ne","pas"],"e":"La négation est faite de deux mots : « ne » et « pas ».","a":"Ils se placent autour du verbe.","v":"🚪"},
+{"k":"tri","q":"Question ou ordre ?","r":{"Question":["Viens-tu ?","Qui est là ?"],"Ordre":["Assieds-toi.","Écoutez bien."]},"e":"Une question demande une réponse ; un ordre demande d’agir.","a":"Est-ce qu’on attend une réponse ou une action ?"},
+{"k":"ordre","q":"Remets la phrase dans l’ordre.","r":["Le","canard","plonge","dans","l’étang."],"e":"La majuscule ouvre la phrase et le point la ferme.","a":"Cherche la majuscule et le point.","v":"🦆"},
+{"k":"qcm","q":"Quel signe met-on après « Où est mon sac » ?","r":"?","f":[".",","],"e":"C’est une question : on met un point d’interrogation.","a":"La personne cherche à savoir quelque chose.","v":"🎒"}
+],
+[
+{"k":"tri","q":"Affirmative ou négative ?","r":{"Affirmative":["Elle sourit.","Nous avons gagné."],"Négative":["Elle ne sourit pas.","Il n’y a plus de pain."]},"e":"La négative contient « ne » ou « n’ » avec un autre petit mot.","a":"Cherche « ne » et son partenaire."},
+{"k":"qcm","q":"Mets à la forme négative : « Il y a du fromage. »","r":"Il n’y a pas de fromage.","f":["Il y a pas de fromage.","Il n’y a pas du fromage."],"v":"🧀","e":"Il faut « n’ » et « pas », et « du » devient « de ».","a":"Négation complète, et « du » change."},
+{"k":"qcm","q":"Quelle question porte sur le moment ?","r":"Quand arrives-tu ?","f":["Où vas-tu ?","Qui vient ?"],"e":"« Quand » interroge sur le moment.","a":"Quel mot demande l’heure ou le jour ?"},
+{"k":"paires","q":"Relie la phrase à son type.","r":[["Le feu crépite.","déclarative"],["Qui chante ?","interrogative"],["Lave tes mains.","impérative"]],"e":"On raconte, on questionne ou on ordonne.","a":"Commence par la question."},
+{"k":"txt","q":"Quel mot manque : « Je … ai rien vu. » ?","r":["n’","n'"],"e":"Devant une voyelle, « ne » devient « n’ ».","a":"Devant « ai », le mot de la négation s’abrège."},
+{"k":"vf","q":"« Sors le gâteau du four. » est une phrase impérative.","r":true,"v":"🎂","e":"Elle donne un ordre, sans sujet.","a":"Est-ce qu’on demande à quelqu’un de faire quelque chose ?"}
+],
+[
+{"k":"tri","q":"La phrase dit-elle non ?","r":{"Elle dit non":["Il ne pleut pas.","Je ne sais rien."],"Elle dit oui":["Le bus arrive.","Nous chantons."]},"e":"La forme négative contient « ne » et un mot comme « pas » ou « rien ».","a":"Cherche les petits mots de la négation."},
+{"k":"qcm","q":"Mets à la forme négative : « Le chat miaule. »","r":"Le chat ne miaule pas.","f":["Le chat miaule pas.","Le chat ne pas miaule."],"e":"« ne » se place avant le verbe et « pas » juste après.","a":"La négation a deux morceaux autour du verbe.","v":"🐱"},
+{"k":"paires","q":"Relie la phrase à ce qu’elle fait.","r":[["Le train part.","elle raconte"],["Pars-tu demain ?","elle questionne"],["Quelle chance !","elle s’exclame"]],"e":"Chaque type de phrase a son rôle : raconter, questionner ou montrer une émotion.","a":"Regarde le signe à la fin de chaque phrase."},
+{"k":"vf","q":"« Attention à la marche ! » peut servir à donner un conseil.","r":true,"e":"On prévient quelqu’un : c’est un conseil, dit avec force.","a":"Imagine à quel moment tu dirais cela.","v":"🪜"},
+{"k":"txt","q":"Quel mot manque : « Je ne vois … dans le noir. » (aucune chose)","r":["rien"],"e":"« ne … rien » veut dire qu’il n’y a aucune chose.","a":"C’est un des mots de la négation.","v":"🌑"},
+{"k":"ordre","q":"Remets la question dans l’ordre.","r":["Aimes-tu","les","fraises","des","bois","?"],"e":"Dans cette question, le verbe est placé avant « tu ».","a":"Dans ce genre de question, « tu » suit le verbe.","v":"🍓"}
+],
+[
+{"k":"qcm","q":"Quelle ponctuation annonce les paroles d’un personnage ?","r":"Les deux-points","f":["Le point","La virgule seule"],"e":"On met souvent « : » avant les paroles rapportées.","a":"Regarde « Maman dit … »"},
+{"k":"mot","q":"Touche le mot qui est le premier mot prononcé.","p":"Lila crie : « Regarde les chamois ! »","r":["Regarde"],"v":"🐐","e":"Les paroles sont entre les guillemets ; la première est « Regarde ».","a":"Cherche après les guillemets ouvrants."},
+{"k":"ordre","q":"Remets la phrase de dialogue dans l’ordre.","r":["Paul","demande :","« Où","vas-tu ? »"],"e":"On nomme celui qui parle, puis les paroles entre guillemets.","a":"Les guillemets s’ouvrent avant les paroles."},
+{"k":"tri","q":"Type de phrase ?","r":{"Impérative":["Range ta chambre.","Venez vite."],"Déclarative":["Ma chambre est rangée.","Ils viennent."]},"e":"L’impérative ordonne et n’a pas de sujet écrit.","a":"Cherche s’il y a un sujet."},
+{"k":"qcm","q":"Dans « Maman dit : “Je vais cuisiner.” », qui parle ?","r":"Maman","f":["Le narrateur","Le cuisinier"],"v":"👩‍🍳","e":"Avant les deux points, on nomme la personne qui parle.","a":"Regarde avant les deux points."},
+{"k":"txt","q":"Comment s’appellent les signes « » qui entourent des paroles ?","r":["guillemets","les guillemets"],"e":"Ces signes se nomment les guillemets.","a":"Le mot commence par « guil »."}
+],
+[
+{"k":"qcm","q":"Que met-on avant les paroles d’un personnage ?","r":"Un guillemet ouvrant","f":["Un point d’interrogation","Un guillemet fermant"],"e":"Le guillemet « ouvre les paroles et le guillemet » les referme.","a":"Pense au signe qui ouvre la porte aux paroles."},
+{"k":"mot","q":"Touche le mot qui dit qui parle.","p":"Nora murmure : « Le bébé dort. »","r":["Nora"],"e":"C’est Nora qui murmure : les paroles entre guillemets sont les siennes.","a":"Cherche avant les deux-points.","v":"🤫"},
+{"k":"txt","q":"Quel signe, un long trait, annonce qu’une autre personne parle ?","r":["tiret","un tiret","le tiret"],"e":"Dans un dialogue, le tiret montre qu’une autre personne prend la parole.","a":"C’est un trait placé au début de la ligne."},
+{"k":"tri","q":"Exclamative ou interrogative ?","r":{"Exclamative":["Quel beau sapin !","Comme il neige !"],"Interrogative":["Quel âge as-tu ?","Comment vas-tu ?"]},"e":"L’exclamation montre une émotion ; la question demande une réponse.","a":"Le signe final t’aide beaucoup."},
+{"k":"ordre","q":"Remets le dialogue dans l’ordre.","r":["Le","maître","dit :","« Ouvrez","vos","cahiers. »"],"e":"On annonce qui parle, puis viennent les deux-points et les paroles.","a":"Les paroles se trouvent entre les deux guillemets.","v":"📓"},
+{"k":"qcm","q":"Laquelle est une phrase impérative ?","r":"Prête-moi ta gomme.","f":["Tu me prêtes ta gomme ?","Il me prête sa gomme."],"e":"Une phrase impérative demande d’agir et n’a pas de sujet écrit.","a":"Cherche celle où personne n’est nommé avant le verbe."}
+],
+[
+{"k":"qcm","q":"Transforme en question : « Tu viens avec nous. »","r":"Est-ce que tu viens avec nous ?","f":["Viens avec nous !","Tu ne viens pas avec nous."],"e":"« Est-ce que » placé devant une phrase en fait une question.","a":"Il faut un « ? » et le même sens."},
+{"k":"tri","q":"Quelle forme : affirmative ou négative ?","r":{"Négative":["Je ne vois rien.","Personne n’est venu."],"Affirmative":["Je vois tout.","Tout le monde est là."]},"e":"« rien » et « personne » avec « ne » forment aussi une négation.","a":"Cherche « ne » ou « n’ »."},
+{"k":"qcm","q":"Quel est le contraire de « Je mange toujours ici. » ?","r":"Je ne mange jamais ici.","f":["Je ne mange pas ici hier.","Je mange parfois ici."],"e":"Le contraire de « toujours » est « ne … jamais ».","a":"Quel mot dit « pas une seule fois » ?"},
+{"k":"mot","q":"Touche tous les mots de la négation.","p":"Nous n’avons plus de bois.","r":["n’","plus"],"v":"🪵","e":"La négation est « n’ … plus ».","a":"« n’ » compte comme un mot."},
+{"k":"ordre","q":"Remets la question dans l’ordre.","r":["Où","la","marmotte","se","cache-t-elle","?"],"e":"Où la marmotte se cache-t-elle ?","a":"Commence par le mot interrogatif."},
+{"k":"vf","q":"Une phrase exclamative finit par un point d’interrogation.","r":false,"e":"Elle finit par un point d’exclamation « ! ».","a":"Le point d’interrogation est réservé à quoi ?"}
+],
+[
+{"k":"qcm","q":"Transforme en question : « Il part en vacances. »","r":"Est-ce qu’il part en vacances ?","f":["Qu’il parte en vacances !","Il ne part pas en vacances."],"e":"« Est-ce que » placé devant la phrase permet de poser une question.","a":"Cherche la phrase qui attend « oui » ou « non ».","v":"🧳"},
+{"k":"mot","q":"Touche les deux mots de la négation.","p":"Elle n’oublie jamais son goûter.","r":["n’","jamais"],"e":"Devant une voyelle, « ne » devient « n’ ».","a":"L’un des deux est collé devant le verbe.","v":"🍎"},
+{"k":"tri","q":"Affirmative ou négative ?","r":{"Affirmative":["Il neige encore.","J’ai tout compris."],"Négative":["Il ne neige plus.","Je n’ai rien compris."]},"e":"« ne … plus » et « ne … rien » sont des négations.","a":"Cherche « ne » ou « n’ » dans la phrase."},
+{"k":"paires","q":"Relie chaque mot à la négation qui dit le contraire.","r":[["toujours","ne … jamais"],["encore","ne … plus"],["quelque chose","ne … rien"]],"e":"Chaque négation répond à un mot de la phrase affirmative.","a":"Essaie avec une phrase : « Il rit toujours. »"},
+{"k":"vf","q":"« Ne cours pas ! » est à la fois un ordre et une phrase négative.","r":true,"e":"Elle interdit quelque chose et contient « ne … pas ».","a":"Regarde ce qu’elle demande et les mots qu’elle utilise.","v":"🏃"},
+{"k":"ordre","q":"Remets la phrase négative dans l’ordre.","r":["Nous","n’avons","pas","fini","nos","devoirs."],"e":"« n’ » et « pas » encadrent le verbe « avons ».","a":"La négation entoure le premier verbe."}
+],
+[
+{"k":"qcm","q":"Choisis le dialogue bien ponctué.","r":"Mina demande : « Puis-je sortir ? »","f":["Mina demande « puis-je sortir. »","Mina demande : Puis-je sortir."],"e":"Deux-points, guillemets, majuscule aux paroles et point d’interrogation.","a":"Vérifie chaque signe."},
+{"k":"tri","q":"Classe ces phrases.","r":{"Interrogative":["Viendras-tu ?"],"Impérative":["Viens demain."],"Déclarative":["Tu viendras.","Il est venu."]},"e":"Question, ordre, information : chaque type a son rôle.","a":"Regarde le signe et ce que veut la phrase."},
+{"k":"qcm","q":"Quelle phrase est négative et interrogative ?","r":"N’as-tu pas vu mon bonnet ?","f":["As-tu vu mon bonnet ?","Tu n’as pas vu mon bonnet.","Je n’ai pas de bonnet !"],"v":"🧢","e":"Il faut une question ET les mots « n’ … pas ».","a":"Deux conditions : « ? » et « pas »."},
+{"k":"ordre","q":"Remets la réplique dans l’ordre.","r":["Le","loup","dit :","« J’ai","perdu","mes","lunettes ! »"],"v":"🐺","e":"Le loup dit : « J’ai perdu mes lunettes ! »","a":"Celui qui parle d’abord, puis ses paroles."},
+{"k":"txt","q":"Quel mot complète : « Il n’a vu … » (aucune chose)","r":["rien"],"e":"« ne … rien » signifie aucune chose.","a":"C’est le contraire de « quelque chose »."},
+{"k":"mot","q":"Touche le mot qui montre que c’est une question.","p":"Comment grimpe-t-on là-haut","r":["Comment"],"e":"« Comment » est un mot interrogatif : il manque aussi le « ? ».","a":"Lequel des mots sert à demander ?"}
+],
+[
+{"k":"qcm","q":"Quelle réplique est bien écrite ?","r":"Sami crie : « J’ai trouvé ! »","f":["Sami crie « : J’ai trouvé ! »","Sami crie, J’ai trouvé !"],"e":"Les deux-points viennent d’abord, puis les guillemets entourent les paroles.","a":"Vérifie l’ordre des signes.","v":"🔎"},
+{"k":"mot","q":"Touche le mot qui montre que la phrase pose une question.","p":"Pourquoi le ciel devient-il rouge","r":["Pourquoi"],"e":"« Pourquoi » interroge sur la raison.","a":"Un seul mot sert à demander quelque chose.","v":"🌇"},
+{"k":"paires","q":"Relie la question à la réponse qui convient.","r":[["Où vas-tu ?","À la piscine."],["Quand pars-tu ?","Après le repas."],["Avec qui viens-tu ?","Avec ma sœur."],["Pourquoi ris-tu ?","Parce que c’est drôle."]],"e":"Le mot interrogatif indique ce qu’on attend : lieu, moment, personne ou raison.","a":"Regarde le premier ou les deux premiers mots de chaque question."},
+{"k":"txt","q":"Complète la négation : « Il … faut pas crier. »","r":["ne"],"e":"La négation a deux mots : « ne » avant le verbe et « pas » après.","a":"Il manque le premier morceau de la négation.","v":"🤫"},
+{"k":"ordre","q":"Remets la question négative dans l’ordre.","r":["N’as-tu","rien","entendu","?"],"e":"C’est une question à la forme négative : « N’as-tu rien… ».","a":"Dans cette question, le verbe passe devant « tu ».","v":"🌙"},
+{"k":"tri","q":"Quel est le type de chaque phrase ?","r":{"Déclarative":["Le phare éclaire."],"Interrogative":["Vois-tu le phare ?","Qui allume le phare ?"],"Impérative":["Regarde le phare.","Suivez la lumière."]},"e":"On déclare, on questionne ou on donne un ordre.","a":"Cherche d’abord les points d’interrogation.","v":"🗼"}
+],
+[
+{"k":"qcm","q":"« Quel plat délicieux ! » est une phrase…","r":"exclamative","f":["interrogative","impérative"],"v":"🍲","e":"« Quel » avec « ! » exprime l’admiration.","a":"On admire ou on demande ?"},
+{"k":"tri","q":"Ordre ou question ?","r":{"Ordre":["Mettez vos bottes.","Fais attention."],"Question":["Mettez-vous vos bottes ?","Fais-tu attention ?"]},"e":"La question a un pronom après le verbe et finit par « ? ».","a":"Regarde la fin."},
+{"k":"qcm","q":"Forme négative de « Tout le monde dort. »","r":"Personne ne dort.","f":["Tout le monde ne dort.","Personne dort."],"v":"😴","e":"« Personne ne » est la négation de « tout le monde ».","a":"Cherche une négation complète."},
+{"k":"paires","q":"Relie l’affirmation à sa négation.","r":[["Il rit toujours.","Il ne rit jamais."],["Il a tout vu.","Il n’a rien vu."],["Il chante encore.","Il ne chante plus."]],"e":"toujours/jamais, tout/rien, encore/plus.","a":"Cherche le mot contraire."},
+{"k":"ordre","q":"Remets la phrase négative dans l’ordre.","r":["Mon","voisin","ne","mange","plus","de","viande."],"e":"« ne » avant le verbe, « plus » après.","a":"Le verbe est entre « ne » et « plus »."},
+{"k":"vf","q":"Dans un dialogue, un tiret signale qu’une autre personne parle.","r":true,"e":"On passe à la ligne avec un tiret à chaque nouveau personnage.","a":"Pense à la mise en page d’une histoire."}
+],
+[
+{"k":"qcm","q":"Forme négative de « Quelqu’un a sonné. »","r":"Personne n’a sonné.","f":["Quelqu’un n’a personne sonné.","Personne a sonné."],"e":"« Personne » remplace « quelqu’un » et s’emploie avec « n’ ».","a":"Une négation a besoin de deux mots.","v":"🔔"},
+{"k":"mot","q":"Touche tous les mots de la négation.","p":"On n’entend plus aucun bruit.","r":["n’","plus","aucun"],"e":"« n’ … plus » dit que cela s’arrête, et « aucun » qu’il n’y en a pas un seul.","a":"Cherche trois petits mots qui disent « non »."},
+{"k":"vf","q":"Une phrase impérative peut se terminer par un point d’exclamation.","r":true,"e":"Un ordre dit avec force peut prendre « ! » : « Sors vite ! »","a":"Pense à la façon dont on crie un ordre."},
+{"k":"ordre","q":"Remets la réplique dans l’ordre.","r":["« Je","ne","reviendrai","plus ! »","dit","le","renard."],"e":"Les paroles sont entre guillemets, puis on précise qui a parlé.","a":"Le guillemet ouvrant montre le début.","v":"🦊"},
+{"k":"qcm","q":"Laquelle est à la fois interrogative et négative ?","r":"Ne viens-tu pas avec nous ?","f":["Ne viens pas avec nous.","Viens-tu avec nous ?","Tu ne viens pas avec nous."],"e":"Elle pose une question et contient « ne … pas ».","a":"Il faut réunir deux conditions."},
+{"k":"tri","q":"Forme affirmative ou négative ?","r":{"Négative":["Personne ne le sait.","Il n’a aucun ami ici.","Rien ne bouge."],"Affirmative":["Chacun le sait.","Tout bouge.","Il a des amis ici."]},"e":"« personne », « aucun » et « rien » peuvent former une négation avec « ne ».","a":"Cherche « ne » ou « n’ »."}
+]
+]},
+{"id":"classes","titre":"Les classes de mots","icone":"🧩","lecon":[{"titre":"Nom, verbe, adjectif","texte":"Le nom désigne, le verbe dit l’action ou l’état, l’adjectif précise le nom. Le déterminant le précède.","exemple":"Le jeune bouquetin grimpe."},{"titre":"Le pronom","texte":"Le pronom personnel remplace un nom : je, tu, il, elle, nous, vous, ils, elles.","exemple":"Lucie chante. Elle chante."},{"titre":"Préposition, adverbe","texte":"La préposition relie (à, de, dans, sur, avec). L’adverbe précise un verbe (vite, souvent).","exemple":"Il court vite dans le pré."}],"niveaux":[
+[
+{"k":"mot","q":"Touche le nom.","p":"La luge glisse.","r":["luge"],"v":"🛷","e":"« luge » désigne une chose : c’est un nom.","a":"Quel mot suit « La » ?"},
+{"k":"qcm","q":"Quel mot est un adjectif ?","r":"fragile","f":["casser","verre"],"e":"Fragile précise comment est quelque chose.","a":"Il répond à « comment ? »"},
+{"k":"qcm","q":"Quel pronom remplace « Tom » ?","r":"il","f":["elle","ils"],"e":"Tom est un garçon seul : il.","a":"Un garçon ou plusieurs ?"},
+{"k":"vf","q":"« nous » est un pronom personnel.","r":true,"e":"« nous » désigne les personnes qui parlent.","a":"Je, tu, il…"},
+{"k":"tri","q":"Nom ou verbe ?","r":{"Nom":["chalet","prairie"],"Verbe":["sauter","croquer"]},"e":"Les verbes sont des actions.","a":"Essaie « il faut … »."},
+{"k":"paires","q":"Relie le pronom au groupe qu’il remplace.","r":[["elle","la jument"],["ils","les loups"],["nous","Léo et moi"]],"v":"🐺","e":"Féminin singulier : elle ; masculin pluriel : ils ; avec moi : nous.","a":"Commence par « moi »."}
+],
+[
+{"k":"mot","q":"Touche le nom.","p":"Le ballon roule.","r":["ballon"],"e":"« ballon » désigne un objet : c’est un nom.","a":"Cherche le mot qui désigne un objet.","v":"⚽"},
+{"k":"qcm","q":"Quel mot est un verbe ?","r":"dormir","f":["oreiller","doux"],"e":"Un verbe dit une action ou un état : on peut dire « je dors ».","a":"Essaie de mettre « il faut » devant chaque mot.","v":"🛏️"},
+{"k":"tri","q":"Nom ou adjectif ?","r":{"Nom":["girafe","bateau"],"Adjectif":["rouge","grand"]},"e":"Le nom désigne ; l’adjectif précise comment est le nom.","a":"Peut-on mettre « un » ou « une » devant ?"},
+{"k":"vf","q":"« une » est un déterminant.","r":true,"e":"Il se place devant un nom : une pomme.","a":"Regarde quel genre de mot vient après lui."},
+{"k":"qcm","q":"Quel pronom remplace « la maîtresse » ?","r":"elle","f":["il","ils"],"e":"« la maîtresse » est féminin et singulier : on dit « elle ».","a":"Est-ce un groupe masculin ou féminin ? un ou plusieurs ?","v":"👩‍🏫"},
+{"k":"paires","q":"Relie le déterminant au nom qui convient.","r":[["un","cartable"],["une","trousse"],["des","crayons"]],"e":"Le déterminant s’accorde avec le nom : un (masculin), une (féminin), des (pluriel).","a":"Cherche d’abord le nom qui est au pluriel.","v":"✏️"}
+],
+[
+{"k":"mot","q":"Touche le pronom personnel.","p":"Elle cueille des mûres.","r":["Elle"],"e":"« Elle » remplace une personne : c’est un pronom.","a":"Quel mot remplace un prénom ?"},
+{"k":"tri","q":"Déterminant ou pronom ?","r":{"Déterminant":["mon","cette"],"Pronom":["tu","vous"]},"e":"Le déterminant précède un nom. Le pronom le remplace.","a":"Peut-on mettre un nom après ?"},
+{"k":"mot","q":"Touche le verbe.","p":"Mamie prépare une tarte aux myrtilles.","r":["prépare"],"v":"🫐","e":"« prépare » est l’action de Mamie.","a":"Que fait Mamie ?"},
+{"k":"qcm","q":"Dans « Il marche lentement. », « lentement » est…","r":"un adverbe","f":["un adjectif","un nom"],"v":"🐢","e":"L’adverbe précise comment on fait une action.","a":"Il précise le verbe."},
+{"k":"txt","q":"Remplace « Les filles » par un pronom : « Les filles jouent. »","r":["elles","Elles"],"e":"Féminin pluriel : « elles ».","a":"Féminin et pluriel."},
+{"k":"vf","q":"Dans « un petit ruisseau », « petit » est un déterminant.","r":false,"e":"« petit » est un adjectif ; « un » est le déterminant.","a":"Quel mot précise la taille ?"}
+],
+[
+{"k":"mot","q":"Touche l’adjectif.","p":"Le clown porte un énorme chapeau.","r":["énorme"],"e":"« énorme » précise comment est le chapeau.","a":"Quel mot dit comment est quelque chose ?","v":"🤡"},
+{"k":"mot","q":"Touche le déterminant.","p":"Nos voisins jardinent.","r":["Nos"],"e":"« Nos » accompagne le nom « voisins ».","a":"Il se trouve devant le nom.","v":"🌱"},
+{"k":"tri","q":"Verbe ou adjectif ?","r":{"Verbe":["lancer","dessiner"],"Adjectif":["timide","joli"]},"e":"Le verbe dit ce qu’on fait ; l’adjectif dit comment on est.","a":"Peux-tu dire « je vais … » ?"},
+{"k":"txt","q":"Remplace « Mon père » par un pronom : « Mon père bricole. »","r":["il","Il"],"e":"« Mon père » est masculin singulier : « Il bricole. »","a":"Est-ce un homme ou une femme ? Une seule personne ?","v":"🔨"},
+{"k":"vf","q":"Dans « la neige froide », « froide » est un verbe.","r":false,"e":"« froide » précise le nom « neige » : c’est un adjectif.","a":"Ce mot dit-il une action ?","v":"❄️"},
+{"k":"paires","q":"Relie le mot à sa classe.","r":[["chanter","verbe"],["violon","nom"],["joyeux","adjectif"]],"e":"Le verbe est une action, le nom désigne, l’adjectif précise.","a":"Cherche d’abord le mot qui désigne un objet.","v":"🎻"}
+],
+[
+{"k":"mot","q":"Touche les deux noms.","p":"Le renard traverse la clairière.","r":["renard","clairière"],"v":"🦊","e":"Un animal et un lieu : ce sont des noms.","a":"Regarde après les déterminants."},
+{"k":"mot","q":"Touche l’adverbe.","p":"Le train siffle souvent.","r":["souvent"],"v":"🚂","e":"« souvent » dit combien de fois il siffle.","a":"Quel mot répond à « à quelle fréquence » ?"},
+{"k":"tri","q":"Préposition ou adverbe ?","r":{"Préposition":["dans","avec","sur"],"Adverbe":["vite","beaucoup","toujours"]},"e":"La préposition introduit un groupe de mots. L’adverbe précise le verbe.","a":"Dit-on « … la maison » après ?"},
+{"k":"qcm","q":"Quelle préposition convient : « Le livre est … la table. »","r":"sur","f":["vite","et"],"v":"📖","e":"« sur » indique la place du livre.","a":"Où est le livre ?"},
+{"k":"paires","q":"Relie le mot à sa classe.","r":[["elle","pronom"],["sapin","nom"],["pointu","adjectif"],["bientôt","adverbe"]],"e":"« elle » remplace, « sapin » désigne, « pointu » précise, « bientôt » indique quand.","a":"Commence par ce qui est évident."},
+{"k":"vf","q":"« je » et « tu » sont des noms.","r":false,"e":"Ce sont des pronoms personnels.","a":"Peut-on dire « un je » ?"}
+],
+[
+{"k":"mot","q":"Touche le verbe.","p":"Chaque matin, le boulanger pétrit la pâte.","r":["pétrit"],"e":"Si l’on dit « hier », « pétrit » change : c’est le verbe.","a":"Change le moment de la phrase et regarde ce qui change.","v":"🥖"},
+{"k":"mot","q":"Touche la préposition.","p":"L’écureuil grimpe dans l’arbre.","r":["dans"],"e":"« dans » relie le verbe au groupe « l’arbre ».","a":"Cherche le petit mot qui indique la place.","v":"🐿️"},
+{"k":"qcm","q":"Dans « Elle parle doucement. », « doucement » est…","r":"un adverbe","f":["un pronom","un nom"],"e":"« doucement » précise comment elle parle : il accompagne le verbe.","a":"Ce mot ajoute une précision à « parle »."},
+{"k":"tri","q":"Préposition ou déterminant ?","r":{"Préposition":["sous","chez"],"Déterminant":["les","ta"]},"e":"La préposition relie ; le déterminant accompagne un nom.","a":"Peux-tu mettre le mot juste devant « maison » pour la présenter ?"},
+{"k":"vf","q":"« ils » peut remplacer « les garçons et les filles ».","r":true,"e":"Quand un groupe mêle masculin et féminin, on emploie « ils ».","a":"Ce groupe réunit plusieurs personnes différentes."},
+{"k":"ordre","q":"Range dans l’ordre : déterminant, nom, verbe, adverbe.","r":["La","tortue","avance","lentement."],"e":"La (déterminant), tortue (nom), avance (verbe), lentement (adverbe).","a":"Trouve d’abord le petit mot qui accompagne le nom.","v":"🐢"}
+],
+[
+{"k":"mot","q":"Touche les adjectifs.","p":"Un vieux pont de pierre enjambe la rivière claire.","r":["vieux","claire"],"v":"🌉","e":"« vieux » précise pont, « claire » précise rivière.","a":"« de pierre » est un complément, pas un adjectif."},
+{"k":"mot","q":"Touche les prépositions.","p":"Le chat de Lola dort sous la chaise.","r":["de","sous"],"v":"🐈","e":"« de » relie le chat à Lola, « sous » indique la place.","a":"Cherche les petits mots qui relient."},
+{"k":"tri","q":"Classe ces mots.","r":{"Pronom":["je","elles"],"Déterminant":["des","notre"],"Préposition":["pour","chez"]},"e":"Pronom : remplace ; déterminant : précède le nom ; préposition : relie.","a":"Essaie de les placer devant un nom."},
+{"k":"qcm","q":"Remplace « Marc et toi » par un pronom.","r":"vous","f":["nous","ils"],"e":"« Marc et toi » = vous.","a":"« toi » en fait partie, mais pas « moi »."},
+{"k":"txt","q":"Écris l’adverbe dans « Il crie fort. »","r":["fort"],"v":"📢","e":"« fort » précise comment il crie.","a":"Comment crie-t-il ?"},
+{"k":"qcm","q":"Quelle suite est : pronom + verbe + adverbe ?","r":"Elle chante joyeusement.","f":["La fille chante bien.","Elle chante une chanson."],"e":"« Elle » (pronom), « chante » (verbe), « joyeusement » (adverbe).","a":"Le premier mot doit remplacer un nom."}
+],
+[
+{"k":"mot","q":"Touche les noms.","p":"La fermière donne du grain aux poules.","r":["fermière","grain","poules"],"e":"Ces trois mots désignent une personne, une chose et des animaux.","a":"Il y en a trois.","v":"🐔"},
+{"k":"mot","q":"Touche l’adjectif.","p":"Un voilier blanc file vers le port.","r":["blanc"],"e":"« blanc » précise comment est le voilier.","a":"Cherche la couleur, la taille ou la qualité.","v":"⛵"},
+{"k":"txt","q":"Écris la préposition : « Je pars avec mon frère. »","r":["avec"],"e":"« avec » relie « je pars » à « mon frère ».","a":"C’est un petit mot placé devant un groupe."},
+{"k":"qcm","q":"Remplace « Sarah et moi » par un pronom.","r":"nous","f":["vous","elles"],"e":"Quand « moi » est dans le groupe, on dit « nous ».","a":"La personne qui parle fait partie du groupe."},
+{"k":"tri","q":"Classe ces mots.","r":{"Adverbe":["souvent","très"],"Adjectif":["sucré","rond"],"Verbe":["rouler","goûter"]},"e":"L’adverbe précise, l’adjectif qualifie un nom, le verbe dit l’action.","a":"Trouve d’abord ceux qui peuvent suivre « je vais ».","v":"🍪"},
+{"k":"paires","q":"Relie le mot entre parenthèses à sa classe.","r":[["(Tu) ris","pronom"],["un (gros) chien","adjectif"],["(sur) le toit","préposition"],["(cette) rue","déterminant"]],"e":"Chaque mot a un rôle : remplacer, préciser, relier ou accompagner.","a":"Regarde ce qui vient après le mot entre parenthèses."}
+],
+[
+{"k":"mot","q":"Touche les noms.","p":"Au sommet, les randonneurs admirent le lac et la vallée.","r":["sommet","randonneurs","lac","vallée"],"v":"🥾","e":"Quatre mots désignent un lieu ou des personnes : ce sont des noms.","a":"Le déterminant les annonce, même « Au »."},
+{"k":"mot","q":"Touche les adverbes.","p":"Le chat dort beaucoup et mange peu.","r":["beaucoup","peu"],"e":"Ils précisent la quantité de l’action.","a":"Ils répondent à « combien ? »."},
+{"k":"tri","q":"Nom ou verbe ?","r":{"Nom":["le saut","la marche","un vol"],"Verbe":["sauter","marcher","voler"]},"e":"Avec « le, la, un » devant, c’est un nom. L’infinitif est le verbe.","a":"Regarde le déterminant ou la fin en -er."},
+{"k":"qcm","q":"Dans « Elle me regarde. », « me » est…","r":"un pronom","f":["un déterminant","une préposition"],"e":"« me » remplace la personne qui parle.","a":"Il remplace « moi »."},
+{"k":"paires","q":"Relie le groupe au rôle du mot entre parenthèses.","r":[["(dans) la grange","préposition"],["(très) joli","adverbe"],["(ces) nids","déterminant"]],"e":"« dans » introduit, « très » renforce, « ces » précède le nom.","a":"Observe le mot entre parenthèses."},
+{"k":"vf","q":"« beaucoup » est un adjectif.","r":false,"e":"« beaucoup » est un adverbe : il ne change jamais.","a":"S’accorde-t-il avec un nom ?"}
+],
+[
+{"k":"mot","q":"Touche les pronoms personnels.","p":"Tu chantes et je joue du piano.","r":["Tu","je"],"e":"« Tu » et « je » désignent les personnes qui font l’action.","a":"Ils sont juste devant les verbes.","v":"🎹"},
+{"k":"mot","q":"Touche tous les déterminants.","p":"Ce soir, ma tante apporte des melons.","r":["Ce","ma","des"],"e":"Ils accompagnent les noms « soir », « tante » et « melons ».","a":"Regarde le mot placé devant chaque nom.","v":"🍈"},
+{"k":"qcm","q":"Dans « Je la vois. », « la » est…","r":"un pronom","f":["un déterminant","une préposition"],"e":"Ici « la » remplace un nom et se place devant un verbe.","a":"Y a-t-il un nom après « la » ?"},
+{"k":"txt","q":"Écris l’adverbe dans « Les loups hurlent souvent. »","r":["souvent"],"e":"« souvent » dit combien de fois les loups hurlent.","a":"Ce mot précise le verbe.","v":"🐺"},
+{"k":"tri","q":"Nom ou adjectif ?","r":{"Nom":["la douceur","un géant"],"Adjectif":["doux","gentil","rapide"]},"e":"Avec un déterminant, on a ici un nom ; les autres mots qualifient.","a":"Regarde s’il y a un petit mot devant."},
+{"k":"ordre","q":"Ordre : déterminant, adjectif, nom, verbe, adverbe.","r":["Le","petit","poussin","piaille","fort."],"e":"Le (déterminant), petit (adjectif), poussin (nom), piaille (verbe), fort (adverbe).","a":"Suis la liste donnée, un mot à la fois.","v":"🐤"}
+],
+[
+{"k":"mot","q":"Touche tous les déterminants.","p":"Mon oncle cuit ses crêpes dans une grande poêle.","r":["Mon","ses","une"],"v":"🥞","e":"Ils précèdent un nom : oncle, crêpes, poêle.","a":"Cherche les noms puis regarde devant."},
+{"k":"mot","q":"Touche le pronom personnel.","p":"Demain, nous irons pêcher avec Papi.","r":["nous"],"v":"🎣","e":"« nous » remplace les personnes qui iront pêcher.","a":"Quel mot veut dire « Papi et moi » ?"},
+{"k":"tri","q":"Classe ces mots.","r":{"Adverbe":["jamais","bientôt"],"Adjectif":["joli","lent"],"Préposition":["sans","vers"]},"e":"L’adjectif s’accorde, l’adverbe et la préposition ne changent pas.","a":"Essaie de les mettre au féminin."},
+{"k":"qcm","q":"Dans « Ils parlent de leur voyage. », quelle est la préposition ?","r":"de","f":["Ils","leur","voyage"],"e":"« de » relie le verbe « parlent » à son complément.","a":"C’est un tout petit mot qui relie."},
+{"k":"ordre","q":"Ordre : pronom, verbe, adverbe, préposition, nom.","r":["Il","court","vite","vers","Papa."],"e":"Il (pronom) court (verbe) vite (adverbe) vers (préposition) Papa (nom).","a":"Commence par le pronom."},
+{"k":"txt","q":"Quel mot remplace « Les garçons » dans « Les garçons rient » ?","r":["ils","Ils"],"e":"Masculin pluriel : « ils ».","a":"Plusieurs garçons."}
+],
+[
+{"k":"mot","q":"Touche tous les adjectifs.","p":"La jeune bergère suit un sentier étroit et pierreux.","r":["jeune","étroit","pierreux"],"e":"Ces mots disent comment sont la bergère et le sentier.","a":"Il y en a trois."},
+{"k":"mot","q":"Touche toutes les prépositions.","p":"Il marche sans bruit vers la grange de Paul.","r":["sans","vers","de"],"e":"Ces petits mots relient des groupes entre eux.","a":"Il y en a trois."},
+{"k":"qcm","q":"Dans « Il leur parle. », « leur » est…","r":"un pronom","f":["un déterminant","un adverbe"],"e":"Devant un verbe, « leur » remplace un nom : à eux ou à elles.","a":"Regarde la classe du mot qui suit."},
+{"k":"vf","q":"Dans « Le rire de Léa est joli. », « rire » est un nom.","r":true,"e":"Il est précédé d’un déterminant : ici, « rire » désigne une chose.","a":"Observe le petit mot placé devant « rire ».","v":"😄"},
+{"k":"tri","q":"Classe les mots de « Elle range vite ses affaires dans le sac. »","r":{"Nom":["affaires","sac"],"Déterminant":["ses","le"],"Verbe":["range"]},"e":"« affaires » et « sac » sont des noms, « ses » et « le » les accompagnent, « range » est l’action.","a":"Cherche d’abord les deux noms.","v":"🎒"},
+{"k":"ordre","q":"Ordre : pronom, verbe, préposition, déterminant, nom.","r":["Nous","jouons","dans","la","cour."],"e":"Nous (pronom), jouons (verbe), dans (préposition), la (déterminant), cour (nom).","a":"Cherche d’abord le mot qui désigne les personnes qui agissent."}
+]
+]},
+{"id":"fonctions","titre":"Sujet, verbe, compléments","icone":"🔎","lecon":[{"titre":"Trouver le verbe","texte":"Le verbe change quand on dit hier ou demain. C’est le mot qui change.","exemple":"Le coq chante. Hier, le coq chantait."},{"titre":"Trouver le sujet","texte":"Demande « Qui est-ce qui ? » avant le verbe. La réponse est le sujet.","exemple":"Qui est-ce qui chante ? Le coq."},{"titre":"Les compléments","texte":"Le complément d’objet répond à quoi ou qui. Les autres disent où, quand ou comment.","exemple":"Léa lit un livre dans sa chambre."}],"niveaux":[
+[
+{"k":"mot","q":"Touche le verbe.","p":"Le chevreuil bondit.","r":["bondit"],"v":"🦌","e":"Avec « hier », « bondit » devient « bondissait » : c’est le verbe.","a":"Quel mot change si on dit « hier » ?"},
+{"k":"mot","q":"Touche le sujet.","p":"Julie cuisine.","r":["Julie"],"v":"🍳","e":"Qui est-ce qui cuisine ? Julie : c’est le sujet.","a":"Qui fait l’action ?"},
+{"k":"qcm","q":"Dans « Le chien aboie. », le sujet est…","r":"Le chien","f":["aboie","Le"],"v":"🐶","e":"Qui aboie ? Le chien : voilà le sujet.","a":"Pose « Qui est-ce qui… ? »"},
+{"k":"vf","q":"Le sujet fait ou subit l’action du verbe.","r":true,"e":"On le trouve avec « Qui est-ce qui ? » devant le verbe.","a":"Pense à la question pour le trouver."},
+{"k":"tri","q":"Sujet ou verbe ?","r":{"Sujet":["Le vent","Nina"],"Verbe":["siffle","court"]},"e":"Les verbes disent ce qu’on fait. Les sujets disent qui.","a":"Quel mot change avec « hier » ?"},
+{"k":"ordre","q":"Remets : sujet, verbe, complément.","r":["Le berger","garde","les moutons."],"v":"🐑","e":"Le berger (sujet) garde (verbe) les moutons (complément).","a":"Qui ? fait quoi ? quoi ?"}
+],
+[
+{"k":"mot","q":"Touche le verbe.","p":"La grenouille saute.","r":["saute"],"e":"Avec « hier », on dirait « sautait » : « saute » est le verbe.","a":"Quel mot change si tu dis « hier » ?","v":"🐸"},
+{"k":"mot","q":"Touche le sujet.","p":"Hugo dessine.","r":["Hugo"],"e":"Qui est-ce qui dessine ? Hugo.","a":"Pose la question « Qui est-ce qui ? ».","v":"🖍️"},
+{"k":"qcm","q":"Dans « La vache meugle. », le verbe est…","r":"meugle","f":["vache","La"],"e":"« meugle » dit ce que fait la vache.","a":"Cherche l’action.","v":"🐄"},
+{"k":"vf","q":"Dans « Mon frère rit. », le sujet est « Mon frère ».","r":true,"e":"Qui est-ce qui rit ? Mon frère.","a":"Pose la question avant le verbe."},
+{"k":"tri","q":"Sujet ou verbe ?","r":{"Sujet":["La cloche","Mamie"],"Verbe":["sonne","tricote"]},"e":"Le sujet fait l’action ; le verbe dit l’action.","a":"Essaie « hier » : les verbes changent."},
+{"k":"ordre","q":"Remets : sujet, verbe, complément.","r":["Le peintre","mélange","les couleurs."],"e":"Le peintre (sujet) mélange (verbe) les couleurs (complément).","a":"Qui agit ? Que fait-il ?","v":"🎨"}
+],
+[
+{"k":"mot","q":"Touche le sujet (deux mots).","p":"La neige recouvre le village.","r":["La","neige"],"v":"❄️","e":"Qui est-ce qui recouvre ? La neige.","a":"Prends le nom avec son déterminant."},
+{"k":"qcm","q":"Dans « Tom mange une glace. », quel est le complément d’objet ?","r":"une glace","f":["Tom","mange"],"v":"🍦","e":"Tom mange quoi ? Une glace.","a":"Demande « mange quoi ? »."},
+{"k":"qcm","q":"Quelle question trouve le complément de lieu ?","r":"Où ?","f":["Quand ?","Comment ?"],"e":"Le complément de lieu répond à « où ? ».","a":"Lieu = endroit."},
+{"k":"tri","q":"Où, quand ou comment ?","r":{"Où":["au lac","sous le lit"],"Quand":["ce matin","en été"],"Comment":["avec soin","en silence"]},"e":"Chaque complément répond à sa question.","a":"Pose les trois questions à chacun."},
+{"k":"txt","q":"Écris le verbe : « Les canards nagent dans la mare. »","r":["nagent"],"v":"🦆","e":"« nagent » est l’action des canards.","a":"Que font les canards ?"},
+{"k":"vf","q":"Dans « Papa range le garage. », le sujet est « le garage ».","r":false,"e":"Le sujet est « Papa » : c’est lui qui range.","a":"Qui est-ce qui range ?"}
+],
+[
+{"k":"mot","q":"Touche le sujet (deux mots).","p":"Le facteur apporte une lettre.","r":["Le","facteur"],"e":"Qui est-ce qui apporte ? Le facteur.","a":"N’oublie pas le petit mot devant le nom.","v":"✉️"},
+{"k":"qcm","q":"Dans « Lucie cueille des cerises. », le complément d’objet est…","r":"des cerises","f":["Lucie","cueille"],"e":"Lucie cueille quoi ? Des cerises.","a":"Pose la question « quoi ? » après le verbe.","v":"🍒"},
+{"k":"qcm","q":"Quelle question trouve le complément de temps ?","r":"Quand ?","f":["Où ?","Comment ?"],"e":"Le complément de temps dit à quel moment se passe l’action.","a":"Il parle du moment."},
+{"k":"vf","q":"Dans « Nous jouons dehors. », « dehors » dit où.","r":true,"e":"Nous jouons où ? Dehors : c’est le lieu.","a":"Essaie chaque question : où, quand, comment."},
+{"k":"txt","q":"Écris le sujet : « Arthur répare son vélo. »","r":["Arthur"],"e":"Qui est-ce qui répare ? Arthur.","a":"Cherche d’abord le verbe.","v":"🚲"},
+{"k":"paires","q":"Relie chaque complément à sa question.","r":[["à la gare","où ?"],["hier soir","quand ?"],["avec prudence","comment ?"]],"e":"On distingue le lieu, le temps et la manière.","a":"Cherche d’abord celui qui désigne un endroit."}
+],
+[
+{"k":"mot","q":"Touche le complément de lieu (trois mots).","p":"Les chèvres broutent sur la colline.","r":["sur","la","colline"],"v":"🐐","e":"Où broutent-elles ? Sur la colline.","a":"Demande « où ? »."},
+{"k":"qcm","q":"Trouve le sujet : « Sous la table, le chat observe. »","r":"le chat","f":["Sous la table","observe"],"e":"Qui observe ? Le chat, même s’il n’est pas au début.","a":"Le sujet n’est pas toujours en premier."},
+{"k":"qcm","q":"Le complément d’objet de « Lola regarde la montagne » est…","r":"la montagne","f":["Lola","regarde"],"v":"⛰️","e":"Lola regarde quoi ? La montagne.","a":"Pose « regarde quoi ? »."},
+{"k":"paires","q":"« La fermière trait ses vaches. » Relie chaque groupe à sa fonction.","r":[["La fermière","sujet"],["trait","verbe"],["ses vaches","complément d’objet"]],"v":"🐄","e":"La fermière trait ses vaches : qui ? fait quoi ? à quoi ?","a":"Lis la phrase en entier."},
+{"k":"ordre","q":"Phrase avec complément de temps au début.","r":["Ce soir,","nous","allumons","le feu."],"v":"🔥","e":"Ce soir (quand), nous (sujet) allumons (verbe) le feu (objet).","a":"La majuscule commence, le point finit."},
+{"k":"vf","q":"On peut souvent déplacer ou supprimer le complément de temps.","r":true,"e":"« Hier, il pleuvait » peut devenir « Il pleuvait ».","a":"Essaie avec « Ce matin, il neige. »"}
+],
+[
+{"k":"mot","q":"Touche le complément d’objet (deux mots).","p":"Le maçon construit un mur.","r":["un","mur"],"e":"Le maçon construit quoi ? Un mur.","a":"Pose « quoi ? » après le verbe.","v":"🧱"},
+{"k":"qcm","q":"Trouve le sujet : « Ce matin, les moineaux picorent. »","r":"les moineaux","f":["Ce matin","picorent"],"e":"Qui est-ce qui picore ? Les moineaux, même s’ils ne sont pas au début.","a":"Le sujet n’est pas toujours le premier groupe.","v":"🐦"},
+{"k":"tri","q":"Complément de lieu ou de temps ?","r":{"Lieu":["au grenier","dans la cave"],"Temps":["mardi soir","en automne"]},"e":"Le lieu répond à « où ? », le temps à « quand ? ».","a":"Demande-toi s’il s’agit d’un endroit ou d’un moment."},
+{"k":"vf","q":"Dans « Max ferme la fenêtre. », « la fenêtre » est le sujet.","r":false,"e":"C’est Max qui ferme ; « la fenêtre » est le complément d’objet.","a":"Qui fait l’action ?","v":"🪟"},
+{"k":"txt","q":"Écris le verbe : « La pluie frappe les carreaux. »","r":["frappe"],"e":"Avec « hier », on dirait « frappait » : c’est le verbe.","a":"Change le moment de la phrase.","v":"🌧️"},
+{"k":"ordre","q":"Phrase avec le complément de lieu au début.","r":["Dans le jardin,","ma sœur","plante","des radis."],"e":"Le complément de lieu ouvre la phrase et la virgule le sépare.","a":"La virgule montre le groupe placé en tête.","v":"🌱"}
+],
+[
+{"k":"mot","q":"Touche le sujet (deux mots).","p":"Dans le ciel volent des aigles.","r":["des","aigles"],"v":"🦅","e":"Qui est-ce qui vole ? Des aigles. Le sujet est après le verbe.","a":"Cherche qui vole, pas la première chose lue."},
+{"k":"qcm","q":"Dans « Le pâtissier décore le gâteau avec soin. », « avec soin » dit…","r":"comment","f":["où","quand"],"v":"🎂","e":"Il décore comment ? Avec soin.","a":"Pose les questions où, quand, comment."},
+{"k":"tri","q":"Classe : « La cloche sonne à midi. Les élèves écoutent la maîtresse. »","r":{"Sujet":["Les élèves","La cloche"],"Verbe":["sonne","écoutent"],"Complément":["à midi","la maîtresse"]},"e":"Pour « sonne », le sujet est la cloche ; « à midi » dit quand.","a":"Trouve d’abord le verbe de chaque phrase, puis demande « qui est-ce qui ? »."},
+{"k":"txt","q":"Remplace le sujet par un pronom : « Les fleurs poussent. »","r":["elles","Elles"],"v":"🌼","e":"« les fleurs » est féminin pluriel : « elles ».","a":"Féminin et pluriel."},
+{"k":"qcm","q":"Le verbe de « Mon frère devient grand. » est…","r":"devient","f":["frère","grand"],"e":"« devient » change avec hier : « devenait ».","a":"Quel mot change avec hier ?"},
+{"k":"mot","q":"Touche le complément de temps.","p":"Nous partirons demain.","r":["demain"],"e":"Quand partirons-nous ? Demain.","a":"Demande « quand ? »."}
+],
+[
+{"k":"mot","q":"Touche le sujet.","p":"Au fond du terrier dort Pilou.","r":["Pilou"],"e":"Qui est-ce qui dort ? Pilou, placé après le verbe.","a":"Le sujet peut se cacher après le verbe.","v":"🐇"},
+{"k":"qcm","q":"Dans « Les pompiers agissent avec calme. », « avec calme » dit…","r":"comment","f":["quand","où"],"e":"Il précise la manière d’agir.","a":"Parle-t-il d’un endroit, d’un moment ou d’une façon de faire ?","v":"🚒"},
+{"k":"qcm","q":"Dans « Samedi, Jade visite un château. », que peut-on supprimer ?","r":"Samedi","f":["Jade","visite"],"e":"Le complément de temps peut s’enlever : la phrase reste correcte.","a":"La phrase doit garder du sens sans ce groupe.","v":"🏰"},
+{"k":"paires","q":"« Le chat attrape une souris dans la grange. » Relie.","r":[["Le chat","sujet"],["une souris","complément d’objet"],["dans la grange","complément de lieu"],["attrape","verbe"]],"e":"Qui ? Le chat. Quoi ? Une souris. Où ? Dans la grange.","a":"Trouve le verbe en premier.","v":"🐈"},
+{"k":"txt","q":"Remplace le sujet par un pronom : « La voiture freine. »","r":["elle","Elle"],"e":"« La voiture » est féminin singulier : « Elle freine. »","a":"Regarde le genre et le nombre du sujet.","v":"🚗"},
+{"k":"mot","q":"Touche le complément de temps (deux mots).","p":"Chaque hiver, les lacs gèlent.","r":["Chaque","hiver"],"e":"Les lacs gèlent quand ? Chaque hiver.","a":"Pose la question « quand ? ».","v":"🧊"}
+],
+[
+{"k":"mot","q":"Touche le sujet (trois mots).","p":"Le vieux berger appelle son chien.","r":["Le","vieux","berger"],"v":"🐕","e":"Le sujet est tout le groupe : « Le vieux berger ».","a":"Ajoute l’adjectif au nom."},
+{"k":"qcm","q":"« Pendant la nuit, la neige recouvre les toits. » Quel est le verbe ?","r":"recouvre","f":["Pendant","neige","toits"],"v":"🌙","e":"Que fait la neige ? Elle recouvre.","a":"Cherche ce qui change avec « hier »."},
+{"k":"qcm","q":"Dans « Les bourgeons s’ouvrent au printemps. », quel groupe peut être déplacé ?","r":"au printemps","f":["les bourgeons","s’ouvrent"],"v":"🌱","e":"Le complément de temps bouge : « Au printemps, les bourgeons s’ouvrent. »","a":"Lequel dit « quand » ?"},
+{"k":"tri","q":"Complément d’objet ou de lieu ?","r":{"Objet":["une soupe","ses bottes"],"Lieu":["dans le pré","sur le toit"]},"e":"L’objet répond à quoi, le lieu répond à où.","a":"Peut-on dire « je lave … » ?"},
+{"k":"ordre","q":"Phrase : où ? qui ? fait quoi ?","r":["Au bord du lac,","les enfants","construisent","une cabane."],"v":"🏕️","e":"Au bord du lac (lieu), les enfants (sujet) construisent (verbe) une cabane (objet).","a":"Commence par le lieu."},
+{"k":"txt","q":"Dans « La cuisinière goûte la soupe », écris le sujet.","r":["La cuisinière","la cuisinière","cuisinière"],"v":"🥣","e":"Qui goûte ? La cuisinière.","a":"Demande « qui est-ce qui goûte ? »"}
+],
+[
+{"k":"mot","q":"Touche le sujet (quatre mots).","p":"La fille du boulanger chante.","r":["La","fille","du","boulanger"],"e":"Qui est-ce qui chante ? La fille du boulanger, tout le groupe.","a":"Prends tout ce qui répond à « Qui est-ce qui ? »."},
+{"k":"qcm","q":"« Derrière la haie, un hérisson fouille les feuilles. » Le complément d’objet est…","r":"les feuilles","f":["un hérisson","Derrière la haie"],"e":"Le hérisson fouille quoi ? Les feuilles.","a":"Ce n’est ni celui qui agit ni l’endroit.","v":"🦔"},
+{"k":"tri","q":"Sujet, verbe ou complément ? « Au stade, les joueurs lancent le ballon. »","r":{"Sujet":["les joueurs"],"Verbe":["lancent"],"Complément":["Au stade","le ballon"]},"e":"Les joueurs agissent ; les autres groupes disent où et quoi.","a":"Trouve d’abord le mot qui change avec « hier ».","v":"🏐"},
+{"k":"txt","q":"Dans « Près du puits pousse un rosier. », écris le sujet.","r":["un rosier","rosier","le rosier"],"e":"Qu’est-ce qui pousse ? Un rosier, placé après le verbe.","a":"Cherche après le verbe.","v":"🌹"},
+{"k":"vf","q":"Une phrase peut avoir un sujet et un verbe, sans complément.","r":true,"e":"« Le soleil brille. » est une phrase complète.","a":"Essaie avec une phrase de deux ou trois mots."},
+{"k":"ordre","q":"Remets : quand, sujet, verbe, objet.","r":["Après l’école,","Inès","promène","son petit chien."],"e":"Après l’école (quand), Inès (sujet), promène (verbe), son petit chien (objet).","a":"Suis la liste donnée.","v":"🐕"}
+],
+[
+{"k":"mot","q":"Touche le complément d’objet (deux mots).","p":"Chaque soir, Zoé raconte une histoire à Sam.","r":["une","histoire"],"v":"📖","e":"Zoé raconte quoi ? Une histoire.","a":"Attention : « à Sam » répond à « à qui ? »"},
+{"k":"qcm","q":"Dans « Les rires des enfants résonnent. », le sujet est…","r":"Les rires des enfants","f":["des enfants","résonnent"],"v":"😄","e":"Qui est-ce qui résonne ? Les rires des enfants.","a":"Prends le groupe complet."},
+{"k":"tri","q":"Quelle information apporte le complément ?","r":{"Lieu":["à l’école","au sommet"],"Temps":["depuis lundi","la nuit"],"Manière":["sans bruit","avec joie"]},"e":"Lieu : où ; temps : quand ; manière : comment.","a":"Une question par groupe."},
+{"k":"qcm","q":"Trouve le sujet : « Que mange la chèvre ? »","r":"la chèvre","f":["Que","mange"],"v":"🐐","e":"Qui est-ce qui mange ? La chèvre.","a":"Retourne la question en phrase."},
+{"k":"vf","q":"Dans « Sur le chemin courent deux écureuils », le sujet est avant le verbe.","r":false,"v":"🐿️","e":"« deux écureuils » (sujet) vient après « courent ».","a":"Qui court ? Regarde sa place."},
+{"k":"ordre","q":"Remets : quand, sujet, verbe, objet, manière.","r":["Ce matin,","Léo","ramasse","des cailloux","avec soin."],"v":"🪨","e":"Ce matin, Léo ramasse des cailloux avec soin.","a":"Commence par « quand », finis par « comment »."}
+],
+[
+{"k":"mot","q":"Touche le complément d’objet (trois mots).","p":"Avec patience, Grand-père taille une petite flûte.","r":["une","petite","flûte"],"e":"Grand-père taille quoi ? Une petite flûte.","a":"Prends tout le groupe qui répond à « quoi ? ».","v":"🪈"},
+{"k":"mot","q":"Touche le verbe.","p":"Sous les grands chênes, le sanglier cherche des glands.","r":["cherche"],"e":"« cherche » change avec le temps : « cherchait », « cherchera ».","a":"Imagine la phrase avec « demain »."},
+{"k":"qcm","q":"Trouve le sujet : « Où vont les hirondelles ? »","r":"les hirondelles","f":["Où","vont"],"e":"Qui est-ce qui va ? Les hirondelles, placées après le verbe.","a":"Réponds à la question par une phrase qui raconte.","v":"🐦"},
+{"k":"tri","q":"Où, quand ou comment ?","r":{"Où":["chez le dentiste","au bord de l’eau"],"Quand":["avant le dîner","tous les jeudis"],"Comment":["à pas de loup","sans se presser"]},"e":"On classe les compléments avec la question qu’ils remplissent.","a":"Pose les trois questions à chaque groupe."},
+{"k":"qcm","q":"« Les élèves de ma classe plantent un arbre. » Le sujet est…","r":"Les élèves de ma classe","f":["ma classe","un arbre"],"e":"C’est tout le groupe qui fait l’action.","a":"Qui plante ? Prends le groupe entier.","v":"🌳"},
+{"k":"ordre","q":"Remets : où, verbe, sujet.","r":["Sur la branche","chante","un merle noir."],"e":"Le sujet « un merle noir » est placé après le verbe « chante ».","a":"Le groupe qui dit l’endroit vient d’abord.","v":"🌿"}
+]
+]},
+{"id":"accords","titre":"Les accords","icone":"🤝","lecon":[{"titre":"Le groupe nominal","texte":"Le déterminant, le nom et l’adjectif s’accordent en genre et en nombre.","exemple":"une petite vache, les petites vaches"},{"titre":"Pluriels spéciaux","texte":"Les noms en -al font souvent -aux. Ceux en -eau et -eu prennent x. Ceux en -ou prennent s, sauf quelques-uns.","exemple":"un cheval, des chevaux ; un clou, des clous"},{"titre":"Sujet et verbe","texte":"Le verbe s’accorde avec son sujet, même s’il est loin ou après.","exemple":"Les enfants de la voisine jouent."}],"niveaux":[
+[
+{"k":"qcm","q":"Le pluriel de « un cheval » est…","r":"des chevaux","f":["des chevals","des cheveaux"],"v":"🐴","e":"Les noms en -al deviennent souvent -aux.","a":"-al se transforme."},
+{"k":"qcm","q":"Le pluriel de « un bateau » est…","r":"des bateaux","f":["des bateaus","des bateau"],"v":"⛵","e":"Les noms en -eau prennent un x.","a":"Famille -eau : quelle lettre ?"},
+{"k":"tri","q":"Masculin ou féminin ?","r":{"Féminin":["une rivière","la neige"],"Masculin":["un torrent","le givre"]},"e":"« une » et « la » sont féminins, « un » et « le » masculins.","a":"Regarde le petit mot."},
+{"k":"txt","q":"Au pluriel : un clou, des …","r":["clous"],"e":"« clou » prend un s au pluriel, comme la plupart des noms en -ou.","a":"Ce n’est pas un de ceux qui prennent x."},
+{"k":"vf","q":"On écrit « des animaux ».","r":true,"v":"🐾","e":"« animal » fait « animaux » au pluriel.","a":"-al devient…"},
+{"k":"paires","q":"Relie singulier et pluriel.","r":[["un journal","des journaux"],["un gâteau","des gâteaux"],["un trou","des trous"]],"e":"-al → -aux, -eau → x, trou prend s.","a":"Observe la terminaison."}
+],
+[
+{"k":"qcm","q":"Le pluriel de « un chapeau » est…","r":"des chapeaux","f":["des chapeaus","des chapeau"],"e":"Les noms en -eau prennent un x au pluriel.","a":"Regarde les deux ou trois dernières lettres du nom.","v":"🎩"},
+{"k":"vf","q":"On écrit « des chats noirs ».","r":true,"e":"Le nom et l’adjectif prennent tous les deux la marque du pluriel.","a":"« des » annonce plusieurs chats : et la couleur ?","v":"🐈‍⬛"},
+{"k":"tri","q":"Un seul ou plusieurs ?","r":{"Un seul":["la tasse","un verre"],"Plusieurs":["les assiettes","des bols"]},"e":"Le déterminant montre le nombre : la, un pour un seul ; les, des pour plusieurs.","a":"Regarde d’abord le petit mot.","v":"🍽️"},
+{"k":"paires","q":"Relie le singulier au pluriel.","r":[["un canal","des canaux"],["un manteau","des manteaux"],["un kangourou","des kangourous"]],"e":"-al devient souvent -aux, -eau prend x, -ou prend souvent s.","a":"Cherche le même nom des deux côtés."},
+{"k":"txt","q":"Au pluriel : une pomme, des …","r":["pommes"],"e":"Au pluriel, on ajoute le plus souvent un s.","a":"Il y en a plusieurs : que change-t-on ?","v":"🍎"},
+{"k":"qcm","q":"Complète : « une robe … »","r":"verte","f":["vert","verts"],"e":"« robe » est féminin singulier : l’adjectif prend un e.","a":"Dit-on « un » ou « une » robe ?","v":"👗"}
+],
+[
+{"k":"qcm","q":"Complète : « les … vertes »","r":"feuilles","f":["feuille","feuils"],"v":"🍃","e":"Déterminant et adjectif au pluriel : le nom aussi.","a":"« les » : un ou plusieurs ?"},
+{"k":"tri","q":"Pluriel avec x ou avec s ?","r":{"x":["bijou","genou","caillou"],"s":["cou","fou","sou"]},"e":"Bijou, caillou, chou, genou, hibou, joujou, pou prennent un x.","a":"Pense à la liste des mots rebelles en -ou."},
+{"k":"qcm","q":"Le féminin de « un joyeux boulanger » est…","r":"une joyeuse boulangère","f":["une joyeux boulangère","une joyeuse boulangeur"],"v":"🥖","e":"-eux devient -euse, -er devient -ère.","a":"Deux mots changent."},
+{"k":"txt","q":"Au pluriel : un hibou, des …","r":["hiboux"],"v":"🦉","e":"« hibou » est un des 7 noms en -ou qui prennent x.","a":"Ce n’est pas un mot en s."},
+{"k":"qcm","q":"Complète : « Les chats … sur le toit. »","r":"dorment","f":["dort","dors"],"v":"🐈","e":"Sujet pluriel : le verbe finit par -nt.","a":"Qui dort ?"},
+{"k":"vf","q":"Le pluriel de « un feu » est « des feus ».","r":false,"v":"🔥","e":"On écrit « des feux » : les noms en -eu prennent x.","a":"Famille -eu."}
+],
+[
+{"k":"qcm","q":"Complète : « de … histoires »","r":"belles","f":["belle","beaux"],"e":"« histoires » est féminin pluriel : « belles » prend es.","a":"Cherche le genre et le nombre du nom.","v":"📖"},
+{"k":"txt","q":"Au pluriel : un jeu, des …","r":["jeux"],"e":"Les noms en -eu prennent souvent un x.","a":"Pense à la règle des noms en -eu.","v":"🎲"},
+{"k":"tri","q":"Pluriel en x ou en s ?","r":{"x":["chou","joujou"],"s":["matou","verrou","trou"]},"e":"Les noms en -ou prennent s, sauf quelques-uns comme chou et joujou.","a":"Récite la petite liste des exceptions."},
+{"k":"qcm","q":"Complète : « La poule … des grains. »","r":"picore","f":["picorent","picores"],"e":"Le sujet est « La poule », une seule : le verbe est au singulier.","a":"Combien de poules picorent ?","v":"🐔"},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Trois canard nagent ensemble.","r":["canard"],"e":"Avec « Trois », le nom doit prendre un s : canards.","a":"Vérifie que chaque mot montre le pluriel.","v":"🦆"},
+{"k":"dictee","q":"Écoute et écris le groupe de mots.","d":"des tartes chaudes","r":["des tartes chaudes"],"e":"Le nom et l’adjectif prennent un s avec « des ».","a":"« des » annonce le pluriel : pense aux lettres qu’on n’entend pas.","v":"🥧"}
+],
+[
+{"k":"qcm","q":"Accorde : « des fleurs … »","r":"jaunes","f":["jaune","jaunent"],"v":"🌼","e":"« fleurs » est pluriel : l’adjectif prend un s.","a":"Pense au pluriel de l’adjectif, pas du verbe."},
+{"k":"tri","q":"Avec quel sujet va le verbe ?","r":{"Il/Elle":["chante","rit"],"Ils/Elles":["dansent","jouent"]},"e":"Le pluriel du sujet se voit avec -nt à la fin.","a":"Regarde la terminaison."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Les vieux sapins touche le ciel.","r":["touche"],"v":"🌲","e":"Les sapins sont plusieurs : « touchent ».","a":"Cherche le sujet, puis le verbe."},
+{"k":"txt","q":"Au pluriel : un œil bleu, des … bleus","r":["yeux"],"v":"👀","e":"« œil » a un pluriel à part : des yeux.","a":"Le mot change complètement."},
+{"k":"qcm","q":"Complète : « Ma cousine et ma tante sont … »","r":"contentes","f":["contente","contents"],"e":"Deux femmes : féminin pluriel, « contentes ».","a":"Féminin + pluriel : quelle fin ?"},
+{"k":"ordre","q":"Remets le groupe nominal dans l’ordre.","r":["Les","petits","ruisseaux","très","clairs"],"v":"💧","e":"Les petits ruisseaux très clairs : « très » ne s’accorde jamais.","a":"Déterminant, adjectif, nom, puis « très » et un adjectif."}
+],
+[
+{"k":"qcm","q":"Le féminin de « un chanteur joyeux » est…","r":"une chanteuse joyeuse","f":["une chanteur joyeuse","une chanteuse joyeux"],"e":"Le nom et l’adjectif passent tous les deux au féminin.","a":"Tout le groupe doit changer.","v":"🎤"},
+{"k":"txt","q":"Au pluriel : un signal, des …","r":["signaux"],"e":"Les noms en -al font souvent leur pluriel en -aux.","a":"Pense au pluriel de « journal »."},
+{"k":"tri","q":"Masculin pluriel ou féminin pluriel ?","r":{"Masculin pluriel":["des sacs lourds","des murs hauts"],"Féminin pluriel":["des pierres lourdes","des tours hautes"]},"e":"Au féminin pluriel, l’adjectif finit souvent par es.","a":"Essaie de dire « un » ou « une » devant le nom au singulier."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Ma sœur et moi prépare le repas.","r":["prépare"],"e":"« Ma sœur et moi » équivaut à « nous » : préparons.","a":"Remplace le sujet par un pronom.","v":"🍲"},
+{"k":"ordre","q":"Remets le groupe nominal dans l’ordre.","r":["Une","grande","échelle","en","bois"],"e":"Le déterminant ouvre le groupe, puis viennent l’adjectif et le nom.","a":"Cherche d’abord le petit mot qui annonce le nom.","v":"🪜"},
+{"k":"qcm","q":"Complète : « Les étoiles … dans la nuit. »","r":"brillent","f":["brille","brilles"],"e":"Plusieurs étoiles brillent : le verbe prend ent.","a":"Peux-tu remplacer le sujet par « elles » ?","v":"✨"}
+],
+[
+{"k":"qcm","q":"Complète : « Les enfants de la voisine … »","r":"jouent","f":["joue","joues"],"e":"Le sujet est « Les enfants » (pluriel), pas « la voisine ».","a":"Qui joue vraiment ?"},
+{"k":"tri","q":"Classe les pluriels.","r":{"en -aux":["journal","bocal"],"en -eaux":["rideau","oiseau"]},"e":"-al devient -aux ; -eau garde -eau et ajoute x.","a":"Regarde la fin au singulier."},
+{"k":"qcm","q":"Le pluriel de « un bal » est…","r":"des bals","f":["des baux","des balx"],"v":"💃","e":"« bal » est une exception : des bals.","a":"Attention, c’est un mot rebelle."},
+{"k":"txt","q":"Accorde « neuf » : une veste … (au féminin)","r":["neuve"],"v":"🧥","e":"« neuf » devient « neuve » au féminin.","a":"Le f change de lettre."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"La petite chèvres broute de l’herbe.","r":["chèvres"],"v":"🐐","e":"« La petite » est au singulier : on écrit « chèvre ».","a":"Le déterminant dit combien."},
+{"k":"vf","q":"Dans « Des nuages gris passent », tout est au pluriel.","r":true,"v":"☁️","e":"Des, nuages, gris (il a déjà un s) et passent sont pluriels.","a":"« gris » change-t-il au pluriel ?"}
+],
+[
+{"k":"qcm","q":"Complète : « Le bouquet de roses … bon. »","r":"sent","f":["sentent","sens"],"e":"C’est le bouquet qui sent bon : sujet au singulier.","a":"Cherche le mot principal du sujet.","v":"💐"},
+{"k":"txt","q":"Accorde « blanc » : une chemise … (au féminin)","r":["blanche"],"e":"Au féminin, « blanc » devient « blanche ».","a":"Essaie de le dire avec « une » devant.","v":"👚"},
+{"k":"tri","q":"Pluriel spécial ou simple s ?","r":{"Finit par -aux":["hôpital","cristal"],"Ajoute s":["carnaval","festival"]},"e":"Quelques noms en -al, comme carnaval et festival, prennent un simple s.","a":"Essaie de dire « des … » à voix haute."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Les fenêtres ouvertes laisse entrer le vent.","r":["laisse"],"e":"Le sujet « Les fenêtres ouvertes » est pluriel : laissent.","a":"Qui est-ce qui laisse entrer le vent ?","v":"🪟"},
+{"k":"vf","q":"Dans « Au loin chante des merles. », le verbe est bien accordé.","r":false,"e":"Le sujet « des merles » est après le verbe : chantent.","a":"Cherche qui chante, même après le verbe.","v":"🐦"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les petites filles dansent.","r":["Les petites filles dansent.","Les petites filles dansent"],"e":"Le groupe nominal prend s et le verbe prend ent.","a":"Il y en a plusieurs : vérifie le nom, l’adjectif et le verbe.","v":"💃"}
+],
+[
+{"k":"qcm","q":"Complète : « Dans le pré … les vaches. »","r":"paissent","f":["paît","paisses"],"v":"🐮","e":"Le sujet « les vaches » est après le verbe, mais il commande l’accord.","a":"Qui est-ce qui paît ?"},
+{"k":"tri","q":"Quel pluriel ?","r":{"avec x":["pou","feu"],"avec s":["pneu","bleu"]},"e":"« pneu » et « bleu » sont des exceptions : ils prennent un s.","a":"Deux mots en -eu font une exception."},
+{"k":"qcm","q":"Le féminin de « un coq fier » est…","r":"une poule fière","f":["une coq fière","une poule fier"],"v":"🐓","e":"Le nom change et « fier » devient « fière ».","a":"Quelle est la femelle du coq ?"},
+{"k":"txt","q":"Complète : « Toi et moi … amis. » (être)","r":["sommes"],"e":"« Toi et moi » = nous : nous sommes.","a":"Trouve le pronom qui remplace."},
+{"k":"ordre","q":"Remets : déterminant, nom, adjectif, verbe.","r":["Les","chevaux","bruns","galopent."],"v":"🐎","e":"Les chevaux bruns galopent.","a":"Tout est au pluriel."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Mes grand-mères font de la confiture délicieux.","r":["délicieux"],"v":"🍓","e":"« confiture » est féminin singulier : « délicieuse ».","a":"Cherche le nom que précise chaque adjectif."}
+],
+[
+{"k":"qcm","q":"Complète : « Toi et ton frère … très vite. »","r":"courez","f":["courent","courons"],"e":"« Toi et ton frère », c’est « vous » : courez.","a":"Quel pronom remplace ce sujet ?","v":"🏃"},
+{"k":"txt","q":"Au pluriel : un cheveu blond, des … blonds","r":["cheveux"],"e":"« cheveu » prend un x au pluriel.","a":"Pense à la règle des noms en -eu."},
+{"k":"tri","q":"Avec quel verbe va chaque sujet ?","r":{"glisse":["Le patineur","La barque"],"glissent":["Les luges","Paul et Léa"]},"e":"Un seul sujet : glisse. Plusieurs : glissent.","a":"Compte combien font l’action.","v":"⛸️"},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Ces vieilles maisons ont des volets vert.","r":["vert"],"e":"« des volets » est pluriel : l’adjectif doit être « verts ».","a":"Regarde chaque adjectif et son nom.","v":"🏡"},
+{"k":"qcm","q":"Le féminin pluriel de « un lion curieux » est…","r":"des lionnes curieuses","f":["des lionnes curieux","des lions curieuses"],"e":"Au féminin pluriel : lionnes et curieuses.","a":"Il faut changer le genre et le nombre.","v":"🦁"},
+{"k":"ordre","q":"Remets : déterminant, adjectif, nom, verbe, complément.","r":["De","jolis","papillons","frôlent","les fleurs."],"e":"Devant un adjectif, « des » devient souvent « de ».","a":"Suis la liste donnée, un groupe à la fois.","v":"🦋"}
+],
+[
+{"k":"qcm","q":"Choisis la phrase correcte.","r":"Les lutins malins cachent nos clés.","f":["Les lutin malins cachent nos clés.","Les lutins malin cachent nos clés.","Les lutins malins cache nos clés."],"v":"🔑","e":"Nom, adjectif et verbe sont au pluriel.","a":"Vérifie les trois mots clés."},
+{"k":"txt","q":"Au pluriel : un joyeux général, de joyeux …","r":["généraux"],"e":"-al devient -aux ; « joyeux » a déjà un x.","a":"Comme cheval et chevaux."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Les skieurs, malgré le froid, dévale la piste.","r":["dévale"],"v":"⛷️","e":"Le sujet « Les skieurs » est loin : « dévalent ».","a":"Saute « malgré le froid »."},
+{"k":"tri","q":"Féminin de ces adjectifs : comment ?","r":{"Doublement de lettre":["gros","bon"],"Changement -f en -ve":["actif","vif"],"-eux en -euse":["heureux","peureux"]},"e":"gros/grosse, bon/bonne, actif/active, heureux/heureuse.","a":"Mets chacun au féminin à voix basse."},
+{"k":"qcm","q":"Complète : « Le chien des bergers … la nuit. »","r":"aboie","f":["aboient","aboies"],"v":"🐕","e":"Qui aboie ? Le chien, un seul. « des bergers » dit seulement à qui il est.","a":"Quel est le mot principal du sujet ?"},
+{"k":"ordre","q":"Remets la phrase au pluriel dans l’ordre.","r":["Les","gros","ours","mangent","du","miel."],"v":"🍯","e":"Les gros ours mangent du miel.","a":"Qui ? (avec son adjectif), fait quoi ?"}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien accordée ?","r":"Les longues branches touchent les tuiles.","f":["Les longue branches touchent les tuiles.","Les longues branches touche les tuiles.","Les longues branche touchent les tuiles."],"e":"Déterminant, adjectif, nom et verbe sont tous au pluriel.","a":"Vérifie chaque mot l’un après l’autre.","v":"🌳"},
+{"k":"txt","q":"Complète avec « être » au présent : « Les volets de la chambre … fermés. »","r":["sont"],"e":"Ce sont les volets qui sont fermés : sujet pluriel.","a":"Cherche le mot principal du sujet."},
+{"k":"mot","q":"Touche le mot mal accordé.","p":"Dans le vieux grenier dorment des malles rempli.","r":["rempli"],"e":"« des malles » est féminin pluriel : remplies.","a":"Regarde bien les noms et ce qui les précise.","v":"🧳"},
+{"k":"tri","q":"Féminin : quelle transformation ?","r":{"On ajoute e":["grand","petit"],"Lettre doublée + e":["mignon","ancien"],"-er devient -ère":["léger","premier"]},"e":"grande, petite ; mignonne, ancienne ; légère, première.","a":"Dis chaque mot avec « une chose … »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les oiseaux bleus chantent.","r":["Les oiseaux bleus chantent.","Les oiseaux bleus chantent"],"e":"oiseaux prend x, bleus prend s et le verbe prend ent.","a":"Tout est au pluriel : pense aux lettres muettes.","v":"🐦"},
+{"k":"vf","q":"Dans « La sœur de mes amis chante. », le verbe doit rester au singulier.","r":true,"e":"C’est la sœur qui chante, une seule personne : le verbe reste au singulier.","a":"Demande-toi quel est le mot principal du sujet.","v":"🎶"}
+]
+]},
+{"id":"homophones","titre":"Les homophones","icone":"👂","lecon":[{"titre":"a ou à","texte":"« a » est le verbe avoir : on peut dire « avait ». « à » ne change pas.","exemple":"Il a un chien. Il va à la mare."},{"titre":"et, est, on, ont","texte":"« est » peut devenir « était ». « ont » peut devenir « avaient ». « on » peut devenir « il ».","exemple":"Il est là et il rit. On voit qu’ils ont faim."},{"titre":"son, sont, ces, ses","texte":"« sont » peut devenir « étaient ». « son » veut dire le sien. « ses » veut dire les siens, « ces » montre.","exemple":"Ils sont avec son frère. Ces fleurs, là-bas."}],"niveaux":[
+[
+{"k":"qcm","q":"Complète : « Léo … un vélo. »","r":"a","f":["à","as"],"v":"🚲","e":"On peut dire « avait » : c’est le verbe avoir, « a ».","a":"Essaie de dire « avait »."},
+{"k":"qcm","q":"Complète : « Je vais … l’école. »","r":"à","f":["a","as"],"v":"🏫","e":"On ne peut pas dire « avait » : on met « à ».","a":"Peut-on dire « avait » ?"},
+{"k":"vf","q":"On peut remplacer « a » (verbe) par « avait ».","r":true,"e":"C’est la meilleure astuce pour le verbe avoir.","a":"Essaie dans « Il a faim »."},
+{"k":"tri","q":"a ou à ?","r":{"a":["Il … froid.","Elle … un chat."],"à":["Il parle … Zoé.","Je joue … la balle."]},"e":"Avec « avait » ça marche : « a ». Sinon « à ».","a":"Remplace par « avait »."},
+{"k":"qcm","q":"Complète : « Le chat … gris. »","r":"est","f":["et","es"],"v":"🐱","e":"On peut dire « était » : c’est « est ».","a":"Essaie « était »."},
+{"k":"qcm","q":"Complète : « du pain … du beurre »","r":"et","f":["est","es"],"v":"🥖","e":"On peut dire « et puis » : c’est « et ».","a":"Essaie « et puis »."}
+],
+[
+{"k":"qcm","q":"Complète : « Emma … une trottinette. »","r":"a","f":["à","as"],"e":"On peut dire « Emma avait une trottinette » : c’est le verbe avoir.","a":"Essaie de remplacer par « avait ».","v":"🛴"},
+{"k":"qcm","q":"Complète : « Nous allons … la plage. »","r":"à","f":["a","as"],"e":"On ne peut pas dire « avait » : on écrit « à » avec un accent.","a":"Essaie de remplacer par « avait ».","v":"🏖️"},
+{"k":"vf","q":"Dans « La mer est calme. », on peut dire « était ».","r":true,"e":"« était calme » a du sens : « est » est le verbe être.","a":"Essaie la phrase au passé.","v":"🌊"},
+{"k":"tri","q":"a ou à ?","r":{"a":["Max … soif.","Elle … sept ans."],"à":["Il va … vélo.","Un verre … pied."]},"e":"Si « avait » convient, on écrit « a ».","a":"Essaie « avait » dans chaque trou."},
+{"k":"qcm","q":"Complète : « un frère … une sœur »","r":"et","f":["est","es"],"e":"« et » relie deux mots : on peut dire « et puis ».","a":"Peux-tu dire « était » ?"},
+{"k":"txt","q":"Complète avec a ou à : « Il y … du soleil. »","r":["a"],"e":"On peut dire « Il y avait du soleil ».","a":"Mets la phrase au passé pour vérifier.","v":"☀️"}
+],
+[
+{"k":"tri","q":"et ou est ?","r":{"et":["moi … toi","rouge … vert"],"est":["le ciel … bleu","la soupe … chaude"]},"e":"« est » peut devenir « était ». « et » ajoute une chose.","a":"Teste avec « était »."},
+{"k":"qcm","q":"Complète : « Ils … un chien. »","r":"ont","f":["on","onts"],"v":"🐕","e":"On peut dire « avaient » : « ont ».","a":"Essaie « avaient »."},
+{"k":"qcm","q":"Complète : « … mange des crêpes. »","r":"On","f":["Ont","Onts"],"v":"🥞","e":"On peut dire « Il mange » : « On ».","a":"Essaie « il »."},
+{"k":"txt","q":"Complète avec a ou à : « Je pense … toi. »","r":["à"],"e":"Impossible de dire « avait » ici : « à » avec l’accent.","a":"Essaie « avait »."},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Il perd son gant a la neige.","r":["a"],"e":"Ce « a » ne peut pas devenir « avait » : il faut « à ».","a":"Essaie de mettre « avait » à la place des petits mots."},
+{"k":"vf","q":"« On » peut être remplacé par « il ».","r":true,"e":"« On chante » → « Il chante ».","a":"Essaie dans « On joue »."}
+],
+[
+{"k":"qcm","q":"Complète : « Mes voisins … une piscine. »","r":"ont","f":["on","onts"],"e":"On peut dire « avaient » : c’est le verbe avoir.","a":"Essaie de remplacer par « avaient ».","v":"🏊"},
+{"k":"qcm","q":"Complète : « … entend le clocher. »","r":"On","f":["Ont","Onts"],"e":"On peut dire « Il entend » : c’est « On ».","a":"Essaie de remplacer par « il ».","v":"🔔"},
+{"k":"tri","q":"et ou est ?","r":{"et":["un stylo … une règle","Léo … moi"],"est":["la porte … close","mon lit … doux"]},"e":"« est » peut devenir « était », pas « et ».","a":"Essaie « était » dans chaque trou."},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"La girafe et très grande.","r":["et"],"e":"On peut dire « était très grande » : il faut écrire « est ».","a":"Relis en essayant « était » à la place des petits mots.","v":"🦒"},
+{"k":"txt","q":"Complète : « Le ciel … gris. » (et ou est ?)","r":["est"],"e":"On peut dire « Le ciel était gris ».","a":"Change le temps de la phrase pour vérifier.","v":"☁️"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Il a mal à la tête.","r":["Il a mal à la tête.","Il a mal à la tête"],"e":"« a » est le verbe avoir (avait) ; « à » ne change pas.","a":"Pour chaque son « a », essaie « avait ».","v":"🤕"}
+],
+[
+{"k":"qcm","q":"Complète : « Les moutons … dans le pré. »","r":"sont","f":["son","sons"],"v":"🐑","e":"On peut dire « étaient » : c’est « sont ».","a":"Essaie « étaient »."},
+{"k":"qcm","q":"Complète : « Paul range … cartable. »","r":"son","f":["sont","sons"],"v":"🎒","e":"« son cartable » = le sien : « son ».","a":"On peut dire « mon » : c’est donc…"},
+{"k":"tri","q":"son ou sont ?","r":{"son":["… bonnet","… ami"],"sont":["ils … gais","elles … là"]},"e":"Avec « étaient » : « sont ». Avec « mon » : « son ».","a":"Teste les deux astuces."},
+{"k":"qcm","q":"Choisis la phrase correcte.","r":"On a des amis.","f":["Ont a des amis.","On à des amis.","On a des amie."],"e":"« On » = il ; « a » = avait ; « amis » prend un s.","a":"Vérifie « on » puis « a »."},
+{"k":"txt","q":"Complète : « Les enfants … faim. » (on ou ont ?)","r":["ont"],"v":"🍎","e":"On peut dire « avaient » : « ont ».","a":"Essaie « avaient »."},
+{"k":"paires","q":"Relie le mot à son astuce.","r":[["a","avait"],["est","était"],["sont","étaient"],["on","il"]],"e":"Chaque homophone se vérifie avec un remplacement.","a":"Commence par « on »."}
+],
+[
+{"k":"qcm","q":"Complète : « Les tomates … mûres. »","r":"sont","f":["son","sons"],"e":"On peut dire « étaient mûres » : c’est le verbe être.","a":"Essaie de remplacer par « étaient ».","v":"🍅"},
+{"k":"qcm","q":"Complète : « Nina caresse … lapin. »","r":"son","f":["sont","sons"],"e":"C’est le sien : « son » lapin.","a":"Peut-on dire « étaient » ou « le sien » ?","v":"🐇"},
+{"k":"tri","q":"son ou sont ?","r":{"son":["… vélo","… école"],"sont":["les rues … vides","mes amis … là"]},"e":"« sont » peut devenir « étaient » ; « son » veut dire le sien.","a":"Essaie « étaient » dans chaque trou."},
+{"k":"vf","q":"Dans « Ils ont chaud. », « ont » peut être remplacé par « avaient ».","r":true,"e":"« Ils avaient chaud » a du sens : c’est le verbe avoir.","a":"Dis la phrase au passé.","v":"🥵"},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Les pompiers son déjà partis.","r":["son"],"e":"On peut dire « étaient déjà partis » : il faut « sont ».","a":"Essaie « étaient » à la place des petits mots.","v":"🚒"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Ils sont dans son sac.","r":["Ils sont dans son sac.","Ils sont dans son sac"],"e":"« sont » peut devenir « étaient » ; « son » veut dire le sien.","a":"On entend deux fois le même son : essaie « étaient ».","v":"🎒"}
+],
+[
+{"k":"qcm","q":"Complète : « Regarde … nuages, là-haut ! »","r":"ces","f":["ses","c’est"],"v":"🐦","e":"On montre les nuages du doigt : « ces ».","a":"On les montre du doigt."},
+{"k":"qcm","q":"Complète : « Lina met … propres bottes. »","r":"ses","f":["ces","sais"],"v":"👢","e":"Ce sont ses bottes à elle : « ses ».","a":"Est-ce « les siennes » ?"},
+{"k":"tri","q":"ces (on montre) ou ses (les siens) ?","r":{"ces":["… montagnes là-bas","… nuages, là-haut !"],"ses":["… propres jouets","… deux mains à lui"]},"e":"« ces » désigne du doigt, « ses » indique à qui.","a":"Peux-tu dire « les siennes » ?"},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Mon chien est gentil é joueur.","r":["é"],"v":"🐶","e":"Il faut « et » : il ajoute une qualité.","a":"Cherche un mot d’une seule lettre."},
+{"k":"vf","q":"On écrit « Ils on froid. »","r":false,"e":"Il faut « ont » : ils avaient froid.","a":"Essaie « avaient »."},
+{"k":"qcm","q":"Complète : « Papa … Mamie … au jardin. »","r":"et / sont","f":["est / son","et / son"],"v":"🌷","e":"« et » ajoute Mamie, « sont » = étaient.","a":"Teste chaque mot."}
+],
+[
+{"k":"qcm","q":"Complète : « Tom lace … chaussures, les siennes. »","r":"ses","f":["ces","c’est"],"e":"Ce sont les siennes : « ses » chaussures.","a":"Montre-t-on, ou dit-on à qui elles sont ?","v":"👟"},
+{"k":"qcm","q":"Complète : « … fleurs-là sont à vendre. »","r":"Ces","f":["Ses","C’est"],"e":"Avec « -là » accroché au nom, on montre : on écrit « ces ».","a":"Que fait le petit mot « -là » : il montre, ou il dit à qui c’est ?","v":"🌷"},
+{"k":"txt","q":"Complète avec ces ou ses : « La poule appelle … propres poussins. »","r":["ses"],"e":"Ce sont les siens : « ses » poussins.","a":"Pense à « les siens ».","v":"🐤"},
+{"k":"paires","q":"Relie la phrase au mot qui la complète.","r":[["Il … un frère.","a"],["Il joue … cache-cache.","à"],["Tu … un frère.","as"]],"e":"« a » et « as » viennent du verbe avoir ; « à » ne change pas.","a":"Regarde le sujet, puis essaie « avait »."},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Lucas range ses gants est son bonnet.","r":["est"],"e":"On ne peut pas dire « était » : il faut « et », qui relie les gants et le bonnet.","a":"Relis en essayant « était » ou « avait » à la place des petits mots.","v":"🧤"},
+{"k":"vf","q":"On écrit « Ses étoiles, là-haut, brillent ! » pour les montrer.","r":false,"e":"Pour montrer, on écrit « Ces étoiles ».","a":"Ces étoiles sont-elles à quelqu’un ?","v":"⭐"}
+],
+[
+{"k":"qcm","q":"Choisis la phrase correcte.","r":"Il est parti à la pêche et il a réussi.","f":["Il et parti a la pêche et il a réussi.","Il est parti a la pêche est il à réussi."],"v":"🎣","e":"« est » = était, « à » ne change pas, « a » = avait.","a":"Vérifie les trois homophones."},
+{"k":"txt","q":"Complète : « … enfants sont les siens. » (montrer : ces ou ses ?)","r":["ces","Ces"],"e":"On montre des enfants : « Ces ».","a":"La phrase finit déjà par « les siens »."},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Il paraît que les loups on sommeil.","r":["on"],"v":"🐺","e":"« les loups avaient sommeil » : il faut « ont ».","a":"Essaie « avaient » ou « il » à la place."},
+{"k":"tri","q":"Quel mot va dans le trou ?","r":{"a":["Il … chaud.","Zoé … un chat."],"à":["Il va … pied.","Il pense … toi."],"et":["Riri … Lulu."]},"e":"« a » peut devenir « avait ». « à » et « et » ne changent pas.","a":"Teste « avait » et « et puis »."},
+{"k":"qcm","q":"Complète : « La chèvre et … petit … sages. »","r":"son / sont","f":["sont / son","son / son"],"v":"🐐","e":"Le petit à elle : « son » ; tous les deux « sont » sages.","a":"« son petit » = le sien."},
+{"k":"vf","q":"Dans « Le berger et son chien sont là. », « sont » est juste.","r":true,"e":"On peut dire « étaient là » : « sont » est correct.","a":"Essaie « étaient »."}
+],
+[
+{"k":"qcm","q":"Complète : « … voit que les volets … fermés. »","r":"On / sont","f":["Ont / son","On / son"],"e":"« Il voit » que les volets « étaient » fermés.","a":"Essaie « il », puis « étaient ».","v":"🪟"},
+{"k":"txt","q":"Complète : « Mes cousins … deux chiens. » (on ou ont ?)","r":["ont"],"e":"On peut dire « avaient deux chiens ».","a":"Essaie « avaient » puis « il ».","v":"🐶"},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"La boulangère à préparé des brioches.","r":["à"],"e":"On peut dire « avait préparé » : il faut « a » sans accent.","a":"Essaie « avait » à la place des petits mots.","v":"🥐"},
+{"k":"tri","q":"on ou ont ?","r":{"on":["… frappe à la porte.","Ce soir, … danse."],"ont":["Ils … gagné.","Elles … un jardin."]},"e":"« on » peut devenir « il » ; « ont » peut devenir « avaient ».","a":"Essaie « il » dans chaque trou."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"On a un chat et un poisson.","r":["On a un chat et un poisson.","On a un chat et un poisson"],"e":"« On » peut devenir « Il » ; « a » est le verbe avoir ; « et » relie.","a":"Vérifie chaque petit mot avec ton astuce.","v":"🐟"},
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Son jouet est à côté du lit.","f":["Sont jouet est à côté du lit.","Son jouet et à côté du lit.","Son jouet est a côté du lit."],"e":"« Son » veut dire le sien, « est » est le verbe être, « à » ne change pas.","a":"Teste chaque petit mot un par un.","v":"🧸"}
+],
+[
+{"k":"qcm","q":"Choisis la phrase correcte.","r":"Ces cerises sont à Léna et ses voisins.","f":["Ses cerises son à Léna et ces voisins.","Ces cerises sont a Léna est ses voisins."],"v":"🍒","e":"« Ces » montre, « sont » = étaient, « à » reste, « ses » = les siens.","a":"Vérifie chaque homophone."},
+{"k":"txt","q":"Complète : « Ils … pris leur goûter. » (on ou ont ?)","r":["ont"],"e":"On peut dire « avaient » : « ont ».","a":"Essaie « avaient pris »."},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"Marie et ses amies son au lac.","r":["son"],"v":"🏊","e":"Il faut « sont » : elles étaient au lac.","a":"Lequel devrait pouvoir devenir « étaient » ?"},
+{"k":"tri","q":"a, à ou as ?","r":{"a":["Il … un bol."],"à":["Une tarte … la pomme.","Il monte … cheval."],"as":["Tu … gagné."]},"e":"« as » va avec « tu ». « a » va avec il, elle. « à » ne change pas.","a":"Regarde qui est le sujet."},
+{"k":"qcm","q":"Complète : « … vu … ? »","r":"As-tu / ces ours","f":["A-tu / ses ours","As-tu / c’est ours"],"v":"🐻","e":"Avec « tu » : « As » ; on montre les ours : « ces ».","a":"Regarde « tu » et pense à montrer."},
+{"k":"paires","q":"Relie la phrase au mot qui la complète.","r":[["Il … deux frères.","a"],["Il … arrivé.","est"],["Ils … partis.","sont"],["Elles … une luge.","ont"]],"e":"avait, était, étaient, avaient : teste chacun.","a":"Essaie avec « avait » et « était »."}
+],
+[
+{"k":"qcm","q":"Quelle phrase est bien écrite ?","r":"Ils ont mis ses bottes et son bonnet.","f":["Ils on mis ses bottes et son bonnet.","Ils ont mis ses bottes est son bonnet.","Ils ont mis ses bottes et sont bonnet."],"e":"« ont » : avaient ; « et » relie ; « son » : le sien.","a":"Vérifie tous les petits mots avec les astuces.","v":"👢"},
+{"k":"mot","q":"Touche le mot mal écrit.","p":"On dit que ces voisins sons très gentils.","r":["sons"],"e":"On peut dire « étaient très gentils » : il faut « sont ».","a":"Teste chaque petit mot, un par un."},
+{"k":"tri","q":"et, est ou es ?","r":{"et":["Sel … poivre","Jour … nuit"],"est":["Il … tard.","Zoé … prête."],"es":["Tu … malin.","Tu … là ?"]},"e":"Avec « tu », le verbe être s’écrit « es ».","a":"Regarde le sujet quand il y en a un."},
+{"k":"paires","q":"Relie la phrase au mot qui la complète.","r":[["… affaires, les siennes","ses"],["Vois … avions-là !","ces"],["Ils … en retard.","sont"],["Il prête … ballon.","son"]],"e":"« ses » : les siennes ; « ces » : on montre ; « sont » : étaient ; « son » : le sien.","a":"Cherche d’abord la phrase où « étaient » convient."},
+{"k":"txt","q":"Complète : « Tu … un nouveau sac. » (a, à ou as ?)","r":["as"],"e":"Avec « tu », le verbe avoir s’écrit « as ».","a":"Regarde bien qui est le sujet.","v":"👜"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Son ami est à la piscine.","r":["Son ami est à la piscine.","Son ami est à la piscine"],"e":"« Son » : le sien ; « est » : était ; « à » ne change pas.","a":"Pense à tes astuces : « le sien », « était », « avait ».","v":"🏊"}
+]
+]},
+{"id":"mots","titre":"Le vocabulaire","icone":"📚","lecon":[{"titre":"Préfixes et suffixes","texte":"Le préfixe se met devant le mot, le suffixe derrière. Ils changent le sens.","exemple":"refaire, impossible ; fillette, jardinier"},{"titre":"Le dictionnaire","texte":"Les mots sont rangés par ordre alphabétique. On cherche le nom au singulier et le verbe à l’infinitif.","exemple":"Pour « chevaux », cherche « cheval »."},{"titre":"Sens propre, sens figuré","texte":"Le sens propre est le sens réel. Le sens figuré est une image.","exemple":"Une clé de porte ; la clé d’une énigme."}],"niveaux":[
+[
+{"k":"qcm","q":"Que veut dire « refaire » ?","r":"faire de nouveau","f":["ne pas faire","faire très vite"],"v":"🔁","e":"Le préfixe « re » veut dire « de nouveau ».","a":"Pense à « relire »."},
+{"k":"qcm","q":"Quel est le contraire de « faire » avec « dé » ?","r":"défaire","f":["refaire","parfaire"],"e":"Le préfixe « dé » défait l’action.","a":"Comme coudre et découdre."},
+{"k":"vf","q":"Une « fillette » est une petite fille.","r":true,"v":"👧","e":"Le suffixe « -ette » veut souvent dire « petit ».","a":"Pense à maisonnette."},
+{"k":"tri","q":"Préfixe ou suffixe ?","r":{"Préfixe":["re-lire","im-possible"],"Suffixe":["jardin-ier","fill-ette"]},"e":"Le préfixe est devant, le suffixe derrière.","a":"Où est le petit morceau ?"},
+{"k":"paires","q":"Relie les synonymes.","r":[["une auto","une voiture"],["un bateau","un navire"],["un vélo","une bicyclette"]],"e":"Ces mots désignent la même chose.","a":"Commence par la voiture."},
+{"k":"qcm","q":"Le contraire de « poli » est…","r":"impoli","f":["repoli","dépoli"],"v":"🙂","e":"« im » devant le mot donne le contraire.","a":"Comme « possible » et « impossible »."}
+],
+[
+{"k":"qcm","q":"Que veut dire « relire » ?","r":"lire une nouvelle fois","f":["ne pas lire","lire à voix basse"],"e":"Le préfixe « re » veut souvent dire « de nouveau ».","a":"Observe le petit morceau placé devant.","v":"📖"},
+{"k":"vf","q":"Une « maisonnette » est une petite maison.","r":true,"e":"Le suffixe « ette » veut dire « petit ».","a":"Pense au sens de la fin du mot.","v":"🏠"},
+{"k":"paires","q":"Relie les contraires.","r":[["grand","petit"],["chaud","froid"],["plein","vide"]],"e":"Des contraires ont des sens opposés.","a":"Cherche d’abord le mot qui parle de température."},
+{"k":"tri","q":"Animaux ou fruits ?","r":{"Animaux":["zèbre","lama"],"Fruits":["prune","fraise"]},"e":"Ranger les mots par familles de sens aide à les retenir.","a":"Lequel peut-on croquer ?"},
+{"k":"txt","q":"Écris le contraire de « coller » avec « dé ».","r":["décoller"],"e":"Le préfixe « dé » permet de dire l’action contraire.","a":"Place le préfixe devant le mot entier."},
+{"k":"qcm","q":"Quel mot veut dire la même chose que « joli » ?","r":"beau","f":["laid","gros"],"e":"« joli » et « beau » sont des synonymes.","a":"Cherche un sens proche, pas opposé.","v":"🌸"}
+],
+[
+{"k":"qcm","q":"Quel mot est de la famille de « montagne » ?","r":"montagnard","f":["montre","montant"],"v":"⛰️","e":"Un montagnard vit à la montagne.","a":"Cherche « montagn » dans le mot."},
+{"k":"tri","q":"Quel est leur sens ?","r":{"Petit":["maisonnette","ourson"],"Métier":["boulanger","fermier"]},"e":"-ette et -on disent petit ; -er dit souvent le métier.","a":"Qui fait le pain ?"},
+{"k":"qcm","q":"Quel synonyme de « content » ?","r":"ravi","f":["vexé","inquiet"],"v":"😊","e":"« ravi » veut dire très content.","a":"Laquelle est une joie ?"},
+{"k":"txt","q":"Écris le contraire de « heureux » en ajoutant « mal ».","r":["malheureux"],"e":"« mal » devant donne un sens négatif.","a":"Colle les deux morceaux."},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["aigle","bouquetin","chamois","marmotte"],"v":"🦅","e":"a, b, c, m : on suit la première lettre.","a":"Regarde la première lettre."},
+{"k":"vf","q":"Pour comprendre « vas » avec le dictionnaire, on cherche le mot « aller ».","r":true,"e":"Les verbes sont rangés à l’infinitif.","a":"Quelle forme du verbe est dans le dictionnaire ?"}
+],
+[
+{"k":"qcm","q":"Quel mot est de la famille de « sel » ?","r":"salière","f":["selle","seul"],"e":"Une « salière » est un petit pot qui contient le sel.","a":"Cherche un mot qui a un rapport de sens avec le sel.","v":"🧂"},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["ananas","banane","cerise","datte"],"e":"On regarde d’abord la première lettre : a, b, c, d.","a":"Récite l’alphabet."},
+{"k":"tri","q":"Petit ou métier ?","r":{"Petit":["clochette","chaton"],"Métier":["couturière","pâtissier"]},"e":"« ette » et « on » peuvent dire « petit » ; « ier » et « ière » un métier.","a":"Qui travaille ? Qu’est-ce qui est petit ?"},
+{"k":"txt","q":"Écris le contraire de « possible » avec « im ».","r":["impossible"],"e":"Le préfixe « im » donne le sens contraire.","a":"Ajoute le préfixe devant le mot."},
+{"k":"vf","q":"Dans le dictionnaire, on cherche « souris » pour comprendre « des souris ».","r":true,"e":"On cherche le nom au singulier.","a":"Sous quelle forme les noms sont-ils rangés ?","v":"🐭"},
+{"k":"mot","q":"Touche le mot qui a un suffixe qui veut dire « petit ».","p":"La fillette mange une pomme.","r":["fillette"],"e":"« fillette » : une petite fille, avec le suffixe « ette ».","a":"Cherche un mot que l’on peut couper pour trouver un mot plus court.","v":"👧"}
+],
+[
+{"k":"qcm","q":"Que veut dire « avoir une faim de loup » ?","r":"avoir très faim","f":["voir un loup","manger un loup"],"v":"🐺","e":"C’est une image : au sens figuré, on a très faim.","a":"Ce n’est pas un vrai loup."},
+{"k":"tri","q":"Sens propre ou figuré ?","r":{"Propre":["Une pierre dure.","La soupe est chaude."],"Figuré":["Il a un cœur de pierre.","Une voix chaude."]},"e":"Le sens figuré est une image, pas une vraie chose.","a":"Peut-on le toucher vraiment ?"},
+{"k":"qcm","q":"Quel est le mot de la famille de « chant » ?","r":"chanteur","f":["champ","chance"],"v":"🎤","e":"Le chanteur fait le chant.","a":"Qui chante ?"},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["plage","plaine","planche","plante"],"e":"pla puis g, i, n : g avant i, i avant n ; planche avant plante.","a":"Compare la quatrième, puis la cinquième lettre."},
+{"k":"txt","q":"Écris le mot fait avec « re » + « commencer ».","r":["recommencer"],"e":"« recommencer » veut dire commencer de nouveau.","a":"Colle le préfixe au mot."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["dentiste","soigne les dents"],["fleuriste","vend des fleurs"],["pompier","éteint les feux"],["berger","garde les moutons"]],"e":"Chaque métier a son rôle.","a":"Cherche le mot caché dans le métier."}
+],
+[
+{"k":"qcm","q":"Que veut dire « avoir la tête dans les nuages » ?","r":"être distrait","f":["être très grand","prendre l’avion"],"e":"C’est une image : la personne pense à autre chose.","a":"Imagine quelqu’un qui n’écoute pas.","v":"☁️"},
+{"k":"tri","q":"Sens propre ou figuré ?","r":{"Propre":["Le chat grimpe au mur.","Le feu brûle."],"Figuré":["Il brûle d’impatience.","Les prix grimpent."]},"e":"Au sens figuré, ce n’est pas vrai pour de bon : c’est une image.","a":"Peux-tu le voir vraiment se passer ainsi ?"},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["table","tasse","tente","tigre"],"e":"La première lettre est la même : on regarde la deuxième, puis la suivante.","a":"Quand deux mots démarrent pareil, regarde la lettre suivante."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["libraire","vend des livres"],["facteur","distribue le courrier"],["maçon","construit des murs"],["coiffeur","coupe les cheveux"]],"e":"Chaque métier a une action bien à lui.","a":"Cherche d’abord le métier que tu connais le mieux."},
+{"k":"qcm","q":"Quel mot est de la famille de « jour » ?","r":"journée","f":["jouet","joue"],"e":"La « journée » est la durée d’un jour.","a":"Le sens doit avoir un rapport, pas seulement les lettres.","v":"🌞"},
+{"k":"dictee","q":"Écoute et écris le groupe de mots.","d":"un petit ourson","r":["un petit ourson"],"e":"« ourson » : le petit de l’ours, avec le suffixe « on ».","a":"Découpe le dernier mot : l’animal, puis le morceau qui veut dire petit.","v":"🧸"}
+],
+[
+{"k":"qcm","q":"Que veut dire « -able » dans « lavable » ?","r":"qu’on peut laver","f":["qu’on a lavé hier","qui lave seul"],"e":"« -able » veut dire « que l’on peut ».","a":"Pense à « buvable »."},
+{"k":"tri","q":"Famille de « dent » ou de « danse » ?","r":{"dent":["dentiste","dentier"],"danse":["danseur","dansant"]},"e":"La famille commence par la même racine.","a":"Lis le début."},
+{"k":"qcm","q":"Dans un dictionnaire, « fraise » est avant…","r":"framboise","f":["figue","date"],"v":"🍓","e":"fra : « i » (fraise) vient avant « m » (framboise).","a":"Compare la 4e lettre."},
+{"k":"qcm","q":"Quel synonyme de « commencer » ?","r":"débuter","f":["finir","attendre"],"e":"Débuter veut dire commencer.","a":"Pense à « début »."},
+{"k":"txt","q":"Quel est le contraire de « patient » avec « im » ?","r":["impatient"],"e":"« im » donne le contraire.","a":"On a du mal à attendre."},
+{"k":"mot","q":"Touche le mot qui a un préfixe.","p":"Tom veut relire son livre avec plaisir.","r":["relire"],"v":"📖","e":"« relire » = « re » + « lire ».","a":"Cherche un « re » ajouté devant un mot connu."}
+],
+[
+{"k":"qcm","q":"Que veut dire « mangeable » ?","r":"qu’on peut manger","f":["qui mange beaucoup","qu’on a déjà mangé"],"e":"Le suffixe « able » veut dire « qu’on peut ».","a":"Pense au sens de « lavable ».","v":"🍽️"},
+{"k":"qcm","q":"Quel mot est un synonyme de « peur » ?","r":"la frayeur","e":"Une « frayeur », ou une « frousse », est une grande peur.","a":"Pense à ce que l’on ressent quand on sursaute très fort.","v":"😨","f":["la fraîcheur","la fierté"]},
+{"k":"tri","q":"Famille de « fleur » ou de « terre » ?","r":{"fleur":["fleuriste","fleurir"],"terre":["terrain","enterrer"]},"e":"Les mots d’une famille partagent un morceau et un sens.","a":"Cherche le mot caché dans chacun."},
+{"k":"qcm","q":"Dans un dictionnaire, « loup » est avant…","r":"lune","f":["lion","lama"],"e":"Les deux mots ont un l au début : ensuite, o vient avant u, donc « loup » est avant « lune ».","a":"Les mots démarrent pareil : compare la lettre suivante.","v":"🐺"},
+{"k":"mot","q":"Touche le mot qui a un préfixe.","p":"Il faut démonter la tente avant midi.","r":["démonter"],"e":"« démonter » : « dé » devant « monter » donne le contraire.","a":"Cherche un petit morceau devant un verbe.","v":"⛺"},
+{"k":"vf","q":"« immense » et « minuscule » sont des synonymes.","r":false,"e":"Ce sont des contraires : très grand et très petit.","a":"Compare la taille que chaque mot évoque.","v":"🐘"}
+],
+[
+{"k":"qcm","q":"Quelle expression veut dire « être très gentil » ?","r":"avoir un cœur d’or","f":["avoir un cœur de pierre","avoir la tête dure"],"v":"💛","e":"L’or est précieux : c’est une image de bonté.","a":"Quel métal est précieux ?"},
+{"k":"tri","q":"Contraire avec quel préfixe ?","r":{"in-":["visible","juste"],"im-":["prudent","possible"],"dé-":["coller","monter"]},"e":"invisible, injuste, imprudent, impossible, décoller, démonter.","a":"« im » va devant m, b, p."},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["neige","neveu","nid","noix","nuage"],"e":"ne, ne, ni, no, nu : pour neige et neveu on compare i et v.","a":"Compare la deuxième, puis la troisième lettre."},
+{"k":"qcm","q":"Quel mot est un synonyme de « se sauver » ?","r":"s’enfuir","f":["s’arrêter","se reposer"],"e":"Se sauver, c’est partir vite, s’enfuir.","a":"Pense au lièvre devant le renard."},
+{"k":"txt","q":"Quel mot vient de « jardin » et dit le métier ?","r":["jardinier","un jardinier","jardinière"],"v":"🧑‍🌾","e":"Le suffixe « -ier » indique souvent un métier.","a":"Jardin + un suffixe."},
+{"k":"vf","q":"Au sens figuré, « dévorer un livre » veut dire le lire avec passion.","r":true,"v":"📚","e":"On ne le mange pas : on le lit très vite, avec plaisir.","a":"Que fait-on vraiment avec un livre ?"}
+],
+[
+{"k":"qcm","q":"Que veut dire « poser un lapin à quelqu’un » ?","r":"ne pas venir au rendez-vous","f":["lui offrir un animal","lui faire une surprise"],"e":"C’est une expression au sens figuré : on fait attendre pour rien.","a":"C’est une image : il n’y a pas de vrai animal.","v":"🐇"},
+{"k":"tri","q":"Contraire avec quel préfixe ?","r":{"in-":["connu","utile"],"mal-":["adroit","honnête"],"dé-":["faire","plier"]},"e":"inconnu, inutile ; maladroit, malhonnête ; défaire, déplier.","a":"Essaie chaque préfixe à voix haute."},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["sable","sac","salade","sapin","savon"],"e":"Les deux premières lettres sont les mêmes : on regarde la troisième.","a":"Compare la troisième lettre de chaque mot."},
+{"k":"txt","q":"Quel métier vient du mot « poisson » ?","r":["poissonnier","poissonnière","un poissonnier"],"e":"Le « poissonnier » vend du poisson.","a":"Pense au magasin et au suffixe des métiers.","v":"🐟"},
+{"k":"qcm","q":"Quel mot est un synonyme de « bâtir » ?","r":"construire","f":["démolir","habiter"],"e":"Bâtir et construire veulent dire la même chose.","a":"Pense au travail d’un maçon.","v":"🏗️"},
+{"k":"paires","q":"Relie l’expression à son sens.","r":[["jeter un coup d’œil","regarder vite"],["mettre la table","dresser le couvert"],["se serrer la main","se saluer"],["casser les pieds","embêter"]],"e":"Plusieurs de ces expressions sont des images : leur sens n’est pas mot à mot.","a":"Trouve d’abord celles que tu connais."}
+],
+[
+{"k":"qcm","q":"Trouve l’intrus dans la famille de « terre ».","r":"terrible","f":["terrier","territoire","enterrer"],"e":"« terrible » parle de la terreur, pas de la terre.","a":"Lequel ne parle pas du sol ?"},
+{"k":"tri","q":"Sens propre ou figuré ?","r":{"Propre":["Le gel brise la pierre.","Il casse un œuf."],"Figuré":["Il brise le silence.","Elle a une idée en or."]},"e":"Au figuré, on ne casse rien de réel.","a":"Peut-on le toucher ?"},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["crabe","craie","crapaud","crayon","crêpe"],"v":"🐸","e":"cra-b, cra-i, cra-p, cra-y, puis crê.","a":"Compare la quatrième lettre des mots en cra."},
+{"k":"qcm","q":"Quel mot veut dire « qui ne peut pas être vu » ?","r":"invisible","f":["visible","revoir"],"v":"👻","e":"« in » + « visible » : on ne peut pas le voir.","a":"Cherche le préfixe du contraire."},
+{"k":"txt","q":"Écris le nom du petit de l’âne.","r":["ânon","l’ânon","un ânon"],"v":"🫏","e":"Le petit de l’âne est l’ânon : le suffixe « -on » dit petit.","a":"Âne + un petit suffixe."},
+{"k":"paires","q":"Relie l’expression à son sens.","r":[["donner un coup de main","aider"],["être dans la lune","rêvasser"],["tomber des nues","être très surpris"],["avoir la main verte","bien jardiner"]],"e":"Ces expressions sont des images.","a":"Cherche l’image dans chaque."}
+],
+[
+{"k":"qcm","q":"Trouve l’intrus dans la famille de « port ».","r":"porc","f":["portuaire","aéroport"],"e":"« porc » désigne un animal : aucun rapport avec un port.","a":"Cherche celui dont le sens n’a aucun lien.","v":"⚓"},
+{"k":"qcm","q":"Comment s’appelle le petit du cerf et de la biche ?","r":"le faon","e":"Le petit du cerf et de la biche est le faon : le « o » ne s’entend pas.","a":"Le veau et le chevreau ont d’autres parents : pense à la forêt.","v":"🦌","f":["le veau","le chevreau"]},
+{"k":"ordre","q":"Range comme dans le dictionnaire.","r":["forêt","fourmi","fraise","fromage","fruit"],"e":"On compare la deuxième lettre, puis la troisième si besoin.","a":"Regarde d’abord la deuxième lettre."},
+{"k":"tri","q":"Sens propre ou figuré ?","r":{"Propre":["Elle allume une bougie.","Le verre se brise."],"Figuré":["Son visage s’allume.","Il dévore la route."]},"e":"Au figuré, le mot donne une image.","a":"Une bougie s’allume vraiment ; et un visage ?"},
+{"k":"qcm","q":"Quel mot veut dire « qu’on ne peut pas croire » ?","r":"incroyable","f":["croyable","décroissant"],"e":"« in » veut dire le contraire et « able » veut dire « qu’on peut ».","a":"Il faut un préfixe et un suffixe.","v":"😲"},
+{"k":"paires","q":"Relie les synonymes.","r":[["observer","regarder"],["dissimuler","cacher"],["achever","terminer"],["s’écrier","crier"]],"e":"Des synonymes ont des sens très proches.","a":"Cherche d’abord les paires que tu connais."}
+]
+]},
+{"id":"lecture","titre":"Lecture et dictée","icone":"📖","lecon":[{"titre":"Comprendre","texte":"Lis tout le texte, puis relis le passage utile. Demande-toi qui, où, quand et pourquoi.","exemple":"Qui agit ? Où se passe l’histoire ?"},{"titre":"Deviner entre les lignes","texte":"Parfois l’auteur ne dit pas tout. Les indices permettent de comprendre.","exemple":"Il bâille et cherche son oreiller : il a sommeil."},{"titre":"Réussir une dictée","texte":"Écoute la phrase entière, puis écris-la. Relis les accords et les homophones.","exemple":"Les loups sont là. (sont = étaient)"}],"niveaux":[
+[
+{"k":"qcm","t":"Dès l’aube, Manon monte au refuge avec son grand-père. Le sentier est raide, mais elle chante pour se donner du courage.","q":"Où va Manon ?","r":"Au refuge","f":["À la mer","À l’école"],"v":"🏔️","e":"Le texte dit : « Manon monte au refuge ».","a":"Cherche le verbe « monte »."},
+{"k":"vf","t":"Dès l’aube, Manon monte au refuge avec son grand-père. Le sentier est raide, mais elle chante pour se donner du courage.","q":"Manon part le soir.","r":false,"e":"« Dès l’aube » veut dire très tôt le matin.","a":"Que veut dire « aube » ?"},
+{"k":"txt","t":"Dès l’aube, Manon monte au refuge avec son grand-père. Le sentier est raide, mais elle chante pour se donner du courage.","q":"Avec qui Manon monte-t-elle ?","r":["son grand-père","grand-père","papi"],"e":"Le texte dit : « avec son grand-père ».","a":"Cherche le mot « avec »."},
+{"k":"qcm","t":"Dès l’aube, Manon monte au refuge avec son grand-père. Le sentier est raide, mais elle chante pour se donner du courage.","q":"Pourquoi Manon chante-t-elle ?","r":"Pour se donner du courage","f":["Pour réveiller les vaches","Parce qu’elle a froid"],"e":"Le texte le dit : « pour se donner du courage ».","a":"Cherche le mot « pour »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le sentier est raide.","r":["Le sentier est raide.","Le sentier est raide"],"e":"« sentier » finit par « er » et « est » est le verbe être.","a":"Pense à « était » pour « est »."},
+{"k":"dictee","q":"Écoute et écris le mot.","d":"un refuge","r":["un refuge","refuge"],"e":"Le son final « uge » s’écrit u, g, e.","a":"g devant e fait [j]."}
+],
+[
+{"k":"qcm","q":"Qui accompagne Noé ?","r":"Sa maman","f":["Son papa","Sa maîtresse"],"e":"Le texte dit « Noé et sa maman ».","a":"Relis la première phrase.","v":"📚","t":"Ce mercredi, Noé et sa maman vont à la bibliothèque. Noé choisit un album sur les baleines. Il le range dans son sac bleu et rentre en souriant."},
+{"k":"vf","q":"Noé choisit un livre sur les baleines.","r":true,"e":"Il choisit un album sur les baleines.","a":"Cherche le passage où Noé choisit.","v":"🐋","t":"Ce mercredi, Noé et sa maman vont à la bibliothèque. Noé choisit un album sur les baleines. Il le range dans son sac bleu et rentre en souriant."},
+{"k":"txt","q":"De quelle couleur est le sac de Noé ?","r":["bleu","bleue"],"e":"Le texte parle de « son sac bleu ».","a":"Relis la dernière phrase.","t":"Ce mercredi, Noé et sa maman vont à la bibliothèque. Noé choisit un album sur les baleines. Il le range dans son sac bleu et rentre en souriant."},
+{"k":"qcm","q":"Comment Noé se sent-il en rentrant ?","r":"Content","f":["Fâché","Effrayé"],"e":"Il rentre en souriant : c’est un signe de joie.","a":"Regarde ce que fait son visage.","t":"Ce mercredi, Noé et sa maman vont à la bibliothèque. Noé choisit un album sur les baleines. Il le range dans son sac bleu et rentre en souriant."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Noé choisit un album.","r":["Noé choisit un album.","Noé choisit un album"],"e":"La phrase commence par une majuscule et finit par un point.","a":"Écoute toute la phrase, puis écris mot après mot."},
+{"k":"dictee","q":"Écoute et écris le groupe de mots.","d":"un sac bleu","r":["un sac bleu"],"e":"« bleu » s’accorde avec « sac », masculin singulier.","a":"Un seul sac : pense à l’accord de la couleur."}
+],
+[
+{"k":"qcm","t":"Le hibou Arsène déteste se lever tôt. Un matin, le coq chante sous sa branche. Arsène grogne : « Toi, tu pourrais chanter la nuit ! »","q":"Pourquoi Arsène est-il fâché ?","r":"Le coq le réveille","f":["Le coq vole son nid","Il pleut dans sa branche"],"v":"🦉","e":"Le coq chante sous la branche d’Arsène, qui n’aime pas se lever tôt.","a":"Qui fait du bruit, et quand ?"},
+{"k":"vf","t":"Le hibou Arsène déteste se lever tôt. Un matin, le coq chante sous sa branche. Arsène grogne : « Toi, tu pourrais chanter la nuit ! »","q":"Arsène aime se lever tôt.","r":false,"e":"Le texte dit qu’il « déteste » se lever tôt.","a":"Relis la première phrase."},
+{"k":"txt","t":"Le hibou Arsène déteste se lever tôt. Un matin, le coq chante sous sa branche. Arsène grogne : « Toi, tu pourrais chanter la nuit ! »","q":"Qui chante sous la branche ?","r":["le coq","coq","un coq"],"e":"Le coq chante sous la branche.","a":"Cherche le mot « chante »."},
+{"k":"ordre","t":"Le hibou Arsène déteste se lever tôt. Un matin, le coq chante sous sa branche. Arsène grogne : « Toi, tu pourrais chanter la nuit ! »","q":"Remets l’histoire dans l’ordre.","r":["Arsène dort","Le coq chante","Arsène grogne"],"e":"Le hibou dort, le coq le réveille, puis il se plaint.","a":"Pourquoi grogne-t-il ?"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le coq chante sous la branche.","r":["Le coq chante sous la branche.","Le coq chante sous la branche"],"v":"🐓","e":"« coq » finit par q, « branche » s’écrit avec an.","a":"Pense à la fin un peu spéciale du mot « coq »."},
+{"k":"dictee","q":"Écoute et écris le groupe de mots.","d":"sous sa branche","r":["sous sa branche"],"e":"« sa » : la branche est à lui. « branche » s’écrit avec « an ».","a":"Il y a trois mots : écoute bien le son au milieu du dernier."}
+],
+[
+{"k":"qcm","q":"Pourquoi Lulu ne peut-elle pas dormir ?","r":"Des enfants jouent sous son arbre","f":["Elle a très faim","Il pleut dans son nid"],"e":"Les jeux des enfants la dérangent.","a":"Cherche ce qui se passe près d’elle.","v":"🦉","t":"La petite chouette Lulu n’arrive pas à dormir. Il fait jour et les enfants jouent sous son arbre. Elle met ses deux ailes sur sa tête et soupire."},
+{"k":"vf","q":"L’histoire se passe en pleine nuit.","r":false,"e":"Le texte dit « Il fait jour ».","a":"Cherche à quel moment on est.","t":"La petite chouette Lulu n’arrive pas à dormir. Il fait jour et les enfants jouent sous son arbre. Elle met ses deux ailes sur sa tête et soupire."},
+{"k":"txt","q":"Que met Lulu sur sa tête ?","r":["ses ailes","ailes","les ailes","ses deux ailes","ses 2 ailes"],"e":"Elle se cache la tête avec ses deux ailes.","a":"Relis la dernière phrase.","t":"La petite chouette Lulu n’arrive pas à dormir. Il fait jour et les enfants jouent sous son arbre. Elle met ses deux ailes sur sa tête et soupire."},
+{"k":"ordre","q":"Remets les mots de l’histoire dans l’ordre.","r":["La chouette","n’arrive","pas","à dormir."],"e":"C’est le début de l’histoire : Lulu n’arrive pas à dormir.","a":"La négation entoure le verbe.","t":"La petite chouette Lulu n’arrive pas à dormir. Il fait jour et les enfants jouent sous son arbre. Elle met ses deux ailes sur sa tête et soupire."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Il fait jour.","r":["Il fait jour.","Il fait jour"],"e":"« fait » s’écrit avec ai et un t muet.","a":"Pense au verbe « faire » avec « il »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les enfants jouent.","r":["Les enfants jouent.","Les enfants jouent"],"e":"Le sujet est pluriel : « jouent » prend ent.","a":"Ils sont plusieurs : pense à la fin du verbe."}
+],
+[
+{"k":"qcm","t":"Pour le gâteau, Sofia mélange trois œufs, de la farine et du sucre. Elle ajoute des pommes. Mais elle a oublié d’allumer le four !","q":"Qu’a oublié Sofia ?","r":"D’allumer le four","f":["De mettre du sucre","De casser les œufs"],"v":"🍰","e":"La dernière phrase le dit : « elle a oublié d’allumer le four ».","a":"Lis la dernière phrase."},
+{"k":"tri","t":"Pour le gâteau, Sofia mélange trois œufs, de la farine et du sucre. Elle ajoute des pommes. Mais elle a oublié d’allumer le four !","q":"Dans la recette ou pas ?","r":{"Dans la recette":["les œufs","les pommes"],"Pas dans la recette":["le sel","le chocolat"]},"e":"La liste du texte : œufs, farine, sucre, pommes.","a":"Relis les ingrédients."},
+{"k":"txt","t":"Pour le gâteau, Sofia mélange trois œufs, de la farine et du sucre. Elle ajoute des pommes. Mais elle a oublié d’allumer le four !","q":"Combien d’œufs utilise Sofia ?","r":["trois","3"],"e":"Le texte dit : « trois œufs ».","a":"Cherche un nombre."},
+{"k":"vf","t":"Pour le gâteau, Sofia mélange trois œufs, de la farine et du sucre. Elle ajoute des pommes. Mais elle a oublié d’allumer le four !","q":"Sans four chaud, le gâteau ne pourra pas cuire.","r":true,"e":"Un four éteint ne chauffe pas : le gâteau reste cru.","a":"À quoi sert un four ?"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Sofia casse trois œufs.","r":["Sofia casse trois œufs.","Sofia casse trois œufs","Sofia casse trois oeufs.","Sofia casse trois oeufs"],"v":"🥚","e":"« trois » finit par un s muet et « œufs » prend un s.","a":"Pense au pluriel."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Elle ajoute des pommes.","r":["Elle ajoute des pommes.","Elle ajoute des pommes"],"v":"🍎","e":"« pommes » a deux m et un s au pluriel.","a":"« des » annonce le pluriel."}
+],
+[
+{"k":"qcm","q":"Que plantent Papi et Lison ?","r":"Un pommier","f":["Un rosier","Des radis"],"e":"Ils plantent un pommier au fond du jardin.","a":"Relis la première phrase.","v":"🌳","t":"Samedi, Papi et Lison plantent un pommier au fond du jardin. Papi creuse un trou avec sa pelle. Lison apporte l’arrosoir. Il faudra attendre quelques années avant de goûter les pommes."},
+{"k":"qcm","q":"Qui apporte l’arrosoir ?","r":"Lison","e":"Le texte dit que Lison apporte l’arrosoir, pendant que Papi creuse.","a":"Cherche la phrase qui parle de l’eau à verser.","t":"Samedi, Papi et Lison plantent un pommier au fond du jardin. Papi creuse un trou avec sa pelle. Lison apporte l’arrosoir. Il faudra attendre quelques années avant de goûter les pommes.","f":["Papi","Maman"]},
+{"k":"vf","q":"Ils pourront croquer des pommes dès dimanche.","r":false,"e":"Il faudra attendre quelques années.","a":"Relis la dernière phrase.","v":"🍎","t":"Samedi, Papi et Lison plantent un pommier au fond du jardin. Papi creuse un trou avec sa pelle. Lison apporte l’arrosoir. Il faudra attendre quelques années avant de goûter les pommes."},
+{"k":"txt","q":"Avec quel outil Papi creuse-t-il ?","r":["la pelle","pelle","une pelle","sa pelle"],"e":"Papi creuse un trou avec sa pelle.","a":"Cherche la phrase qui parle du trou.","t":"Samedi, Papi et Lison plantent un pommier au fond du jardin. Papi creuse un trou avec sa pelle. Lison apporte l’arrosoir. Il faudra attendre quelques années avant de goûter les pommes."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Papi creuse un trou.","r":["Papi creuse un trou.","Papi creuse un trou"],"e":"« trou » est au singulier : pas de s.","a":"Il n’y en a qu’un seul."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Lison apporte l’arrosoir.","r":["Lison apporte l’arrosoir.","Lison apporte l’arrosoir"],"e":"On écrit « l’arrosoir » avec une apostrophe et deux r.","a":"Écoute bien le dernier mot et son article."}
+],
+[
+{"k":"qcm","t":"Dans la forêt, Basile trouve des traces dans la neige. Elles sont petites, avec deux longues pattes derrière. Il sourit : un lapin est passé par là.","q":"Qui a laissé les traces ?","r":"Un lapin","f":["Un ours","Un aigle"],"v":"🐇","e":"Basile pense à un lapin, grâce aux traces aux grandes pattes arrière.","a":"Lis la dernière phrase."},
+{"k":"vf","t":"Dans la forêt, Basile trouve des traces dans la neige. Elles sont petites, avec deux longues pattes derrière. Il sourit : un lapin est passé par là.","q":"Basile voit le lapin.","r":false,"e":"Il voit seulement ses traces.","a":"Que trouve-t-il exactement ?"},
+{"k":"qcm","t":"Dans la forêt, Basile trouve des traces dans la neige. Elles sont petites, avec deux longues pattes derrière. Il sourit : un lapin est passé par là.","q":"En quelle saison est-on sûrement ?","r":"En hiver","f":["En été","Au mois d’août"],"v":"❄️","e":"Il y a de la neige : c’est très probablement l’hiver.","a":"Quand tombe la neige ?"},
+{"k":"txt","t":"Dans la forêt, Basile trouve des traces dans la neige. Elles sont petites, avec deux longues pattes derrière. Il sourit : un lapin est passé par là.","q":"Dans quoi les traces sont-elles ?","r":["la neige","neige","dans la neige"],"e":"Le texte dit : « des traces dans la neige ».","a":"Cherche le mot « traces »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les traces sont dans la neige.","r":["Les traces sont dans la neige.","Les traces sont dans la neige"],"e":"« sont » = étaient ; « traces » prend un s.","a":"Vérifie le pluriel et « sont »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Un lapin a sauté.","r":["Un lapin a sauté.","Un lapin a sauté"],"v":"🐇","e":"« a » est le verbe avoir, « sauté » finit par é.","a":"« a » peut devenir « avait »."}
+],
+[
+{"k":"qcm","q":"Quel temps fait-il sûrement ?","r":"Il pleut ou il vient de pleuvoir","f":["Il y a un grand soleil sec","Il y a une tempête de sable"],"e":"Le parapluie et les flaques montrent qu’il a plu.","a":"Assemble deux indices du texte.","v":"☔","t":"En sortant de la maison, Yanis ouvre son parapluie rouge. De grosses flaques couvrent le trottoir. Il enfile sa capuche et saute par-dessus l’eau pour ne pas mouiller ses baskets neuves."},
+{"k":"qcm","q":"Pourquoi Yanis saute-t-il par-dessus l’eau ?","r":"Pour garder ses baskets au sec","f":["Pour arriver le premier","Pour s’entraîner au sport"],"e":"Il ne veut pas mouiller ses baskets neuves.","a":"Cherche le mot « pour » dans le texte.","t":"En sortant de la maison, Yanis ouvre son parapluie rouge. De grosses flaques couvrent le trottoir. Il enfile sa capuche et saute par-dessus l’eau pour ne pas mouiller ses baskets neuves."},
+{"k":"txt","q":"De quelle couleur est le parapluie ?","r":["rouge"],"e":"Le texte parle d’un parapluie rouge.","a":"Relis la première phrase.","t":"En sortant de la maison, Yanis ouvre son parapluie rouge. De grosses flaques couvrent le trottoir. Il enfile sa capuche et saute par-dessus l’eau pour ne pas mouiller ses baskets neuves."},
+{"k":"vf","q":"Les baskets de Yanis sont vieilles.","r":false,"e":"Le texte dit « ses baskets neuves ».","a":"Cherche l’adjectif placé après « baskets ».","v":"👟","t":"En sortant de la maison, Yanis ouvre son parapluie rouge. De grosses flaques couvrent le trottoir. Il enfile sa capuche et saute par-dessus l’eau pour ne pas mouiller ses baskets neuves."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"De grosses flaques couvrent le trottoir.","r":["De grosses flaques couvrent le trottoir.","De grosses flaques couvrent le trottoir"],"e":"« grosses flaques » est pluriel et le verbe prend ent.","a":"Plusieurs flaques : pense aux lettres muettes."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Il ouvre son parapluie.","r":["Il ouvre son parapluie.","Il ouvre son parapluie"],"e":"« son » veut dire le sien ; « ouvre » s’écrit avec un e à la fin.","a":"Vérifie le petit mot qui dit à qui est l’objet."}
+],
+[
+{"k":"qcm","t":"Toute la semaine, Rose arrose ses graines. Rien ne pousse. Elle boude. Le huitième jour, deux petites feuilles vertes percent la terre. Rose danse de joie.","q":"Quel sentiment éprouve Rose à la fin ?","r":"La joie","f":["La colère","La peur"],"v":"🌱","e":"Elle danse de joie quand les feuilles sortent.","a":"Que fait-elle à la fin ?"},
+{"k":"qcm","t":"Toute la semaine, Rose arrose ses graines. Rien ne pousse. Elle boude. Le huitième jour, deux petites feuilles vertes percent la terre. Rose danse de joie.","q":"Que veut dire « Elle boude » ici ?","r":"Elle est contrariée","f":["Elle est très heureuse","Elle dort"],"e":"Rien ne pousse : Rose est fâchée et le montre.","a":"Que ressent-on quand on attend en vain ?"},
+{"k":"ordre","t":"Toute la semaine, Rose arrose ses graines. Rien ne pousse. Elle boude. Le huitième jour, deux petites feuilles vertes percent la terre. Rose danse de joie.","q":"Remets dans l’ordre.","r":["Rose arrose","Rose boude","Les feuilles sortent","Rose danse"],"e":"Arroser, attendre et bouder, voir les feuilles, puis danser.","a":"Suis le texte phrase par phrase."},
+{"k":"vf","t":"Toute la semaine, Rose arrose ses graines. Rien ne pousse. Elle boude. Le huitième jour, deux petites feuilles vertes percent la terre. Rose danse de joie.","q":"Les graines ont germé le premier jour.","r":false,"e":"Les feuilles percent la terre seulement le huitième jour.","a":"Cherche un jour précis."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Elle arrose ses graines.","r":["Elle arrose ses graines.","Elle arrose ses graines"],"v":"🚿","e":"« ses » : les siennes, et « arrose » prend deux r.","a":"Ce sont ses graines à elle."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Deux petites feuilles poussent.","r":["Deux petites feuilles poussent.","Deux petites feuilles poussent"],"v":"🍃","e":"Tout est au pluriel : petites, feuilles, poussent.","a":"« Deux » annonce le pluriel partout."}
+],
+[
+{"k":"qcm","q":"Où était la balle ?","r":"Dans la botte de Maya","f":["Sous le lit","Derrière le canapé"],"e":"Maya sort la balle de sa botte.","a":"Il y a plusieurs endroits fouillés : lequel est le bon ?","v":"🎾","t":"Depuis trois jours, le chien Filou cherche sa balle. Il regarde sous le lit et derrière le canapé. Soudain, Maya sort la balle de sa botte. Filou remue la queue et aboie joyeusement."},
+{"k":"ordre","q":"Remets dans l’ordre.","r":["Filou cherche","Maya trouve","Filou aboie"],"e":"D’abord la recherche, puis la balle sortie de la botte, enfin la joie.","a":"Suis le texte phrase par phrase.","t":"Depuis trois jours, le chien Filou cherche sa balle. Il regarde sous le lit et derrière le canapé. Soudain, Maya sort la balle de sa botte. Filou remue la queue et aboie joyeusement."},
+{"k":"qcm","q":"Que montre « Filou remue la queue » ?","r":"Il est heureux","f":["Il est malade","Il a sommeil"],"e":"Un chien qui remue la queue et aboie joyeusement est content.","a":"Regarde le dernier mot du texte.","v":"🐶","t":"Depuis trois jours, le chien Filou cherche sa balle. Il regarde sous le lit et derrière le canapé. Soudain, Maya sort la balle de sa botte. Filou remue la queue et aboie joyeusement."},
+{"k":"vf","q":"Filou cherche sa balle depuis plusieurs jours.","r":true,"e":"Le texte dit « Depuis trois jours ».","a":"Relis le début.","t":"Depuis trois jours, le chien Filou cherche sa balle. Il regarde sous le lit et derrière le canapé. Soudain, Maya sort la balle de sa botte. Filou remue la queue et aboie joyeusement."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Le chien cherche sa balle.","r":["Le chien cherche sa balle.","Le chien cherche sa balle"],"e":"« sa balle » : la sienne ; « cherche » est au singulier.","a":"Un seul chien : pense à l’accord du verbe."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Maya a une botte.","r":["Maya a une botte.","Maya a une botte"],"e":"« a » est le verbe avoir ; « botte » prend deux t.","a":"Vérifie le petit mot avec « avait »."}
+],
+[
+{"k":"qcm","t":"Au village, on raconte que le vieux Marcel parle aux marmottes. En vérité, il leur siffle un air chaque matin. Elles sortent, curieuses, et l’écoutent sans bouger.","q":"Que fait Marcel pour les marmottes ?","r":"Il siffle un air","f":["Il leur lit un livre","Il leur jette des cailloux"],"v":"🎶","e":"Le texte dit : « il leur siffle un air chaque matin ».","a":"Cherche après « En vérité »."},
+{"k":"vf","t":"Au village, on raconte que le vieux Marcel parle aux marmottes. En vérité, il leur siffle un air chaque matin. Elles sortent, curieuses, et l’écoutent sans bouger.","q":"Les marmottes ont peur et fuient.","r":false,"e":"Elles sortent, curieuses, et écoutent sans bouger.","a":"Cherche l’adjectif qui parle d’elles."},
+{"k":"qcm","t":"Au village, on raconte que le vieux Marcel parle aux marmottes. En vérité, il leur siffle un air chaque matin. Elles sortent, curieuses, et l’écoutent sans bouger.","q":"Que remplace « leur » dans « il leur siffle » ?","r":"les marmottes","f":["les villageois","les matins"],"e":"Marcel siffle aux marmottes : « leur » = à elles.","a":"À qui siffle-t-il ?"},
+{"k":"txt","t":"Au village, on raconte que le vieux Marcel parle aux marmottes. En vérité, il leur siffle un air chaque matin. Elles sortent, curieuses, et l’écoutent sans bouger.","q":"Quel mot décrit les marmottes qui sortent ?","r":["curieuses"],"e":"Le texte dit : « Elles sortent, curieuses ».","a":"Cherche entre deux virgules."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les marmottes sont curieuses et très calmes.","r":["Les marmottes sont curieuses et très calmes.","Les marmottes sont curieuses et très calmes"],"e":"Féminin pluriel : curieuses, calmes ; « très » ne s’accorde pas.","a":"Accorde avec « les marmottes »."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Marcel a sifflé et les animaux sont venus.","r":["Marcel a sifflé et les animaux sont venus.","Marcel a sifflé et les animaux sont venus"],"e":"« a » (avait), « et », « sont » (étaient) : trois homophones.","a":"Vérifie a, et, sont."}
+],
+[
+{"k":"qcm","q":"Que comprend-on à propos de Hugo ?","r":"Il a finalement aimé le fromage","f":["Il a détesté la visite","Il a peur des chèvres"],"e":"S’il en reprend deux fois, c’est qu’il l’a trouvé bon.","a":"Compare ce qu’il disait et ce qu’il fait.","v":"🧀","t":"La classe de madame Roux visite une ferme. Les enfants voient traire les chèvres, puis goûtent le fromage. Hugo, qui disait ne pas l’aimer, en reprend deux fois. Dans le car du retour, presque tout le monde s’endort."},
+{"k":"qcm","q":"Pourquoi les enfants s’endorment-ils sûrement ?","r":"La visite les a fatigués","f":["Le car est en panne","La maîtresse le demande"],"e":"Après une journée bien remplie, on a sommeil.","a":"Le texte ne le dit pas : pense à la journée passée.","v":"🚌","t":"La classe de madame Roux visite une ferme. Les enfants voient traire les chèvres, puis goûtent le fromage. Hugo, qui disait ne pas l’aimer, en reprend deux fois. Dans le car du retour, presque tout le monde s’endort."},
+{"k":"txt","q":"Dans « en reprend deux fois », quel mot du texte « en » remplace-t-il ?","r":["fromage","le fromage","du fromage"],"e":"Hugo reprend du fromage.","a":"Cherche de quoi on parle juste avant.","t":"La classe de madame Roux visite une ferme. Les enfants voient traire les chèvres, puis goûtent le fromage. Hugo, qui disait ne pas l’aimer, en reprend deux fois. Dans le car du retour, presque tout le monde s’endort."},
+{"k":"ordre","q":"Remets la sortie dans l’ordre.","r":["Traite des chèvres","Goûter du fromage","Retour en car","Sieste"],"e":"On voit traire, on goûte, on repart, puis on dort.","a":"Repère les mots « puis » et « retour ».","t":"La classe de madame Roux visite une ferme. Les enfants voient traire les chèvres, puis goûtent le fromage. Hugo, qui disait ne pas l’aimer, en reprend deux fois. Dans le car du retour, presque tout le monde s’endort."},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Les enfants goûtent le fromage.","r":["Les enfants goûtent le fromage.","Les enfants goûtent le fromage","Les enfants goutent le fromage.","Les enfants goutent le fromage"],"e":"« goûtent » prend un accent sur le u et ent au pluriel.","a":"Pense à l’accent et au pluriel du verbe.","v":"🧀"},
+{"k":"dictee","q":"Écoute et écris la phrase.","d":"Presque tout le monde s’endort.","r":["Presque tout le monde s’endort.","Presque tout le monde s’endort"],"e":"« tout le monde » demande un verbe au singulier.","a":"Le verbe s’accorde avec « tout le monde », comme avec « il »."}
+]
+]}
+]}

@@ -1,0 +1,198 @@
+{"classe":"ce1","matiere":"geographie","sections":[
+{"id":"reperes","titre":"Se repérer","icone":"🧭","lecon":[{"titre":"Le plan","texte":"Un plan montre un lieu vu d'en haut. Des symboles indiquent ce qu'il y a.","exemple":"Sur le plan de la classe, un rectangle représente une table."},{"titre":"Les points cardinaux","texte":"Il y a 4 points cardinaux. Sur une carte, le nord est en général en haut.","exemple":"Nord, sud, est, ouest."},{"titre":"Ville et campagne","texte":"En ville, les maisons et les immeubles sont serrés. À la campagne, il y a des champs et des prés.","exemple":"La ferme se trouve souvent à la campagne."}],"niveaux":[
+[
+{"k":"qcm","q":"Où trouve-t-on le plus de champs ?","r":"à la campagne","f":["en centre-ville","dans un immeuble"],"v":"🌾","e":"Les champs ont besoin de place : on les trouve à la campagne.","a":"Où cultive-t-on le blé ?"},
+{"k":"vf","q":"En ville, il y a souvent des immeubles.","r":true,"v":"🏙️","e":"Les villes logent beaucoup de monde, souvent dans des immeubles.","a":"Pense à une grande ville."},
+{"k":"paires","q":"Relie chaque lieu à ce qu'on y fait.","r":[["boulangerie","acheter du pain"],["école","apprendre"],["pharmacie","chercher un remède"]],"e":"Chaque lieu du quartier a son utilité.","a":"Où vas-tu chaque matin de classe ?"},
+{"k":"qcm","q":"Combien y a-t-il de points cardinaux ?","r":"4","f":["2","10"],"e":"Les quatre points cardinaux sont le nord, le sud, l'est et l'ouest.","a":"Compte : nord, sud..."},
+{"k":"txt","q":"Sur une carte, quel point cardinal est en général en haut ?","r":["nord","le nord"],"e":"Par habitude, le nord est placé en haut des cartes.","a":"C'est le contraire du sud."},
+{"k":"tri","q":"Ville ou campagne ?","r":{"Ville":["immeubles","métro"],"Campagne":["ferme","prés"]},"e":"Le métro et les immeubles sont en ville. Les fermes et les prés sont à la campagne.","a":"Où vivent les vaches ?"}
+],
+[
+{"k":"qcm","q":"Sur une image, l'oiseau vole au-dessus du toit. Où est le toit ?","r":"sous l'oiseau","f":["au-dessus de l'oiseau","dans l'oiseau"],"v":"🐦","e":"Si l'oiseau est au-dessus du toit, alors le toit est en dessous de lui.","a":"Dessine la scène dans ta tête."},
+{"k":"vf","q":"À la campagne, on peut voir des tracteurs dans les champs.","r":true,"v":"🚜","e":"Les agriculteurs utilisent des tracteurs pour travailler leurs champs.","a":"Qui travaille dans les champs ?"},
+{"k":"paires","q":"Relie chaque lieu à la personne qui y travaille.","r":[["hôpital","infirmière"],["école","maître"],["ferme","agriculteur"]],"e":"Chaque lieu a ses métiers : on soigne, on enseigne ou on cultive.","a":"Qui rencontres-tu en classe ?"},
+{"k":"tri","q":"Range ce que l'on trouve dans la classe ou dans la rue.","r":{"Classe":["tableau","bureaux"],"Rue":["trottoir","lampadaire"]},"e":"Le tableau et les bureaux sont dans la classe. Le trottoir et le lampadaire sont dans la rue.","a":"Lesquels vois-tu quand tu marches dehors ?"},
+{"k":"qcm","q":"Par où les piétons doivent-ils marcher en ville ?","r":"sur le trottoir","f":["au milieu de la route","sur les rails"],"v":"🚶","e":"Le trottoir est réservé aux piétons : il les protège des voitures.","a":"Choisis l'endroit où les voitures ne roulent pas."},
+{"k":"txt","q":"Comment appelle-t-on le bâtiment où l'on va pour envoyer un colis ?","r":["poste","la poste","une poste","bureau de poste","la Poste"],"v":"📦","e":"À la poste, on envoie des lettres et des colis.","a":"Le facteur travaille pour ce service."}
+],
+[
+{"k":"qcm","q":"Quel est le contraire du nord ?","r":"le sud","f":["l'est","l'ouest"],"e":"Le nord et le sud sont opposés.","a":"Regarde en haut puis en bas de la carte."},
+{"k":"vf","q":"Un plan montre un lieu vu d'en haut.","r":true,"e":"C'est comme si un oiseau regardait le lieu depuis le ciel.","a":"Imagine ta chambre vue du plafond."},
+{"k":"paires","q":"Relie le symbole à ce qu'il peut indiquer.","r":[["✚","pharmacie"],["🅿️","parking"],["🌳","parc"]],"e":"Sur un plan, les symboles aident à reconnaître les lieux.","a":"La lettre P sert à garer une voiture."},
+{"k":"qcm","q":"Comment appelle-t-on la liste qui explique les symboles d'une carte ?","r":"la légende","f":["la recette","la dictée"],"e":"La légende dit ce que signifie chaque couleur et chaque dessin.","a":"Elle est souvent dans un coin de la carte."},
+{"k":"txt","q":"Comment appelle-t-on la personne qui dirige la commune ?","r":["maire","le maire","la maire"],"e":"Le maire, ou la maire, dirige la commune depuis la mairie.","a":"Ce mot est dans « mairie »."},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["ma chambre","ma maison","ma rue","ma ville"],"e":"La chambre est dans la maison, la maison dans la rue et la rue dans la ville.","a":"Qu'est-ce qui contient quoi ?"}
+],
+[
+{"k":"qcm","q":"Sur un plan de classe, que peut représenter un petit carré devant une table ?","r":"une chaise","f":["une montagne","un océan"],"e":"Sur un plan, des formes simples représentent les meubles.","a":"Qu'y a-t-il devant ta table ?"},
+{"k":"vf","q":"Sur un plan, deux tables dessinées côte à côte sont côte à côte dans la classe.","r":true,"e":"Un plan garde la place des objets les uns par rapport aux autres.","a":"Le plan montre-t-il les meubles à leur vraie place ?"},
+{"k":"ordre","q":"Lis l'adresse : range les éléments du plus précis au plus large.","r":["le numéro","la rue","la ville","le pays"],"e":"Le numéro désigne une maison dans une rue, qui est dans une ville d'un pays.","a":"Qu'est-ce qui est le plus petit ?"},
+{"k":"paires","q":"Relie chaque panneau ou signal à sa consigne.","r":[["feu rouge","s'arrêter"],["feu vert","passer"],["passage piéton","traverser"]],"e":"Ces signaux organisent les déplacements dans la rue.","a":"Pense à la couleur qui veut dire stop."},
+{"k":"tri","q":"Où est la boîte : dedans ou dehors ?","r":{"Dedans":["jouet rangé","livre dans le sac"],"Dehors":["ballon au jardin","vélo sur la route"]},"e":"Le jouet rangé et le livre dans le sac sont à l'intérieur de quelque chose.","a":"Est-ce enfermé dans quelque chose ?"},
+{"k":"txt","q":"Comment appelle-t-on le bâtiment où l'on prend le train ?","r":["gare","la gare","une gare"],"v":"🚆","e":"Les trains s'arrêtent à la gare pour faire monter et descendre les voyageurs.","a":"On y trouve des quais."}
+],
+[
+{"k":"qcm","q":"Où le Soleil se lève-t-il ?","r":"à l'est","f":["à l'ouest","au nord"],"v":"🌅","e":"Le Soleil se lève du côté est et se couche du côté ouest.","a":"C'est le côté opposé au coucher."},
+{"k":"vf","q":"Le Soleil se couche à l'ouest.","r":true,"v":"🌇","e":"Le soir, le Soleil descend du côté ouest.","a":"Il se lève à l'est, et se couche du côté opposé."},
+{"k":"qcm","q":"Quel objet aide à trouver le nord ?","r":"la boussole","f":["la règle","l'horloge"],"v":"🧭","e":"L'aiguille de la boussole indique le nord.","a":"Elle a une aiguille aimantée."},
+{"k":"txt","q":"Quel est le contraire de l'est ?","r":["ouest","l'ouest"],"e":"L'est et l'ouest sont opposés.","a":"C'est là que le Soleil se couche."},
+{"k":"tri","q":"Commerce ou service public ?","r":{"Commerce":["épicerie","fleuriste"],"Service public":["mairie","école publique"]},"e":"Les commerces vendent des produits. La mairie et l'école publique rendent service à tous.","a":"Où paie-t-on des achats ?"},
+{"k":"mot","q":"Touche les deux points cardinaux.","p":"La gare est au nord et le stade au sud.","r":["nord","sud"],"e":"Le nord et le sud sont des points cardinaux.","a":"Cherche les mots qui donnent une direction."}
+],
+[
+{"k":"qcm","q":"Sur une carte avec le nord en haut, la plage est tout en bas. De quel côté est-elle ?","r":"au sud","f":["au nord","à l'est"],"v":"🏖️","e":"Quand le nord est en haut de la carte, le bas correspond au sud.","a":"Quel point cardinal est à l'opposé du nord ?"},
+{"k":"vf","q":"L'aiguille d'une boussole montre toujours la direction de ta maison.","r":false,"e":"La boussole indique le nord, pas un lieu comme ta maison.","a":"Quel point cardinal montre une boussole ?"},
+{"k":"ordre","q":"En partant du nord, tourne comme les aiguilles d'une montre.","r":["nord","est","sud","ouest"],"v":"🧭","e":"En tournant vers la droite depuis le nord, on rencontre l'est, puis le sud, puis l'ouest.","a":"Sur la carte, va du haut vers la droite."},
+{"k":"mot","q":"Touche les deux mots qui désignent des commerces.","p":"La boucherie est entre la librairie et la mairie.","r":["boucherie","librairie"],"e":"La boucherie et la librairie vendent des produits. La mairie est un service public.","a":"Où peut-on acheter quelque chose ?"},
+{"k":"txt","q":"Comment appelle-t-on le carrefour rond où les voitures tournent ?","r":["rond-point","un rond-point","le rond-point","rond point","giratoire","carrefour giratoire"],"e":"Au rond-point, les voitures tournent autour du centre pour changer de rue.","a":"Son nom décrit sa forme."},
+{"k":"tri","q":"On s'y rend pour apprendre ou pour faire du sport ?","r":{"Apprendre":["bibliothèque","école"],"Sport":["gymnase","piscine"]},"e":"À la bibliothèque et à l'école, on apprend. Au gymnase et à la piscine, on bouge.","a":"Où faut-il un maillot ou des baskets ?"}
+],
+[
+{"k":"qcm","q":"Sur une carte, quel côté est à l'est quand le nord est en haut ?","r":"à droite","f":["à gauche","en bas"],"e":"Nord en haut, sud en bas, est à droite, ouest à gauche.","a":"L'est est du côté de la main droite."},
+{"k":"vf","q":"Sur un plan, les objets sont dessinés en taille réelle.","r":false,"e":"Un plan est plus petit que la réalité : on réduit tout pour que ça tienne sur la feuille.","a":"Ta classe tient-elle sur une feuille ?"},
+{"k":"qcm","q":"Comment appelle-t-on un ensemble de maisons plus petit qu'une ville, à la campagne ?","r":"un village","f":["un continent","un océan"],"e":"Un village compte moins d'habitants qu'une ville.","a":"Il a souvent une place et une église."},
+{"k":"ordre","q":"Range du moins d'habitants au plus d'habitants.","r":["hameau","village","ville"],"e":"Un hameau est un tout petit groupe de maisons, plus petit qu'un village.","a":"Le hameau est minuscule."},
+{"k":"paires","q":"Relie la direction à sa place sur la carte.","r":[["nord","en haut"],["sud","en bas"],["est","à droite"],["ouest","à gauche"]],"e":"C'est la disposition habituelle des cartes.","a":"Commence par le nord."},
+{"k":"txt","q":"Comment appelle-t-on la partie d'une ville où l'on habite, avec ses rues et ses commerces ?","r":["quartier","le quartier","un quartier"],"e":"Une ville est découpée en plusieurs quartiers.","a":"Le mot commence par « qu »."}
+],
+[
+{"k":"qcm","q":"Le nord est en haut de la carte. Tu vas vers le nord : où avance ton doigt ?","r":"vers le haut","f":["vers le bas","vers la gauche"],"e":"Le nord est placé en haut : avancer vers le nord, c'est monter sur la carte.","a":"Où est le nord sur une carte ?"},
+{"k":"vf","q":"Une ville compte en général plus d'habitants qu'un village.","r":true,"e":"Les villes rassemblent beaucoup de monde, les villages sont plus petits.","a":"Compare le nombre de maisons."},
+{"k":"txt","q":"Le nord est en haut du plan. La pharmacie est à l'ouest : de quel côté la chercher ?","r":["gauche","à gauche","la gauche"],"e":"Sur la carte, l'ouest est à gauche quand le nord est en haut.","a":"Place les quatre directions autour d'une croix."},
+{"k":"paires","q":"Relie le symbole à ce qu'il peut montrer sur un plan.","r":[["✈️","aéroport"],["⛺","camping"],["⚽","stade"]],"e":"Ces petits dessins font reconnaître les lieux d'un coup d'œil.","a":"Observe le dessin : à quoi pense-t-on ?"},
+{"k":"tri","q":"Sur une carte, bleu ou vert ? Range ce qu'on colorie souvent ainsi.","r":{"Bleu":["lac","rivière"],"Vert":["forêt","prairie"]},"e":"L'eau est souvent en bleu et la végétation en vert.","a":"Lequel est mouillé ?"},
+{"k":"qcm","q":"Que sert à montrer la rose des vents sur une carte ?","r":"les points cardinaux","f":["les heures du jour","le prix du pain"],"e":"La rose des vents est une étoile qui indique le nord, le sud, l'est et l'ouest.","a":"Elle ressemble à une étoile dont les branches montrent des directions."}
+],
+[
+{"k":"qcm","q":"Tu regardes vers le nord. De quel côté est l'est ?","r":"à ta droite","f":["à ta gauche","derrière toi"],"e":"Face au nord, l'est est à droite et l'ouest à gauche.","a":"Imagine que tu es devant une carte."},
+{"k":"vf","q":"Une zone commerciale est souvent au bord de la ville.","r":true,"e":"Les grands magasins ont besoin de place pour leurs bâtiments et parkings.","a":"Où y a-t-il de grands parkings ?"},
+{"k":"tri","q":"Élément naturel ou construit par l'homme ?","r":{"Naturel":["rivière","colline"],"Construit":["pont","route"]},"e":"Les rivières et collines sont là sans l'homme. Les ponts et routes sont construits.","a":"Qui l'a fabriqué ?"},
+{"k":"qcm","q":"Sur un plan, quelle couleur indique le plus souvent l'eau ?","r":"le bleu","f":["le rouge","le jaune"],"v":"💧","e":"Rivières, lacs et mers sont dessinés en bleu.","a":"Pense à la couleur de la mer sur une carte."},
+{"k":"txt","q":"Dans quel bâtiment travaille le maire ?","r":["mairie","la mairie"],"e":"La mairie est la maison de la commune.","a":"Le mot ressemble à « maire »."},
+{"k":"ordre","q":"Pour aller à l'école : range les étapes.","r":["je sors de chez moi","je suis la rue","je traverse au passage piéton","j'entre dans l'école"],"e":"On suit un itinéraire du départ à l'arrivée, en traversant prudemment.","a":"Où commence le trajet ?"}
+],
+[
+{"k":"qcm","q":"Tu regardes vers le sud. Que se trouve-t-il derrière toi ?","r":"le nord","f":["l'est","l'ouest"],"e":"Le nord est à l'opposé du sud : il est dans ton dos.","a":"Cherche la direction contraire."},
+{"k":"vf","q":"Face à l'est, le nord est à ta gauche.","r":true,"e":"Quand on regarde vers l'est, le nord est à gauche et le sud à droite.","a":"Fais tourner une boussole imaginaire avec toi."},
+{"k":"ordre","q":"Itinéraire de la maison à la piscine : range les indications.","r":["sors de la maison","va jusqu'à la boulangerie","tourne à la boulangerie","entre dans la piscine"],"e":"On suit les étapes du départ jusqu'à l'arrivée.","a":"On ne peut tourner à un endroit qu'après y être arrivé."},
+{"k":"mot","q":"Touche les deux mots qui disent où se placer.","p":"Le banc est devant la fontaine et derrière la statue.","r":["devant","derrière"],"e":"« Devant » et « derrière » indiquent une position.","a":"Cherche les petits mots de place."},
+{"k":"txt","q":"Comment appelle-t-on le chemin réservé aux vélos ? Une piste...","r":["cyclable","piste cyclable"],"v":"🚲","e":"La piste cyclable permet aux cyclistes de rouler à l'écart des voitures.","a":"Les voitures n'ont pas le droit d'y rouler."},
+{"k":"tri","q":"Transports en commun ou individuels ?","r":{"En commun":["bus","tramway"],"Individuel":["vélo","trottinette"]},"e":"Le bus et le tramway transportent beaucoup de personnes ensemble.","a":"Combien de personnes montent dedans ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on le chemin que l'on suit pour aller d'un lieu à un autre ?","r":"un itinéraire","f":["une légende","un paysage"],"e":"L'itinéraire est la route choisie pour aller d'un point à un autre.","a":"Le mot commence par « iti »."},
+{"k":"vf","q":"Si tu tournes le dos au nord, tu regardes vers le sud.","r":true,"e":"Le sud est à l'opposé du nord.","a":"Derrière et devant sont opposés."},
+{"k":"txt","q":"Tu marches vers l'ouest et tu fais demi-tour. Vers où vas-tu ?","r":["est","l'est","vers l'est"],"e":"Faire demi-tour, c'est aller dans la direction opposée : l'est.","a":"Cherche le contraire de l'ouest."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["plan","lieu vu d'en haut"],["légende","explique les symboles"],["boussole","montre le nord"]],"e":"Ces trois outils aident à se repérer.","a":"La boussole a une aiguille."},
+{"k":"qcm","q":"Où met-on en général la gare d'une grande ville ?","r":"là où passent les voies ferrées","f":["au milieu de la mer","en haut d'un arbre"],"e":"La gare est toujours située sur la voie ferrée.","a":"De quoi le train a-t-il besoin ?"},
+{"k":"tri","q":"Où voit-on cela le plus souvent ?","r":{"Centre-ville":["rue piétonne","hôtel de ville"],"Campagne":["tracteur au champ","étable"]},"e":"Le centre-ville réunit commerces et mairie ; la campagne a des exploitations agricoles.","a":"Où vivent les animaux de la ferme ?"}
+],
+[
+{"k":"qcm","q":"Tu marches vers le nord puis tu tournes à droite. Où vas-tu ?","r":"vers l'est","f":["vers l'ouest","vers le sud"],"e":"Face au nord, la droite correspond à l'est.","a":"Imagine que tu es sur la carte, le nez en haut."},
+{"k":"vf","q":"Si le parc est à l'est de la gare, alors la gare est à l'ouest du parc.","r":true,"e":"Quand on fait le trajet dans l'autre sens, la direction devient l'opposée.","a":"Dessine les deux lieux côte à côte."},
+{"k":"ordre","q":"Range ces lieux, du plus petit au plus grand.","r":["une maison","un quartier","une grande ville","un pays"],"e":"Un quartier a beaucoup de maisons, une grande ville plusieurs quartiers, un pays plusieurs villes.","a":"Qui contient les autres ?"},
+{"k":"paires","q":"Tu tournes le dos au soleil du matin. Relie chaque place à sa direction.","r":[["devant toi","ouest"],["derrière toi","est"],["à ta droite","nord"],["à ta gauche","sud"]],"e":"Le soleil du matin est à l'est : devant toi se trouve l'ouest, et à droite le nord.","a":"Trouve d'abord où est le soleil du matin."},
+{"k":"txt","q":"Quel dessin, sur papier ou sur une affiche, montre les lignes et les arrêts de bus ?","r":["plan","un plan","le plan","plan de bus","plan du réseau"],"e":"Le plan du réseau indique les lignes et les arrêts pour choisir son trajet.","a":"On le consulte avant de monter."},
+{"k":"qcm","q":"La poste est au sud de l'école. Où est l'école par rapport à la poste ?","r":"au nord","f":["au sud","à l'est"],"e":"Si l'une est au sud de l'autre, la seconde est au nord de la première.","a":"Fais un petit dessin avec les deux bâtiments."}
+]
+]},
+{"id":"paysages","titre":"Les paysages","icone":"🏞️","lecon":[{"titre":"Mer et montagne","texte":"Au bord de la mer, on voit des plages, des ports ou des falaises. À la montagne, on voit des sommets et des vallées.","exemple":"Un chalet est souvent à la montagne."},{"titre":"Campagne et ville","texte":"La campagne a des champs, des prés et des forêts. La ville a beaucoup de bâtiments et de rues.","exemple":"Un tramway circule en ville."}],"niveaux":[
+[
+{"k":"qcm","q":"Dans quel paysage trouve-t-on une plage ?","r":"au bord de la mer","f":["au sommet d'une montagne","dans un immeuble"],"v":"🏖️","e":"La plage est au bord de l'eau, souvent au bord de la mer.","a":"Où fait-on des châteaux de sable ?"},
+{"k":"vf","q":"À la montagne, il y a des sommets.","r":true,"v":"⛰️","e":"Le sommet est le point le plus haut d'une montagne.","a":"Pense à ce qu'on voit en hauteur."},
+{"k":"paires","q":"Relie le paysage à un élément.","r":[["mer","bateau"],["montagne","télésiège"],["ville","immeuble"]],"e":"Chaque paysage a des éléments qui aident à le reconnaître.","a":"Le télésiège monte les skieurs."},
+{"k":"tri","q":"Mer ou montagne ?","r":{"Mer":["phare","vagues"],"Montagne":["glacier","chalet"]},"e":"Le phare guide les bateaux. Le glacier se forme en haute montagne.","a":"Où y a-t-il de l'eau salée ?"},
+{"k":"qcm","q":"Comment est l'eau de la mer ?","r":"salée","f":["sucrée","gazeuse"],"e":"L'eau de mer contient du sel.","a":"Que sent-on sur ses lèvres après la baignade ?"},
+{"k":"txt","q":"Comment appelle-t-on le lieu où les bateaux s'arrêtent à l'abri ?","r":["port","le port","un port"],"v":"⚓","e":"Au port, les bateaux sont protégés des vagues.","a":"Un mot de quatre lettres."}
+],
+[
+{"k":"qcm","q":"Dans quel paysage voit-on des vagues ?","r":"la mer","f":["la forêt","la rue"],"e":"Les vagues sont des mouvements de l'eau, qu'on voit surtout en mer.","a":"Cherche un endroit avec beaucoup d'eau."},
+{"k":"vf","q":"Dans une forêt, il y a beaucoup d'arbres.","r":true,"v":"🌲","e":"Une forêt est un grand espace couvert d'arbres.","a":"Pense à une promenade sous les branches."},
+{"k":"tri","q":"Campagne ou ville ?","r":{"Campagne":["moulin","vaches au pré"],"Ville":["grands magasins","embouteillages"]},"e":"Les prés sont à la campagne. Les embouteillages se voient surtout en ville.","a":"Où y a-t-il le plus de voitures ?"},
+{"k":"paires","q":"Relie l'animal au paysage.","r":[["mouette","bord de mer"],["chamois","montagne"],["pigeon","grande ville"]],"e":"La mouette vit près des côtes, le chamois grimpe dans les rochers.","a":"Lequel saute de rocher en rocher ?"},
+{"k":"txt","q":"Comment appelle-t-on le bord de mer couvert de sable ?","r":["plage","la plage","une plage"],"v":"🏖️","e":"La plage est la partie du bord de mer couverte de sable ou de galets.","a":"On y pose sa serviette."},
+{"k":"qcm","q":"Que peut-on voir en haut d'une très haute montagne ?","r":"de la neige","f":["des palmiers","des bateaux"],"v":"⛰️","e":"En altitude il fait froid : la neige peut rester longtemps.","a":"Quel temps fait-il tout là-haut ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un creux allongé entre deux montagnes ?","r":"une vallée","f":["une plage","une île"],"e":"Une rivière coule souvent au fond de la vallée.","a":"C'est le contraire d'un sommet."},
+{"k":"vf","q":"Une île est entourée d'eau de tous les côtés.","r":true,"v":"🏝️","e":"C'est ce qui définit une île.","a":"Peut-on y aller à pied sans pont ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["sommet","le point le plus haut"],["falaise","mur de roche"],["forêt","beaucoup d'arbres"]],"e":"Une falaise tombe à pic, souvent au bord de la mer.","a":"Commence par la forêt."},
+{"k":"ordre","q":"Range du plus bas au plus haut.","r":["la mer","la colline","la haute montagne"],"e":"Une colline est plus haute que la mer mais plus basse qu'une grande montagne.","a":"La mer est tout en bas."},
+{"k":"qcm","q":"Quel animal élève-t-on souvent dans les prés ?","r":"la vache","f":["le requin","le pingouin"],"v":"🐄","e":"Les vaches broutent l'herbe des prés.","a":"Il donne du lait."},
+{"k":"txt","q":"Comment appelle-t-on une petite montagne aux pentes douces ?","r":["colline","une colline","la colline"],"e":"La colline est moins haute qu'une montagne.","a":"Le mot commence par « co »."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on une petite étendue d'eau calme à la campagne ?","r":"un étang","f":["un océan","une falaise"],"e":"Un étang est une eau calme et peu profonde.","a":"Des grenouilles aiment y vivre."},
+{"k":"vf","q":"Une rivière est une eau qui coule.","r":true,"e":"La rivière avance toujours, du haut vers le bas.","a":"L'eau d'une rivière reste-t-elle immobile ?"},
+{"k":"paires","q":"Relie le mot à sa description.","r":[["dune","colline de sable"],["cascade","chute d'eau"],["prairie","terrain plein d'herbe"]],"e":"Ces mots décrivent des éléments de paysages différents.","a":"Cherche d'abord celui où l'eau tombe."},
+{"k":"tri","q":"Dans l'eau ou sur la terre ?","r":{"Eau":["lac","ruisseau"],"Terre":["colline","rocher"]},"e":"Le lac et le ruisseau sont faits d'eau. La colline et le rocher sont du relief.","a":"Peut-on y nager ?"},
+{"k":"txt","q":"Comment appelle-t-on le grand champ de fleurs violettes et parfumées du sud ? Un champ de...","r":["lavande","lavandes"],"v":"💜","e":"La lavande pousse beaucoup dans le sud de la France.","a":"On en met dans des petits sachets pour parfumer le linge."},
+{"k":"mot","q":"Touche les deux éléments d'un paysage de mer.","p":"Le marin regarde le phare et les vagues.","r":["phare","vagues"],"e":"Le phare et les vagues appartiennent au paysage de mer.","a":"Le marin est une personne : cherche les éléments du lieu."}
+],
+[
+{"k":"qcm","q":"Pourquoi fait-il plus froid au sommet d'une haute montagne ?","r":"la température baisse avec la hauteur","f":["le sommet est sous l'eau","il n'y a jamais de jour"],"e":"Plus on monte, plus l'air est froid : la neige reste longtemps.","a":"Que voit-on souvent sur les sommets ?"},
+{"k":"vf","q":"Une plaine est une grande étendue plate.","r":true,"e":"Les plaines sont pratiques pour cultiver et construire.","a":"Pense à « plat »."},
+{"k":"tri","q":"Naturel ou fait par l'homme dans le paysage ?","r":{"Naturel":["forêt sauvage","falaise"],"Fait par l'homme":["digue","champ labouré"]},"e":"La digue protège de l'eau et le champ est travaillé par l'agriculteur.","a":"Qui l'a façonné ?"},
+{"k":"qcm","q":"Comment appelle-t-on la limite entre la terre et la mer ?","r":"le littoral","f":["le sommet","la lisière"],"e":"Le littoral, ou la côte, est le bord de mer.","a":"Ce mot commence par « lit »."},
+{"k":"paires","q":"Relie l'activité au paysage.","r":[["ski","montagne"],["voile","mer"],["moisson","campagne"]],"e":"Les paysages permettent des activités différentes.","a":"La voile a besoin d'eau et de vent."},
+{"k":"mot","q":"Touche les deux éléments d'un paysage de montagne.","p":"Le berger marche près du sommet et du glacier.","r":["sommet","glacier"],"e":"Sommet et glacier sont typiques de la haute montagne.","a":"Cherche ce qui est haut et froid."}
+],
+[
+{"k":"qcm","q":"Que garde le sapin sur ses branches en hiver ?","r":"ses aiguilles vertes","f":["des cerises mûres","de larges feuilles jaunes"],"v":"🌲","e":"Le sapin garde ses aiguilles toute l'année.","a":"Que devient le sapin quand il neige ?"},
+{"k":"vf","q":"La mer monte et descend sur certaines côtes : c'est la marée.","r":true,"e":"La marée haute recouvre la plage, la marée basse la découvre.","a":"As-tu déjà vu la mer s'éloigner ?"},
+{"k":"ordre","q":"Monte la montagne : range du bas vers le haut.","r":["la vallée","les pentes","le sommet"],"e":"La vallée est en bas, les pentes montent jusqu'au sommet.","a":"Où finit la montée ?"},
+{"k":"paires","q":"Relie l'activité à l'endroit où on la pratique.","r":[["pêche en mer","bateau"],["escalade","paroi rocheuse"],["récolte","champ"]],"e":"Le paysage permet certaines activités : pêcher, grimper, récolter.","a":"Où faut-il des cordes ?"},
+{"k":"tri","q":"Range ce que l'on voit à la montagne ou dans la plaine.","r":{"Montagne":["téléphérique","neige éternelle"],"Plaine":["grands champs plats","vue très loin"]},"e":"En montagne, le relief est élevé. En plaine, le terrain est plat et on voit loin.","a":"Où le terrain est-il plat ?"},
+{"k":"txt","q":"Comment appelle-t-on le passage entre deux sommets que les routes traversent ?","r":["col","un col","le col"],"e":"Le col est le point le plus bas pour passer d'un versant à l'autre.","a":"La route monte jusque-là puis redescend."}
+],
+[
+{"k":"qcm","q":"Dans quel paysage les gratte-ciel sont-ils ?","r":"une grande ville","f":["une forêt","un pré"],"e":"Les gratte-ciel sont de très hauts immeubles construits en ville.","a":"Ce sont de très grands bâtiments."},
+{"k":"vf","q":"Au premier plan d'une photo, on voit ce qui est le plus près.","r":true,"e":"Le premier plan est proche, l'arrière-plan est au loin.","a":"« Premier » : ce qu'on voit d'abord, tout près."},
+{"k":"txt","q":"Comment appelle-t-on la partie d'une photo qui est la plus éloignée ? L'arrière-...","r":["plan","arrière-plan"],"e":"L'arrière-plan montre ce qui est loin derrière.","a":"On dit aussi « premier ... »."},
+{"k":"ordre","q":"Lis une photo de près vers loin.","r":["premier plan","deuxième plan","arrière-plan"],"e":"On décrit un paysage en allant du plus proche au plus lointain.","a":"L'arrière est le plus loin."},
+{"k":"qcm","q":"Quel est le rôle d'un phare ?","r":"guider les bateaux","f":["faire pousser le blé","déblayer la neige"],"e":"La lumière du phare signale la côte aux marins.","a":"Il éclaire la mer la nuit."},
+{"k":"tri","q":"Range chaque élément dans son paysage.","r":{"Ville":["carrefour","tramway"],"Campagne":["haie","troupeau"]},"e":"Les haies bordent les champs ; le tramway circule en ville.","a":"Où roule le tramway ?"}
+],
+[
+{"k":"qcm","q":"Que protège une digue ?","r":"la terre contre l'eau","f":["la mer contre le sable","les nuages contre le vent"],"e":"La digue est un mur de terre ou de pierre qui retient l'eau.","a":"Pense à ce qui peut déborder."},
+{"k":"vf","q":"Une forêt peut être plantée par les hommes.","r":true,"e":"Certaines forêts ont été plantées, avec des arbres bien alignés.","a":"Les arbres peuvent-ils être semés ou plantés ?"},
+{"k":"txt","q":"Comment appelle-t-on le bord d'une forêt ?","r":["lisière","la lisière","une lisière"],"e":"La lisière est l'endroit où la forêt s'arrête.","a":"On y entre par là, à la limite des champs."},
+{"k":"tri","q":"Qu'a-t-on construit pour circuler ou pour se loger ?","r":{"Circuler":["autoroute","voie ferrée"],"Se loger":["maison","immeuble"]},"e":"Les routes et les rails servent à se déplacer ; les maisons et immeubles à habiter.","a":"Où dort-on ?"},
+{"k":"paires","q":"Relie le paysage à une description de photo.","r":[["ville","rues et tours"],["campagne","champs et fermes"],["montagne","pics et neige"],["mer","sable et voiliers"]],"e":"Les éléments visibles permettent de nommer un paysage.","a":"Cherche les éléments les plus évidents en premier."},
+{"k":"qcm","q":"Comment appelle-t-on un espace sans arbres au milieu d'une forêt ?","r":"une clairière","f":["une falaise","une vague"],"e":"La clairière est une ouverture dans la forêt où la lumière entre.","a":"Dans ce trou de verdure, la lumière du Soleil arrive jusqu'au sol."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un paysage où l'on cultive la vigne ?","r":"un vignoble","f":["un verger","une rizière"],"v":"🍇","e":"La vigne donne le raisin : les champs de vigne forment un vignoble.","a":"Le mot ressemble à « vigne »."},
+{"k":"paires","q":"Relie le lieu à ce qu'on y cultive.","r":[["verger","des fruits"],["potager","des légumes"],["vignoble","du raisin"],["rizière","du riz"]],"e":"Le nom du lieu indique souvent sa culture.","a":"Un verger a des arbres fruitiers."},
+{"k":"vf","q":"Un paysage peut changer selon les saisons.","r":true,"e":"Les feuilles, la neige ou les cultures changent au fil de l'année.","a":"Compare un arbre en hiver et en été."},
+{"k":"qcm","q":"Que construit-on pour franchir une rivière ?","r":"un pont","f":["un phare","un chalet"],"v":"🌉","e":"Le pont permet de passer d'une rive à l'autre.","a":"On roule dessus au-dessus de l'eau."},
+{"k":"txt","q":"Comment appelle-t-on chacun des deux bords d'une rivière ?","r":["rive","la rive","une rive","berge"],"e":"Une rivière a une rive gauche et une rive droite.","a":"Un mot de quatre ou cinq lettres."},
+{"k":"tri","q":"Paysage de montagne en été ou en hiver ?","r":{"Été":["pâturages verts","fleurs"],"Hiver":["pistes de ski","neige épaisse"]},"e":"La même montagne change d'aspect au fil des saisons.","a":"Quand fait-il froid ?"}
+],
+[
+{"k":"qcm","q":"Sur une photo, le village est devant et la montagne au fond. Qu'y a-t-il au premier plan ?","r":"le village","f":["la montagne","le ciel"],"v":"📷","e":"Le premier plan montre ce qui est le plus près : ici, le village.","a":"Qu'est-ce qui est le plus près de la personne qui prend la photo ?"},
+{"k":"vf","q":"Un champ de blé a la même couleur au printemps et en été.","r":false,"e":"Au printemps le blé est vert, en été il devient doré avant la moisson.","a":"Pense à la couleur d'un épi mûr."},
+{"k":"ordre","q":"Range l'année d'un champ de blé.","r":["on laboure","on sème","le blé pousse","on moissonne"],"e":"L'agriculteur prépare la terre, sème, attend que le blé grandisse, puis récolte.","a":"Peut-on récolter avant de semer ?"},
+{"k":"mot","q":"Touche les deux éléments fabriqués par les hommes.","p":"Au loin, on voit un barrage, une colline et une éolienne.","r":["barrage","éolienne"],"e":"Le barrage et l'éolienne sont construits. La colline est naturelle.","a":"Lesquels n'existeraient pas sans les hommes ?"},
+{"k":"txt","q":"Comment appelle-t-on la grande machine à trois pales qui produit de l'électricité ?","r":["éolienne","une éolienne","l'éolienne"],"v":"🌬️","e":"Le vent fait tourner les pales, ce qui produit de l'électricité.","a":"C'est le vent qui la fait tourner."},
+{"k":"tri","q":"Un même paysage : ce qui change ou ce qui reste en une année ?","r":{"Change vite":["couleur des feuilles","neige au sol"],"Reste":["falaise","montagne"]},"e":"Les saisons changent les feuilles et la neige, pas la forme des montagnes.","a":"Est-ce différent d'un mois à l'autre ?"}
+],
+[
+{"k":"qcm","q":"Une station balnéaire se trouve...","r":"au bord de la mer","f":["en haute montagne","au milieu d'un désert de glace"],"e":"« Balnéaire » évoque les bains de mer.","a":"On s'y baigne."},
+{"k":"vf","q":"Les hommes peuvent transformer les paysages.","r":true,"e":"En construisant des routes, des barrages ou en cultivant, ils les modifient.","a":"Pense aux routes et aux villes."},
+{"k":"qcm","q":"Comment appelle-t-on l'endroit où une rivière commence ?","r":"la source","f":["l'embouchure","le sommet"],"e":"La source est le début d'un cours d'eau ; l'embouchure en est la fin.","a":"L'eau y sort de terre."},
+{"k":"ordre","q":"Range le trajet de l'eau, de la montagne à la mer.","r":["la source","le ruisseau","le fleuve","la mer"],"e":"L'eau naît à la source, forme un ruisseau, grossit, puis un fleuve la mène à la mer.","a":"L'eau descend et grossit."},
+{"k":"paires","q":"Relie le mot à ce qu'il désigne.","r":[["lac","eau entourée de terre"],["île","terre entourée d'eau"],["presqu'île","terre presque entourée"]],"e":"Le lac et l'île sont comme deux contraires.","a":"« Presque » veut dire pas tout à fait."},
+{"k":"txt","q":"Quel grand ouvrage retient l'eau d'une rivière et forme un lac ?","r":["barrage","un barrage","le barrage"],"e":"Le barrage retient l'eau, souvent pour produire de l'électricité.","a":"Il « barre » la rivière."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on l'endroit où un fleuve se jette dans la mer ?","r":"l'embouchure","f":["la source","la clairière"],"e":"L'embouchure est la fin du fleuve, là où son eau rejoint la mer.","a":"C'est le contraire du début du cours d'eau."},
+{"k":"vf","q":"Un cap est une pointe de terre qui avance dans la mer.","r":true,"e":"Le cap s'avance dans la mer ; une baie, au contraire, creuse la côte.","a":"Imagine la forme de la côte vue d'en haut."},
+{"k":"paires","q":"Relie chaque mot à sa description.","r":[["baie","mer qui entre"],["cap","terre qui avance"],["versant","pente de montagne"],["rive","bord de rivière"]],"e":"Ces mots précis aident à décrire un paysage.","a":"La baie et le cap sont comme deux contraires."},
+{"k":"tri","q":"Lié à la mer ou à la montagne ?","r":{"Mer":["marée","parasols sur le sable","port de pêche"],"Montagne":["versant","col","alpage"]},"e":"L'alpage est un pré en altitude. Le port de pêche est au bord de l'eau.","a":"Pense à la hauteur et à l'eau salée."},
+{"k":"txt","q":"Comment appelle-t-on le lieu où les vaches broutent l'été en haute montagne ?","r":["alpage","un alpage","l'alpage","alpages"],"e":"L'été, les troupeaux montent à l'alpage manger l'herbe fraîche.","a":"C'est un pré situé très en hauteur."},
+{"k":"qcm","q":"Pourquoi construit-on souvent des ports dans des baies ?","r":"les bateaux y sont abrités","f":["l'eau y est sucrée","il n'y a jamais d'eau"],"e":"Dans une baie, les vagues sont moins fortes : les bateaux sont à l'abri.","a":"De quoi les bateaux ont-ils besoin pour ne pas être secoués ?"}
+]
+]}
+]}

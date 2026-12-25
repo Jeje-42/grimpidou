@@ -1,0 +1,394 @@
+{"classe":"cm1","matiere":"sciences","sections":[
+{"id":"matiere","titre":"La matière","icone":"⚗️","lecon":[{"titre":"Changer d'état","texte":"La matière peut être solide, liquide ou gazeuse. Fusion, solidification, vaporisation et condensation sont les changements d'état.","exemple":"La glace qui fond : c'est une fusion."},{"titre":"Mélanges","texte":"Quand un solide se dissout dans un liquide, on obtient une solution. La matière dissoute est toujours là.","exemple":"Eau salée : le sel est le soluté, l'eau le solvant."},{"titre":"La masse","texte":"La masse se mesure avec une balance, en grammes ou en kilogrammes. Elle se conserve lors d'un mélange.","exemple":"10 g de sel + 100 g d'eau = 110 g."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel est l'état de la vapeur d'eau ?","r":"gazeux","f":["solide","liquide"],"e":"La vapeur d'eau est l'eau à l'état de gaz.","a":"Elle se disperse dans l'air.","v":"💨"},
+{"k":"vf","q":"La glace est de l'eau à l'état solide.","r":true,"e":"Glace, neige et givre sont de l'eau solide.","a":"Qu'obtient-on en la faisant fondre ?","v":"🧊"},
+{"k":"paires","q":"Relie le changement à son nom.","r":[["solide vers liquide","fusion"],["liquide vers solide","solidification"],["liquide vers gaz","vaporisation"]],"e":"La fusion fait fondre, la solidification fait durcir, la vaporisation fait devenir gaz.","a":"Fusion vient de fondre."},
+{"k":"qcm","q":"Avec quel appareil mesure-t-on une masse ?","r":"une balance","f":["un thermomètre","un chronomètre"],"e":"La balance mesure la masse en grammes ou en kilogrammes.","a":"On y pose l'objet.","v":"⚖️"},
+{"k":"vf","q":"Un kilogramme vaut 1 000 grammes.","r":true,"e":"Kilo veut dire mille : 1 kg = 1 000 g.","a":"Que signifie « kilo » ?"},
+{"k":"txt","q":"À combien de degrés Celsius l'eau pure gèle-t-elle ?","r":["0","zéro","0 °C","0°C","0 degré","0 degrés"],"e":"L'eau pure se solidifie à 0 °C.","a":"C'est la base de l'échelle Celsius."}
+],
+[
+{"k":"qcm","q":"À quel état est le jus d'orange dans ton verre ?","r":"liquide","f":["solide","gazeux"],"e":"Le jus coule et prend la forme du verre : c'est un liquide.","a":"Essaie de l'imaginer quand tu le verses.","v":"🧃"},
+{"k":"vf","q":"Le sable coule comme un liquide, mais chacun de ses grains est un solide.","r":true,"e":"Chaque grain garde sa propre forme : le sable est fait de petits solides.","a":"Observe un seul grain : change-t-il de forme ?","v":"⏳"},
+{"k":"tri","q":"Solide ou liquide ?","r":{"Solide":["une cuillère","une pierre"],"Liquide":["le lait","le vinaigre"]},"e":"Un liquide coule ; un solide garde sa forme.","a":"Peut-on le verser comme de l'eau ?"},
+{"k":"qcm","q":"Que devient un carré de chocolat laissé au soleil ?","r":"il fond","f":["il gèle","il reste très dur"],"e":"La chaleur fait passer le chocolat de solide à liquide : c'est la fusion.","a":"Pense à tes doigts un jour d'été.","v":"🍫☀️"},
+{"k":"txt","q":"Au congélateur, l'eau liquide se transforme en...","r":["glace","de la glace","la glace","glaçon","glaçons"],"e":"Le grand froid fait passer l'eau à l'état solide : c'est de la glace.","a":"Que trouves-tu dans le bac le lendemain ?","v":"🥶"},
+{"k":"vf","q":"Le sucre qu'on mélange dans l'eau finit par s'y dissoudre.","r":true,"e":"Le sucre se dissout : on ne le voit plus, mais l'eau a un goût sucré.","a":"Pense à un verre de limonade maison."}
+],
+[
+{"k":"tri","q":"Solution ou mélange qu'on voit en parties ?","r":{"Solution":["eau et sucre","eau et sel"],"Parties visibles":["eau et sable","eau et huile"]},"e":"Dans une solution, le corps dissous ne se distingue plus.","a":"Verrais-tu des grains ou deux couches ?"},
+{"k":"qcm","q":"Dans de l'eau salée, comment appelle-t-on le sel ?","r":"le soluté","f":["le solvant","le filtre"],"e":"Le soluté est ce qui se dissout ; le solvant est le liquide qui dissout.","a":"L'un dissout, l'autre est dissous. Que fait le sel ?"},
+{"k":"vf","q":"Quand le sel est dissous, il a disparu.","r":false,"e":"Le sel est toujours présent : on peut le retrouver par évaporation.","a":"Goûte en pensée l'eau salée."},
+{"k":"ordre","q":"Trie du plus petit au plus grand.","r":["5 g","500 g","1 kg","2 kg"],"e":"1 kg vaut 1 000 g, donc plus que 500 g.","a":"Convertis tout en grammes."},
+{"k":"qcm","q":"On dissout 20 g de sucre dans 200 g d'eau. Masse totale ?","r":"220 g","f":["200 g","180 g"],"e":"La masse se conserve : 200 + 20 = 220 g.","a":"Le sucre pèse toujours."},
+{"k":"txt","q":"Le passage d'un liquide à un solide est la...","r":["solidification","la solidification"],"e":"L'eau qui gèle se solidifie.","a":"Le mot contient « solide »."}
+],
+[
+{"k":"qcm","q":"Un liquide au repos dans un verre a une surface...","r":"plate et horizontale","f":["penchée comme le verre","en forme de pointe"],"e":"Même si tu penches le verre, la surface d'un liquide au repos reste horizontale.","a":"Observe l'eau d'un verre posé ou incliné.","v":"🥛"},
+{"k":"vf","q":"Un liquide prend la forme du récipient qui le contient.","r":true,"e":"Versé dans une bouteille ou un bol, le liquide épouse la forme du récipient.","a":"Verse de l'eau dans deux récipients différents."},
+{"k":"paires","q":"Relie le mélange à ce qu'on observe.","r":[["eau et gravier","cailloux au fond"],["eau et huile","deux couches"],["eau et sel","un seul liquide"]],"e":"Certains mélanges gardent des parties visibles, d'autres paraissent uniformes.","a":"Lequel des trois se dissout ?"},
+{"k":"txt","q":"On pose 2 objets de 30 g chacun sur la balance. Combien de grammes affiche-t-elle ?","r":["60","60 g","60 grammes","soixante"],"e":"Les masses s'ajoutent : 30 + 30 = 60 g.","a":"Additionne les deux masses.","v":"⚖️"},
+{"k":"tri","q":"Lesquels se dissolvent dans l'eau ?","r":{"Se dissout":["le sucre en poudre","le sel fin"],"Ne se dissout pas":["une bille","un clou"]},"e":"Le sucre et le sel se dissolvent ; la bille et le clou restent entiers.","a":"Que retrouverais-tu intact au fond ?"},
+{"k":"mot","q":"Touche le mot qui nomme le liquide.","p":"Lina verse du sable dans de l'eau.","r":["eau"],"e":"L'eau est le liquide ; le sable est un solide en petits grains.","a":"Lequel peut couler en gouttes ?"}
+],
+[
+{"k":"qcm","q":"Comment retrouver le sel d'une eau salée ?","r":"par évaporation","f":["par filtration","avec un aimant"],"e":"Le sel dissous traverse le filtre. Il faut faire évaporer l'eau.","a":"Que laisse l'eau de mer au soleil ?"},
+{"k":"vf","q":"La filtration retient le sel dissous.","r":false,"e":"Le filtre arrête les grains, pas le sel dissous.","a":"Le sel dissous est-il encore visible ?"},
+{"k":"tri","q":"Quelle technique ?","r":{"Filtration":["eau et sable","eau et marc de café"],"Évaporation":["eau et sel","eau et sucre"]},"e":"On filtre les grains non dissous ; on évapore pour récupérer un corps dissous.","a":"Est-il dissous ou non ?"},
+{"k":"paires","q":"Relie le changement à l'exemple.","r":[["fusion","le beurre fond"],["solidification","l'eau gèle"],["condensation","buée sur la vitre"],["vaporisation","le linge sèche"]],"e":"Ces exemples sont des changements d'état de la vie courante.","a":"La buée est faite de gouttelettes."},
+{"k":"qcm","q":"Une bouteille pèse 300 g vide et 800 g pleine d'eau. Masse de l'eau ?","r":"500 g","f":["300 g","1 100 g"],"e":"Masse de l'eau = masse pleine moins masse vide : 800 - 300 = 500 g.","a":"Fais une soustraction."},
+{"k":"txt","q":"Le gaz qui devient liquide : c'est la...","r":["condensation","liquéfaction","la condensation","la liquéfaction"],"e":"La condensation donne la buée et les nuages.","a":"Le mot commence par « con »."}
+],
+[
+{"k":"qcm","q":"Au niveau de la mer, l'eau pure bout à environ...","r":"100 °C","f":["50 °C","20 °C"],"e":"À 100 °C, l'eau bout : de grosses bulles de vapeur se forment.","a":"C'est bien plus chaud qu'un bain.","v":"🌡️"},
+{"k":"vf","q":"Pour récupérer des grains de riz dans de l'eau froide, une passoire suffit.","r":true,"e":"Les grains, plus gros que les trous, restent dans la passoire.","a":"Compare la taille des grains et celle des trous.","v":"🍚"},
+{"k":"ordre","q":"On observe une décantation. Range les étapes.","r":["on agite l'eau boueuse","on la laisse au repos","la terre tombe au fond","l'eau du dessus s'éclaircit"],"e":"Au repos, les grains de terre plus lourds se déposent : c'est la décantation.","a":"Il faut du temps au repos avant de voir un changement."},
+{"k":"tri","q":"Quel changement d'état ?","r":{"Fusion":["un glaçon qui fond","la cire qui fond"],"Solidification":["la lave qui durcit","la cire qui durcit"]},"e":"La fusion va du solide au liquide ; la solidification fait l'inverse.","a":"Regarde si la matière devient dure ou coulante."},
+{"k":"txt","q":"Dans de l'eau sucrée, quel est le solvant ?","r":["eau","l'eau","de l'eau"],"e":"L'eau dissout le sucre : c'est elle le solvant.","a":"Cherche le liquide qui dissout."},
+{"k":"qcm","q":"On mélange des clous en fer et du sable. Comment sortir vite les clous ?","r":"avec un aimant","f":["par évaporation","avec un thermomètre"],"e":"L'aimant attire le fer mais pas le sable.","a":"Qu'est-ce qui attire le fer ?","v":"🧲"}
+],
+[
+{"k":"vf","q":"La masse d'un glaçon reste la même quand il fond.","r":true,"e":"Fondre change l'état, pas la quantité de matière.","a":"La balance change-t-elle ?"},
+{"k":"qcm","q":"Que se passe-t-il au volume quand l'eau gèle ?","r":"il augmente","f":["il diminue","il devient nul"],"e":"La glace prend plus de place que l'eau liquide, pour la même masse.","a":"Pourquoi une bouteille pleine peut casser ?"},
+{"k":"ordre","q":"Le cycle de l'eau dans une casserole couverte.","r":["l'eau chauffe","elle bout","la vapeur monte","des gouttes sur le couvercle"],"e":"La vapeur touche le couvercle plus froid et se condense.","a":"Les gouttes apparaissent à la fin."},
+{"k":"tri","q":"Se dissout dans l'eau ou non ?","r":{"Se dissout":["le sucre","le sel","le sirop"],"Ne se dissout pas":["le sable","le poivre","l'huile"]},"e":"Le sel, le sucre et le sirop se mélangent ; sable, poivre et huile non.","a":"Essaie de l'imaginer après agitation."},
+{"k":"qcm","q":"Quelle masse a 1 litre d'eau pure environ ?","r":"1 kg","f":["100 g","10 kg"],"e":"1 litre d'eau a une masse d'environ 1 kg.","a":"Pense à une bouteille d'eau pleine."},
+{"k":"txt","q":"3 kg = combien de grammes ?","r":["3000","3 000","3000 g","3 000 g","3000 grammes","3 000 grammes"],"e":"1 kg = 1 000 g, donc 3 kg = 3 000 g.","a":"Multiplie par mille."}
+],
+[
+{"k":"qcm","q":"Une bouteille bien fraîche se couvre de gouttes. D'où vient cette eau ?","r":"de la vapeur d'eau de l'air","f":["elle traverse le plastique","de la boisson qui s'échappe"],"e":"La vapeur d'eau de l'air se condense au contact de la paroi froide.","a":"La bouteille est fermée : qu'y a-t-il autour d'elle ?","v":"🍾"},
+{"k":"vf","q":"L'air est de la matière : il occupe de la place.","r":true,"e":"Un ballon gonflé le montre bien : l'air remplit un espace.","a":"Qu'est-ce qui remplit un ballon ?","v":"🎈"},
+{"k":"tri","q":"Quel état ?","r":{"Solide":["le givre","un grêlon"],"Liquide":["la rosée","la pluie"],"Gaz":["la vapeur d'eau","l'air"]},"e":"Le givre et la grêle sont de la glace ; la rosée et la pluie sont de l'eau liquide.","a":"Demande-toi si on peut le tenir, le verser ou ni l'un ni l'autre."},
+{"k":"txt","q":"Un bol vide pèse 200 g. Avec la farine, 500 g. Masse de la farine en grammes ?","r":["300","300 g","300 grammes"],"e":"On enlève la masse du bol : 500 - 200 = 300 g.","a":"La balance pèse aussi le bol.","v":"🥣"},
+{"k":"paires","q":"Relie les masses égales.","r":[["1 kg","1 000 g"],["2 kg","2 000 g"],["la moitié d'un kg","500 g"],["un quart de kg","250 g"]],"e":"1 kg vaut 1 000 g ; sa moitié vaut 500 g et son quart 250 g.","a":"Pars de 1 000 g et partage."},
+{"k":"qcm","q":"Pour dissoudre du sucre plus vite, on peut...","r":"prendre de l'eau chaude et remuer","f":["mettre le verre au froid","garder le sucre en gros morceau"],"e":"La chaleur et l'agitation accélèrent la dissolution du sucre.","a":"Pense à la façon dont on sucre une tisane."}
+],
+[
+{"k":"qcm","q":"Si on ajoute du sel sans fin, à un moment...","r":"le sel ne se dissout plus","f":["l'eau devient un solide","le sel devient un gaz"],"e":"La solution est saturée : le sel en trop reste au fond.","a":"Que voit-on au fond du verre ?"},
+{"k":"vf","q":"La vapeur d'eau est invisible.","r":true,"e":"Le « nuage » au-dessus d'une casserole est fait de gouttelettes, pas de vapeur.","a":"La vapeur est un gaz."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["solvant","liquide qui dissout"],["soluté","corps dissous"],["solution","mélange obtenu"],["saturée","ne dissout plus"]],"e":"Ces mots décrivent la dissolution.","a":"Le solvant est souvent l'eau."},
+{"k":"ordre","q":"Pour séparer un mélange d'eau, de sel et de sable.","r":["on filtre","le sable reste","on fait évaporer","le sel reste"],"e":"D'abord on retire le sable par filtration, puis on récupère le sel par évaporation.","a":"Qui est dissous ?"},
+{"k":"qcm","q":"Le linge sèche plus vite quand...","r":"il y a du vent et du soleil","f":["il est en boule","il fait très froid"],"e":"Le vent et la chaleur favorisent l'évaporation.","a":"Quand l'eau s'en va-t-elle vite ?"},
+{"k":"txt","q":"2 500 g = combien de kg (avec une virgule) ?","r":["2,5","2.5","2,5 kg"],"e":"2 500 g = 2 kg et 500 g = 2,5 kg.","a":"Divise par mille."}
+],
+[
+{"k":"qcm","q":"On chauffe longtemps de l'eau salée jusqu'à la fin. Que reste-t-il ?","r":"du sel","f":["rien du tout","de l'eau pure"],"e":"L'eau s'évapore mais le sel reste dans le récipient.","a":"Qu'est-ce qui peut s'envoler en vapeur ?"},
+{"k":"vf","q":"Un glaçon placé dans un verre d'eau coule au fond.","r":false,"e":"La glace flotte sur l'eau, car elle est moins dense que l'eau liquide.","a":"Pense aux glaçons dans un verre de sirop.","v":"🧊"},
+{"k":"ordre","q":"De la mare à la pluie : remets dans l'ordre.","r":["le soleil chauffe la mare","l'eau s'évapore","des nuages se forment","la pluie tombe"],"e":"L'eau s'évapore, se condense en fines gouttes dans les nuages puis retombe.","a":"Il faut que l'eau monte avant de retomber."},
+{"k":"txt","q":"On verse 40 g de sel dans de l'eau : la solution pèse 340 g. Masse de l'eau en g ?","r":["300","300 g","300 grammes"],"e":"Les masses s'ajoutent, donc l'eau pèse 340 - 40 = 300 g.","a":"Retire ce qu'on a ajouté du total."},
+{"k":"tri","q":"Comment séparer ces mélanges ?","r":{"Passoire":["pâtes dans l'eau","gravier et eau"],"Aimant":["punaises et lentilles","trombones et riz"]},"e":"La passoire retient les gros morceaux ; l'aimant attire le fer.","a":"Y a-t-il des objets en fer dans le mélange ?"},
+{"k":"mot","q":"Touche le mot qui nomme le soluté.","p":"Dans ce verre, le sucre est mélangé avec de l'eau.","r":["sucre"],"e":"Le soluté est le corps qui se dissout : ici, le sucre.","a":"Lequel des deux se dissout dans l'autre ?"}
+],
+[
+{"k":"qcm","q":"5 g de sucre dissous dans 95 g d'eau. Que pèse la solution ?","r":"100 g","f":["95 g","90 g"],"e":"Les masses s'ajoutent : 95 + 5 = 100 g.","a":"Ajoute les deux masses."},
+{"k":"vf","q":"L'huile flotte sur l'eau car elle est moins dense.","r":true,"e":"À volume égal, l'huile est plus légère que l'eau.","a":"Qui est au-dessus dans le verre ?"},
+{"k":"tri","q":"Chaleur fournie ou cédée ?","r":{"On chauffe":["fusion","vaporisation"],"On refroidit":["solidification","condensation"]},"e":"Fondre et s'évaporer demandent de la chaleur ; geler et se condenser en libèrent.","a":"Que faut-il faire pour faire fondre ?"},
+{"k":"txt","q":"Le corps qui dissout le soluté s'appelle le...","r":["solvant","le solvant"],"e":"L'eau est un solvant très courant.","a":"Le mot commence par « solv »."},
+{"k":"qcm","q":"Deux masses : 1,2 kg et 850 g. La différence est...","r":"350 g","f":["250 g","450 g"],"e":"1,2 kg = 1 200 g ; 1 200 - 850 = 350 g.","a":"Convertis 1,2 kg en grammes."},
+{"k":"ordre","q":"Range du plus léger au plus lourd.","r":["90 g","0,5 kg","700 g","1,5 kg"],"e":"0,5 kg = 500 g et 1,5 kg = 1 500 g.","a":"Mets tout en grammes."}
+],
+[
+{"k":"qcm","q":"L'eau filtrée d'une rivière est claire. Peut-on la boire ?","r":"non, elle peut contenir des microbes","f":["oui, puisqu'elle est claire","oui, si on la filtre très vite"],"e":"Le filtre retient les grains visibles, mais pas tous les microbes ni les corps dissous.","a":"Tout ce qui est dans l'eau se voit-il ?","v":"🏞️"},
+{"k":"vf","q":"L'eau salée gèle à une température plus basse que l'eau pure.","r":true,"e":"Le sel abaisse la température de gel : voilà pourquoi on sale les routes en hiver.","a":"Pourquoi met-on du sel sur une route verglacée ?","v":"🛣️"},
+{"k":"txt","q":"1 kg 250 g = combien de grammes ?","r":["1250","1 250","1250 g","1 250 g","1250 grammes","1 250 grammes"],"e":"1 kg = 1 000 g, et 1 000 + 250 = 1 250 g.","a":"Change d'abord le kilogramme en grammes."},
+{"k":"ordre","q":"Sable, fer et sel : on retire d'abord le fer à sec. Range les étapes.","r":["passer l'aimant","ajouter de l'eau","filtrer le sable","faire évaporer l'eau"],"e":"On retire le fer à sec, puis on dissout le sel, on filtre le sable et on évapore.","a":"Le fer s'enlève plus facilement avant de mouiller."},
+{"k":"tri","q":"La masse change-t-elle ?","r":{"Reste la même":["un glaçon fond","le sel se dissout"],"Diminue":["on boit du jus","on retire une part"]},"e":"Changer d'état ou dissoudre ne retire pas de matière ; en enlever diminue la masse.","a":"De la matière est-elle retirée ?"},
+{"k":"qcm","q":"Trois sachets : 750 g, 1 kg et 0,5 kg. Masse totale ?","r":"2 250 g","f":["1 755 g","2 kg"],"e":"750 g + 1 000 g + 500 g = 2 250 g.","a":"Écris les trois masses en grammes."}
+]
+]},
+{"id":"vivant","titre":"Le vivant","icone":"🌿","lecon":[{"titre":"Classer","texte":"On classe les êtres vivants selon les attributs qu'ils possèdent : squelette interne, plumes, poils, nombre de pattes. Ceux qui les partagent vont dans le même groupe.","exemple":"Poils et mamelles : les mammifères."},{"titre":"Les plantes","texte":"Une plante verte a besoin de lumière, d'eau, de dioxyde de carbone et de sels minéraux. Elle fabrique sa matière.","exemple":"Une plante dans le noir jaunit."},{"titre":"Développement","texte":"Les êtres vivants grandissent et changent au cours de leur vie. Certains se métamorphosent.","exemple":"La chenille devient un papillon."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel attribut ont tous les oiseaux ?","r":"des plumes","f":["des poils","des écailles sur tout le corps"],"e":"Les plumes sont l'attribut des oiseaux.","a":"Pense à un moineau.","v":"🪶"},
+{"k":"vf","q":"Une plante verte a besoin de lumière.","r":true,"e":"La lumière lui permet de fabriquer sa matière.","a":"Que devient-elle dans le noir ?","v":"☀️"},
+{"k":"tri","q":"A-t-il un squelette interne ?","r":{"Oui":["le chien","la carpe"],"Non":["la limace","la mouche"]},"e":"Le chien et la carpe ont des os ; la limace et la mouche n'en ont pas.","a":"Qui est mou ou en carapace ?"},
+{"k":"qcm","q":"Quelle partie de la plante absorbe l'eau ?","r":"les racines","f":["les fleurs","les pétales"],"e":"Les racines puisent l'eau et les sels minéraux dans le sol.","a":"Elles sont sous terre."},
+{"k":"vf","q":"Une fourmi a 6 pattes.","r":true,"e":"La fourmi est un insecte.","a":"Compte les pattes d'un insecte.","v":"🐜"},
+{"k":"txt","q":"Les animaux à poils qui allaitent leurs petits sont des...","r":["mammifères","mammiferes","les mammifères","des mammifères","mammifère"],"e":"Poils et lait sont les signes des mammifères.","a":"Le mot vient de « mamelle »."}
+],
+[
+{"k":"qcm","q":"Lequel de ces animaux pond des œufs ?","r":"la tortue","f":["le lapin","la chèvre"],"e":"La tortue pond des œufs. Le lapin et la chèvre allaitent des petits nés de leur ventre.","a":"Deux de ces animaux ont des poils et des mamelles."},
+{"k":"vf","q":"La poule pond des œufs.","r":true,"e":"Comme les autres oiseaux, la poule pond des œufs.","a":"Où grandit le poussin avant de naître ?","v":"🐔"},
+{"k":"tri","q":"Avec ou sans plumes ?","r":{"Plumes":["le moineau","le canard"],"Poils":["le lapin","la vache"]},"e":"Les oiseaux ont des plumes ; les mammifères ont des poils.","a":"Observe ce qui couvre leur corps."},
+{"k":"qcm","q":"Que faut-il à une plante en pot qui se dessèche ?","r":"de l'eau","f":["du sucre","de l'ombre totale"],"e":"Une plante a besoin d'eau, qu'elle puise par ses racines.","a":"La terre du pot est toute sèche.","v":"🪴"},
+{"k":"txt","q":"Le petit de la poule qui sort de l'œuf est un...","r":["poussin","un poussin","le poussin"],"e":"Le poussin sort de l'œuf puis grandit pour devenir poule ou coq.","a":"Il est souvent jaune et tout doux.","v":"🐣"},
+{"k":"vf","q":"Un chaton grandit et devient un chat adulte.","r":true,"e":"Les êtres vivants grandissent et changent au cours de leur vie.","a":"Reste-t-il petit toute sa vie ?","v":"🐱"}
+],
+[
+{"k":"qcm","q":"Quel attribut caractérise un insecte ?","r":"6 pattes","f":["8 pattes","des plumes"],"e":"Les insectes ont 3 paires de pattes.","a":"Compte par paires."},
+{"k":"paires","q":"Relie l'animal au groupe.","r":[["la grenouille","amphibien"],["le lézard","reptile"],["la truite","poisson"],["le crabe","crustacé"]],"e":"Ces groupes se distinguent par leurs attributs.","a":"Le crabe a une carapace dure."},
+{"k":"vf","q":"La chauve-souris est un oiseau parce qu'elle vole.","r":false,"e":"Elle a des poils et allaite : c'est un mammifère. Voler ne suffit pas pour classer.","a":"A-t-elle des plumes ?"},
+{"k":"ordre","q":"Les étapes du développement d'un papillon.","r":["œuf","chenille","chrysalide","adulte"],"e":"C'est une métamorphose.","a":"La chrysalide vient avant l'adulte."},
+{"k":"qcm","q":"Que prend la plante dans l'air pour fabriquer sa matière ?","r":"le dioxyde de carbone","f":["des sels minéraux","de la terre"],"e":"Avec la lumière, la plante utilise le dioxyde de carbone de l'air.","a":"C'est un gaz."},
+{"k":"txt","q":"La grande transformation d'un têtard en grenouille : la...","r":["métamorphose","metamorphose","la métamorphose"],"e":"La métamorphose change la forme et le mode de vie.","a":"Le mot commence par « méta »."}
+],
+[
+{"k":"qcm","q":"Quelle partie de la plante porte les feuilles et conduit l'eau vers le haut ?","r":"la tige","f":["la graine","le pétale"],"e":"La tige soutient les feuilles et transporte l'eau venue des racines.","a":"Elle relie le bas et le haut de la plante.","v":"🌱"},
+{"k":"paires","q":"Relie le petit à son parent.","r":[["veau","vache"],["poulain","jument"],["agneau","brebis"]],"e":"Ces petits de mammifères sont allaités par leur mère.","a":"Lequel vit dans une écurie ?","v":"🐄"},
+{"k":"vf","q":"L'escargot a un squelette avec des os.","r":false,"e":"L'escargot n'a pas d'os : son corps mou est protégé par une coquille.","a":"Sa coquille est-elle à l'intérieur ?","v":"🐌"},
+{"k":"tri","q":"Combien de pattes ?","r":{"6 pattes":["l'abeille","la coccinelle"],"8 pattes":["le scorpion","l'épeire"]},"e":"L'abeille et la coccinelle sont des insectes ; le scorpion et l'épeire, une araignée, en ont 8.","a":"Les insectes en ont trois paires."},
+{"k":"txt","q":"Dans la plante, la partie sous terre qui puise l'eau s'appelle la...","r":["racine","la racine","les racines","racines"],"e":"La racine fixe la plante et puise l'eau dans le sol.","a":"On la voit quand on arrache une herbe."},
+{"k":"qcm","q":"D'où sort une jeune plante de haricot ?","r":"d'une graine","f":["d'un caillou","d'un œuf"],"e":"La graine de haricot germe et donne une nouvelle plante.","a":"Que sème le jardinier ?","v":"🫘"}
+],
+[
+{"k":"tri","q":"Classe selon l'attribut principal.","r":{"Poils":["la loutre","le lièvre"],"Plumes":["la chouette","le cygne"],"Écailles":["la perche","la vipère"]},"e":"Poils : mammifères. Plumes : oiseaux. Écailles : poissons et reptiles.","a":"Observe la peau."},
+{"k":"qcm","q":"Une plante est privée de lumière longtemps. Que se passe-t-il ?","r":"elle jaunit et s'affaiblit","f":["elle reste verte et grandit","elle devient un animal"],"e":"Sans lumière, elle ne peut plus fabriquer sa matière.","a":"Que fait la lumière pour la plante ?"},
+{"k":"vf","q":"Les araignées ont un squelette interne osseux.","r":false,"e":"Les araignées ont une carapace externe, sans os.","a":"Les araignées ont-elles des os ?"},
+{"k":"qcm","q":"Pour savoir si l'eau est nécessaire à la germination, que fait-on ?","r":"on compare avec et sans eau","f":["on met les deux au frigo","on change tout à la fois"],"e":"On change un seul facteur et on garde les autres identiques.","a":"Une expérience teste une seule chose."},
+{"k":"paires","q":"Relie au besoin de la plante.","r":[["racines","eau et sels"],["feuilles","lumière"],["graine","réserves"]],"e":"Chaque organe participe à la vie de la plante.","a":"La graine contient de quoi démarrer."},
+{"k":"txt","q":"La graine qui commence à pousser est en train de...","r":["germer","germination","de germer"],"e":"La germination est le début du développement de la plante.","a":"Le mot commence par « germ »."}
+],
+[
+{"k":"qcm","q":"Chez la coccinelle, qu'est-ce qui sort de l'œuf ?","r":"une larve","f":["une coccinelle adulte","une chrysalide"],"e":"La larve grandit, devient une nymphe puis un adulte : c'est une métamorphose.","a":"Le petit ne ressemble pas encore à ses parents.","v":"🐞"},
+{"k":"vf","q":"Le serpent change de peau en grandissant.","r":true,"e":"Sa vieille peau s'en va d'un coup : c'est la mue.","a":"Sa peau peut-elle grandir autant que lui ?","v":"🐍"},
+{"k":"ordre","q":"Le développement de la poule.","r":["œuf","poussin","jeune poulet","poule adulte"],"e":"La poule grandit sans métamorphose : le poussin ressemble déjà à un oiseau.","a":"Tout commence dans la coquille."},
+{"k":"tri","q":"Pond des œufs ou porte son petit ?","r":{"Pond des œufs":["la mésange","la tortue"],"Porte son petit":["la lionne","la brebis"]},"e":"Oiseaux et tortues pondent ; la lionne et la brebis sont des mammifères.","a":"Cherche celles qui allaitent."},
+{"k":"txt","q":"Combien de pattes a un papillon adulte ?","r":["6","six","6 pattes","six pattes"],"e":"Le papillon est un insecte : il a 6 pattes.","a":"À quel groupe appartient-il ?","v":"🦋"},
+{"k":"mot","q":"Touche les deux animaux qui ont des plumes.","p":"Le hibou, la loutre et le pigeon vivent près de chez nous.","r":["hibou","pigeon"],"e":"Le hibou et le pigeon sont des oiseaux ; la loutre a des poils.","a":"Cherche les oiseaux."}
+],
+[
+{"k":"qcm","q":"Quel attribut commun ont le chat et la truite ?","r":"un squelette interne","f":["des poils","des plumes"],"e":"Ils sont tous deux des vertébrés.","a":"Pense à ce qu'il y a à l'intérieur."},
+{"k":"vf","q":"Les vertébrés possèdent une colonne vertébrale.","r":true,"e":"C'est ce qui les définit.","a":"Le mot le dit."},
+{"k":"tri","q":"Vertébré ou invertébré ?","r":{"Vertébré":["le pigeon","la salamandre","le requin"],"Invertébré":["le ver de terre","le homard","l'abeille"]},"e":"Les vertébrés ont une colonne vertébrale.","a":"Le requin a-t-il un squelette ?"},
+{"k":"ordre","q":"La vie d'une plante à fleurs.","r":["germination","croissance","floraison","formation des graines"],"e":"La plante germe, grandit, fleurit puis fait des graines.","a":"Les graines viennent après la fleur."},
+{"k":"qcm","q":"Chez la grenouille, le têtard respire surtout avec...","r":"des branchies","f":["des plumes","des feuilles"],"e":"Le têtard vit dans l'eau et respire avec des branchies.","a":"Comme un poisson."},
+{"k":"txt","q":"Les animaux sans colonne vertébrale sont des...","r":["invertébrés","invertebres","invertébré","les invertébrés","des invertébrés"],"e":"Invertébré : sans vertèbres.","a":"Commence par « in » qui veut dire sans."}
+],
+[
+{"k":"qcm","q":"Le manchot ne vole pas. À quel groupe appartient-il ?","r":"les oiseaux","f":["les poissons","les mammifères"],"e":"Il a des plumes et pond des œufs : c'est un oiseau, même s'il nage au lieu de voler.","a":"Qu'est-ce qui couvre son corps ?","v":"🐧"},
+{"k":"vf","q":"La grenouille est un reptile.","r":false,"e":"La grenouille a une peau nue et humide : c’est un amphibien. Les reptiles ont des écailles.","a":"Regarde sa peau : a-t-elle des écailles ?","v":"🐸"},
+{"k":"paires","q":"Relie la partie de la plante à ce qu'elle fait.","r":[["fleur","se change en fruit"],["fruit","contient des graines"],["tige","porte les feuilles"]],"e":"La fleur donne le fruit, qui contient les graines.","a":"Pense à la fleur du pommier.","v":"🌸"},
+{"k":"tri","q":"Avec ou sans squelette interne ?","r":{"Avec":["le crapaud","l'hirondelle","le saumon"],"Sans":["la pieuvre","la méduse","le moustique"]},"e":"Crapaud, hirondelle et saumon ont des os ; les autres n'ont pas de squelette osseux.","a":"Lesquels ont une colonne vertébrale ?"},
+{"k":"txt","q":"L'insecte qui transporte du pollen de fleur en fleur et fabrique du miel est l'...","r":["abeille","l'abeille","une abeille"],"e":"En butinant, l'abeille aide les fleurs à donner des fruits.","a":"Tu la vois voler de fleur en fleur au printemps.","v":"🍯"},
+{"k":"qcm","q":"Que trouve-t-on à l'intérieur d'une pomme ?","r":"des pépins, qui sont ses graines","f":["des œufs","ses racines"],"e":"Les pépins sont les graines : ils peuvent donner un nouveau pommier.","a":"Coupe la pomme en deux dans ta tête.","v":"🍎"}
+],
+[
+{"k":"qcm","q":"Le dauphin ressemble à un requin. Pourquoi est-il classé ailleurs ?","r":"il allaite et respire de l'air","f":["il nage très vite","il vit dans la mer"],"e":"On classe selon les attributs, pas selon l'apparence ni le lieu de vie.","a":"Que fait la maman dauphin avec son petit ?"},
+{"k":"vf","q":"Un champignon est une plante.","r":false,"e":"Le champignon ne fabrique pas sa matière avec la lumière : il forme un groupe à part.","a":"Est-il vert ?","v":"🍄"},
+{"k":"paires","q":"Relie l'attribut au groupe.","r":[["poils et mamelles","mammifère"],["plumes","oiseau"],["6 pattes","insecte"],["peau nue et humide","amphibien"]],"e":"Chaque attribut définit un groupe.","a":"La grenouille a la peau humide."},
+{"k":"qcm","q":"Une graine a besoin pour germer de...","r":"eau, air et chaleur douce","f":["lumière forte et sel","obscurité totale sans eau"],"e":"L'eau, l'air et une température adaptée déclenchent la germination.","a":"Faut-il de la lumière dans la terre ?"},
+{"k":"ordre","q":"Démarche d'une expérience sur la germination.","r":["je me pose une question","je prévois une réponse","je fais l'essai","je conclus"],"e":"Question, hypothèse, expérience, conclusion.","a":"On conclut après avoir observé."},
+{"k":"txt","q":"Ce qu'on suppose avant de faire l'expérience : une...","r":["hypothèse","une hypothèse","hypothese","l'hypothèse"],"e":"L'expérience sert à vérifier l'hypothèse.","a":"Le mot commence par « hypo »."}
+],
+[
+{"k":"qcm","q":"Chez le têtard, quelles pattes apparaissent en premier ?","r":"les pattes arrière","f":["les pattes avant","les quatre en même temps"],"e":"Les pattes arrière poussent d'abord, puis les pattes avant ; la queue disparaît ensuite.","a":"Pense aux photos d'un têtard qui grandit.","v":"🐸"},
+{"k":"vf","q":"Pour tester l'effet de la lumière, les deux plantes doivent être arrosées pareil.","r":true,"e":"Seule la lumière doit changer, sinon on ne sait pas ce qui agit.","a":"Combien de choses change-t-on à la fois ?"},
+{"k":"ordre","q":"De la fleur au nouveau cerisier.","r":["une fleur s'ouvre","une cerise se forme","le noyau tombe au sol","une jeune pousse sort"],"e":"La fleur donne le fruit, et la graine du noyau peut germer.","a":"Le fruit vient de la fleur.","v":"🍒"},
+{"k":"tri","q":"Se métamorphose ou grandit sans métamorphose ?","r":{"Métamorphose":["la coccinelle","le crapaud"],"Sans métamorphose":["le cheval","le merle"]},"e":"La coccinelle et le crapaud changent beaucoup de forme ; le cheval et le merle non.","a":"Le petit ressemble-t-il à l'adulte ?"},
+{"k":"txt","q":"Le gaz de l'air que la plante utilise pour fabriquer sa matière : le dioxyde de...","r":["carbone","de carbone"],"e":"Avec la lumière, la plante verte utilise le dioxyde de carbone.","a":"C'est aussi un gaz que tu rejettes en soufflant."},
+{"k":"paires","q":"Relie l'expérience à la question testée.","r":[["avec ou sans eau","rôle de l'eau"],["à la lumière ou au noir","rôle de la lumière"],["au chaud ou au froid","rôle de la température"]],"e":"On compare deux situations qui ne diffèrent que par une chose.","a":"Repère ce qui change dans chaque essai."}
+],
+[
+{"k":"vf","q":"Une plante respire aussi la nuit.","r":true,"e":"Les plantes respirent jour et nuit ; avec la lumière, elles fabriquent aussi leur matière.","a":"Respirer dépend-il de la lumière ?"},
+{"k":"qcm","q":"Trois plantes poussent. Laquelle va manquer de sels minéraux ?","r":"sur du coton, avec de l'eau pure","f":["dans un bon terreau","dans l'eau avec de l'engrais dosé"],"e":"Le coton et l'eau pure n'apportent pas de sels minéraux.","a":"Où la plante trouve-t-elle les sels minéraux ?"},
+{"k":"tri","q":"Besoin de la plante verte ou non ?","r":{"Oui":["lumière","eau","sels minéraux"],"Non":["viande","sucre ajouté"]},"e":"La plante fabrique elle-même sa matière à partir de l'eau, du gaz et des sels.","a":"La plante mange-t-elle de la viande ?"},
+{"k":"qcm","q":"Deux groupes d'animaux à écailles :","r":"poissons et reptiles","f":["oiseaux et insectes","mammifères et amphibiens"],"e":"Poissons et reptiles ont des écailles.","a":"Pense au serpent et à la carpe."},
+{"k":"paires","q":"Relie le petit à l'adulte.","r":[["têtard","grenouille"],["chenille","papillon"],["asticot","mouche"]],"e":"Ces animaux se métamorphosent.","a":"La mouche pond de petites larves blanches."},
+{"k":"txt","q":"La larve du papillon s'appelle la...","r":["chenille","une chenille","la chenille"],"e":"La chenille mange beaucoup avant la chrysalide.","a":"Elle rampe sur les feuilles."}
+],
+[
+{"k":"qcm","q":"L'orvet n'a pas de pattes mais il a des écailles et des os. C'est...","r":"un reptile","f":["un ver de terre","un insecte"],"e":"L'orvet a un squelette et des écailles : c'est un lézard sans pattes, donc un reptile.","a":"Regarde ses attributs plutôt que sa forme."},
+{"k":"vf","q":"Le cloporte, qui vit sous les pierres, est un crustacé comme le crabe.","r":true,"e":"Malgré son allure, le cloporte est bien un crustacé : il a plus de 6 pattes et deux paires d'antennes.","a":"Un insecte a 6 pattes : et lui, en a-t-il plus ?"},
+{"k":"tri","q":"Classe ces animaux.","r":{"Mammifère":["l'orque","le hérisson"],"Oiseau":["l'autruche","le pingouin"],"Poisson":["la raie","le thon"]},"e":"On regarde les attributs : poils et lait, plumes, ou nageoires et branchies.","a":"Vivre dans la mer ne suffit pas pour être un poisson."},
+{"k":"txt","q":"Entre la chenille et le papillon adulte, l'insecte passe par le stade de...","r":["chrysalide","la chrysalide","de chrysalide"],"e":"Dans la chrysalide, le corps de la chenille se transforme en papillon.","a":"Il reste alors immobile dans une enveloppe."},
+{"k":"qcm","q":"Une plante pousse au noir, bien arrosée. Après des semaines, elle sera...","r":"pâle et très affaiblie","f":["plus verte qu'avant","couverte de fruits"],"e":"L'eau ne suffit pas : sans lumière, elle ne fabrique plus sa matière.","a":"Lequel de ses besoins manque ?"},
+{"k":"mot","q":"Touche les deux animaux sans colonne vertébrale.","p":"La limace, la couleuvre, le homard et la truite sont là.","r":["limace","homard"],"e":"La limace et le homard sont des invertébrés ; la couleuvre et la truite ont des vertèbres.","a":"Lesquels n'ont pas d'os dans le dos ?"}
+]
+]},
+{"id":"corps","titre":"Le corps et le cerveau","icone":"🧠","lecon":[{"titre":"Le cerveau","texte":"Le cerveau reçoit les informations des sens et commande le corps. Il permet d'apprendre et de mémoriser.","exemple":"Réciter une poésie fait travailler la mémoire."},{"titre":"Digestion","texte":"Les aliments sont transformés en petites substances qui passent dans le sang au niveau de l'intestin grêle.","exemple":"Bouche, œsophage, estomac, intestins."},{"titre":"Respiration","texte":"L'air entre par le nez ou la bouche, puis descend jusqu'aux poumons. Le sang prend le dioxygène et rejette du dioxyde de carbone.","exemple":"Après la course, on respire plus vite."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel organe permet d'apprendre et de penser ?","r":"le cerveau","f":["l'estomac","le genou"],"e":"Le cerveau reçoit, traite et mémorise les informations.","a":"Il est dans le crâne.","v":"🧠"},
+{"k":"vf","q":"On respire avec les poumons.","r":true,"e":"Les poumons échangent les gaz avec le sang.","a":"Où va l'air quand tu inspires ?","v":"🫁"},
+{"k":"ordre","q":"Trajet des aliments.","r":["bouche","œsophage","estomac","intestin grêle"],"e":"On mâche, on avale, l'estomac puis l'intestin grêle transforment et absorbent.","a":"Tout commence quand on croque."},
+{"k":"qcm","q":"Que fait-on quand on dort ?","r":"le corps et le cerveau récupèrent","f":["le cerveau s'arrête","le cœur s'arrête"],"e":"Pendant le sommeil, le cerveau reste actif et trie les souvenirs.","a":"Le cœur bat-il la nuit ?","v":"😴"},
+{"k":"vf","q":"Le cœur s'arrête de battre quand on dort.","r":false,"e":"Le cœur bat jour et nuit.","a":"Pourrait-on vivre sans ?"},
+{"k":"txt","q":"Le gaz de l'air que notre corps utilise : le...","r":["dioxygène","oxygène","dioxygene","le dioxygène","l'oxygène","du dioxygène"],"e":"Nous absorbons le dioxygène pour produire de l'énergie.","a":"Le mot contient « oxygène »."}
+],
+[
+{"k":"qcm","q":"Avec quel organe vois-tu ?","r":"les yeux","f":["les oreilles","le nez"],"e":"Les yeux captent les images et envoient l'information au cerveau.","a":"Que se passe-t-il quand tu fermes les paupières ?","v":"👀"},
+{"k":"vf","q":"Le cerveau est protégé par le crâne.","r":true,"e":"Les os du crâne forment une boîte solide autour du cerveau.","a":"Touche le haut de ta tête : est-ce mou ou dur ?"},
+{"k":"paires","q":"Relie le sens à son organe.","r":[["l'ouïe","les oreilles"],["l'odorat","le nez"],["le goût","la langue"],["le toucher","la peau"]],"e":"Chaque sens a son organe, qui informe le cerveau.","a":"Avec quoi entends-tu ?"},
+{"k":"qcm","q":"Avec quoi mâche-t-on les aliments ?","r":"les dents","f":["les poumons","les oreilles"],"e":"Les dents broient les aliments avant qu'on les avale.","a":"Pense à une pomme que tu croques.","v":"🍎"},
+{"k":"txt","q":"L'air que tu respires entre dans ton corps par la bouche ou par le...","r":["nez","le nez"],"e":"L'air passe par le nez ou la bouche avant d'aller aux poumons.","a":"Quand ta bouche est fermée, par où passe l’air ?"},
+{"k":"vf","q":"Quand on avale, les aliments vont dans les poumons.","r":false,"e":"Les aliments descendent par l'œsophage vers l'estomac ; les poumons reçoivent l'air.","a":"À quoi servent les poumons ?"}
+],
+[
+{"k":"paires","q":"Relie l'organe à son rôle.","r":[["poumons","échanger les gaz"],["estomac","brasser les aliments"],["cerveau","commander"],["cœur","pomper le sang"]],"e":"Chaque organe a sa mission.","a":"Lequel bat ?"},
+{"k":"qcm","q":"Où les nutriments passent-ils surtout dans le sang ?","r":"dans l'intestin grêle","f":["dans les dents","dans l'œsophage"],"e":"La paroi de l'intestin grêle absorbe les nutriments.","a":"C'est un long tube très plié."},
+{"k":"vf","q":"Pour bien se concentrer, il vaut mieux faire une chose à la fois.","r":true,"e":"Le cerveau se concentre mal sur plusieurs tâches en même temps.","a":"Essaie d'écouter et de lire en même temps."},
+{"k":"qcm","q":"Qu'est-ce qui aide à retenir une leçon ?","r":"la réviser plusieurs fois","f":["la lire une seule fois","ne pas dormir"],"e":"Répéter à intervalles et dormir aident la mémoire.","a":"Pense à un poème appris."},
+{"k":"tri","q":"Air qui entre ou qui sort ?","r":{"Plus de dioxygène":["air inspiré","air du dehors"],"Plus de CO2":["air expiré","souffle après la course"]},"e":"L'air expiré contient moins de dioxygène et plus de dioxyde de carbone.","a":"Qui sort de ton corps ?"},
+{"k":"txt","q":"Le tube qui relie la bouche à l'estomac : l'...","r":["œsophage","oesophage","l'œsophage"],"e":"L'œsophage pousse les aliments jusqu'à l'estomac.","a":"Le mot commence par « œso »."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qui commande tes mouvements quand tu lances un ballon ?","r":"le cerveau","f":["l'estomac","le ballon"],"e":"Le cerveau envoie des ordres aux muscles pour bouger.","a":"Quel organe décide et dirige ?","v":"🤾"},
+{"k":"tri","q":"Quel sens travaille ?","r":{"La vue":["lire une affiche","regarder les étoiles"],"L'ouïe":["écouter une chanson","entendre la sonnerie"]},"e":"On voit avec les yeux et on entend avec les oreilles.","a":"Les yeux ou les oreilles ?"},
+{"k":"vf","q":"On a deux poumons.","r":true,"e":"Il y en a un de chaque côté de la poitrine.","a":"Pose les mains de chaque côté de ta poitrine."},
+{"k":"txt","q":"La poche où les aliments sont brassés après l'œsophage est l'...","r":["estomac","l'estomac","un estomac"],"e":"L'estomac mélange les aliments avec des sucs digestifs.","a":"C'est lui qui peut gargouiller."},
+{"k":"ordre","q":"Tu entends ton nom. Range les étapes.","r":["un ami t'appelle","tes oreilles captent le son","le cerveau comprend","tu tournes la tête"],"e":"Les sens informent le cerveau, qui commande ensuite le corps.","a":"Le son arrive avant ta réaction."},
+{"k":"qcm","q":"Après une longue journée, qu'est-ce qui repose le mieux le cerveau ?","r":"une bonne nuit de sommeil","f":["un jeu vidéo très tard","rester debout toute la nuit"],"e":"Le sommeil permet au cerveau et au corps de récupérer.","a":"Que fait-on chaque soir pour récupérer ?","v":"🛏️"}
+],
+[
+{"k":"ordre","q":"Trajet de l'air à l'inspiration.","r":["nez","trachée","bronches","poumons"],"e":"L'air passe par le nez, la trachée, les bronches puis atteint les poumons.","a":"Commence par le visage."},
+{"k":"qcm","q":"Pendant l'effort, que fait la respiration ?","r":"elle s'accélère","f":["elle s'arrête","elle ralentit beaucoup"],"e":"Les muscles ont besoin de plus de dioxygène.","a":"Que ressens-tu après une course ?","v":"🏃"},
+{"k":"vf","q":"Pendant la puberté, le corps grandit et change.","r":true,"e":"La puberté est une étape normale de la croissance, à des âges différents selon chacun.","a":"Le corps d'un adulte est-il celui d'un enfant ?"},
+{"k":"tri","q":"Aide ou gêne l'attention ?","r":{"Aide":["dormir assez","un endroit calme","une pause courte"],"Gêne":["un écran qui sonne","la télé allumée"]},"e":"Le calme et le repos aident le cerveau à se concentrer.","a":"Qu'est-ce qui te distrait ?"},
+{"k":"qcm","q":"Où commence la digestion ?","r":"dans la bouche","f":["dans les poumons","dans les reins"],"e":"Les dents broient et la salive commence à agir.","a":"Avant d'avaler."},
+{"k":"txt","q":"Le liquide de la bouche qui aide à digérer : la...","r":["salive","la salive"],"e":"La salive humidifie et commence la digestion.","a":"Elle vient quand on a faim."}
+],
+[
+{"k":"qcm","q":"Quand tu inspires à fond, ta poitrine...","r":"se soulève et grossit","f":["devient plus petite","ne bouge jamais"],"e":"Les poumons se remplissent d'air et la poitrine se gonfle.","a":"Essaie avec une main posée sur toi."},
+{"k":"vf","q":"Le cœur est un muscle.","r":true,"e":"C'est un muscle qui se contracte sans cesse pour pousser le sang.","a":"Il se serre et se relâche : qu'est-ce qui fait cela ?","v":"❤️"},
+{"k":"tri","q":"Traversé par les aliments ou par l'air ?","r":{"Les aliments":["l'estomac","le gros intestin"],"L'air":["le nez","les bronches"]},"e":"Le tube digestif traite les aliments ; le nez et les bronches mènent l'air.","a":"Pense à une bouchée puis à une inspiration."},
+{"k":"txt","q":"L'organe qui pousse le sang dans tout le corps est le...","r":["cœur","le cœur","coeur","le coeur"],"e":"Le cœur agit comme une pompe.","a":"Il ne se repose jamais, même la nuit."},
+{"k":"paires","q":"Relie la sensation au sens.","r":[["un citron acide","le goût"],["une odeur de pain","l'odorat"],["un tissu doux","le toucher"]],"e":"Les sens renseignent le cerveau sur ce qui nous entoure.","a":"Quelle partie du corps perçoit cela ?"},
+{"k":"qcm","q":"Pour mémoriser une table de multiplication, le mieux est de...","r":"la réciter plusieurs jours de suite","f":["la regarder une seule fois","la ranger sous son oreiller"],"e":"La mémoire se renforce quand on répète à plusieurs reprises.","a":"Comment apprends-tu une chanson ?"}
+],
+[
+{"k":"qcm","q":"Comment les organes des sens informent-ils le cerveau ?","r":"par les nerfs","f":["par les os","par les cheveux"],"e":"Les nerfs transportent les messages jusqu'au cerveau.","a":"Ce sont comme des fils."},
+{"k":"vf","q":"Nous n'utilisons qu'une toute petite partie de notre cerveau.","r":false,"e":"C'est une idée fausse : l'ensemble du cerveau sert, selon les activités.","a":"Le cerveau dépense beaucoup d'énergie, même au repos."},
+{"k":"paires","q":"Relie au besoin.","r":[["fatigue","dormir"],["soif","boire"],["faim","manger"]],"e":"Le corps nous envoie des signaux.","a":"Que fais-tu quand tu as soif ?"},
+{"k":"ordre","q":"Réflexe de la brûlure : dans quel ordre ?","r":["la peau sent","le message part","les muscles retirent la main"],"e":"La sensation est transmise par les nerfs, puis les muscles réagissent très vite.","a":"On sent avant de bouger."},
+{"k":"qcm","q":"Quel gaz est plus abondant dans l'air expiré que dans l'air inspiré ?","r":"du dioxyde de carbone","f":["du dioxygène","du sel"],"e":"Le dioxyde de carbone est un déchet produit par le corps.","a":"C'est un déchet fabriqué par le corps."},
+{"k":"txt","q":"Les messages du corps au cerveau passent par les...","r":["nerfs","les nerfs","des nerfs","nerf"],"e":"Les nerfs relient le cerveau au reste du corps.","a":"Le mot commence par « ner »."}
+],
+[
+{"k":"qcm","q":"Où sent-on facilement le pouls ?","r":"au poignet","f":["sur les ongles","dans les cheveux"],"e":"Au poignet, on sent le sang poussé à chaque battement du cœur.","a":"Cherche un endroit où passe le sang sous la peau."},
+{"k":"vf","q":"L'intestin grêle est plus long que le gros intestin.","r":true,"e":"L'intestin grêle mesure plusieurs mètres et se replie dans le ventre.","a":"Lequel est mince et très replié ?"},
+{"k":"ordre","q":"Trajet d'une bouchée : la fin du voyage.","r":["estomac","intestin grêle","gros intestin","sortie par l'anus"],"e":"Après l'estomac, les nutriments passent dans le sang, puis les restes sont évacués.","a":"Le tube fin vient avant le gros."},
+{"k":"tri","q":"Aide ou gêne l'apprentissage ?","r":{"Aide":["bien dormir","relire le lendemain","se concentrer"],"Gêne":["bavarder sans écouter","la fatigue","deux choses à la fois"]},"e":"Le cerveau apprend mieux reposé et attentif.","a":"Imagine-toi en train d'apprendre une leçon."},
+{"k":"txt","q":"Quand on souffle, on dit qu'on inspire ou qu'on expire ?","r":["expire","on expire","qu'on expire","expirer"],"e":"Expirer, c'est faire sortir l'air des poumons.","a":"L'air entre-t-il ou sort-il ?","v":"🌬️"},
+{"k":"qcm","q":"Tu touches une casserole chaude. Comment le cerveau l'apprend-il ?","r":"par un message dans les nerfs","f":["par les vaisseaux de l'estomac","par l'air des poumons"],"e":"La peau capte la chaleur et les nerfs transmettent le message.","a":"Qu'est-ce qui relie la peau au cerveau ?"}
+],
+[
+{"k":"qcm","q":"À quoi servent les nutriments transportés par le sang ?","r":"apporter énergie et matériaux","f":["fabriquer des écrans","nettoyer les dents"],"e":"Les organes les utilisent pour vivre, bouger et grandir.","a":"Pourquoi mange-t-on ?"},
+{"k":"vf","q":"Le sang transporte le dioxygène vers les organes.","r":true,"e":"Le sang le prend aux poumons et le distribue.","a":"Qui circule partout ?"},
+{"k":"tri","q":"Appareil digestif ou respiratoire ?","r":{"Digestif":["estomac","intestin","œsophage"],"Respiratoire":["trachée","bronches","poumons"]},"e":"La trachée et les bronches mènent l'air ; les autres traitent les aliments.","a":"Où passe l'air ?"},
+{"k":"qcm","q":"Comment la mémoire se renforce-t-elle ?","r":"en se rappelant sans regarder","f":["en copiant sans lire","en évitant de dormir"],"e":"Essayer de retrouver l'information de tête consolide le souvenir.","a":"Pense à une récitation sans le livre."},
+{"k":"paires","q":"Relie la partie à son rôle.","r":[["dents","broyer"],["estomac","mélanger avec des sucs"],["intestin grêle","absorber"],["gros intestin","récupérer l'eau"]],"e":"La digestion est une suite d'étapes.","a":"L'eau est reprise à la fin."},
+{"k":"txt","q":"Les petites substances issues de la digestion : les...","r":["nutriments","les nutriments","nutriment","des nutriments"],"e":"Les nutriments passent dans le sang.","a":"Le mot commence par « nutr »."}
+],
+[
+{"k":"qcm","q":"Pendant une course, les muscles ont surtout besoin de plus...","r":"de dioxygène et de nutriments","f":["de dioxyde de carbone","de salive"],"e":"Le sang leur apporte plus vite le dioxygène et les nutriments grâce au cœur.","a":"Qu'est-ce qui leur donne de l'énergie ?","v":"🏃"},
+{"k":"vf","q":"Les nutriments passent dans le sang surtout dans l'estomac.","r":false,"e":"C'est surtout dans l'intestin grêle que les nutriments rejoignent le sang.","a":"Quelle partie a une paroi très grande pour absorber ?"},
+{"k":"ordre","q":"Le dioxygène voyage. Range les étapes.","r":["nez","trachée","bronches","poumons","sang","organes"],"e":"L'air arrive aux poumons, puis le sang emporte le dioxygène vers les organes.","a":"Le sang intervient après les poumons."},
+{"k":"mot","q":"Touche les deux organes de la digestion.","p":"La trachée, l'estomac, le cœur et l'intestin travaillent.","r":["estomac","intestin"],"e":"L'estomac et l'intestin transforment les aliments.","a":"Où vont les aliments ?"},
+{"k":"paires","q":"Relie le changement à sa cause pendant l'effort.","r":[["souffle rapide","prendre plus d'air"],["cœur plus rapide","envoyer plus de sang"],["transpiration","refroidir le corps"]],"e":"Le corps s'adapte pour fournir les muscles et éviter de trop chauffer.","a":"À quoi sert la sueur ?"},
+{"k":"txt","q":"Les aliments digérés deviennent des nutriments qui passent dans le...","r":["sang","le sang"],"e":"Le sang transporte ensuite les nutriments vers tous les organes.","a":"Quel liquide circule partout dans le corps ?"}
+],
+[
+{"k":"vf","q":"Pendant le sommeil, le cerveau trie et renforce des souvenirs.","r":true,"e":"Le sommeil participe à la mémorisation.","a":"Que se passe-t-il après une bonne nuit ?"},
+{"k":"qcm","q":"Pourquoi le cœur bat-il plus vite à l'effort ?","r":"pour apporter plus de dioxygène","f":["pour refroidir les dents","pour faire dormir"],"e":"Les muscles en activité réclament plus de dioxygène et de nutriments.","a":"De quoi les muscles ont-ils besoin ?"},
+{"k":"ordre","q":"De l'air au muscle : mets dans l'ordre.","r":["air inspiré","poumons","sang","muscles"],"e":"Le dioxygène passe des poumons au sang, qui le conduit aux muscles.","a":"Qui transporte dans tout le corps ?"},
+{"k":"tri","q":"Bon pour le cerveau ou non ?","r":{"Bon":["sommeil régulier","activité physique","repas équilibrés"],"Mauvais":["écran tard le soir","nuits très courtes"]},"e":"Dormir, bouger et bien manger aident à apprendre.","a":"Qu'est-ce qui fatigue le cerveau ?"},
+{"k":"qcm","q":"Que devient ce que l'on n'a pas digéré ?","r":"il est éliminé dans les selles","f":["il va dans les poumons","il devient des os"],"e":"Les restes non digérés sortent par le gros intestin.","a":"La fin du tube digestif."},
+{"k":"txt","q":"Le tuyau qui amène l'air aux bronches : la...","r":["trachée","la trachée","trachee"],"e":"La trachée se divise en deux bronches.","a":"On la sent au milieu du cou."}
+],
+[
+{"k":"qcm","q":"Quel trajet suit le dioxyde de carbone pour quitter le corps ?","r":"organes, sang, poumons, air","f":["estomac, intestin, sang, air","poumons, sang, organes, os"],"e":"Le sang ramène ce gaz des organes aux poumons, puis on l'expire.","a":"C'est le chemin inverse du dioxygène."},
+{"k":"vf","q":"Une odeur est reconnue grâce au cerveau, qui reçoit le message du nez.","r":true,"e":"Le nez capte l'odeur, mais c'est le cerveau qui l'identifie.","a":"Quel organe interprète les messages des sens ?"},
+{"k":"tri","q":"Organe des sens ou de la digestion ?","r":{"Sens":["l'œil","l'oreille","la peau"],"Digestion":["l'estomac","l'œsophage","le gros intestin"]},"e":"Les organes des sens informent ; ceux de la digestion transforment les aliments.","a":"Lesquels renseignent le cerveau sur l'extérieur ?"},
+{"k":"ordre","q":"Tu vois un feu piéton vert. Range les étapes.","r":["l'œil voit la lumière","le message va au cerveau","le cerveau décide","les jambes avancent"],"e":"L'information vient des sens, le cerveau la traite puis commande les muscles.","a":"On voit avant de décider.","v":"🚦"},
+{"k":"txt","q":"La digestion commence dans la bouche, où les aliments sont mouillés par la...","r":["salive","la salive"],"e":"La salive humidifie les aliments et commence à les transformer.","a":"Sans elle, un biscuit serait difficile à avaler."},
+{"k":"qcm","q":"Pourquoi bien mâcher aide-t-il la digestion ?","r":"les petits morceaux se digèrent mieux","f":["l'air va plus vite aux poumons","le cœur peut alors s'arrêter"],"e":"Les aliments bien broyés sont plus faciles à transformer par les sucs digestifs.","a":"Est-il plus facile de transformer un gros ou un petit morceau ?"}
+]
+]},
+{"id":"technique","titre":"Objets et robots","icone":"🤖","lecon":[{"titre":"Objets techniques","texte":"Un objet technique est fabriqué pour répondre à un besoin. Il a une fonction et il est fait de matériaux.","exemple":"Le parapluie protège de la pluie."},{"titre":"Algorithmes","texte":"Un algorithme est une liste d'instructions dans un ordre précis. Un robot les exécute une par une.","exemple":"Avance, tourne à droite, avance."},{"titre":"Mesurer","texte":"On mesure avec un instrument et une unité : mètre, gramme, litre, degré, seconde.","exemple":"Une règle mesure des longueurs."}],"niveaux":[
+[
+{"k":"qcm","q":"À quoi sert un parapluie ?","r":"protéger de la pluie","f":["mesurer la pluie","chauffer la maison"],"e":"La fonction d'un objet répond à un besoin.","a":"Quand l'ouvres-tu ?","v":"☂️"},
+{"k":"vf","q":"Un robot exécute des instructions.","r":true,"e":"Le robot suit le programme qu'on lui donne.","a":"Qui lui dit quoi faire ?","v":"🤖"},
+{"k":"paires","q":"Relie l'instrument à ce qu'il mesure.","r":[["la règle","la longueur"],["la balance","la masse"],["le thermomètre","la température"]],"e":"Chaque grandeur a son instrument.","a":"Le thermomètre pour la chaleur."},
+{"k":"qcm","q":"Quelle unité sert pour une longueur ?","r":"le mètre","f":["le gramme","le litre"],"e":"Le mètre mesure les longueurs.","a":"Sur ta règle, on lit des cm.","v":"📏"},
+{"k":"vf","q":"Une chaise est un objet technique.","r":true,"e":"Elle est fabriquée pour répondre à un besoin : s'asseoir.","a":"Qui l'a fabriquée et pourquoi ?"},
+{"k":"txt","q":"La liste d'instructions dans un ordre : un...","r":["algorithme","un algorithme","l'algorithme"],"e":"Un algorithme décrit les étapes à suivre.","a":"Le mot commence par « algo »."}
+],
+[
+{"k":"qcm","q":"À quoi sert une lampe de poche ?","r":"à éclairer","f":["à mesurer le temps","à couper"],"e":"La fonction de la lampe est d'éclairer quand il fait sombre.","a":"Quand la prends-tu ?","v":"🔦"},
+{"k":"vf","q":"Des ciseaux sont un objet technique.","r":true,"e":"Ils ont été fabriqués pour répondre à un besoin : couper.","a":"Qui les a fabriqués et pour quoi faire ?","v":"✂️"},
+{"k":"paires","q":"Relie l'objet à sa fonction.","r":[["un réfrigérateur","garder au froid"],["un réveil","sonner à l'heure"],["une gomme","effacer"]],"e":"Chaque objet technique répond à un besoin précis.","a":"Que fais-tu avec chacun ?"},
+{"k":"qcm","q":"Avec quoi mesure-t-on la température d'une pièce ?","r":"un thermomètre","f":["une règle","une balance"],"e":"Le thermomètre indique la température en degrés.","a":"Il affiche des degrés.","v":"🌡️"},
+{"k":"txt","q":"La machine programmée qui peut se déplacer et saisir des objets est un...","r":["robot","un robot","le robot"],"e":"Un robot exécute les instructions de son programme.","a":"Certains aspirent le sol tout seuls.","v":"🤖"},
+{"k":"vf","q":"Un gramme est une unité de longueur.","r":false,"e":"Le gramme mesure une masse ; la longueur se mesure en mètres.","a":"Que pèse-t-on en grammes ?"}
+],
+[
+{"k":"ordre","q":"Algorithme pour se brosser les dents.","r":["prendre la brosse","mettre du dentifrice","brosser","rincer"],"e":"L'ordre des instructions compte.","a":"Le dentifrice se met avant de brosser."},
+{"k":"qcm","q":"Un robot part face au nord : avance, tourne à droite, avance. Où regarde-t-il ?","r":"vers l'est","f":["vers l'ouest","vers le sud"],"e":"En tournant à droite depuis le nord, on fait face à l'est.","a":"Imagine une carte avec le nord en haut."},
+{"k":"tri","q":"Quel matériau ?","r":{"Métal":["clou","casserole en inox"],"Plastique":["bouteille souple","brique de jeu"],"Bois":["planche","crayon"]},"e":"On reconnaît les familles de matériaux à leurs propriétés.","a":"Lequel vient d'un arbre ?"},
+{"k":"vf","q":"Le verre est un matériau transparent.","r":true,"e":"On voit à travers le verre.","a":"Pense à la fenêtre."},
+{"k":"qcm","q":"Quelle est la fonction d'un casque de vélo ?","r":"protéger la tête","f":["aller plus vite","éclairer la route"],"e":"Sa fonction d'usage est de protéger.","a":"Sur quelle partie du corps ?"},
+{"k":"txt","q":"100 cm = combien de mètres ?","r":["1","1 m","un","1 mètre","un mètre"],"e":"1 m = 100 cm.","a":"Pense à une règle d'un mètre."}
+],
+[
+{"k":"ordre","q":"Algorithme pour se laver les mains.","r":["mouiller les mains","prendre du savon","frotter","rincer","essuyer"],"e":"Chaque instruction prépare la suivante.","a":"On essuie quand il n'y a plus de savon.","v":"🧼"},
+{"k":"qcm","q":"Un robot regarde vers le nord et tourne à gauche. Où regarde-t-il ?","r":"vers l'ouest","f":["vers l'est","vers le sud"],"e":"Depuis le nord, un quart de tour à gauche mène vers l'ouest.","a":"Imagine que tu es à la place du robot."},
+{"k":"tri","q":"Quel matériau ?","r":{"Bois":["un copeau de chêne","une bûche"],"Verre":["une vitre","un bocal"],"Métal":["une clé","un fil de fer"]},"e":"On reconnaît le bois, le verre et le métal à leur aspect et leurs propriétés.","a":"Lequel est transparent ?"},
+{"k":"vf","q":"Un chronomètre sert à mesurer une durée.","r":true,"e":"On l'utilise pour savoir combien de temps dure une course.","a":"Quand le déclenche-t-on en sport ?","v":"⏱️"},
+{"k":"txt","q":"L'unité principale pour mesurer un volume de lait est le...","r":["litre","le litre","litres"],"e":"Le litre mesure un volume de liquide.","a":"Quelle contenance lit-on sur un emballage de boisson ?","v":"🥛"},
+{"k":"qcm","q":"Quel besoin un pont permet-il de satisfaire ?","r":"traverser une rivière","f":["garder au chaud","écrire un message"],"e":"Le pont est fabriqué pour franchir un obstacle.","a":"Où voit-on souvent des ponts ?","v":"🌉"}
+],
+[
+{"k":"qcm","q":"Quel matériau conduit bien l'électricité ?","r":"le cuivre","f":["le bois sec","le verre"],"e":"Le cuivre est un métal conducteur.","a":"Il est dans les fils électriques."},
+{"k":"tri","q":"Besoin ou solution technique ?","r":{"Besoin":["se protéger du froid","voir la nuit"],"Objet":["un manteau","une lampe"]},"e":"L'objet technique est la réponse à un besoin.","a":"Ce qu'on veut, ou ce qu'on fabrique."},
+{"k":"ordre","q":"Étapes pour fabriquer un objet.","r":["repérer le besoin","dessiner","fabriquer","tester"],"e":"On identifie le besoin, on conçoit, on réalise puis on vérifie.","a":"On teste à la fin."},
+{"k":"vf","q":"Si on change l'ordre des instructions, le résultat peut changer.","r":true,"e":"Un algorithme est une suite ordonnée.","a":"Mettre les chaussettes après les chaussures ?"},
+{"k":"qcm","q":"Une boucle « répète 4 fois : avance, tourne à droite » dessine...","r":"un carré","f":["un triangle","un cercle"],"e":"4 côtés égaux et 4 quarts de tour donnent un carré.","a":"Compte les côtés."},
+{"k":"txt","q":"Faire les mêmes instructions plusieurs fois : une...","r":["boucle","une boucle","répétition","la boucle"],"e":"La boucle évite de réécrire les mêmes ordres.","a":"Comme un tour qui recommence."}
+],
+[
+{"k":"qcm","q":"Quel matériau souple et élastique trouve-t-on dans un pneu de vélo ?","r":"le caoutchouc","f":["le verre","la craie"],"e":"Le caoutchouc se déforme et reprend sa forme, ce qui amortit les chocs.","a":"Il faut qu'il plie sans casser.","v":"🚲"},
+{"k":"vf","q":"Le verre se casse facilement quand il tombe.","r":true,"e":"Le verre est dur mais fragile face aux chocs.","a":"Que se passe-t-il si un verre tombe sur du carrelage ?"},
+{"k":"ordre","q":"Programme d'un distributeur de balles.","r":["attendre un appui","ouvrir la trappe","laisser sortir la balle","fermer la trappe"],"e":"La trappe doit s'ouvrir avant que la balle sorte, puis se refermer.","a":"Rien ne sort tant que c'est fermé."},
+{"k":"tri","q":"Longueur ou masse ?","r":{"Longueur":["3 cm","5 km"],"Masse":["40 g","6 kg"]},"e":"Les mètres mesurent des longueurs ; les grammes mesurent des masses.","a":"Cherche l'unité : mètre ou gramme ?"},
+{"k":"txt","q":"Un robot répète 4 fois « avance de 3 cases ». Combien de cases en tout ?","r":["12","douze","12 cases","douze cases"],"e":"4 répétitions de 3 cases font 12 cases.","a":"Compte les cases à chaque tour."},
+{"k":"paires","q":"Relie le besoin à l'objet.","r":[["voir de loin","des jumelles"],["se réveiller","un réveil"],["transporter ses cahiers","un cartable"]],"e":"On invente des objets pour répondre à des besoins.","a":"Quel objet prendrais-tu dans chaque cas ?"}
+],
+[
+{"k":"paires","q":"Relie la grandeur à l'unité.","r":[["longueur","mètre"],["masse","kilogramme"],["durée","seconde"],["volume de liquide","litre"]],"e":"Chaque grandeur a son unité.","a":"Le litre pour les boissons."},
+{"k":"qcm","q":"Le capteur d'un robot sert à...","r":"recevoir une information","f":["fournir de l'eau","le faire dormir"],"e":"Le capteur détecte un obstacle, la lumière, le son, etc.","a":"Comme nos sens."},
+{"k":"tri","q":"Capteur ou action ?","r":{"Capteur":["détecter un obstacle","mesurer la lumière"],"Action":["faire tourner une roue","allumer une lampe"]},"e":"Les capteurs informent ; les actionneurs agissent.","a":"Qui observe ? qui fait ?"},
+{"k":"vf","q":"Un robot peut réfléchir seul sans aucun programme.","r":false,"e":"Le robot suit des programmes écrits par des personnes.","a":"Qui lui a donné ses règles ?"},
+{"k":"qcm","q":"2 m 30 cm = combien de cm ?","r":"230 cm","f":["203 cm","2 030 cm"],"e":"2 m = 200 cm, plus 30 cm = 230 cm.","a":"Convertis les mètres d'abord."},
+{"k":"txt","q":"Ce qui permet à un robot de détecter un obstacle : un...","r":["capteur","un capteur","le capteur"],"e":"Le capteur transmet l'information au programme.","a":"Le mot commence par « cap »."}
+],
+[
+{"k":"qcm","q":"Pourquoi le manche d'une casserole est-il souvent en plastique ou en bois ?","r":"ils transmettent mal la chaleur","f":["ils conduisent l'électricité","ils fondent plus vite que le métal"],"e":"Ces matériaux chauffent peu au toucher, ce qui évite de se brûler.","a":"Que ressent la main sur une cuillère en métal dans la soupe ?","v":"🍳"},
+{"k":"vf","q":"Un capteur de lumière peut permettre à une lampe de s'allumer la nuit.","r":true,"e":"Le capteur détecte l'obscurité et le programme allume la lampe.","a":"Comment la lampe saurait-elle qu'il fait noir ?","v":"💡"},
+{"k":"tri","q":"Conducteur ou isolant électrique ?","r":{"Conducteur":["le fer","l'aluminium"],"Isolant":["le plastique","le caoutchouc"]},"e":"Les métaux laissent passer le courant ; le plastique et le caoutchouc le bloquent.","a":"Avec quoi entoure-t-on les fils électriques ?"},
+{"k":"txt","q":"1 m 50 cm = combien de centimètres ?","r":["150","150 cm","150 centimètres"],"e":"1 m = 100 cm, et 100 + 50 = 150 cm.","a":"Change d'abord le mètre en centimètres.","v":"📏"},
+{"k":"ordre","q":"Du bois à la table : range les étapes.","r":["abattre l'arbre","découper des planches","assembler la table","poncer et vernir"],"e":"On transforme le bois en planches, on les assemble, puis on fait la finition.","a":"La finition se fait sur le meuble monté.","v":"🪵"},
+{"k":"qcm","q":"« Si le capteur voit une ligne noire, tourne. » Sans ligne noire, le robot...","r":"ne tourne pas","f":["tourne quand même","s'éteint pour toujours"],"e":"L'ordre « tourne » ne s'exécute que si la condition est remplie.","a":"Relis le début de la phrase avec « si »."}
+],
+[
+{"k":"ordre","q":"Un robot doit avancer et s'arrêter devant un mur.","r":["démarrer","avancer","mur détecté","s'arrêter"],"e":"Le robot démarre, avance, détecte le mur puis s'arrête.","a":"On détecte avant de s'arrêter."},
+{"k":"qcm","q":"« Si obstacle, alors tourner » : c'est une...","r":"condition","f":["unité de mesure","source d'énergie"],"e":"L'instruction conditionnelle agit seulement si la condition est vraie.","a":"Commence par « si »."},
+{"k":"vf","q":"Un objet technique peut évoluer avec le temps.","r":true,"e":"Les téléphones, les vélos ou les lampes ont changé grâce à de nouvelles techniques.","a":"Compare un vieux et un nouveau téléphone."},
+{"k":"tri","q":"Matériau naturel ou fabriqué ?","r":{"Naturel":["laine","pierre","bois"],"Fabriqué":["plastique","verre","acier"]},"e":"Les matériaux fabriqués sont transformés par l'homme.","a":"Qui vient directement de la nature ?"},
+{"k":"qcm","q":"Quelle propriété un parapluie doit-il avoir ?","r":"être imperméable","f":["conduire l'électricité","être en verre fin"],"e":"Le tissu imperméable empêche l'eau de passer.","a":"L'eau doit-elle traverser ?"},
+{"k":"txt","q":"Un matériau qui ne laisse pas passer l'eau est...","r":["imperméable","impermeable"],"e":"Imperméable : l'eau ne le traverse pas.","a":"Le mot commence par « imper »."}
+],
+[
+{"k":"qcm","q":"Face à l'est, un robot tourne deux fois à droite. Où regarde-t-il ?","r":"vers l'ouest","f":["vers le nord","vers l'est"],"e":"Deux quarts de tour font un demi-tour : de l'est, on passe à l'ouest.","a":"Fais les quarts de tour l'un après l'autre."},
+{"k":"vf","q":"Un même besoin peut être satisfait par plusieurs objets différents.","r":true,"e":"Pour se déplacer, on peut prendre un vélo, un bus ou une trottinette.","a":"Cherche plusieurs façons d'aller à l'école.","v":"🚲🚌"},
+{"k":"mot","q":"Touche les deux unités de mesure.","p":"Avec sa règle, Noé compte des centimètres puis note des secondes.","r":["centimètres","secondes"],"e":"Le centimètre mesure une longueur et la seconde une durée.","a":"Cherche les mots qu'on écrit après un nombre mesuré."},
+{"k":"paires","q":"Relie la partie du robot à son rôle.","r":[["capteur","détecter"],["moteur","faire bouger"],["programme","donner les ordres"],["batterie","fournir l'énergie"]],"e":"Chaque partie du robot a une fonction.","a":"Laquelle se recharge ?"},
+{"k":"txt","q":"Combien de secondes dans 3 minutes ?","r":["180","180 s","180 secondes"],"e":"1 minute = 60 secondes, donc 3 minutes = 180 secondes.","a":"Une minute, c'est 60 secondes."},
+{"k":"tri","q":"Matière première ou objet fabriqué ?","r":{"Matière première":["la laine du mouton","le minerai de fer","le tronc d'arbre"],"Objet fabriqué":["un bonnet","une fourchette","un tabouret"]},"e":"La matière première est transformée pour fabriquer des objets.","a":"Lequel doit encore être transformé ?"}
+],
+[
+{"k":"qcm","q":"Répète 3 fois : avance 2 cases. Combien de cases au total ?","r":"6","f":["5","3"],"e":"3 × 2 = 6 cases.","a":"Fais une multiplication."},
+{"k":"vf","q":"Un programme avec une erreur peut donner un mauvais résultat.","r":true,"e":"On cherche l'erreur et on la corrige : c'est le débogage.","a":"Le robot devine-t-il ce qu'on voulait ?"},
+{"k":"ordre","q":"Corriger un programme.","r":["tester","repérer l'erreur","corriger","tester encore"],"e":"On teste, on trouve l'erreur, on corrige puis on vérifie.","a":"On reteste à la fin."},
+{"k":"qcm","q":"Répète 3 fois : avance, tourne de 120°. Quelle figure ?","r":"un triangle","f":["un carré","un hexagone"],"e":"3 côtés égaux forment un triangle équilatéral.","a":"Compte les côtés."},
+{"k":"paires","q":"Relie l'unité à sa conversion.","r":[["1 km","1 000 m"],["1 m","100 cm"],["1 cm","10 mm"],["1 h","60 min"]],"e":"Ces conversions sont à connaître par cœur.","a":"Kilo veut dire mille."},
+{"k":"txt","q":"2 h = combien de minutes ?","r":["120","120 min","120 minutes"],"e":"1 h = 60 min, donc 2 h = 120 min.","a":"Multiplie par 60."}
+],
+[
+{"k":"qcm","q":"Répète 6 fois : avance de 2 pas, tourne de 60°. Quelle figure obtient-on ?","r":"un hexagone","f":["un carré","un triangle"],"e":"6 côtés égaux et 6 virages de 60° forment un hexagone régulier.","a":"Compte le nombre de côtés tracés."},
+{"k":"vf","q":"Après « répète 4 fois : tourne à droite », le robot regarde comme au départ.","r":true,"e":"4 quarts de tour font un tour complet.","a":"Compte les quarts de tour."},
+{"k":"ordre","q":"Passage à niveau automatique : range les instructions.","r":["détecter le train","allumer le feu rouge","baisser la barrière","relever après le train"],"e":"On détecte, on prévient, on ferme, puis on rouvre quand le train est passé.","a":"Le feu prévient avant que la barrière descende.","v":"🚂"},
+{"k":"txt","q":"Un robot fait 5 fois : avance 3 cases, recule 1 case. De combien de cases avance-t-il ?","r":["10","dix","10 cases","dix cases"],"e":"À chaque tour il gagne 3 - 1 = 2 cases, donc 5 × 2 = 10.","a":"Calcule d'abord ce qu'il gagne en un seul tour."},
+{"k":"tri","q":"Quelle propriété recherche-t-on ?","r":{"Transparent":["une fenêtre","des lunettes"],"Imperméable":["des bottes","un ciré"],"Conducteur":["un fil de lampe"]},"e":"On choisit le matériau selon ce que l'objet doit faire.","a":"Faut-il voir à travers, rester au sec ou laisser passer le courant ?"},
+{"k":"qcm","q":"Un programme doit faire avancer de 8 cases avec « répète 4 fois ». Que répéter ?","r":"avance de 2 cases","f":["avance de 4 cases","avance de 8 cases"],"e":"4 × 2 = 8 : il faut avancer de 2 cases à chaque fois.","a":"Partage les 8 cases en 4 tours égaux."}
+]
+]}
+]}

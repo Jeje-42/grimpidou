@@ -1,0 +1,590 @@
+{"classe":"tous","matiere":"espagnol","sections":[
+{"id":"bonjour","titre":"¡Hola! Bonjour","icone":"👋","lecon":[{"titre":"Saluer","texte":"« Hola » veut dire salut ou bonjour, et « adiós » au revoir. Le h de « hola » ne se prononce pas.","exemple":"¡Hola! = Salut !"},{"titre":"Être poli","texte":"« Por favor » veut dire s’il te plaît. « Gracias » veut dire merci.","exemple":"Agua, por favor. Gracias."},{"titre":"Se présenter","texte":"« Me llamo » veut dire je m’appelle. En espagnol, une question commence par ¿ et finit par ?.","exemple":"¿Cómo te llamas? Me llamo Lucía."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"Salut","f":["Merci","Non"],"e":"« Hola » veut dire salut, bonjour. On dit « ola » : le h est muet.","a":"C’est le mot qu’on dit en voyant un copain.","en":"Hola","v":"👂"},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"Oui","f":["Non","Au revoir"],"e":"« Sí » veut dire oui. Il ressemble au « si » français qui répond à une question.","a":"C’est une réponse toute courte.","en":"Sí","v":"👂"},
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"Merci","f":["Bonjour","Oui"],"e":"« Gracias » veut dire merci. Pense à « grâce à toi ».","a":"On le dit après avoir reçu quelque chose.","en":"Gracias","v":"👂"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « au revoir ».","r":true,"e":"« Adiós » veut dire au revoir. Il ressemble à « adieu ».","a":"Ce mot ressemble à un mot français pour partir.","en":"Adiós"},
+{"k":"vf","q":"Écoute. Ce mot veut dire « oui ».","r":false,"e":"« No » veut dire non, comme en français. Oui se dit « sí ».","a":"Ce mot ressemble beaucoup à un mot français.","en":"No"},
+{"k":"paires","q":"Écoute, puis relie chaque image à son mot.","r":[["👋","hola"],["👍","sí"],["👎","no"]],"e":"Hola : salut. Sí : oui. No : non.","a":"Touche Écouter pour entendre les trois mots.","en":"no, hola, sí"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit-on ?","r":"Bon après-midi","f":["Bonne nuit","Au revoir"],"e":"« Buenas tardes » se dit l’après-midi. « Tarde » veut dire après-midi.","a":"Pense à ce qui est « tard » dans la journée, mais avant la nuit.","en":"Buenas tardes","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « salut » en espagnol ?","r":"hola","f":["adiós","gracias"],"e":"« Hola » sert à saluer quand on arrive.","a":"C’est ce qu’on dit en arrivant, pas en partant.","v":"👋"},
+{"k":"vf","q":"« Gracias » se dit quand on reçoit un cadeau.","r":true,"e":"Oui : « gracias » veut dire merci.","a":"Cherche ce mot sur la carte « Être poli ».","en":"Gracias","v":"🎁"},
+{"k":"vf","q":"« Adiós » se dit quand on arrive à l’école le matin.","r":false,"e":"« Adiós » veut dire au revoir : on le dit en partant.","a":"Ce mot ressemble à « adieu ».","en":"Adiós","v":"🏫"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🌅","buenos días"],["🌙","buenas noches"],["👋","adiós"]],"e":"Buenos días le matin, buenas noches le soir, adiós pour partir.","a":"« Días » parle du jour.","en":"adiós, buenas noches, buenos días"},
+{"k":"tri","q":"Pour saluer ou pour remercier ?","r":{"Saluer":["hola","buenas tardes"],"Remercier":["gracias","muchas gracias"]},"e":"Hola et buenas tardes saluent ; gracias et muchas gracias remercient.","a":"Cherche les mots qui ressemblent à « grâce ».","en":"gracias, hola, muchas gracias, buenas tardes"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit-on ?","r":"S’il te plaît","f":["Merci beaucoup","À demain"],"e":"« Por favor » veut dire s’il te plaît. Pense à « pour une faveur ».","a":"On l’ajoute quand on demande quelque chose.","en":"Por favor","v":"👂"},
+{"k":"qcm","q":"Écoute. Quand dit-on cela ?","r":"Le matin","f":["Le soir en se couchant","Seulement à midi pile"],"e":"« Buenos días » est le bonjour du matin. « Día » veut dire jour.","a":"Le mot « días » parle du jour.","en":"Buenos días","v":"👂"},
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","r":"Bonne nuit","f":["Bon après-midi","Bon appétit"],"e":"« Buenas noches » : bonne nuit ou bonsoir. « Noche » : nuit.","a":"« Noche » commence comme « nocturne ».","en":"Buenas noches","v":"👂"},
+{"k":"vf","q":"« Buenas noches » se dit avant d’aller dormir.","r":true,"e":"Oui : « noche » veut dire nuit.","a":"Écoute le deuxième mot : parle-t-il du jour ou de la nuit ?","en":"Buenas noches","v":"🛏️"},
+{"k":"vf","q":"Écoute. Cette expression sert à s’excuser.","r":true,"e":"« Lo siento » veut dire je suis désolé.","a":"On pourrait le dire après avoir bousculé quelqu’un.","en":"Lo siento"},
+{"k":"paires","q":"Relie l’espagnol au français.","r":[["hola","salut"],["adiós","au revoir"],["gracias","merci"]],"e":"Hola : salut. Adiós : au revoir. Gracias : merci.","a":"Commence par « adiós », qui ressemble à « adieu ».","en":"gracias, hola, adiós"}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire ce mot ?","r":"Pardon","f":["Bravo","Bientôt"],"e":"« Perdón » veut dire pardon : presque le même mot qu’en français.","a":"Dis le mot à voix haute : il ressemble à du français.","en":"Perdón","v":"👂"},
+{"k":"qcm","q":"Tu veux un verre d’eau. Qu’ajoutes-tu pour être poli ?","r":"por favor","f":["de nada","adiós"],"e":"« Por favor » veut dire s’il te plaît.","a":"Relis la carte « Être poli » : que dit-on quand on demande quelque chose ?","v":"🥤"},
+{"k":"vf","q":"« Buenas tardes » se dit quand on se lève le matin.","r":false,"e":"« Tarde » veut dire après-midi. Le matin, on dit « buenos días ».","a":"Le mot « tardes » fait penser à « tard ».","en":"Buenas tardes","v":"⏰"},
+{"k":"paires","q":"Relie l’espagnol au français.","r":[["por favor","s’il te plaît"],["perdón","pardon"],["de nada","de rien"]],"e":"Por favor : s’il te plaît. Perdón : pardon. De nada : de rien.","a":"Repère d’abord le mot qui ressemble au français.","en":"de nada, por favor, perdón"},
+{"k":"ordre","q":"Remets dans l’ordre : « Au revoir, bonne nuit. »","r":["Adiós,","buenas","noches."],"e":"D’abord « adiós », puis « buenas noches ».","a":"On dit d’abord au revoir."},
+{"k":"tri","q":"Matin ou soir ?","r":{"Matin":["buenos días","le soleil se lève"],"Soir":["buenas noches","on va au lit"]},"e":"« Buenos días » accompagne le matin, « buenas noches » le soir.","a":"« Noches » fait penser à la nuit.","v":"🕗"}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Comment tu t’appelles ?","f":["Quel âge as-tu ?","Où habites-tu ?"],"e":"« ¿Cómo te llamas? » : comment t’appelles-tu ? Le double l se dit un peu comme « y ».","a":"Le premier mot veut dire « comment ».","en":"¿Cómo te llamas?","v":"👂"},
+{"k":"qcm","q":"Écoute. Comment va cet enfant ?","r":"Très bien","f":["Très mal","Il est fatigué"],"e":"« Muy bien » veut dire très bien. « Bien » est le même mot qu’en français.","a":"Tu connais déjà un des deux mots.","en":"Muy bien","v":"👂"},
+{"k":"vf","q":"« Hasta mañana » veut dire « à demain ».","r":true,"e":"Oui : « mañana » veut dire demain. Le ñ se dit « gn ».","a":"On le dit en quittant l’école le soir.","en":"Hasta mañana"},
+{"k":"vf","q":"Écoute. Cette question demande le prénom.","r":false,"e":"« ¿Qué tal? » veut dire « ça va ? ». Le prénom se demande avec « ¿Cómo te llamas? ».","a":"C’est une question très courte entre copains.","en":"¿Qué tal?"},
+{"k":"paires","q":"Relie la phrase à sa traduction.","r":[["¿Qué tal?","Ça va ?"],["Me llamo Hugo.","Je m’appelle Hugo."],["Hasta luego.","À plus tard."]],"e":"¿Qué tal? : ça va ? Me llamo : je m’appelle. Hasta luego : à plus tard.","a":"Cherche d’abord la phrase avec un prénom.","en":"Hasta luego. ¿Qué tal? Me llamo Hugo."},
+{"k":"tri","q":"On arrive ou on part ?","r":{"J’arrive":["hola","buenos días"],"Je pars":["adiós","hasta luego"]},"e":"Hola et buenos días pour arriver ; adiós et hasta luego pour partir.","a":"« Hasta » annonce qu’on se reverra.","en":"adiós, hola, hasta luego, buenos días"}
+],
+[
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Comment vas-tu ?","f":["Comment s’appelle-t-il ?","Où vas-tu ?"],"e":"« ¿Cómo estás? » veut dire comment vas-tu ?","a":"On y répond souvent par « bien ».","en":"¿Cómo estás?","v":"👂"},
+{"k":"qcm","q":"Lis. Que dit cet enfant ?","t":"Estoy mal.","r":"Je vais mal.","f":["Je vais très bien.","J’ai faim."],"e":"« Mal » veut dire mal, comme en français.","a":"Le dernier mot s’écrit comme un mot français.","en":"Estoy mal.","v":"🧒"},
+{"k":"vf","q":"On peut répondre « Bien, gracias » à « ¿Cómo estás? ».","r":true,"e":"Oui : on dit que ça va bien, puis on remercie.","a":"La question demande comment tu vas.","en":"¿Cómo estás? Bien, gracias."},
+{"k":"ordre","q":"Remets dans l’ordre : « Comment vas-tu, Paco ? »","r":["¿Cómo","estás,","Paco?"],"e":"La question commence par « ¿Cómo » et finit par « ? ».","a":"Cherche l’étiquette qui ouvre la question."},
+{"k":"paires","q":"Relie l’image à la réponse.","r":[["😀","muy bien"],["😐","regular"],["😞","mal"]],"e":"Muy bien : très bien. Regular : comme ci, comme ça. Mal : mal.","a":"« Mal » est le même mot qu’en français.","en":"regular, mal, muy bien"},
+{"k":"mot","q":"Touche le mot qui veut dire « pardon ».","p":"Perdón, Lucía.","r":["Perdón"],"e":"« Perdón » veut dire pardon.","a":"Un seul des deux mots est un prénom.","en":"Perdón, Lucía."}
+],
+[
+{"k":"qcm","q":"Lis la phrase. Que dit-elle ?","t":"Me llamo Carmen.","r":"Je m’appelle Carmen.","f":["Carmen est partie.","J’appelle Carmen."],"e":"« Me llamo » sert à donner son prénom : je m’appelle.","a":"La personne parle d’elle-même.","en":"Me llamo Carmen."},
+{"k":"ordre","q":"Écoute et remets dans l’ordre.","r":["¿Cómo","te","llamas?"],"e":"« ¿Cómo te llamas? » : comment t’appelles-tu ?","a":"La question commence par le mot qui porte le ¿.","en":"¿Cómo te llamas?"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je m’appelle Pablo. »","r":["Me","llamo","Pablo."],"e":"D’abord « me », puis « llamo », puis le prénom.","a":"Le prénom vient à la fin.","en":"Me llamo Pablo."},
+{"k":"txt","q":"Écoute et écris le mot (bonjour entre copains).","r":["hola"],"e":"« Hola » s’écrit avec un h muet au début.","a":"La première lettre ne s’entend pas.","en":"Hola","v":"✏️"},
+{"k":"txt","q":"Écoute et écris le mot qui veut dire « oui ».","r":["sí","si"],"e":"« Sí » : deux lettres, avec un accent sur le i.","a":"Deux lettres suffisent.","en":"Sí","v":"✏️"},
+{"k":"mot","q":"Touche le mot qui veut dire « merci ».","p":"Muchas gracias, señora.","r":["gracias"],"e":"« Gracias » : merci. « Muchas gracias » : merci beaucoup.","a":"Il commence comme « grâce ».","en":"Muchas gracias, señora."}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut dire cette expression ?","r":"À bientôt","f":["Bonne soirée","De rien"],"e":"« Hasta pronto » veut dire à bientôt.","a":"« Hasta » sert à dire qu’on va se revoir.","en":"Hasta pronto","v":"👂"},
+{"k":"qcm","q":"Il est quatre heures de l’après-midi. Comment salues-tu ta voisine ?","r":"Buenas tardes.","f":["Buenas noches.","Buenos días."],"e":"L’après-midi, on salue avec « buenas tardes ».","a":"Cherche le salut qui correspond à ce moment de la journée.","v":"🕓"},
+{"k":"txt","q":"Écoute et écris le mot qui veut dire « pardon ».","r":["perdón","perdon"],"e":"« Perdón » prend un accent sur le o.","a":"Il ressemble beaucoup au mot français.","en":"Perdón","v":"✏️"},
+{"k":"vf","q":"« Me llamo » sert à donner son prénom.","r":true,"e":"Oui : « me llamo » veut dire je m’appelle.","a":"Relis la carte « Se présenter ».","en":"Me llamo"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je vais bien, merci. »","r":["Estoy","bien,","gracias."],"e":"« Estoy bien » : je vais bien. Le merci vient à la fin.","a":"Le remerciement termine la phrase."},
+{"k":"tri","q":"Ça va bien ou ça va mal ?","r":{"Ça va bien":["muy bien","estoy bien"],"Ça va mal":["muy mal","estoy mal"]},"e":"« Bien » veut dire bien et « mal » veut dire mal.","a":"Regarde le dernier mot de chaque étiquette.","en":"muy mal, estoy bien, muy bien, estoy mal"}
+],
+[
+{"k":"qcm","q":"Quelle est la bonne réponse à cette question ?","t":"¿Cómo te llamas?","r":"Me llamo Inés.","f":["Muy bien, gracias.","Buenas noches."],"e":"On demande ton prénom : réponds avec « me llamo ».","a":"La question contient le verbe « s’appeler ».","en":"¿Cómo te llamas?"},
+{"k":"txt","q":"Écoute et écris le mot qui veut dire « merci ».","r":["gracias"],"e":"« Gracias » s’écrit g-r-a-c-i-a-s.","a":"Il commence par « gra » et finit par un s.","en":"Gracias"},
+{"k":"txt","q":"Écris « au revoir » en espagnol (un seul mot).","r":["adiós","chao"],"e":"« Adiós » prend un accent sur le o.","a":"Le mot ressemble à « adieu ».","v":"👋"},
+{"k":"ordre","q":"Remets dans l’ordre : « S’il vous plaît, madame. »","r":["Por","favor,","señora."],"e":"« Por favor » reste toujours dans cet ordre.","a":"On finit par la personne à qui l’on parle.","en":"Por favor, señora."},
+{"k":"mot","q":"Touche le mot qui veut dire « nuit ».","p":"Buenas noches, papá.","r":["noches"],"e":"« Noche » : nuit. « Buenas noches » : bonne nuit.","a":"Il commence par « no » comme « nocturne ».","en":"Buenas noches, papá."},
+{"k":"vf","q":"En espagnol écrit, une question commence par le signe ¿.","r":true,"e":"Oui : on met ¿ au début et ? à la fin de la question.","a":"Regarde bien les questions des cartes.","en":"¿Qué tal?"}
+],
+[
+{"k":"qcm","q":"Lis. Que dit Álvaro ?","t":"Hola, me llamo Álvaro. ¿Y tú?","r":"Il se présente et demande ton prénom.","f":["Il dit au revoir.","Il demande pardon."],"e":"« Me llamo » : je m’appelle. « ¿Y tú? » : et toi ?","a":"Regarde la question de la fin : elle s’adresse à toi.","en":"Hola, me llamo Álvaro. ¿Y tú?"},
+{"k":"txt","q":"Écris « s’il te plaît » en espagnol (deux mots).","r":["por favor"],"e":"« Por favor » s’écrit en deux mots.","a":"Relis la carte « Être poli » et sépare bien les deux mots.","v":"🙏"},
+{"k":"txt","q":"Écoute et écris le mot (« très »).","r":["muy"],"e":"« Muy » veut dire très, comme dans « muy bien ».","a":"Trois lettres, avec un y à la fin.","en":"muy"},
+{"k":"paires","q":"Relie la situation à ce que tu dis.","r":[["Tu bouscules un ami","Perdón."],["On t’offre un gâteau","Gracias."],["Tu vas te coucher","Buenas noches."],["Tu quittes l’école","Hasta mañana."]],"e":"Perdón pour s’excuser, gracias pour remercier, buenas noches au coucher, hasta mañana en partant.","a":"Repère d’abord la situation où tu reçois quelque chose."},
+{"k":"ordre","q":"Remets dans l’ordre : « Salut, je m’appelle Sofía. »","r":["Hola,","me","llamo","Sofía."],"e":"D’abord le salut, puis « me llamo » et le prénom.","a":"On salue avant de se présenter."},
+{"k":"mot","q":"Touche le mot qui veut dire « bientôt ».","p":"Adiós, Pedro, hasta pronto.","r":["pronto"],"e":"« Pronto » veut dire bientôt : « hasta pronto », à bientôt.","a":"Il vient juste après le mot qui annonce qu’on se reverra.","en":"Adiós, Pedro, hasta pronto."}
+],
+[
+{"k":"qcm","q":"Lis le dialogue. Comment va Marta ?","t":"— Hola, Marta. ¿Qué tal?\n— Regular.","r":"Comme ci, comme ça","f":["Très bien","Elle est ravie"],"e":"« Regular » veut dire moyennement, comme ci comme ça.","a":"Ce n’est ni très bon ni très mauvais : pense à « ordinaire, régulier ».","en":"Hola, Marta. ¿Qué tal? Regular."},
+{"k":"qcm","q":"Écoute. Que répond-on après « merci » ?","r":"De nada.","f":["Buenos días.","Lo siento."],"e":"« De nada » veut dire « de rien ».","a":"En français, on répond « de rien ».","en":"Gracias."},
+{"k":"txt","q":"Complète : « Me ___ Léo. » (Je m’appelle Léo.)","r":["llamo"],"e":"« Me llamo » s’écrit avec deux l au début.","a":"Ce mot commence par deux fois la même lettre."},
+{"k":"txt","q":"Écoute et écris le mot qui veut dire « au revoir ».","r":["adiós","adios"],"e":"« Adiós » : a-d-i-ó-s.","a":"Cinq lettres, la première est un a.","en":"Adiós"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je vais très bien, merci. »","r":["Estoy","muy","bien,","gracias."],"e":"« Estoy muy bien » : je vais très bien. On remercie à la fin.","a":"Commence par « je vais » : estoy.","en":"Estoy muy bien, gracias."},
+{"k":"paires","q":"Relie chaque phrase à la bonne réponse.","r":[["¿Cómo te llamas?","Me llamo Nora."],["¿Qué tal?","Muy bien."],["Gracias.","De nada."]],"e":"Le prénom, puis comment ça va, puis « de rien » après merci.","a":"Commence par la question sur le prénom.","en":"Gracias. ¿Qué tal? ¿Cómo te llamas?"}
+],
+[
+{"k":"qcm","q":"Lis le dialogue. Comment va Irene ?","t":"— Buenas tardes, Irene. ¿Cómo estás?\n— Muy mal.","r":"très mal","f":["très bien","comme ci, comme ça"],"e":"« Muy » : très. « Mal » : mal.","a":"Lis les deux mots de la réponse.","en":"Buenas tardes, Irene. ¿Cómo estás? Muy mal."},
+{"k":"qcm","q":"Un garçon rencontre quelqu’un. Que dit-il pour « enchanté » ?","r":"Encantado.","f":["De nada.","Lo siento."],"e":"« Encantado » veut dire enchanté. Une fille dit « encantada ».","a":"L’un des mots ressemble beaucoup au français.","v":"🤝"},
+{"k":"txt","q":"Écris « bonne nuit » en espagnol (deux mots).","r":["buenas noches"],"e":"« Noche » est féminin : on dit « buenas noches ».","a":"Le second mot veut dire « nuits ».","v":"🌙"},
+{"k":"txt","q":"Complète : « ¿ ___ te llamas? » (Comment t’appelles-tu ?)","r":["cómo"],"e":"Dans une question, « cómo » prend un accent.","a":"C’est le mot qui veut dire « comment »."},
+{"k":"ordre","q":"Remets dans l’ordre : « Au revoir et à bientôt, Juan. »","r":["Adiós","y","hasta","pronto,","Juan."],"e":"« Y » veut dire et. « Hasta pronto » : à bientôt.","a":"Le prénom termine la phrase."},
+{"k":"vf","q":"Lis : « Lo siento, señor. » On remercie ce monsieur.","r":false,"e":"« Lo siento » sert à s’excuser. Pour remercier, on dit « gracias ».","a":"Pense à ce qu’on dit quand on est désolé.","en":"Lo siento, señor."}
+]
+]},
+{"id":"nombres-couleurs","titre":"Nombres et couleurs","icone":"🎨","lecon":[{"titre":"Compter jusqu’à 10","texte":"Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Beaucoup ressemblent au français.","exemple":"tres = 3, seis = 6"},{"titre":"De 11 à 20","texte":"Once, doce, trece, catorce, quince, puis dieciséis (dix et six) jusqu’à diecinueve. Vingt se dit veinte.","exemple":"quince = 15"},{"titre":"Les couleurs","texte":"Rojo, azul, amarillo, verde, negro, blanco. La couleur se place après le nom.","exemple":"un globo rojo = un ballon de baudruche rouge"}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"1","f":["2","3"],"e":"« Uno » veut dire un. On dit « ouno ».","a":"Le mot ressemble à « unité ».","en":"uno","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"3","f":["6","10"],"e":"« Tres » veut dire trois.","a":"Il ressemble beaucoup au français.","en":"tres","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle couleur est-ce ?","r":"rouge 🔴","f":["bleu 🔵","vert 🟢"],"e":"« Rojo » veut dire rouge. Le j se racle au fond de la gorge.","a":"Il commence par la même lettre qu’en français.","en":"rojo","v":"👂"},
+{"k":"vf","q":"Écoute. C’est le nombre deux.","r":true,"e":"« Dos » veut dire deux. Pense au mot « duo ».","a":"Il commence par la même lettre que « deux ».","en":"dos"},
+{"k":"vf","q":"Écoute. C’est la couleur noire.","r":false,"e":"« Verde » veut dire vert. Noir se dit « negro ».","a":"Ce mot ressemble à « verdure ».","en":"verde"},
+{"k":"paires","q":"Écoute, puis relie le chiffre à son mot.","r":[["1","uno"],["2","dos"],["3","tres"]],"e":"Uno : 1. Dos : 2. Tres : 3.","a":"Écoute et compte sur tes doigts.","en":"tres, uno, dos"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"4","f":["14","8"],"e":"« Cuatro » veut dire quatre.","a":"Il ressemble beaucoup au nombre français.","en":"cuatro","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"10","f":["2","12"],"e":"« Diez » veut dire dix.","a":"Compare avec « dix » : le début se ressemble.","en":"diez","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « rouge » en espagnol ?","r":"rojo","f":["azul","verde"],"e":"Rouge se dit « rojo ».","a":"Relis la carte « Les couleurs ».","v":"🍓"},
+{"k":"vf","q":"« Uno, dos, tres » veut dire « un, deux, trois ».","r":true,"e":"Oui : uno, dos, tres.","a":"Compte avec la première carte de la leçon.","en":"uno, dos, tres","v":"🔢"},
+{"k":"paires","q":"Relie la couleur au mot.","r":[["🔵","azul"],["🟡","amarillo"],["⚪","blanco"]],"e":"Azul : bleu. Amarillo : jaune. Blanco : blanc.","a":"« Blanco » ressemble à un mot français.","en":"blanco, azul, amarillo"},
+{"k":"tri","q":"Nombre ou couleur ?","r":{"Nombre":["uno","nueve"],"Couleur":["negro","verde"]},"e":"Uno (1) et nueve (9) sont des nombres ; negro et verde des couleurs.","a":"« Verde » fait penser à la verdure.","en":"negro, uno, verde, nueve"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"5","f":["4","15"],"e":"« Cinco » veut dire cinq.","a":"Il commence comme le mot français.","en":"cinco","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"8","f":["9","2"],"e":"« Ocho » veut dire huit. On dit « otcho ».","a":"Pense à « octo », comme dans octogone.","en":"ocho","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle couleur est-ce ?","r":"bleu 🔵","f":["jaune 🟡","noir ⚫"],"e":"« Azul » veut dire bleu. Pense à la « Côte d’Azur ».","a":"Pense à la mer et à la Côte du même nom.","en":"azul","v":"👂"},
+{"k":"vf","q":"« Blanco » veut dire blanc.","r":true,"e":"Oui : « blanco » ressemble à « blanc ».","a":"Lis le mot à voix haute.","en":"blanco"},
+{"k":"paires","q":"Relie la couleur au mot.","r":[["🔴","rojo"],["🟢","verde"],["⚫","negro"]],"e":"Rojo : rouge. Verde : vert. Negro : noir.","a":"Commence par le mot qui ressemble à « verdure ».","en":"negro, rojo, verde"},
+{"k":"tri","q":"Nombre ou couleur ?","r":{"Nombre":["cuatro","siete"],"Couleur":["rojo","azul"]},"e":"Cuatro (4) et siete (7) sont des nombres ; rojo et azul des couleurs.","a":"« Cuatro » ressemble à « quatre ».","en":"rojo, cuatro, azul, siete"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"7","f":["6","11"],"e":"« Siete » veut dire sept.","a":"Il ressemble un peu au nombre français.","en":"siete","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle couleur est-ce ?","r":"rose","f":["gris","bleu"],"e":"« Rosa » veut dire rose, comme la fleur.","a":"C’est presque le mot français, avec un a.","en":"rosa","v":"👂"},
+{"k":"vf","q":"Un éléphant est souvent de couleur « gris ».","r":true,"e":"Oui : « gris » s’écrit pareil en espagnol et en français, et l’éléphant est gris.","a":"Lis le mot à voix haute : quelle couleur entends-tu ?","en":"gris","v":"🐘"},
+{"k":"paires","q":"Relie le chiffre à son mot.","r":[["5","cinco"],["7","siete"],["8","ocho"]],"e":"Cinco : 5. Siete : 7. Ocho : 8.","a":"Compte de cinq à huit sur tes doigts.","en":"ocho, cinco, siete"},
+{"k":"paires","q":"Relie l’image à sa couleur.","r":[["🌸","rosa"],["🍌","amarillo"],["🍃","verde"]],"e":"La fleur est rosa, la banane amarillo, la feuille verde.","a":"Pense à la couleur de chaque image."},
+{"k":"tri","q":"Plus petit ou plus grand que 5 ?","r":{"Plus petit que 5":["dos","cuatro"],"Plus grand que 5":["siete","diez"]},"e":"Dos 2 et cuatro 4 ; siete 7 et diez 10.","a":"Traduis chaque mot en chiffre.","en":"siete, dos, diez, cuatro"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"9","f":["19","7"],"e":"« Nueve » veut dire neuf.","a":"Il commence comme le mot français.","en":"nueve","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"15","f":["5","14"],"e":"« Quince » veut dire quinze. On dit « kinn-ssé ».","a":"Il ressemble au nombre français.","en":"quince","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle couleur est-ce ?","r":"jaune 🟡","f":["marron 🟤","blanc ⚪"],"e":"« Amarillo » veut dire jaune. Imagine un soleil « amarillo ».","a":"Ce n’est ni « blanco », ni « negro » : c’est un mot bien plus long.","en":"amarillo","v":"👂"},
+{"k":"vf","q":"Écoute. C’est le nombre douze.","r":true,"e":"« Doce » veut dire douze. Ne le confonds pas avec « dos ».","a":"Il commence comme « dos » mais il est plus grand.","en":"doce"},
+{"k":"vf","q":"Écoute. C’est le nombre six.","r":false,"e":"« Siete » veut dire sept. Six se dit « seis ».","a":"Écoute s’il y a un « t » au milieu.","en":"siete"},
+{"k":"paires","q":"Relie le chiffre à son mot.","r":[["4","cuatro"],["6","seis"],["10","diez"]],"e":"Cuatro : 4. Seis : 6. Diez : 10.","a":"Deux de ces mots ressemblent beaucoup au français.","en":"diez, cuatro, seis"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel nombre entends-tu ?","r":"11","f":["1","12"],"e":"« Once » veut dire onze.","a":"Il est tout proche du nombre français.","en":"once","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle couleur est-ce ?","r":"marron 🟤","f":["rouge 🔴","violet 🟣"],"e":"« Marrón » veut dire marron, avec un r roulé.","a":"C’est presque le mot français.","en":"marrón","v":"👂"},
+{"k":"vf","q":"« Trece » veut dire « trois ».","r":false,"e":"« Trece » veut dire treize. Trois se dit « tres ».","a":"Ne te laisse pas piéger : il y a deux nombres qui se ressemblent.","en":"trece"},
+{"k":"paires","q":"Relie le nombre à son mot.","r":[["11","once"],["12","doce"],["14","catorce"]],"e":"Once : 11. Doce : 12. Catorce : 14.","a":"« Catorce » ressemble à « quatorze ».","en":"catorce, once, doce"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["dos","siete","diez","doce"],"e":"Dos 2, siete 7, diez 10, doce 12.","a":"Écris chaque nombre en chiffres dans ta tête."},
+{"k":"mot","q":"Touche le mot qui indique la couleur.","p":"La flor es rosa.","r":["rosa"],"e":"« La flor es rosa » : la fleur est rose.","a":"La fleur, c’est « flor ». La couleur vient après « es ».","en":"La flor es rosa.","v":"🌸"}
+],
+[
+{"k":"qcm","q":"Lis le calcul écrit en espagnol. Quel est le résultat ?","t":"dos + tres","r":"cinco","f":["cuatro","seis"],"e":"Dos (2) + tres (3) = cinco (5).","a":"Traduis d’abord chaque nombre en chiffre.","en":"dos más tres"},
+{"k":"ordre","q":"Écoute et range les nombres dans l’ordre entendu.","r":["uno","dos","tres","cuatro","cinco"],"e":"Uno, dos, tres, cuatro, cinco : 1, 2, 3, 4, 5.","a":"Compte de 1 à 5.","en":"uno, dos, tres, cuatro, cinco"},
+{"k":"txt","q":"Écoute et écris le mot.","r":["uno"],"e":"« Uno » : u-n-o, le u se dit « ou ».","a":"Trois lettres. Le son « ou » s’écrit u.","en":"uno","v":"✏️"},
+{"k":"txt","q":"Écris le nombre 2 en espagnol.","r":["dos"],"e":"Deux se dit « dos ».","a":"Trois lettres, il commence par d.","v":"✌️"},
+{"k":"mot","q":"Touche le mot qui indique la couleur.","p":"El coche es rojo.","r":["rojo"],"e":"« Rojo » : rouge. La phrase dit « la voiture est rouge ».","a":"La couleur est à la fin de la phrase.","en":"El coche es rojo."},
+{"k":"qcm","q":"Lis. Que veut dire « un gato negro » ?","r":"un chat noir","f":["un chat blanc","un chien noir"],"e":"« Gato » : chat. « Negro » : noir. La couleur vient après le nom.","a":"« Gato » ressemble à un animal qui miaule.","en":"un gato negro"}
+],
+[
+{"k":"qcm","q":"Lis le calcul écrit en espagnol. Quel est le résultat ?","t":"cuatro + cuatro","r":"ocho","f":["siete","nueve"],"e":"4 + 4 = 8, qui se dit « ocho ».","a":"Traduis « cuatro » en chiffre."},
+{"k":"qcm","q":"Complète la suite : tres, cuatro, cinco, ___","r":"seis","f":["siete","dos"],"e":"Après cinco (5) vient seis (6).","a":"Compte dans ta tête depuis trois.","en":"tres, cuatro, cinco"},
+{"k":"txt","q":"Écoute et écris le mot (une couleur).","r":["rosa"],"e":"« Rosa » s’écrit r-o-s-a.","a":"Quatre lettres, comme la fleur avec un a.","en":"rosa","v":"✏️"},
+{"k":"vf","q":"Lis : « La nieve es blanca. » La neige est blanche.","r":true,"e":"Oui : « nieve » veut dire neige et « blanca » veut dire blanche.","a":"« Blanca » est le féminin de « blanco ».","en":"La nieve es blanca.","v":"❄️"},
+{"k":"ordre","q":"Remets dans l’ordre : « le chat gris ».","r":["el","gato","gris"],"e":"La couleur se place après le nom : el gato gris.","a":"La couleur vient en dernier.","v":"🐈"},
+{"k":"mot","q":"Touche le nombre.","p":"Tengo siete globos.","r":["siete"],"e":"« Siete » veut dire sept. La phrase dit « j’ai sept ballons ».","a":"Il se place avant ce que l’on compte.","en":"Tengo siete globos.","v":"🎈"}
+],
+[
+{"k":"ordre","q":"Remets dans l’ordre : « le ballon de baudruche rouge ».","r":["el","globo","rojo"],"e":"En espagnol, la couleur se place après le nom : el globo rojo.","a":"La couleur vient en dernier.","en":"el globo rojo","v":"🎈"},
+{"k":"txt","q":"Écoute et écris le nombre en lettres.","r":["tres"],"e":"« Tres » : t-r-e-s.","a":"Quatre lettres, comme « très » sans accent.","en":"tres"},
+{"k":"txt","q":"Écris « bleu » en espagnol.","r":["azul"],"e":"Bleu se dit « azul », comme « azur ».","a":"Il commence par « az ».","v":"🔵"},
+{"k":"txt","q":"Écoute et écris la couleur.","r":["verde"],"e":"« Verde » : vert. Toutes les lettres se prononcent.","a":"Il ressemble à « verdure ».","en":"verde"},
+{"k":"tri","q":"Plus petit ou plus grand que 10 ?","r":{"Plus petit que 10":["ocho","tres"],"Plus grand que 10":["trece","veinte"]},"e":"Ocho 8, tres 3 ; trece 13, veinte 20.","a":"Attention : « tres » et « trece » ne sont pas le même nombre.","en":"trece, ocho, veinte, tres"},
+{"k":"qcm","q":"Complète la suite : diez, once, doce, ___","r":"trece","f":["tres","quince"],"e":"Après doce (12) vient trece (13).","a":"Traduis la suite en chiffres.","en":"diez, once, doce"}
+],
+[
+{"k":"qcm","q":"Lis. Que veut dire « una casa amarilla » ?","r":"une maison jaune","f":["une maison blanche","une voiture jaune"],"e":"« Casa » : maison. « Amarilla » : jaune, au féminin.","a":"Cherche d’abord le sens du dernier mot.","en":"una casa amarilla"},
+{"k":"txt","q":"Écris « rouge » en espagnol.","r":["rojo"],"e":"« Rojo » s’écrit avec un j, qui se racle dans la gorge.","a":"Quatre lettres, avec un j au milieu.","v":"🔴"},
+{"k":"txt","q":"Écoute et écris le nombre en lettres.","r":["nueve"],"e":"« Nueve » veut dire neuf.","a":"Cinq lettres, avec un v.","en":"nueve"},
+{"k":"tri","q":"Plus petit ou plus grand que 15 ?","r":{"Plus petit que 15":["once","trece"],"Plus grand que 15":["dieciocho","veinte"]},"e":"Once 11 et trece 13 ; dieciocho 18 et veinte 20.","a":"« Quince » vaut 15 : compare chaque nombre avec lui."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai deux crayons verts. »","r":["Tengo","dos","lápices","verdes."],"e":"Le nombre vient avant le nom, la couleur après.","a":"La couleur se place à la fin."},
+{"k":"vf","q":"« Diecisiete » veut dire « dix-sept ».","r":true,"e":"Oui : « dieci » veut dire dix et « siete » sept.","a":"Coupe le mot en deux morceaux.","en":"diecisiete"}
+],
+[
+{"k":"qcm","q":"Lis le calcul. Quel est le résultat ?","t":"veinte − cuatro","r":"dieciséis","f":["diecisiete","catorce"],"e":"20 − 4 = 16 : « dieciséis », c’est-à-dire dix et six.","a":"« Veinte » vaut 20.","en":"veinte menos cuatro"},
+{"k":"txt","q":"Écoute et écris le nombre en lettres.","r":["ocho"],"e":"« Ocho » : le son « tch » s’écrit ch.","a":"Quatre lettres, avec un ch au milieu.","en":"ocho"},
+{"k":"txt","q":"Écris le résultat en espagnol : cinco + cinco","r":["diez"],"e":"5 + 5 = 10, qui se dit « diez ».","a":"Le résultat est dix.","en":"cinco más cinco"},
+{"k":"txt","q":"Écris « jaune » en espagnol.","r":["amarillo"],"e":"« Amarillo » : deux l qui se disent comme « y ».","a":"Huit lettres, il commence par « ama ».","v":"🟡"},
+{"k":"ordre","q":"Range du plus petit au plus grand.","r":["seis","once","catorce","veinte"],"e":"Seis 6, once 11, catorce 14, veinte 20.","a":"Écris chaque nombre en chiffres dans ta tête.","en":"catorce, seis, veinte, once"},
+{"k":"mot","q":"Touche le mot qui est un nombre.","p":"Tengo quince lápices azules.","r":["quince"],"e":"« Quince » : quinze. La phrase dit « j’ai quinze crayons bleus ».","a":"Il se place avant le nom.","en":"Tengo quince lápices azules."}
+],
+[
+{"k":"qcm","q":"Lis le calcul. Quel est le résultat ?","t":"once + siete","r":"dieciocho","f":["diecinueve","dieciséis"],"e":"11 + 7 = 18 : « dieciocho », dix et huit.","a":"Traduis les deux nombres, puis additionne.","en":"once más siete"},
+{"k":"qcm","q":"Lis le texte. De quelle couleur est le vélo de Leo ?","t":"Leo tiene una bicicleta roja y un casco gris.","r":"rouge","f":["gris","rose"],"e":"« Bicicleta roja » : vélo rouge. C’est le casque (casco) qui est gris.","a":"Regarde le mot juste après « bicicleta ».","en":"Leo tiene una bicicleta roja y un casco gris.","v":"🚲"},
+{"k":"txt","q":"Écris le résultat en espagnol (en lettres) : diez + diez","r":["veinte"],"e":"10 + 10 = 20, qui se dit « veinte ».","a":"Calcule, puis relis la carte « De 11 à 20 »."},
+{"k":"txt","q":"Écris « blanc » en espagnol.","r":["blanco"],"e":"Blanc se dit « blanco ».","a":"Il ressemble au français, avec une lettre de plus.","v":"⚪"},
+{"k":"ordre","q":"Range du plus grand au plus petit.","r":["diecinueve","quince","trece","ocho"],"e":"Diecinueve 19, quince 15, trece 13, ocho 8.","a":"Attention au sens : le nombre le plus grand vient en tête."},
+{"k":"mot","q":"Touche les deux couleurs.","p":"El pez es azul y amarillo.","r":["azul","amarillo"],"e":"« Azul » : bleu. « Amarillo » : jaune. « Y » veut dire et.","a":"Elles sont de part et d’autre du petit mot « y ».","en":"El pez es azul y amarillo.","v":"🐠"}
+]
+]},
+{"id":"famille-animaux","titre":"Famille et animaux","icone":"🐶","lecon":[{"titre":"La famille","texte":"La madre (la mère), el padre (le père), el hermano (le frère), la hermana (la sœur). Les abuelos sont les grands-parents.","exemple":"Es mi madre. = C’est ma mère."},{"titre":"El ou la ?","texte":"« El » va avec un nom masculin, « la » avec un nom féminin. Souvent, -o est masculin et -a féminin.","exemple":"el abuelo, la abuela"},{"titre":"Les animaux","texte":"El perro (le chien), el gato (le chat), el pájaro (l’oiseau), el caballo (le cheval).","exemple":"El gato es pequeño."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"la mère","f":["le père","la sœur"],"e":"« La madre » : la mère. « Mamá » : maman.","a":"Le mot commence comme « maman ».","en":"la madre","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"le chat","f":["le cheval","la vache"],"e":"« El gato » : le chat. Gato et chat se ressemblent un peu.","a":"C’est un petit animal de la maison.","en":"el gato","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"le chien","f":["le lapin","l’oiseau"],"e":"« El perro » : le chien. Le double r se roule.","a":"Ce mot contient un r bien roulé.","en":"el perro","v":"👂"},
+{"k":"vf","q":"Écoute. Ce mot désigne le père.","r":true,"e":"« El padre » : le père.","a":"Pense à « papa ».","en":"el padre"},
+{"k":"vf","q":"Écoute. Cet animal est une vache.","r":false,"e":"« El caballo » : le cheval. La vache se dit « la vaca ».","a":"Pense à « cavalier ».","en":"el caballo"},
+{"k":"paires","q":"Écoute, puis relie l’image au mot.","r":[["🐶","el perro"],["🐱","el gato"],["🐮","la vaca"]],"e":"Perro : chien. Gato : chat. Vaca : vache.","a":"« Vaca » commence comme « vache ».","en":"la vaca, el perro, el gato"}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"le papa","f":["le bébé","l’oncle"],"e":"« Papá » veut dire papa.","a":"C’est presque le mot français.","en":"papá","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « le chien » ?","r":"el perro","f":["el gato","el pez"],"e":"Le chien se dit « el perro ».","a":"C’est l’animal qui aboie : relis la carte « Les animaux ».","v":"🐕"},
+{"k":"vf","q":"« La madre » veut dire « la mère ».","r":true,"e":"Oui : « madre » veut dire mère.","a":"Il ressemble un peu au mot français.","en":"la madre","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🐴","el caballo"],["🐰","el conejo"],["🐦","el pájaro"]],"e":"Caballo : cheval. Conejo : lapin. Pájaro : oiseau.","a":"Pense à « cavalier » pour l’un des mots.","en":"el pájaro, el conejo, el caballo"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["👨","el padre"],["👵","la abuela"],["👶","el bebé"]],"e":"Padre : père. Abuela : grand-mère. Bebé : bébé.","a":"« Bebé » ressemble au français.","en":"la abuela, el bebé, el padre"},
+{"k":"tri","q":"Personne ou animal ?","r":{"Famille":["mamá","papá"],"Animal":["la vaca","el pato"]},"e":"Mamá et papá sont les parents ; la vaca et el pato sont des animaux.","a":"« Vaca » ressemble à « vache ».","en":"la vaca, mamá, el pato, papá"}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"le frère","f":["l’oncle","le grand-père"],"e":"« El hermano » : le frère. Le h est muet.","a":"Écoute la fin du mot : -o pour un garçon, -a pour une fille.","en":"el hermano","v":"👂"},
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"la grand-mère","f":["la tante","la cousine"],"e":"« La abuela » : la grand-mère.","a":"Écoute « la » au début et le son « a » à la fin : c’est une femme.","en":"la abuela","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"le poisson","f":["le cochon","le canard"],"e":"« El pez » : le poisson vivant.","a":"Ne le confonds pas avec « perro » : ce nom-ci finit par le son « sse ».","en":"el pez","v":"👂"},
+{"k":"vf","q":"« El conejo » veut dire « le lapin ».","r":true,"e":"Oui : « conejo » veut dire lapin. Le j se racle au fond de la gorge.","a":"Compare avec « gato » et « perro » : c’est un autre petit animal.","en":"el conejo"},
+{"k":"paires","q":"Relie la famille.","r":[["el padre","le père"],["la hermana","la sœur"],["el abuelo","le grand-père"]],"e":"Padre : père. Hermana : sœur. Abuelo : grand-père.","a":"Commence par le mot qui ressemble à « père ».","en":"la hermana, el abuelo, el padre"},
+{"k":"tri","q":"Personne ou animal ?","r":{"Famille":["la madre","el hermano"],"Animal":["el perro","el pez"]},"e":"Madre et hermano sont de la famille ; perro et pez sont des animaux.","a":"« Madre » ressemble à un mot que tu connais.","en":"el perro, la madre, el pez, el hermano"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"le lion","f":["le loup","le tigre"],"e":"« El león » : le lion.","a":"Il ressemble beaucoup au français.","en":"el león","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"l’éléphant","f":["la girafe","le crocodile"],"e":"« El elefante » : l’éléphant.","a":"Écoute bien : tu reconnaîtras presque le mot français.","en":"el elefante","v":"👂"},
+{"k":"qcm","q":"Lis. De qui parle-t-on ?","t":"el hijo","r":"le fils","f":["la fille","le père"],"e":"« El hijo » : le fils. « La hija » : la fille.","a":"Le petit mot « el » indique un homme ou un garçon.","en":"el hijo","v":"👪"},
+{"k":"vf","q":"« La prima » veut dire « la cousine ».","r":true,"e":"Oui : « el primo » est le cousin et « la prima » la cousine.","a":"C’est le féminin d’un mot qui désigne un cousin.","en":"la prima"},
+{"k":"paires","q":"Relie l’image à l’animal.","r":[["🦁","el león"],["🐘","el elefante"],["🐒","el mono"]],"e":"León : lion. Elefante : éléphant. Mono : singe.","a":"Deux mots ressemblent beaucoup au français.","en":"el mono, el león, el elefante"},
+{"k":"tri","q":"Homme ou femme ?","r":{"Homme":["el hijo","el primo"],"Femme":["la hija","la prima"]},"e":"« El » et -o pour le garçon, « la » et -a pour la fille.","a":"Regarde la dernière lettre.","en":"la prima, el hijo, el primo, la hija"}
+],
+[
+{"k":"qcm","q":"Écoute. De qui parle-t-on ?","r":"l’oncle","f":["le cousin","le bébé"],"e":"« El tío » : l’oncle. « La tía » : la tante.","a":"Écoute « el » au début : c’est un homme de la famille.","en":"el tío","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"l’oiseau","f":["la tortue","la souris"],"e":"« El pájaro » : l’oiseau. Le j se racle dans la gorge.","a":"Il a des plumes.","en":"el pájaro","v":"👂"},
+{"k":"vf","q":"Écoute. Cet animal est une souris.","r":true,"e":"« El ratón » : la souris. Attention, en espagnol le mot est masculin.","a":"Ce mot ressemble à « rat ».","en":"el ratón"},
+{"k":"vf","q":"« La tortuga » est un animal qui avance très vite.","r":false,"e":"« La tortuga » : la tortue, réputée très lente.","a":"Le mot ressemble au français.","en":"la tortuga"},
+{"k":"paires","q":"Relie l’animal au français.","r":[["el cerdo","le cochon"],["la oveja","le mouton"],["el pato","le canard"]],"e":"Cerdo : cochon. Oveja : mouton, brebis. Pato : canard.","a":"« Oveja » fait penser à « ovin ».","en":"el pato, el cerdo, la oveja"},
+{"k":"tri","q":"Homme ou femme ?","r":{"Homme":["el tío","el abuelo"],"Femme":["la tía","la abuela"]},"e":"« El » et -o pour l’homme, « la » et -a pour la femme.","a":"Regarde le petit mot devant le nom.","en":"la abuela, el tío, la tía, el abuelo"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet animal ?","r":"l’ours","f":["la poule","la grenouille"],"e":"« El oso » : l’ours.","a":"C’est un mot très court avec « el ».","en":"el oso","v":"👂"},
+{"k":"qcm","q":"Lis. Que dit cette phrase ?","t":"Es mi hija.","r":"C’est ma fille.","f":["C’est mon fils.","C’est ma tante."],"e":"« Hija » veut dire fille (l’enfant de quelqu’un).","a":"Observe la voyelle à la fin du dernier mot : garçon ou fille ?","en":"Es mi hija."},
+{"k":"vf","q":"Écoute. Cet animal est une poule.","r":true,"e":"« La gallina » : la poule.","a":"Elle pond des œufs. Pense à « gallinacé ».","en":"la gallina"},
+{"k":"paires","q":"Relie l’image à l’animal.","r":[["🐻","el oso"],["🐔","la gallina"],["🐸","la rana"]],"e":"Oso : ours. Gallina : poule. Rana : grenouille.","a":"« Rana » fait penser à « rainette ».","en":"la rana, el oso, la gallina"},
+{"k":"ordre","q":"Remets dans l’ordre : « C’est mon fils. »","r":["Es","mi","hijo."],"e":"Es + mi + nom.","a":"En français comme en espagnol, on dit d’abord « c’est »."},
+{"k":"tri","q":"Cet animal a-t-il des plumes ?","r":{"Avec plumes":["el pato","la gallina"],"Sans plumes":["el oso","el mono"]},"e":"Le canard et la poule ont des plumes ; l’ours et le singe ont des poils.","a":"Traduis chaque animal avant de le ranger.","en":"el mono, el pato, el oso, la gallina"}
+],
+[
+{"k":"qcm","q":"Lis la phrase. Que dit-elle ?","t":"Es mi hermana.","r":"C’est ma sœur.","f":["C’est mon frère.","C’est ma mère."],"e":"« Es » : c’est. « Mi » : mon ou ma. « Hermana » : sœur.","a":"Le mot finit par -a : garçon ou fille ?","en":"Es mi hermana."},
+{"k":"ordre","q":"Remets dans l’ordre : « C’est mon père. »","r":["Es","mi","padre."],"e":"Es + mi + nom.","a":"Commence par « c’est ».","en":"Es mi padre."},
+{"k":"txt","q":"Écoute et écris le nom de l’animal (sans « el »).","r":["gato"],"e":"« Gato » : g-a-t-o.","a":"Quatre lettres, il commence par g.","en":"el gato","v":"✏️"},
+{"k":"txt","q":"Écris « maman » en espagnol.","r":["mamá","mami"],"e":"« Mamá » prend un accent sur le dernier a.","a":"Presque comme en français.","v":"👩"},
+{"k":"mot","q":"Touche le nom de l’animal.","p":"Mi perro es grande.","r":["perro"],"e":"« Perro » : chien. La phrase dit « mon chien est grand ».","a":"Il vient juste après « mon ».","en":"Mi perro es grande."},
+{"k":"vf","q":"Lis : « El gato es pequeño. » Le chat est petit.","r":true,"e":"« Pequeño » veut dire petit.","a":"Le ñ se dit « gn ».","en":"El gato es pequeño."}
+],
+[
+{"k":"qcm","q":"Lis la devinette. Quel animal est-ce ?","t":"Es verde y salta.","r":"la rana","f":["el oso","el caballo"],"e":"« Verde » : vert. « Salta » : il saute. C’est la grenouille.","a":"Cherche la couleur dans la phrase.","en":"Es verde y salta."},
+{"k":"txt","q":"Écoute et écris l’animal (sans « el »).","r":["oso"],"e":"« Oso » s’écrit o-s-o.","a":"Trois lettres, la même au début et à la fin.","en":"el oso","v":"✏️"},
+{"k":"txt","q":"Écris « le père » en espagnol (deux mots).","r":["el padre"],"e":"Le père se dit « el padre ».","a":"Relis la carte « La famille ».","v":"👨"},
+{"k":"vf","q":"Lis : « El elefante es grande. » L’éléphant est grand.","r":true,"e":"« Grande » veut dire grand.","a":"Le dernier mot existe presque en français.","en":"El elefante es grande."},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon cousin est petit. »","r":["Mi","primo","es","pequeño."],"e":"« Primo » veut dire cousin et « pequeño » petit.","a":"Qui ? Puis « est », puis comment il est."},
+{"k":"mot","q":"Touche l’animal.","p":"Mi mono es marrón.","r":["mono"],"e":"« Mono » : singe. La phrase dit « mon singe est marron ».","a":"Il vient juste après « mi ».","en":"Mi mono es marrón.","v":"🐒"}
+],
+[
+{"k":"txt","q":"Complète : « el padre y la ___ » (le père et la mère)","r":["madre"],"e":"« Madre » : mère. Elle prend « la ».","a":"C’est le mot sérieux pour « mamá »."},
+{"k":"txt","q":"Écoute et écris le nom de l’animal (sans « el »).","r":["perro"],"e":"« Perro » s’écrit avec deux r, car le son est roulé.","a":"Le son roulé s’écrit avec deux lettres identiques.","en":"el perro"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon frère a un lapin. »","r":["Mi","hermano","tiene","un","conejo."],"e":"Qui ? mi hermano. Verbe : tiene. Quoi ? un conejo.","a":"Commence par la personne qui possède l’animal.","en":"Mi hermano tiene un conejo."},
+{"k":"qcm","q":"Complète : « ___ abuela »","r":"la","f":["el","los"],"e":"« Abuela » est féminin singulier : on dit « la ».","a":"C’est une femme, et une seule.","en":"abuela"},
+{"k":"mot","q":"Touche les deux personnes de la famille.","p":"Mi tía y mi primo tienen un pato.","r":["tía","primo"],"e":"« Tía » : tante. « Primo » : cousin.","a":"Chacune vient après « mi ».","en":"Mi tía y mi primo tienen un pato."},
+{"k":"tri","q":"El ou la ?","r":{"el":["perro","caballo"],"la":["vaca","tortuga"]},"e":"Ici, les noms en -o prennent « el », les noms en -a prennent « la ».","a":"Regarde la dernière lettre.","en":"vaca, perro, tortuga, caballo"}
+],
+[
+{"k":"qcm","q":"Lis. De quelle couleur est le lapin ?","t":"Mi caballo es blanco y mi conejo es negro.","r":"noir","f":["blanc","gris"],"e":"« Mi conejo es negro » : mon lapin est noir. C’est le cheval qui est blanc.","a":"Cherche le mot « conejo », puis la couleur qui le suit.","en":"Mi caballo es blanco y mi conejo es negro."},
+{"k":"txt","q":"Écris « le lion » en espagnol (deux mots).","r":["el león","el leon"],"e":"« El león » prend un accent sur le o.","a":"Le nom ressemble au mot français.","v":"🦁"},
+{"k":"txt","q":"Écoute et écris le mot (fille de quelqu’un, sans « la »).","r":["hija"],"e":"« Hija » commence par un h muet.","a":"Quatre lettres, et la première ne s’entend pas.","en":"la hija"},
+{"k":"paires","q":"Relie chaque animal à ce qu’on dit de lui.","r":[["la gallina","pond des œufs"],["la vaca","donne du lait"],["la oveja","donne de la laine"]],"e":"La poule pond, la vache donne du lait, la brebis de la laine.","a":"Traduis d’abord les trois animaux.","en":"la oveja, la gallina, la vaca"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon oncle a un cheval. »","r":["Mi","tío","tiene","un","caballo."],"e":"Qui ? mi tío. Verbe : tiene. Quoi ? un caballo.","a":"Cherche d’abord qui fait l’action."},
+{"k":"tri","q":"El ou la ?","r":{"el":["mono","león"],"la":["rana","gallina"]},"e":"El mono, el león ; la rana, la gallina.","a":"Les noms en -a prennent ici « la ».","en":"rana, mono, gallina, león"}
+],
+[
+{"k":"qcm","q":"Lis le texte. Qui est Toby ?","t":"Tengo un perro. Se llama Toby. Es negro.","r":"un chien noir","f":["un chat noir","un chien blanc"],"e":"« Perro » : chien. « Negro » : noir. « Se llama » : il s’appelle.","a":"Cherche le nom de l’animal puis sa couleur.","en":"Tengo un perro. Se llama Toby. Es negro."},
+{"k":"txt","q":"Écris « le frère » en espagnol (deux mots).","r":["el hermano"],"e":"« El hermano » : n’oublie pas le h muet.","a":"Le nom commence par une lettre qu’on n’entend pas.","v":"👦"},
+{"k":"txt","q":"Écoute et écris le mot (grand-père, sans « el »).","r":["abuelo"],"e":"« Abuelo » : a-b-u-e-l-o.","a":"Six lettres, il commence par « abu ».","en":"el abuelo"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai un chat blanc. »","r":["Tengo","un","gato","blanco."],"e":"La couleur se place après le nom : un gato blanco.","a":"La couleur vient à la fin.","en":"Tengo un gato blanco."},
+{"k":"paires","q":"Relie chaque devinette à la réponse.","r":[["La madre de mi madre","mi abuela"],["El hijo de mi tío","mi primo"],["El hermano de mi padre","mi tío"]],"e":"La mère de ma mère : grand-mère. Le fils de mon oncle : cousin. Le frère de mon père : oncle.","a":"« Hijo » veut dire fils.","en":"El hijo de mi tío. El hermano de mi padre. La madre de mi madre."},
+{"k":"vf","q":"« Los abuelos » veut dire « les grands-parents ».","r":true,"e":"Oui : au pluriel, « los abuelos » désigne le grand-père et la grand-mère.","a":"« Los » annonce un pluriel.","en":"los abuelos"}
+],
+[
+{"k":"qcm","q":"Lis le texte. Combien de frères et sœurs a Ana ?","t":"Me llamo Ana. Tengo un hermano y dos hermanas.","r":"3","f":["2","4"],"e":"Un frère (un hermano) et deux sœurs (dos hermanas) font trois.","a":"Additionne les deux nombres de la phrase.","en":"Me llamo Ana. Tengo un hermano y dos hermanas."},
+{"k":"qcm","q":"Qui est « la hermana de mi madre » ?","r":"mi tía","f":["mi abuela","mi prima"],"e":"La sœur de ma mère est ma tante : « mi tía ».","a":"Traduis : « la sœur de ma mère ».","en":"la hermana de mi madre"},
+{"k":"txt","q":"Écris « la sœur » en espagnol (deux mots).","r":["la hermana"],"e":"« La hermana » : le h est muet mais il s’écrit.","a":"Une lettre muette se cache dans ce nom.","v":"👧"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mes grands-parents ont une poule. »","r":["Mis","abuelos","tienen","una","gallina."],"e":"Au pluriel : « mis abuelos tienen ».","a":"Cherche d’abord ceux qui possèdent l’animal."},
+{"k":"vf","q":"Lis : « Mi oso es pequeño y blanco. » Mon ours est grand.","r":false,"e":"« Pequeño » veut dire petit.","a":"Cherche le mot qui parle de la taille.","en":"Mi oso es pequeño y blanco.","v":"🧸"},
+{"k":"mot","q":"Touche les deux animaux.","p":"El león no es un mono.","r":["león","mono"],"e":"« León » : lion. « Mono » : singe. La phrase dit « le lion n’est pas un singe ».","a":"L’un vient après « el », l’autre après « un ».","en":"El león no es un mono."}
+]
+]},
+{"id":"ecole-corps","titre":"L’école et le corps","icone":"🎒","lecon":[{"titre":"Dans le cartable","texte":"El libro (le livre), el cuaderno (le cahier), el lápiz (le crayon), la goma (la gomme). Le cartable se dit la mochila.","exemple":"El libro está en la mochila."},{"titre":"Mon corps","texte":"La cabeza (la tête), la mano (la main), el pie (le pied), los ojos (les yeux). « La mano » est féminin.","exemple":"la mano derecha = la main droite"},{"titre":"Les consignes","texte":"Escucha (écoute), mira (regarde), repite (répète), escribe (écris), lee (lis).","exemple":"Escucha y repite."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Quel est cet objet ?","r":"le livre","f":["le stylo","la chaise"],"e":"« El libro » : le livre. Il ressemble à « librairie ».","a":"Le mot commence comme « librairie ».","en":"el libro","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","r":"la main","f":["le pied","la tête"],"e":"« La mano » : la main. Pense à « manuel ».","a":"Il ressemble au mot français.","en":"la mano","v":"👂"},
+{"k":"qcm","q":"Écoute. Que demande la maîtresse ?","r":"Écoute","f":["Dors","Cours"],"e":"« Escucha » veut dire écoute. On dit « èss-kou-tcha ».","a":"Le médecin « ausculte » : ce mot lui ressemble un peu.","en":"escucha","v":"👂"},
+{"k":"vf","q":"Écoute. Ce mot désigne la tête.","r":true,"e":"« La cabeza » : la tête.","a":"Pense au mot familier « caboche ».","en":"la cabeza"},
+{"k":"vf","q":"Écoute. Ce mot désigne la table.","r":false,"e":"« La silla » : la chaise. La table se dit « la mesa ».","a":"En espagnol, la table commence par un « m ».","en":"la silla"},
+{"k":"paires","q":"Écoute, puis relie l’image au mot.","r":[["📕","el libro"],["🖐️","la mano"],["✏️","el lápiz"]],"e":"Libro : livre. Mano : main. Lápiz : crayon.","a":"« Mano » ressemble à « main ».","en":"el lápiz, el libro, la mano"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet objet ?","r":"le stylo","f":["la règle","le cahier"],"e":"« El bolígrafo » : le stylo à bille.","a":"Dans ce mot, on entend « graf », comme dans « graphisme ».","en":"el bolígrafo","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « la tête » ?","r":"la cabeza","f":["la mano","la boca"],"e":"La tête se dit « la cabeza ».","a":"Pense au mot familier « caboche ».","v":"🙂"},
+{"k":"vf","q":"« El pie » veut dire « le pied ».","r":true,"e":"Oui : « pie » veut dire pied.","a":"Il ne manque qu’une lettre au mot français.","en":"el pie","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["📓","el cuaderno"],["✂️","las tijeras"],["🎒","la mochila"]],"e":"Cuaderno : cahier. Tijeras : ciseaux. Mochila : cartable.","a":"Un seul de ces mots est au pluriel.","en":"la mochila, el cuaderno, las tijeras"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["👃","la nariz"],["👄","la boca"],["👂","la oreja"]],"e":"Nariz : nez. Boca : bouche. Oreja : oreille.","a":"« Oreja » ressemble à « oreille ».","en":"la boca, la oreja, la nariz"},
+{"k":"tri","q":"Dans la classe ou sur le visage ?","r":{"Classe":["la regla","la goma"],"Visage":["los ojos","la nariz"]},"e":"Regla (règle) et goma (gomme) ; ojos (yeux) et nariz (nez).","a":"« Regla » ressemble à « règle ».","en":"los ojos, la regla, la nariz, la goma"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel est cet objet ?","r":"le cartable","f":["la gomme","le tableau"],"e":"« La mochila » : le cartable, le sac à dos.","a":"C’est le mot de la première carte de la leçon, à côté du cartable.","en":"la mochila","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","r":"le nez","f":["la bouche","l’oreille"],"e":"« La nariz » : le nez. Pense à « narine ».","a":"Il ressemble au mot « narine ».","en":"la nariz","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle consigne entends-tu ?","r":"Regarde","f":["Écris","Chante"],"e":"« Mira » veut dire regarde. Pense à « admirer ».","a":"On le fait avec les yeux.","en":"mira","v":"👂"},
+{"k":"vf","q":"« Los ojos » désigne les yeux.","r":true,"e":"Oui : « el ojo » : l’œil, « los ojos » : les yeux.","a":"Le mot a deux o, un peu comme deux ronds.","en":"los ojos"},
+{"k":"paires","q":"Relie l’objet au français.","r":[["el cuaderno","le cahier"],["la regla","la règle"],["la goma","la gomme"]],"e":"Cuaderno : cahier. Regla : règle. Goma : gomme.","a":"Deux mots ressemblent beaucoup au français.","en":"la goma, el cuaderno, la regla"},
+{"k":"tri","q":"Objet de classe ou partie du corps ?","r":{"Classe":["el libro","la silla"],"Corps":["la boca","el pie"]},"e":"Libro (livre) et silla (chaise) ; boca (bouche) et pie (pied).","a":"« Boca » ressemble à « bouche ».","en":"la boca, el libro, el pie, la silla"}
+],
+[
+{"k":"qcm","q":"Écoute. Qu’est-ce que c’est ?","r":"la porte","f":["la fenêtre","le mur"],"e":"« La puerta » : la porte.","a":"Il ressemble au mot français.","en":"la puerta","v":"👂"},
+{"k":"qcm","q":"Écoute. Quelle partie du corps est-ce ?","r":"le doigt","f":["la dent","le genou"],"e":"« El dedo » : le doigt.","a":"Pense au mot « digital », comme dans « empreinte digitale ».","en":"el dedo","v":"👂"},
+{"k":"vf","q":"« La ventana » veut dire « la fenêtre ».","r":true,"e":"Oui : « ventana » veut dire fenêtre.","a":"Dans ce mot, on entend « vent ».","en":"la ventana","v":"🏠"},
+{"k":"paires","q":"Relie le français à l’espagnol.","r":[["la porte","la puerta"],["la fenêtre","la ventana"],["le stylo","el bolígrafo"]],"e":"Puerta : porte. Ventana : fenêtre. Bolígrafo : stylo.","a":"Repère d’abord le mot qui ressemble à « porte ».","en":"la ventana, el bolígrafo, la puerta"},
+{"k":"paires","q":"Relie le corps au français.","r":[["el dedo","le doigt"],["el pelo","les cheveux"],["la rodilla","le genou"]],"e":"Dedo : doigt. Pelo : cheveux. Rodilla : genou.","a":"« Pelo » fait penser à « poil ».","en":"el pelo, la rodilla, el dedo"},
+{"k":"tri","q":"En haut ou en bas du corps ?","r":{"En haut":["el pelo","las orejas"],"En bas":["la rodilla","el pie"]},"e":"Les cheveux et les oreilles sont sur la tête ; le genou et le pied en bas.","a":"« Pie » veut dire pied.","en":"la rodilla, el pelo, el pie, las orejas"}
+],
+[
+{"k":"qcm","q":"Écoute. Que faut-il faire ?","r":"Répéter","f":["Lire","Se taire"],"e":"« Repite » veut dire répète.","a":"Le mot ressemble au français.","en":"repite","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel est cet objet ?","r":"les ciseaux","f":["la craie","le stylo"],"e":"« Las tijeras » : les ciseaux. Toujours au pluriel, comme en français.","a":"Il y a « las » au début : ce nom est au pluriel.","en":"las tijeras","v":"👂"},
+{"k":"vf","q":"Écoute. Ce mot désigne la jambe.","r":true,"e":"« La pierna » : la jambe.","a":"Ne la confonds pas avec « el pie » : ce mot est plus long.","en":"la pierna"},
+{"k":"vf","q":"« Escribe » veut dire « efface ».","r":false,"e":"« Escribe » veut dire écris.","a":"Pense au mot « scribe ».","en":"escribe"},
+{"k":"paires","q":"Relie le corps au français.","r":[["las orejas","les oreilles"],["los dientes","les dents"],["el brazo","le bras"]],"e":"Orejas : oreilles. Dientes : dents. Brazo : bras.","a":"« Dientes » ressemble à « dentiste ».","en":"el brazo, las orejas, los dientes"},
+{"k":"tri","q":"Avec quoi fait-on cela ?","r":{"Les yeux":["mira","lee"],"Les oreilles":["escucha"],"La main":["escribe"]},"e":"On regarde (mira) et on lit (lee) avec les yeux, on écoute, on écrit.","a":"« Lee » veut dire lis.","en":"escucha, mira, escribe, lee"}
+],
+[
+{"k":"qcm","q":"Écoute et regarde l’image. Que demande la maîtresse ?","r":"Dessine","f":["Découpe","Colle"],"e":"« Dibuja » veut dire dessine.","a":"Observe ce que montre l’image : que fait-on avec ?","en":"dibuja","v":"🖍️"},
+{"k":"qcm","q":"Quelle consigne veut dire « chante » ?","r":"Canta.","f":["Mira.","Lee."],"e":"« Canta » veut dire chante.","a":"Pense au mot « cantatrice ».","v":"🎤"},
+{"k":"vf","q":"« Cierra la puerta » veut dire « ferme la porte ».","r":true,"e":"Oui : « cierra » veut dire ferme.","a":"Relis bien les deux mots importants.","en":"Cierra la puerta."},
+{"k":"paires","q":"Relie la consigne à l’image.","r":[["Dibuja.","🖍️"],["Recorta.","✂️"],["Canta.","🎵"]],"e":"Dibuja : dessine. Recorta : découpe. Canta : chante.","a":"« Canta » fait penser au chant.","en":"Recorta. Canta. Dibuja."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ouvre la fenêtre. »","r":["Abre","la","ventana."],"e":"Abre (ouvre) + la ventana (la fenêtre).","a":"Dans une consigne, l’action se dit en premier."},
+{"k":"mot","q":"Touche le mot qui veut dire « porte ».","p":"Mira la puerta.","r":["puerta"],"e":"« Puerta » : porte. La phrase dit « regarde la porte ».","a":"C’est ce qu’on regarde dans la phrase.","en":"Mira la puerta."}
+],
+[
+{"k":"qcm","q":"Lis la consigne. Que faut-il faire ?","t":"Abre el libro.","r":"Ouvrir le livre","f":["Fermer le livre","Ranger le livre"],"e":"« Abre » veut dire ouvre.","a":"On le dit souvent au début de la leçon, avant de lire.","en":"Abre el libro."},
+{"k":"ordre","q":"Remets dans l’ordre : « Écoute et répète. »","r":["Escucha","y","repite."],"e":"« Y » veut dire « et ».","a":"Le petit mot du milieu veut dire « et ».","en":"Escucha y repite."},
+{"k":"txt","q":"Écoute et écris le mot (sans « la »).","r":["mano"],"e":"« Mano » : m-a-n-o.","a":"Quatre lettres, il commence par m.","en":"la mano","v":"✏️"},
+{"k":"txt","q":"Écris « le livre » en espagnol (deux mots).","r":["el libro"],"e":"« El libro » : le livre.","a":"Le nom commence comme « librairie ».","v":"📕"},
+{"k":"mot","q":"Touche l’objet de la classe.","p":"Tengo una goma.","r":["goma"],"e":"« Goma » : gomme. La phrase dit « j’ai une gomme ».","a":"C’est le dernier mot.","en":"Tengo una goma."},
+{"k":"qcm","q":"Complète : « ___ mochila es azul. »","r":"La","f":["El","Los"],"e":"« Mochila » est féminin singulier : « la mochila ».","a":"Regarde la dernière lettre de « mochila ».","en":"mochila"}
+],
+[
+{"k":"qcm","q":"Lis la consigne. Que faut-il faire ?","t":"Cierra los ojos.","r":"Fermer les yeux","f":["Ouvrir la bouche","Lever la main"],"e":"« Cierra » : ferme. « Los ojos » : les yeux.","a":"Cherche quelle partie du corps est nommée.","en":"Cierra los ojos."},
+{"k":"txt","q":"Écoute et écris le mot (sans « el »).","r":["dedo"],"e":"« Dedo » : doigt.","a":"Quatre lettres, avec deux fois la même consonne.","en":"el dedo","v":"✏️"},
+{"k":"txt","q":"Écris « la main » en espagnol (deux mots).","r":["la mano"],"e":"Même s’il finit par o, « mano » prend « la ».","a":"Attention au petit mot : c’est une exception.","v":"✋"},
+{"k":"vf","q":"« Recorta » veut dire « dessine ».","r":false,"e":"« Recorta » veut dire découpe. Dessine se dit « dibuja ».","a":"Repense à l’image qui allait avec cette consigne.","en":"recorta"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai un stylo bleu. »","r":["Tengo","un","bolígrafo","azul."],"e":"La couleur se place après l’objet.","a":"La couleur vient à la fin."},
+{"k":"mot","q":"Touche la partie du corps.","p":"Mira mi rodilla.","r":["rodilla"],"e":"« Rodilla » : genou. La phrase dit « regarde mon genou ».","a":"Il vient juste après « mi ».","en":"Mira mi rodilla.","v":"👀"}
+],
+[
+{"k":"txt","q":"Écoute et écris le mot (sans « la »).","r":["boca"],"e":"« Boca » : bouche.","a":"Quatre lettres, il commence par b.","en":"la boca"},
+{"k":"txt","q":"Écris « le pied » en espagnol (deux mots).","r":["el pie"],"e":"« El pie » : le pied, comme dans « pied » sans le d.","a":"Le nom n’a que trois lettres.","v":"🦶"},
+{"k":"ordre","q":"Remets dans l’ordre : « Le livre est sur la table. »","r":["El","libro","está","en","la","mesa."],"e":"Objet + está + en + lieu. « En » veut dire ici « sur ».","a":"Commence par ce que l’on cherche : le livre.","en":"El libro está en la mesa."},
+{"k":"mot","q":"Touche la partie du corps.","p":"Abre la boca, por favor.","r":["boca"],"e":"« Boca » : bouche. « Ouvre la bouche, s’il te plaît. »","a":"Elle vient après « la ».","en":"Abre la boca, por favor."},
+{"k":"paires","q":"Relie la consigne au français.","r":[["Cierra","Ferme"],["Lee","Lis"],["Siéntate","Assieds-toi"],["Levántate","Lève-toi"]],"e":"Cierra : ferme. Lee : lis. Siéntate : assieds-toi. Levántate : lève-toi.","a":"« Levántate » ressemble à « lève-toi ».","en":"Levántate. Cierra. Siéntate. Lee."},
+{"k":"vf","q":"« Levanta la mano » veut dire « lève la main ».","r":true,"e":"Oui : « levanta » : lève, « la mano » : la main.","a":"C’est ce qu’on fait pour demander la parole.","en":"Levanta la mano."}
+],
+[
+{"k":"qcm","q":"Complète : « ___ dedos »","r":"los","f":["la","las"],"e":"« Dedo » est masculin : au pluriel, on dit « los dedos ».","a":"Regarde bien le nom : un seul, ou plusieurs ?","en":"dedos"},
+{"k":"txt","q":"Écoute et écris le mot (sans « la »).","r":["puerta"],"e":"« Puerta » : porte. Le son « oué » s’écrit ue.","a":"Six lettres, avec « ue » après la consonne du début.","en":"la puerta"},
+{"k":"txt","q":"Écris « les yeux » en espagnol (deux mots).","r":["los ojos"],"e":"« Los ojos » : le j se racle au fond de la gorge.","a":"Le nom a quatre lettres et contient un j.","v":"👀"},
+{"k":"ordre","q":"Remets dans l’ordre : « La gomme est dans le cartable. »","r":["La","goma","está","en","la","mochila."],"e":"Objet + está en + lieu.","a":"Demande-toi d’abord quel objet on cherche."},
+{"k":"paires","q":"Relie la consigne au français.","r":[["Colorea","Colorie"],["Pega","Colle"],["Copia","Copie"],["Completa","Complète"]],"e":"Colorea : colorie. Pega : colle. Copia : copie. Completa : complète.","a":"Trois de ces mots ressemblent au français.","en":"Pega. Copia. Completa. Colorea."},
+{"k":"tri","q":"Se fait avec la bouche ou avec les mains ?","r":{"La bouche":["canta","repite"],"Les mains":["recorta","dibuja"]},"e":"On chante et on répète avec la bouche ; on découpe et on dessine avec les mains.","a":"Traduis chaque consigne avant de la ranger.","en":"recorta, canta, dibuja, repite"}
+],
+[
+{"k":"qcm","q":"Lis. Qu’y a-t-il dans le cartable ?","t":"En mi mochila hay un libro y dos cuadernos.","r":"1 livre et 2 cahiers","f":["2 livres et 1 cahier","1 livre et 2 crayons"],"e":"« Hay » : il y a. « Un libro y dos cuadernos ».","a":"Repère les nombres « un » et « dos ».","en":"En mi mochila hay un libro y dos cuadernos."},
+{"k":"txt","q":"Écoute et écris le mot (sans « el »).","r":["lápiz","lapiz"],"e":"« Lápiz » : un accent sur le a et un z à la fin.","a":"La dernière lettre est un z.","en":"el lápiz"},
+{"k":"txt","q":"Complète : « Tengo dos ___ . » (J’ai deux mains.)","r":["manos"],"e":"Au pluriel, « mano » prend un s : « manos ».","a":"Mets le nom de la main au pluriel."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai les yeux verts. »","r":["Tengo","los","ojos","verdes."],"e":"La couleur suit le nom et se met au pluriel : ojos verdes.","a":"La couleur vient à la fin.","en":"Tengo los ojos verdes."},
+{"k":"tri","q":"El ou la ?","r":{"el":["libro","cuaderno"],"la":["mano","mesa"]},"e":"« La mano » est une exception : il finit par o mais il est féminin.","a":"Attention : la main est une exception.","en":"mesa, libro, mano, cuaderno"},
+{"k":"mot","q":"Touche le verbe de la consigne.","p":"Escribe tu nombre.","r":["Escribe"],"e":"« Escribe » : écris. « Tu nombre » : ton prénom.","a":"La consigne commence par l’action.","en":"Escribe tu nombre."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Qu’a Hugo sur la table ?","t":"En la mesa, Hugo tiene una regla y tres bolígrafos.","r":"1 règle et 3 stylos","f":["3 règles et 1 stylo","1 gomme et 3 stylos"],"e":"« Una regla » : une règle. « Tres bolígrafos » : trois stylos.","a":"Regarde le petit mot ou le nombre devant chaque objet.","en":"En la mesa, Hugo tiene una regla y tres bolígrafos."},
+{"k":"txt","q":"Complète : « Tengo dos ___ . » (J’ai deux pieds.)","r":["pies"],"e":"Au pluriel, « pie » devient « pies ».","a":"Mets le nom du pied au pluriel."},
+{"k":"ordre","q":"Remets dans l’ordre : « Ouvre ton cahier, s’il te plaît. »","r":["Abre","tu","cuaderno,","por","favor."],"e":"La formule de politesse vient ici à la fin.","a":"Cherche d’abord ce qu’il faut faire."},
+{"k":"vf","q":"Lis : « Tengo el pelo negro. » J’ai les yeux noirs.","r":false,"e":"« El pelo » : les cheveux. Les yeux se disent « los ojos ».","a":"Cherche quelle partie du corps est nommée.","en":"Tengo el pelo negro."},
+{"k":"mot","q":"Touche les deux objets.","p":"Dibuja un libro y una silla.","r":["libro","silla"],"e":"« Libro » : livre. « Silla » : chaise.","a":"Ils suivent « un » et « una ».","en":"Dibuja un libro y una silla."},
+{"k":"tri","q":"Un ou una ?","r":{"un":["dedo","bolígrafo"],"una":["ventana","rodilla"]},"e":"Un dedo, un bolígrafo ; una ventana, una rodilla.","a":"Regarde la dernière lettre.","en":"ventana, dedo, rodilla, bolígrafo"}
+]
+]},
+{"id":"manger-temps","titre":"Manger et la météo","icone":"🍎","lecon":[{"titre":"À table","texte":"El pan (le pain), la leche (le lait), la manzana (la pomme), el queso (le fromage). L’eau se dit el agua.","exemple":"Agua, por favor."},{"titre":"J’aime, je n’aime pas","texte":"« Me gusta » veut dire j’aime. « No me gusta » veut dire je n’aime pas.","exemple":"Me gusta el chocolate."},{"titre":"Jours et météo","texte":"Lunes, martes, miércoles, jueves, viernes, sábado, domingo. Hace sol : il fait soleil ; llueve : il pleut.","exemple":"Hoy es lunes y llueve."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","r":"le pain","f":["le lait","l’œuf"],"e":"« El pan » : le pain. Presque comme en français !","a":"On l’achète à la boulangerie.","en":"el pan","v":"👂"},
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","r":"la pomme","f":["la banane","la fraise"],"e":"« La manzana » : la pomme.","a":"C’est un fruit, et le mot commence par « man ».","en":"la manzana","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"Il fait soleil.","f":["Il pleut.","Il neige."],"e":"« Hace sol » : il y a du soleil. « Sol » ressemble à « solaire ».","a":"Pense au mot « solaire ».","en":"Hace sol.","v":"👂"},
+{"k":"vf","q":"Écoute. Ce mot désigne le lait.","r":true,"e":"« La leche » : le lait. Le ch se dit « tch ».","a":"C’est une boisson.","en":"la leche"},
+{"k":"vf","q":"Écoute. Cette phrase veut dire « je n’aime pas ».","r":false,"e":"« Me gusta » : j’aime. Avec « no » devant, on dit je n’aime pas.","a":"Entends-tu « no » au début ?","en":"Me gusta."},
+{"k":"paires","q":"Écoute, puis relie l’image au mot.","r":[["🍞","el pan"],["🥛","la leche"],["🍎","la manzana"]],"e":"Pan : pain. Leche : lait. Manzana : pomme.","a":"« Pan » ressemble à « pain ».","en":"la manzana, el pan, la leche"}
+],
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","r":"la banane","f":["la poire","l’orange"],"e":"« El plátano » : la banane.","a":"On peut l’éplucher avec les doigts, sans couteau.","en":"el plátano","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « le lait » ?","r":"la leche","f":["el pan","el agua"],"e":"Le lait se dit « la leche ».","a":"C’est une boisson blanche : relis la carte « À table ».","v":"🐄"},
+{"k":"vf","q":"« El chocolate » veut dire « le chocolat ».","r":true,"e":"Oui : presque le même mot qu’en français.","a":"Lis le mot à voix haute.","en":"el chocolate","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🧀","el queso"],["🥚","el huevo"],["🍓","la fresa"]],"e":"Queso : fromage. Huevo : œuf. Fresa : fraise.","a":"« Fresa » ressemble à « fraise ».","en":"el huevo, la fresa, el queso"},
+{"k":"paires","q":"Relie l’image au temps.","r":[["☀️","Hace sol."],["🌧️","Llueve."],["❄️","Nieva."]],"e":"Hace sol : il fait soleil. Llueve : il pleut. Nieva : il neige.","a":"« Sol » fait penser à « solaire ».","en":"Nieva. Hace sol. Llueve."},
+{"k":"tri","q":"On mange ou on boit ?","r":{"On mange":["el pan","la manzana"],"On boit":["el agua","el zumo"]},"e":"Pain et pomme se mangent ; eau et jus se boivent.","a":"« Agua » fait penser à « aquarium ».","en":"el agua, el pan, el zumo, la manzana"}
+],
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","r":"le fromage","f":["le poulet","le riz"],"e":"« El queso » : le fromage. On dit « késso ».","a":"On entend « k » au début : la leçon « À table » cite ce mot.","en":"el queso","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"Il pleut.","f":["Il fait chaud.","Il y a du vent."],"e":"« Llueve » : il pleut. Le ll se dit un peu comme « y ».","a":"La troisième carte de la leçon parle de la météo : le mot commence par « ll ».","en":"Llueve.","v":"👂"},
+{"k":"vf","q":"Écoute. Cet enfant aime le chocolat.","r":true,"e":"« Me gusta el chocolate » : j’aime le chocolat.","a":"Écoute s’il y a « no » au début.","en":"Me gusta el chocolate.","v":"🍫"},
+{"k":"vf","q":"Écoute. Cet enfant aime la soupe.","r":false,"e":"« No me gusta la sopa » : je n’aime pas la soupe.","a":"Écoute bien le tout premier mot.","en":"No me gusta la sopa.","v":"🍲"},
+{"k":"paires","q":"Relie l’aliment au français.","r":[["el huevo","l’œuf"],["el arroz","le riz"],["la fresa","la fraise"]],"e":"Huevo : œuf. Arroz : riz. Fresa : fraise.","a":"Commence par le mot qui ressemble à « fraise ».","en":"el arroz, la fresa, el huevo"},
+{"k":"tri","q":"Manger ou météo ?","r":{"À manger":["el pan","el queso"],"Météo":["hace sol","llueve"]},"e":"Pan (pain) et queso (fromage) se mangent ; hace sol et llueve parlent du temps.","a":"« Pan » ressemble à « pain ».","en":"llueve, el pan, hace sol, el queso"}
+],
+[
+{"k":"qcm","q":"Écoute. De quel aliment parle-t-on ?","r":"le gâteau","f":["la soupe","la glace"],"e":"« La tarta » : le gâteau, la tarte.","a":"Dis le mot à voix haute : à quel dessert français ressemble-t-il ?","en":"la tarta","v":"👂"},
+{"k":"qcm","q":"Écoute. De quel fruit parle-t-on ?","r":"la poire","f":["la pêche","la cerise"],"e":"« La pera » : la poire.","a":"Il ressemble au mot français.","en":"la pera","v":"👂"},
+{"k":"vf","q":"« El yogur » est un produit fait avec du lait.","r":true,"e":"Oui : « el yogur » est le yaourt.","a":"Lis le mot à voix haute : à quel aliment fait-il penser ?","en":"el yogur","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🍐","la pera"],["🎂","la tarta"],["🍇","las uvas"]],"e":"Pera : poire. Tarta : gâteau. Uvas : raisins.","a":"Un seul mot est au pluriel : il désigne une grappe.","en":"las uvas, la pera, la tarta"},
+{"k":"paires","q":"Relie l’aliment au français.","r":[["el pollo","le poulet"],["la miel","le miel"],["la galleta","le biscuit"]],"e":"Pollo : poulet. Miel : miel. Galleta : biscuit.","a":"Repère d’abord le mot identique en français.","en":"el pollo, la galleta, la miel"},
+{"k":"tri","q":"Fruit ou pas fruit ?","r":{"Fruit":["la pera","la fresa"],"Pas un fruit":["el queso","el pollo"]},"e":"La poire et la fraise sont des fruits ; le fromage et le poulet non.","a":"Traduis d’abord chaque mot.","en":"el queso, la pera, el pollo, la fresa"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour est-ce ?","r":"lundi","f":["mardi","dimanche"],"e":"« Lunes » : lundi, le jour de la lune dans les deux langues.","a":"Pense à la lune.","en":"lunes","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel temps fait-il ?","r":"Il fait froid.","f":["Il fait chaud.","Il neige."],"e":"« Hace frío » : il fait froid. « Frío » ressemble à « frisson ».","a":"Le dernier mot fait penser à « frigo ».","en":"Hace frío.","v":"👂"},
+{"k":"vf","q":"« El zumo » est une boisson faite avec des fruits.","r":true,"e":"En Espagne, « el zumo » est le jus de fruits.","a":"« Zumo de naranja » : pense à l’orange.","en":"el zumo de naranja"},
+{"k":"vf","q":"Écoute. Ce jour est le samedi.","r":false,"e":"« Domingo » : dimanche. Samedi se dit « sábado ».","a":"Ce mot ressemble au prénom « Dominique ».","en":"domingo"},
+{"k":"paires","q":"Relie le jour au français.","r":[["martes","mardi"],["jueves","jeudi"],["viernes","vendredi"]],"e":"Martes : mardi. Jueves : jeudi. Viernes : vendredi.","a":"« Martes » ressemble à « mardi ».","en":"viernes, martes, jueves"},
+{"k":"tri","q":"Fruit ou boisson ?","r":{"Fruit":["el plátano","la naranja"],"Boisson":["el agua","la leche"]},"e":"Plátano (banane) et naranja (orange) ; agua (eau) et leche (lait).","a":"« Agua » fait penser à « aquarium ».","en":"el agua, el plátano, la leche, la naranja"}
+],
+[
+{"k":"qcm","q":"Écoute. Quel jour est-ce ?","r":"mercredi","f":["jeudi","mardi"],"e":"« Miércoles » : mercredi.","a":"Le début ressemble au mot français.","en":"miércoles","v":"👂"},
+{"k":"qcm","q":"Écoute et regarde l’image. De quel légume parle-t-on ?","r":"la carotte","f":["la tomate","la salade"],"e":"« La zanahoria » : la carotte.","a":"Regarde bien l’image pendant que tu écoutes.","en":"la zanahoria","v":"🥕"},
+{"k":"vf","q":"« Me gusta la sandía » veut dire « j’aime la pastèque ».","r":true,"e":"Oui : « sandía » veut dire pastèque.","a":"La carte « J’aime, je n’aime pas » explique le début de la phrase.","en":"Me gusta la sandía.","v":"👂"},
+{"k":"paires","q":"Relie l’image au mot.","r":[["🥕","la zanahoria"],["🍉","la sandía"],["🍋","el limón"]],"e":"Zanahoria : carotte. Sandía : pastèque. Limón : citron.","a":"Un des mots fait penser à « limonade ».","en":"el limón, la zanahoria, la sandía"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime le poulet. »","r":["Me","gusta","el","pollo."],"e":"« Me gusta » puis l’aliment.","a":"Ce que l’on aime vient à la fin."},
+{"k":"tri","q":"Jour ou météo ?","r":{"Jour":["jueves","sábado"],"Météo":["hace calor","nieva"]},"e":"Jueves (jeudi) et sábado (samedi) ; hace calor et nieva parlent du temps.","a":"« Calor » fait penser à « chaleur ».","en":"nieva, jueves, hace calor, sábado"}
+],
+[
+{"k":"qcm","q":"Lis la phrase. Que dit-elle ?","t":"No me gusta el pescado.","r":"Je n’aime pas le poisson.","f":["J’aime le poisson.","Je n’aime pas le poulet."],"e":"« No me gusta » : je n’aime pas. « El pescado » : le poisson à manger.","a":"Regarde le premier mot.","en":"No me gusta el pescado."},
+{"k":"ordre","q":"Remets dans l’ordre : « J’aime le fromage. »","r":["Me","gusta","el","queso."],"e":"« Me gusta » se place avant ce que l’on aime.","a":"Commence par « me ».","en":"Me gusta el queso."},
+{"k":"txt","q":"Écoute et écris le mot (sans « el »).","r":["pan"],"e":"« Pan » : le a et le n se prononcent bien tous les deux.","a":"Trois lettres.","en":"el pan","v":"✏️"},
+{"k":"txt","q":"Écris « l’eau » en espagnol (deux mots).","r":["el agua"],"e":"« Agua » est féminin, mais on dit « el agua » pour éviter de coller deux sons « a ».","a":"Le nom commence comme « aquarium », avec un g.","v":"💧"},
+{"k":"mot","q":"Touche le jour de la semaine.","p":"Hoy es sábado.","r":["sábado"],"e":"« Sábado » : samedi. « Hoy » : aujourd’hui.","a":"C’est le dernier mot.","en":"Hoy es sábado."},
+{"k":"vf","q":"« Hace calor » veut dire « il fait chaud ».","r":true,"e":"Oui : « calor » veut dire chaleur.","a":"Pense à « calorie ».","en":"Hace calor."}
+],
+[
+{"k":"qcm","q":"Lis la phrase. Que dit-elle ?","t":"Me gusta la tarta de fresa.","r":"J’aime la tarte aux fraises.","f":["J’aime le yaourt à la fraise.","Je n’aime pas la tarte."],"e":"« Tarta de fresa » : tarte aux fraises.","a":"Il n’y a pas de « no » au début.","en":"Me gusta la tarta de fresa.","v":"🍰"},
+{"k":"txt","q":"Écoute et écris le fruit (sans « la »).","r":["pera"],"e":"« Pera » : poire.","a":"Quatre lettres, très proche du français.","en":"la pera","v":"✏️"},
+{"k":"txt","q":"Écris « le jus » en espagnol (deux mots).","r":["el zumo"],"e":"En Espagne, le jus de fruits se dit « el zumo ».","a":"C’est la boisson qu’on obtient en pressant des oranges.","v":"🍊"},
+{"k":"vf","q":"Lis : « No llueve, hace sol. » Il pleut.","r":false,"e":"« No llueve » : il ne pleut pas. Il fait soleil.","a":"Le tout premier mot change le sens.","en":"No llueve, hace sol."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas la soupe. »","r":["No","me","gusta","la","sopa."],"e":"La négation « no » se place au début.","a":"La phrase est négative : qu’est-ce qui vient en tête ?"},
+{"k":"mot","q":"Touche le fruit.","p":"Quiero un plátano.","r":["plátano"],"e":"« Plátano » : banane. La phrase dit « je veux une banane ».","a":"Il vient après « un ».","en":"Quiero un plátano."}
+],
+[
+{"k":"ordre","q":"Remets les jours dans l’ordre.","r":["lunes","martes","miércoles","jueves","viernes"],"e":"Lundi, mardi, mercredi, jeudi, vendredi.","a":"La semaine d’école commence par le jour de la lune.","en":"lunes, martes, miércoles, jueves, viernes"},
+{"k":"txt","q":"Écoute et écris le mot (sans « la »).","r":["leche"],"e":"« Leche » : le son « tch » s’écrit ch.","a":"Cinq lettres avec un ch.","en":"la leche"},
+{"k":"txt","q":"Complète : « Me ___ la fresa. » (J’aime la fraise.)","r":["gusta"],"e":"« Me gusta » : j’aime.","a":"Cinq lettres, il commence par g."},
+{"k":"ordre","q":"Remets dans l’ordre : « Je n’aime pas le lait. »","r":["No","me","gusta","la","leche."],"e":"« No » se place tout au début.","a":"La négation ouvre la phrase.","en":"No me gusta la leche."},
+{"k":"qcm","q":"Complète : « Me ___ las fresas. »","r":"gustan","f":["gusta","gusto"],"e":"Quand on aime plusieurs choses, on dit « me gustan ».","a":"« Las fresas » est au pluriel.","en":"las fresas"},
+{"k":"mot","q":"Touche l’aliment.","p":"Quiero un helado, por favor.","r":["helado"],"e":"« Helado » : glace. « Je veux une glace, s’il te plaît. »","a":"Le h est muet et le mot vient après « un ».","en":"Quiero un helado, por favor."}
+],
+[
+{"k":"qcm","q":"Tu n’aimes pas les raisins. Que dis-tu ?","r":"No me gustan las uvas.","f":["Me gustan las uvas.","No me gusta la sopa."],"e":"« No » devant, et « gustan » parce que « las uvas » est au pluriel.","a":"Il faut une phrase négative qui parle bien des raisins.","v":"🍇"},
+{"k":"txt","q":"Écoute et écris le jour.","r":["lunes"],"e":"« Lunes » : lundi.","a":"Cinq lettres. Ce jour porte le nom de la lune.","en":"lunes"},
+{"k":"txt","q":"Complète : « Hace ___ . » (Il fait froid.)","r":["frío"],"e":"« Hace frío » : il fait froid. Il y a un accent sur le i.","a":"C’est le contraire de « calor ».","v":"❄️"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je veux du pain et du fromage. »","r":["Quiero","pan","y","queso."],"e":"« Y » veut dire et. L’espagnol se passe ici de « du ».","a":"Garde l’ordre des aliments de la phrase française."},
+{"k":"paires","q":"Relie la phrase au français.","r":[["Tengo frío.","J’ai froid."],["Tengo calor.","J’ai chaud."],["Hace frío.","Il fait froid."],["Hace calor.","Il fait chaud."]],"e":"« Tengo » : c’est moi qui ai froid ou chaud. « Hace » : c’est le temps qu’il fait.","a":"Repère d’abord les deux phrases qui commencent comme « Hace sol ».","en":"Hace calor. Tengo frío. Hace frío. Tengo calor."},
+{"k":"mot","q":"Touche le mot qui parle du temps.","p":"El martes llueve mucho.","r":["llueve"],"e":"« Llueve » : il pleut. La phrase dit « mardi, il pleut beaucoup ».","a":"Le premier nom est un jour ; cherche ce qui vient après.","en":"El martes llueve mucho."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Qu’est-ce que Sara n’aime pas ?","t":"Me llamo Sara. Me gusta el arroz. No me gusta el tomate.","r":"la tomate","f":["le riz","le chocolat"],"e":"« No me gusta el tomate » : je n’aime pas la tomate.","a":"Cherche la phrase qui commence par « No ».","en":"Me llamo Sara. Me gusta el arroz. No me gusta el tomate."},
+{"k":"txt","q":"Écoute et écris le jour.","r":["domingo"],"e":"« Domingo » : dimanche.","a":"Sept lettres, il commence par d.","en":"domingo"},
+{"k":"txt","q":"Écris « le fromage » en espagnol (deux mots).","r":["el queso"],"e":"« Queso » : le son « k » s’écrit ici qu.","a":"Le nom commence par qu.","v":"🧀"},
+{"k":"ordre","q":"Remets dans l’ordre : « Aujourd’hui, il fait très froid. »","r":["Hoy","hace","mucho","frío."],"e":"« Mucho » se place avant « frío » : mucho frío.","a":"Commence par « aujourd’hui ».","en":"Hoy hace mucho frío."},
+{"k":"qcm","q":"Hier, c’était « martes ». Quel jour sommes-nous ?","r":"miércoles","f":["lunes","jueves"],"e":"Après mardi vient mercredi : « miércoles ».","a":"Traduis « martes » puis avance d’un jour.","en":"martes"},
+{"k":"paires","q":"Relie la phrase à l’image.","r":[["Nieva.","❄️"],["Hace viento.","🌬️"],["Está nublado.","☁️"]],"e":"Nieva : il neige. Hace viento : il y a du vent. Está nublado : c’est nuageux.","a":"« Viento » ressemble à « vent ».","en":"Hace viento. Está nublado. Nieva."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Que prend Marcos au petit déjeuner ?","t":"Por la mañana, Marcos toma leche, pan y miel.","r":"du lait, du pain et du miel","f":["du jus, du pain et du miel","du lait et des biscuits"],"e":"« Toma » : il prend. « Leche, pan y miel » : lait, pain et miel.","a":"Traduis les trois mots après « toma ».","en":"Por la mañana, Marcos toma leche, pan y miel.","v":"🥣"},
+{"k":"qcm","q":"Demain, c’est « domingo ». Quel jour sommes-nous ?","r":"sábado","f":["viernes","lunes"],"e":"Avant dimanche vient samedi : « sábado ».","a":"Traduis « domingo » puis recule d’un jour."},
+{"k":"txt","q":"Écris « la pomme » en espagnol (deux mots).","r":["la manzana"],"e":"« La manzana » : la pomme.","a":"Ce fruit est cité sur la carte « À table ».","v":"🍏"},
+{"k":"ordre","q":"Remets les jours dans l’ordre.","r":["jueves","viernes","sábado","domingo"],"e":"Jeudi, vendredi, samedi, dimanche.","a":"Le premier est le jour après mercredi."},
+{"k":"vf","q":"Dans « Me gustan las zanahorias », on parle d’une seule carotte.","r":false,"e":"« Las zanahorias » est au pluriel : ce sont les carottes en général.","a":"Regarde le petit mot devant le nom et sa terminaison.","en":"Me gustan las zanahorias."},
+{"k":"tri","q":"À manger, à boire ou météo ?","r":{"À manger":["la galleta","la pera"],"À boire":["el zumo","la leche"],"Météo":["nieva","hace viento"]},"e":"Biscuit et poire se mangent, jus et lait se boivent ; nieva et hace viento parlent du temps.","a":"« Viento » ressemble à « vent ».","en":"la leche, nieva, la pera, el zumo, hace viento, la galleta"}
+]
+]},
+{"id":"phrases","titre":"Mes petites phrases","icone":"💬","lecon":[{"titre":"J’ai, je suis","texte":"« Tengo » veut dire j’ai, « soy » veut dire je suis. En espagnol, on dit « j’ai huit ans » : tengo ocho años.","exemple":"Soy francés. Tengo un gato."},{"titre":"Les petits articles","texte":"El et la veulent dire le et la ; un et una veulent dire un et une. Au pluriel : los et las.","exemple":"un perro, una casa"},{"titre":"Où est… ?","texte":"« ¿Dónde está? » veut dire où est ? On répond avec « está en », « está debajo de » (sous).","exemple":"¿Dónde está el gato? Está en la cama."}],"niveaux":[
+[
+{"k":"qcm","q":"Écoute. Que dit cet enfant ?","r":"J’ai un chien.","f":["J’ai un chat.","Je veux un chien."],"e":"« Tengo » : j’ai. « Un perro » : un chien.","a":"Repère le nom de l’animal.","en":"Tengo un perro.","v":"👂"},
+{"k":"qcm","q":"Écoute. Que demande-t-on ?","r":"Où est le chat ?","f":["Comment va le chat ?","De quelle couleur est le chat ?"],"e":"« ¿Dónde está? » : où est ?","a":"Le premier mot sert à chercher un lieu.","en":"¿Dónde está el gato?","v":"👂"},
+{"k":"qcm","q":"Écoute. Quel âge a cet enfant ?","r":"7 ans","f":["17 ans","6 ans"],"e":"« Tengo siete años » : j’ai sept ans.","a":"Écoute le nombre du milieu.","en":"Tengo siete años.","v":"👂"},
+{"k":"vf","q":"Écoute. Cette phrase veut dire « je suis français ».","r":true,"e":"« Soy francés » : je suis français. Une fille dit « soy francesa ».","a":"Le deuxième mot ressemble à un pays.","en":"Soy francés."},
+{"k":"vf","q":"Écoute. La maison dont on parle est petite.","r":false,"e":"« La casa es grande » : la maison est grande.","a":"Le dernier mot ressemble au français.","en":"La casa es grande.","v":"🏠"},
+{"k":"paires","q":"Relie l’espagnol au français.","r":[["tengo","j’ai"],["soy","je suis"],["quiero","je veux"]],"e":"Tengo : j’ai. Soy : je suis. Quiero : je veux.","a":"Touche Écouter et répète chaque mot.","en":"quiero, tengo, soy"}
+],
+[
+{"k":"qcm","q":"Écoute. Que dit cet enfant ?","r":"J’ai un lapin.","f":["J’ai un poisson.","Je veux un lapin."],"e":"« Tengo un conejo » : j’ai un lapin.","a":"Repère le verbe puis l’animal.","en":"Tengo un conejo.","v":"👂"},
+{"k":"qcm","q":"Comment dit-on « j’ai » en espagnol ?","r":"tengo","f":["soy","quiero"],"e":"« Tengo » veut dire j’ai.","a":"Relis la première carte de la leçon.","v":"🙋"},
+{"k":"vf","q":"« Quiero un helado » veut dire « je veux une glace ».","r":true,"e":"Oui : « quiero » veut dire je veux.","a":"Le premier mot exprime une envie.","en":"Quiero un helado.","v":"👂"},
+{"k":"paires","q":"Relie l’image à la phrase.","r":[["🐟","Tengo un pez."],["🐢","Tengo una tortuga."],["🐭","Tengo un ratón."]],"e":"Pez : poisson. Tortuga : tortue. Ratón : souris.","a":"« Tortuga » ressemble à « tortue ».","en":"Tengo un ratón. Tengo un pez. Tengo una tortuga."},
+{"k":"paires","q":"Relie le petit mot au français.","r":[["el","le"],["una","une"],["los","les"]],"e":"El : le. Una : une. Los : les.","a":"Repère d’abord le mot qui désigne plusieurs choses.","en":"los, el, una"},
+{"k":"tri","q":"Un ou una ?","r":{"un":["gato","plátano"],"una":["mochila","silla"]},"e":"Un gato, un plátano ; una mochila, una silla.","a":"Les noms en -o prennent ici « un ».","en":"silla, gato, mochila, plátano"}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le livre ?","r":"sur la table","f":["sous la chaise","dans le cartable"],"e":"« Está en la mesa » : il est sur la table.","a":"Repère le nom du meuble.","en":"El libro está en la mesa.","v":"👂"},
+{"k":"qcm","q":"Écoute. Que veut cet enfant ?","r":"de l’eau","f":["du lait","du pain"],"e":"« Quiero agua » : je veux de l’eau.","a":"Le dernier mot fait penser à « aquarium ».","en":"Quiero agua, por favor.","v":"👂"},
+{"k":"vf","q":"Au Mexique, on parle espagnol.","r":true,"e":"Oui : l’espagnol est la langue principale du Mexique.","a":"C’est un grand pays d’Amérique, au sud des États-Unis.","en":"México","v":"🇲🇽"},
+{"k":"vf","q":"La capitale de l’Espagne est Madrid.","r":true,"e":"Oui : Madrid est au centre de l’Espagne.","a":"C’est une grande ville au milieu du pays.","en":"Madrid es la capital de España.","v":"🇪🇸"},
+{"k":"paires","q":"Relie la phrase au français.","r":[["Es un gato.","C’est un chat."],["Es una casa.","C’est une maison."],["Son dos perros.","Ce sont deux chiens."]],"e":"Es : c’est. Son : ce sont. Un pour le masculin, una pour le féminin.","a":"Cherche d’abord le pluriel.","en":"Son dos perros. Es un gato. Es una casa."},
+{"k":"tri","q":"Un ou una ?","r":{"un":["libro","perro"],"una":["casa","manzana"]},"e":"Un devant libro et perro (masculins), una devant casa et manzana (féminins).","a":"Regarde la dernière lettre.","en":"casa, libro, manzana, perro"}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le chien ?","r":"dans le parc","f":["à l’école","dans la maison"],"e":"« Está en el parque » : il est dans le parc.","a":"Le dernier mot ressemble au français.","en":"El perro está en el parque.","v":"👂"},
+{"k":"qcm","q":"Lis. Que veut dire « la escuela » ?","t":"Estoy en la escuela.","r":"l’école","f":["l’escalier","la cuisine"],"e":"« La escuela » : l’école.","a":"Enlève le « e » du début et pense au mot « scolaire ».","en":"Estoy en la escuela.","v":"🧒"},
+{"k":"vf","q":"Écoute. La phrase parle de deux chats.","r":true,"e":"« Son dos gatos » : ce sont deux chats.","a":"Écoute le nombre.","en":"Son dos gatos."},
+{"k":"paires","q":"Relie l’image au lieu.","r":[["🏫","la escuela"],["🏠","la casa"],["🌳","el parque"]],"e":"Escuela : école. Casa : maison. Parque : parc.","a":"« Parque » ressemble à « parc ».","en":"el parque, la escuela, la casa"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai un cartable. »","r":["Tengo","una","mochila."],"e":"Tengo + una + mochila.","a":"Cherche d’abord le mot qui veut dire « j’ai »."},
+{"k":"tri","q":"El ou la ?","r":{"el":["parque","zumo"],"la":["escuela","cama"]},"e":"El parque, el zumo ; la escuela, la cama.","a":"Les noms en -a prennent ici « la ».","en":"cama, parque, escuela, zumo"}
+],
+[
+{"k":"qcm","q":"Écoute. Où est le chat ?","r":"sous le lit","f":["sur le lit","sous la table"],"e":"« Debajo de la cama » : sous le lit. « Cama » : lit.","a":"« Debajo » veut dire sous.","en":"El gato está debajo de la cama.","v":"👂"},
+{"k":"qcm","q":"Dans quel pays se trouve la ville de Buenos Aires ?","r":"en Argentine","f":["en Espagne","au Mexique"],"e":"Buenos Aires est la capitale de l’Argentine, en Amérique du Sud.","a":"Ce pays est tout au sud de l’Amérique.","en":"Buenos Aires","v":"🌎"},
+{"k":"vf","q":"Au Brésil, la langue officielle est l’espagnol.","r":false,"e":"Au Brésil, on parle portugais. Autour, beaucoup de pays parlent espagnol.","a":"Ce pays a une langue différente de ses voisins.","v":"🇧🇷"},
+{"k":"vf","q":"Écoute. Cet enfant a une sœur.","r":true,"e":"« Tengo una hermana » : j’ai une sœur.","a":"Écoute la fin du dernier mot : -o ou -a ?","en":"Tengo una hermana."},
+{"k":"paires","q":"Relie la question à son sens.","r":[["¿Qué es?","Qu’est-ce que c’est ?"],["¿Quién es?","Qui est-ce ?"],["¿Dónde está?","Où est-ce ?"]],"e":"Qué : quoi. Quién : qui. Dónde : où.","a":"« Quién » ressemble à « qui ».","en":"¿Quién es? ¿Dónde está? ¿Qué es?"},
+{"k":"tri","q":"Une ou plusieurs choses ?","r":{"Une seule":["el gato","la mesa"],"Plusieurs":["los gatos","las mesas"]},"e":"El et la au singulier ; los et las au pluriel.","a":"Le pluriel finit par s.","en":"las mesas, el gato, los gatos, la mesa"}
+],
+[
+{"k":"qcm","q":"Écoute. Que veut cette fille ?","r":"une pomme","f":["une poire","une banane"],"e":"« Quiero una manzana » : je veux une pomme.","a":"Repère le nom du fruit à la fin.","en":"Quiero una manzana.","v":"👂"},
+{"k":"qcm","q":"Complète : « El gato está ___ la mesa. » (sous la table)","r":"debajo de","f":["en","con"],"e":"« Debajo de » veut dire sous.","a":"Relis la troisième carte : quelle expression veut dire « sous » ?"},
+{"k":"vf","q":"« Vivo en Francia » veut dire « j’habite en France ».","r":true,"e":"Oui : « vivo » veut dire je vis, j’habite.","a":"Le premier mot fait penser à « vivre ».","en":"Vivo en Francia.","v":"👂"},
+{"k":"paires","q":"Relie l’espagnol au français.","r":[["está en","il est dans"],["está debajo de","il est sous"],["está detrás de","il est derrière"]],"e":"En : dans. Debajo de : sous. Detrás de : derrière.","a":"Associe d’abord les deux que tu connais.","en":"está detrás de, está en, está debajo de"},
+{"k":"ordre","q":"Remets dans l’ordre : « Je veux un yaourt. »","r":["Quiero","un","yogur."],"e":"Quiero + un + ce que l’on veut.","a":"Cherche d’abord le verbe qui dit l’envie."},
+{"k":"mot","q":"Touche le mot qui veut dire « j’ai ».","p":"Yo tengo un oso.","r":["tengo"],"e":"« Tengo » : j’ai. La phrase dit « moi, j’ai un ours ».","a":"Il vient après « yo » (moi).","en":"Yo tengo un oso.","v":"🧸"}
+],
+[
+{"k":"qcm","q":"Lis le dialogue. Qu’a Luis ?","t":"— ¿Tienes un gato, Luis?\n— No, tengo un pájaro.","r":"un oiseau","f":["un chat","un poisson"],"e":"Luis répond « No » au chat : il a « un pájaro », un oiseau.","a":"Lis bien la deuxième ligne.","en":"¿Tienes un gato, Luis? No, tengo un pájaro."},
+{"k":"ordre","q":"Remets dans l’ordre : « Où est mon livre ? »","r":["¿Dónde","está","mi","libro?"],"e":"¿Dónde está + la chose cherchée ?","a":"La question commence avec le signe ¿.","en":"¿Dónde está mi libro?"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’ai neuf ans. »","r":["Tengo","nueve","años."],"e":"En espagnol, on « a » son âge, comme en français.","a":"Commence par « j’ai ».","en":"Tengo nueve años."},
+{"k":"txt","q":"Complète : « ___ un perro. » (J’ai un chien.)","r":["tengo"],"e":"« Tengo » : j’ai.","a":"Cinq lettres, il commence par t."},
+{"k":"txt","q":"Écoute et écris le mot (maison, sans « la »).","r":["casa"],"e":"« Casa » : maison. Pense à « case ».","a":"Quatre lettres, il commence par c.","en":"la casa","v":"✏️"},
+{"k":"mot","q":"Touche le mot qui veut dire « je suis ».","p":"Yo soy Marina.","r":["soy"],"e":"« Yo » : moi, je. « Soy » : suis.","a":"Il est entre « yo » et le prénom.","en":"Yo soy Marina."}
+],
+[
+{"k":"qcm","q":"Lis. Que demande-t-on ?","t":"¿De qué color es tu mochila?","r":"la couleur du cartable","f":["la taille du cartable","l’endroit du cartable"],"e":"« ¿De qué color es? » : de quelle couleur est-il ?","a":"Un mot de la question ressemble à « couleur ».","en":"¿De qué color es tu mochila?"},
+{"k":"txt","q":"Complète : « ___ una bicicleta. » (Je veux un vélo.)","r":["quiero"],"e":"« Quiero » : je veux.","a":"Ce mot exprime une envie.","v":"🚲"},
+{"k":"txt","q":"Écoute et écris le mot (parc, sans « el »).","r":["parque"],"e":"« Parque » : le son « k » s’écrit qu.","a":"Six lettres. Le son de la fin ne s’écrit pas avec un k.","en":"el parque","v":"✏️"},
+{"k":"vf","q":"Lis : « La tortuga está detrás de la puerta. » Elle est devant la porte.","r":false,"e":"« Detrás de » veut dire derrière.","a":"Relis les mots placés avant « la puerta ».","en":"La tortuga está detrás de la puerta.","v":"🐢"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon chat est sur le lit. »","r":["Mi","gato","está","en","la","cama."],"e":"Sujet + está en + lieu.","a":"Demande-toi d’abord de qui on parle."},
+{"k":"mot","q":"Touche le mot qui veut dire « maison ».","p":"Estoy en casa.","r":["casa"],"e":"« Casa » : maison. « Estoy en casa » : je suis à la maison.","a":"C’est le lieu où l’on se trouve.","en":"Estoy en casa."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Où est la balle ?","t":"Mi pelota es roja. Está debajo de la silla.","r":"sous la chaise","f":["sur la chaise","sous la table"],"e":"« Debajo de » : sous. « La silla » : la chaise.","a":"Cherche le mot qui suit « de la ».","en":"Mi pelota es roja. Está debajo de la silla."},
+{"k":"txt","q":"Complète : « Yo ___ francés. » (Je suis français.)","r":["soy"],"e":"« Soy » : je suis.","a":"Trois lettres, il commence par s."},
+{"k":"txt","q":"Complète avec « un » ou « una » : « Tengo ___ hermano. »","r":["un"],"e":"« Hermano » est masculin : « un hermano ».","a":"Le frère est un garçon.","en":"hermano"},
+{"k":"ordre","q":"Remets dans l’ordre : « La maison est très jolie. »","r":["La","casa","es","muy","bonita."],"e":"« Muy » (très) se place avant l’adjectif.","a":"Commence par le sujet : la maison.","en":"La casa es muy bonita."},
+{"k":"mot","q":"Touche le mot qui veut dire « où ».","p":"Perdón, señor, ¿dónde está el parque?","r":["¿dónde"],"e":"« ¿Dónde » : où. « Pardon monsieur, où est le parc ? »","a":"Il ouvre la question.","en":"Perdón, señor, ¿dónde está el parque?"},
+{"k":"vf","q":"En Espagne, on paie avec des euros.","r":true,"e":"Oui : l’Espagne utilise l’euro, comme la France.","a":"C’est un pays voisin de la France, dans l’Union européenne.","en":"España","v":"💶"}
+],
+[
+{"k":"qcm","q":"Lis le dialogue. Où habite Elena ?","t":"— ¿Dónde vives, Elena?\n— Vivo en Sevilla.","r":"à Séville","f":["à Madrid","à l’école"],"e":"« Vivo en Sevilla » : j’habite à Séville, une ville d’Espagne.","a":"Lis la deuxième ligne après « en ».","en":"¿Dónde vives, Elena? Vivo en Sevilla."},
+{"k":"txt","q":"Complète : « La pera ___ en la mesa. » (La poire est sur la table.)","r":["está"],"e":"« Está » avec accent veut dire « est » pour dire où se trouve une chose.","a":"C’est le verbe qui sert à dire où se trouve une chose."},
+{"k":"txt","q":"Complète avec « un » ou « una » : « Quiero ___ naranja. »","r":["una"],"e":"« Naranja », le fruit, est féminin : « una naranja ».","a":"Regarde la dernière lettre du nom.","v":"🍊"},
+{"k":"ordre","q":"Remets dans l’ordre : « J’habite dans une grande maison. »","r":["Vivo","en","una","casa","grande."],"e":"L’adjectif « grande » se place après « casa ».","a":"Cherche d’abord le verbe « habiter »."},
+{"k":"paires","q":"Relie le contraire.","r":[["grande","pequeño"],["frío","calor"],["bien","mal"]],"e":"Grande / pequeño : grand / petit. Frío / calor : froid / chaud. Bien / mal.","a":"Repère d’abord la paire qui ressemble au français.","en":"frío, grande, mal, pequeño, calor, bien"},
+{"k":"vf","q":"Lis : « No tengo hermanos. » Cet enfant a des frères.","r":false,"e":"« No tengo » : je n’ai pas.","a":"Le premier mot change tout.","en":"No tengo hermanos."}
+],
+[
+{"k":"qcm","q":"Lis le texte. Quelle phrase est vraie ?","t":"Hola, me llamo Diego. Tengo diez años. Vivo en Lima. Tengo dos hermanas.","r":"Diego a deux sœurs.","f":["Diego a deux frères.","Diego a douze ans."],"e":"« Dos hermanas » : deux sœurs. « Diez años » : dix ans.","a":"Relis le nombre et le dernier mot.","en":"Hola, me llamo Diego. Tengo diez años. Vivo en Lima. Tengo dos hermanas."},
+{"k":"qcm","q":"Lima est la capitale de quel pays ?","r":"le Pérou","f":["l’Espagne","l’Argentine"],"e":"Lima est la capitale du Pérou, en Amérique du Sud. On y parle espagnol.","a":"Dans ce pays se trouve aussi le Machu Picchu.","en":"Lima","v":"🌎"},
+{"k":"txt","q":"Complète : « Tengo ocho ___ . » (J’ai huit ans.)","r":["años"],"e":"« Años » : ans. Le ñ se dit « gn ».","a":"La deuxième lettre est un n avec un petit trait."},
+{"k":"txt","q":"Écris « J’ai un chat » en espagnol.","r":["tengo un gato"],"e":"Tengo (j’ai) + un + gato (chat).","a":"Trois mots : j’ai, un, chat.","v":"🐱"},
+{"k":"ordre","q":"Remets dans l’ordre : « Mon chien est sous la table. »","r":["Mi","perro","está","debajo","de","la","mesa."],"e":"Sujet + está + debajo de + lieu.","a":"Commence par « mon chien ».","en":"Mi perro está debajo de la mesa."},
+{"k":"paires","q":"Relie chaque question à sa réponse.","r":[["¿Cuántos años tienes?","Tengo once años."],["¿Dónde vives?","Vivo en Francia."],["¿Qué es?","Es una mochila."],["¿Quién es?","Es mi abuela."]],"e":"Cuántos años : l’âge. Dónde : le lieu. Qué : une chose. Quién : une personne.","a":"Repère d’abord la réponse qui donne un âge.","en":"¿Qué es? ¿Cuántos años tienes? ¿Quién es? ¿Dónde vives?"}
+],
+[
+{"k":"qcm","q":"Lis le texte. Quelle phrase est vraie ?","t":"Soy Carla. Tengo once años. Tengo un perro negro y no tengo gato.","r":"Carla a un chien mais pas de chat.","f":["Carla a un chat noir.","Carla a neuf ans."],"e":"« Un perro negro » : un chien noir. « No tengo gato » : je n’ai pas de chat.","a":"Cherche la phrase avec « no ».","en":"Soy Carla. Tengo once años. Tengo un perro negro y no tengo gato."},
+{"k":"txt","q":"Écris « Je veux de l’eau » en espagnol (deux mots).","r":["quiero agua"],"e":"« Quiero agua » : l’espagnol n’ajoute rien pour « de l’ ».","a":"Deux mots : je veux, puis eau.","v":"🚰"},
+{"k":"txt","q":"Écris « Je suis Paul » en espagnol.","r":["soy Paul","yo soy Paul"],"e":"« Soy » veut dire je suis. « Yo » n’est pas obligatoire.","a":"Utilise le verbe de « je suis français ».","v":"👦"},
+{"k":"ordre","q":"Remets dans l’ordre : « Le chien de Pablo est dans le parc. »","r":["El","perro","de","Pablo","está","en","el parque."],"e":"D’abord qui (el perro de Pablo), puis où (en el parque).","a":"Le lieu vient à la fin."},
+{"k":"paires","q":"Relie chaque question à sa réponse.","r":[["¿De qué color es?","Es verde."],["¿Dónde está?","En la cama."],["¿Cuántos son?","Son cinco."],["¿Qué quieres?","Quiero pan."]],"e":"Color : une couleur. Dónde : un lieu. Cuántos : un nombre. Qué quieres : une envie.","a":"Repère d’abord la réponse qui donne un nombre.","en":"¿Dónde está? ¿Qué quieres? ¿De qué color es? ¿Cuántos son?"},
+{"k":"mot","q":"Touche le mot qui veut dire « derrière ».","p":"El ratón está detrás del libro.","r":["detrás"],"e":"« Detrás » veut dire derrière. « Del » : du.","a":"Il est placé entre le verbe et « del ».","en":"El ratón está detrás del libro.","v":"🐭"}
+]
+]}
+]}

@@ -1,0 +1,394 @@
+{"classe":"cm1","matiere":"geographie","sections":[
+{"id":"nourrir","titre":"Se nourrir","icone":"🍎","lecon":[{"titre":"D'où vient la nourriture ?","texte":"Les aliments viennent de l'agriculture, de l'élevage et de la pêche. Certains sont produits près de chez nous, d'autres très loin.","exemple":"Les bananes poussent dans les pays chauds."},{"titre":"Le trajet","texte":"Un aliment est produit, parfois transformé, transporté puis vendu. Un circuit court limite les intermédiaires.","exemple":"Acheter des œufs à la ferme est un circuit court."}],"niveaux":[
+[
+{"k":"qcm","q":"D'où vient le lait ?","r":"de l'élevage","f":["de la mine","de la pêche"],"v":"🥛","e":"Le lait est donné par des vaches, des chèvres ou des brebis élevées à la ferme.","a":"Quel animal le donne ?"},
+{"k":"vf","q":"Le pain est fabriqué à partir de céréales.","r":true,"v":"🍞","e":"On moud le blé ou d'autres céréales en farine.","a":"Avec quoi fait-on la farine ?"},
+{"k":"tri","q":"Origine végétale ou animale ?","r":{"Végétale":["pomme","riz"],"Animale":["œuf","fromage"]},"e":"La pomme et le riz viennent de plantes ; l'œuf et le fromage des animaux.","a":"Est-ce qu'une plante l'a produit ?"},
+{"k":"paires","q":"Relie l'aliment à celui qui le produit.","r":[["poisson","pêcheur"],["légumes","maraîcher"],["miel","apiculteur"]],"e":"Chaque producteur a sa spécialité.","a":"L'apiculteur s'occupe des abeilles."},
+{"k":"ordre","q":"Du champ à l'assiette : range les étapes.","r":["on récolte","on transporte","on vend","on mange"],"e":"L'aliment suit un trajet avant d'arriver dans l'assiette.","a":"Il faut récolter avant de vendre."},
+{"k":"txt","q":"Comment appelle-t-on la personne qui cultive la terre ?","r":["agriculteur","agricultrice","un agriculteur","paysan"],"e":"L'agriculteur cultive et parfois élève des animaux.","a":"Le mot commence par « agri »."}
+],
+[
+{"k":"qcm","q":"Où fait-on pousser des légumes près de sa maison ?","r":"dans un potager","f":["dans une piscine","dans un garage fermé"],"v":"🥕","e":"Le potager est un jardin où l'on cultive des légumes pour les manger.","a":"C'est un coin de jardin."},
+{"k":"vf","q":"Les œufs que nous mangeons viennent souvent des poules.","r":true,"v":"🥚","e":"L'élevage de poules fournit des œufs.","a":"Quel oiseau de la ferme pond ?"},
+{"k":"paires","q":"Relie l'animal à l'aliment.","r":[["🐄","lait de vache"],["🐝","miel"],["🐔","œufs"]],"e":"La vache donne du lait, l'abeille fait le miel et la poule pond des œufs.","a":"Qui butine les fleurs ?"},
+{"k":"tri","q":"Cela se cultive ou se pêche ?","r":{"Cultivé":["blé","salade"],"Pêché":["sardine","thon"]},"v":"🌱","e":"Le blé et la salade poussent dans la terre ; la sardine et le thon vivent dans la mer.","a":"Lesquels nagent ?"},
+{"k":"txt","q":"Comment appelle-t-on le bateau qui part en mer pour attraper du poisson ?","r":["chalutier","bateau de pêche","un chalutier"],"v":"🎣","e":"Le chalutier traîne un grand filet appelé chalut.","a":"Le mot vient du nom du filet qu'il tire."},
+{"k":"qcm","q":"Où achète-t-on des légumes directement au producteur ?","r":"au marché ou à la ferme","f":["à la piscine","à la bibliothèque"],"v":"🧺","e":"Sur certains marchés, des producteurs vendent eux-mêmes leurs récoltes.","a":"On y voit des étals."}
+],
+[
+{"k":"qcm","q":"Quel aliment pousse surtout dans les pays chauds ?","r":"la banane","f":["la betterave","le chou"],"v":"🍌","e":"La banane a besoin de chaleur et d'eau toute l'année.","a":"Elle vient souvent des Antilles ou d'Afrique."},
+{"k":"vf","q":"Tous les aliments vendus en France sont produits en France.","r":false,"e":"Certains, comme le café ou le cacao, viennent d'autres pays.","a":"Le cacao pousse-t-il chez nous ?"},
+{"k":"qcm","q":"Qu'est-ce qu'un aliment importé ?","r":"un aliment venu d'un autre pays","f":["un aliment cuit","un aliment périmé"],"e":"Importer, c'est faire venir de l'étranger.","a":"Le mot contient « porter »."},
+{"k":"paires","q":"Relie le produit à la plante ou l'animal.","r":[["chocolat","cacaoyer"],["huile d'olive","olivier"],["sucre","canne ou betterave"],["yaourt","lait"]],"e":"Nos aliments viennent souvent d'une plante ou d'un animal précis.","a":"Le nom de l'arbre ressemble au produit."},
+{"k":"tri","q":"Frais ou transformé ?","r":{"Frais":["carotte crue","pomme cueillie"],"Transformé":["compote","conserve"]},"e":"Un aliment transformé a été cuit, mélangé ou préparé.","a":"A-t-on changé quelque chose à l'aliment ?"},
+{"k":"txt","q":"Quelle céréale est la base des repas dans une grande partie de l'Asie ?","r":["riz","le riz"],"v":"🍚","e":"Le riz est l'aliment principal de milliards de personnes, surtout en Asie.","a":"Il se cultive souvent dans des champs inondés."}
+],
+[
+{"k":"qcm","q":"Quel aliment fabrique-t-on avec du raisin ?","r":"le jus de raisin","f":["le beurre","l'huile de tournesol"],"v":"🍇","e":"On presse le raisin pour en tirer le jus.","a":"Que sort-il d'un fruit juteux quand on le presse ?"},
+{"k":"vf","q":"La farine est obtenue en écrasant des grains.","r":true,"e":"On moud les grains de blé dans un moulin ou une minoterie.","a":"Que fait un moulin ?"},
+{"k":"txt","q":"Comment appelle-t-on le producteur qui cultive la vigne ?","r":["viticulteur","vigneron","un viticulteur","viticultrice"],"v":"🍇","e":"Le viticulteur, ou vigneron, s'occupe des vignes et récolte le raisin.","a":"Son métier tourne autour de la vigne."},
+{"k":"paires","q":"Relie le métier à ce qu'il produit.","r":[["éleveur","de la viande"],["céréalier","du blé"],["arboriculteur","des fruits d'arbres"]],"e":"Il existe plusieurs sortes d'agriculteurs.","a":"« Arbor » fait penser à un arbre."},
+{"k":"ordre","q":"Du lait au fromage : range les étapes.","r":["on trait la vache","on fait cailler le lait","on met en moule","on laisse affiner"],"v":"🧀","e":"Le lait caillé est moulé puis mûri pour prendre son goût.","a":"Il faut d'abord obtenir le lait."},
+{"k":"tri","q":"À ranger au réfrigérateur ou dans le placard ?","r":{"Réfrigérateur":["viande crue","poisson frais"],"Placard":["pâtes sèches","farine"]},"e":"Les aliments frais s'abîment vite et ont besoin de froid ; les aliments secs se gardent longtemps.","a":"Lesquels s'abîment vite ?"}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'un circuit court ?","r":"peu d'intermédiaires avant le client","f":["un trajet en avion","un long voyage en bateau"],"e":"En circuit court, on achète au producteur ou avec un seul intermédiaire.","a":"Pense au marché à la ferme."},
+{"k":"vf","q":"Un fruit de saison est récolté à sa période naturelle.","r":true,"e":"Manger de saison évite souvent les serres chauffées ou les longs transports.","a":"Les fraises poussent-elles en hiver chez nous ?"},
+{"k":"tri","q":"En France, fruit ou légume de quelle saison ?","r":{"Été":["tomate","pêche"],"Hiver":["poireau","mandarine"]},"e":"La tomate et la pêche mûrissent en été ; poireaux et mandarines se mangent en hiver.","a":"Lesquels ont besoin de beaucoup de soleil ?"},
+{"k":"qcm","q":"Comment transporte-t-on beaucoup de marchandises entre continents ?","r":"par porte-conteneurs","f":["à vélo","en tramway"],"v":"🚢","e":"La plupart des marchandises voyagent en bateau, dans des conteneurs.","a":"Il faut traverser des océans."},
+{"k":"ordre","q":"Le chocolat : range les étapes.","r":["récolte du cacao","séchage des fèves","transport en bateau","fabrication du chocolat"],"e":"Les fèves sont préparées sur place puis souvent transformées dans d'autres pays.","a":"La récolte vient en premier."},
+{"k":"txt","q":"Comment appelle-t-on les camions ou bateaux qui gardent les aliments au froid ? Des transports...","r":["frigorifiques","réfrigérés","frigorifique"],"e":"La chaîne du froid conserve les aliments fragiles.","a":"Le mot ressemble à « frigo »."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on la culture d'une seule plante sur de grandes surfaces ?","r":"une monoculture","f":["un potager","une prairie fleurie"],"e":"La monoculture facilite le travail, mais peut épuiser les sols et attirer des ravageurs.","a":"« Mono » veut dire un seul."},
+{"k":"vf","q":"Certaines régions françaises sont connues pour un fromage particulier.","r":true,"v":"🧀","e":"Un fromage garde souvent le nom ou l'histoire du lieu où on le fabrique.","a":"Les fromages ont souvent un nom de lieu."},
+{"k":"paires","q":"Relie le produit à sa région ou à son lieu en France.","r":[["roquefort","Aveyron"],["sel de Guérande","bord de l'océan"],["comté","montagnes du Jura"]],"e":"Le milieu et le savoir-faire donnent à chaque produit son caractère.","a":"L'un des trois produits vient du bord de mer."},
+{"k":"txt","q":"Comment appelle-t-on les bassins où l'on récolte le sel de mer ? Les marais...","r":["salants"],"v":"🧂","e":"Dans les marais salants, l'eau s'évapore au soleil et le sel reste.","a":"Leur nom dit ce que l'on y récolte."},
+{"k":"qcm","q":"Pourquoi élève-t-on des vaches là où il y a beaucoup de prairies ?","r":"elles se nourrissent d'herbe","f":["elles y apprennent à nager","l'herbe remplace l'étable"],"v":"🐄","e":"Les prairies fournissent l'herbe et le foin qui nourrissent les vaches.","a":"Que mange une vache ?"},
+{"k":"mot","q":"Touche les deux métiers qui élèvent des animaux marins.","p":"L'ostréiculteur et le mytiliculteur travaillent sur la côte.","r":["ostréiculteur","mytiliculteur"],"e":"L'ostréiculteur élève des huîtres, le mytiliculteur des moules.","a":"Cherche les noms de métiers."}
+],
+[
+{"k":"qcm","q":"Quelle agriculture n'utilise pas de pesticides chimiques de synthèse ?","r":"l'agriculture biologique","f":["l'agriculture intensive","l'agriculture spatiale"],"e":"L'agriculture biologique suit des règles précises et évite les produits chimiques de synthèse.","a":"On dit souvent « bio »."},
+{"k":"vf","q":"Dans le monde, certaines personnes ne mangent pas à leur faim.","r":true,"e":"La faim touche encore des millions de personnes, à cause de la pauvreté, des guerres ou des sécheresses.","a":"Tout le monde a-t-il la même chance ?"},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["exporter","vendre à l'étranger"],["importer","acheter à l'étranger"],["gaspiller","jeter sans besoin"]],"e":"Exporter fait sortir du pays, importer fait entrer.","a":"« Ex » évoque la sortie."},
+{"k":"qcm","q":"Comment limiter le gaspillage à la cantine ?","r":"se servir selon sa faim","f":["jeter le pain","prendre deux assiettes inutiles"],"e":"Prendre juste ce qu'il faut évite de jeter de la nourriture.","a":"Que faire pour ne rien jeter ?"},
+{"k":"txt","q":"Comment appelle-t-on le manque grave de nourriture dans toute une région ?","r":["famine","la famine","une famine"],"e":"Une famine touche de nombreuses personnes à la fois.","a":"Le mot ressemble à « faim »."},
+{"k":"mot","q":"Touche les deux activités qui fournissent des aliments.","p":"Dans ce village, la pêche et l'élevage nourrissent les familles.","r":["pêche","élevage"],"e":"La pêche et l'élevage produisent de la nourriture.","a":"L'une se passe sur l'eau."}
+],
+[
+{"k":"qcm","q":"Que garantit le label AOP sur un aliment ?","r":"un lien avec un lieu et un savoir-faire","f":["qu'il est gratuit","qu'il vient de l'espace"],"e":"AOP veut dire appellation d'origine protégée : le produit suit des règles dans une zone précise.","a":"Le O veut dire « origine »."},
+{"k":"vf","q":"Le café que l'on boit en France est surtout cultivé dans des pays tropicaux.","r":true,"v":"☕","e":"Le caféier a besoin de chaleur : le Brésil ou le Vietnam en produisent beaucoup.","a":"Voit-on des champs de café en Bretagne ?"},
+{"k":"txt","q":"Quel grand marché de gros près de Paris reçoit des aliments pour la ville ?","r":["Rungis","marché de Rungis"],"e":"À Rungis, les commerçants achètent en grande quantité avant de revendre.","a":"C'est le nom d'une commune du Val-de-Marne."},
+{"k":"ordre","q":"Le café : range les étapes jusqu'à la tasse.","r":["cueillir les cerises","sécher les grains","les torréfier","les moudre"],"e":"Le fruit du caféier s'appelle une cerise. Ses grains sont séchés, grillés puis moulus.","a":"On ne peut moudre qu'un grain déjà grillé."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["producteur","fabrique l'aliment"],["grossiste","vend aux magasins"],["consommateur","achète pour manger"]],"e":"Chaque acteur a un rôle entre le champ et l'assiette.","a":"Consommer, c'est utiliser ou manger."},
+{"k":"tri","q":"Circuit court ou circuit long ?","r":{"Court":["panier à la ferme","vente directe au marché"],"Long":["ananas importé","viande venue de loin"]},"e":"Le circuit court a peu d'intermédiaires ; le circuit long passe par de nombreuses étapes.","a":"Combien de personnes entre le champ et toi ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi certains pays ne peuvent-ils pas cultiver beaucoup ?","r":"le climat est trop sec ou trop froid","f":["les plantes n'aiment pas les pays","la nuit n'existe pas"],"e":"Sans eau ni chaleur suffisante, les cultures poussent difficilement.","a":"De quoi une plante a-t-elle besoin ?"},
+{"k":"vf","q":"L'irrigation consiste à apporter de l'eau aux cultures.","r":true,"v":"💧","e":"Grâce à des canaux ou des tuyaux, on arrose les champs.","a":"Pense à l'arrosage."},
+{"k":"tri","q":"Effet sur la planète d'un aliment : plutôt limité ou plus fort ?","r":{"Plus limité":["produit local de saison","eau du robinet"],"Plus fort":["fruit venu en avion","eau en petite bouteille"]},"e":"L'avion pollue beaucoup et les bouteilles créent des déchets.","a":"Pense au transport et aux emballages."},
+{"k":"qcm","q":"Quel pays d'Afrique produit beaucoup de cacao ?","r":"la Côte d'Ivoire","f":["l'Égypte","l'Islande"],"e":"La Côte d'Ivoire est le premier producteur mondial de cacao.","a":"Son nom évoque les défenses d'éléphant."},
+{"k":"paires","q":"Relie la culture à son milieu.","r":[["riz","champ inondé"],["vigne","coteau ensoleillé"],["cacao","forêt tropicale"]],"e":"Chaque culture a besoin de conditions particulières.","a":"Le riz aime l'eau."},
+{"k":"txt","q":"Comment appelle-t-on un abri vitré ou en plastique pour cultiver au chaud ?","r":["serre","une serre","la serre"],"e":"La serre protège les plantes du froid.","a":"Un mot de cinq lettres."}
+],
+[
+{"k":"qcm","q":"Pourquoi trouve-t-on des fraises en hiver dans les magasins français ?","r":"elles viennent de loin ou de serres","f":["elles poussent sous la neige","elles ne s'abîment jamais"],"v":"🍓","e":"Hors saison, on les fait venir de pays plus chauds ou on les cultive sous serre.","a":"Que faut-il à la fraise pour mûrir ?"},
+{"k":"vf","q":"Jeter de la nourriture revient aussi à gaspiller l'eau utilisée pour la produire.","r":true,"e":"Il faut de l'eau, de l'énergie et du travail pour chaque aliment.","a":"Qu'a-t-il fallu pour faire pousser une tomate ?"},
+{"k":"txt","q":"Quel aliment fabrique-t-on avec de la farine, de l'eau et du sel, cuit au four ?","r":["pain","le pain","du pain"],"e":"Le pain est un aliment de base dans de nombreux pays.","a":"On l'achète à la boulangerie."},
+{"k":"tri","q":"Aliment de base des repas ou produit plus occasionnel ?","r":{"Base":["riz","manioc","maïs"],"Occasionnel":["bonbons","gâteau à la crème"]},"e":"Le riz, le manioc ou le maïs nourrissent des populations entières.","a":"Lesquels nourrissent des familles presque à chaque repas ?"},
+{"k":"paires","q":"Relie l'aliment à ce qui sert à le fabriquer.","r":[["semoule","blé dur"],["cidre","pommes"],["huile d'arachide","cacahuètes"]],"e":"Beaucoup d'aliments viennent d'une plante que l'on a transformée.","a":"Le cidre est une boisson faite avec un fruit."},
+{"k":"qcm","q":"Qu'est-ce que le commerce équitable cherche à assurer aux producteurs ?","r":"un prix plus juste","f":["un voyage gratuit","un salaire nul"],"v":"🤝","e":"Il veut que les petits producteurs vivent correctement de leur travail.","a":"Il pense à ceux qui cultivent et gagnent peu."}
+],
+[
+{"k":"qcm","q":"Quelle proposition aide à nourrir le monde sans abîmer les sols ?","r":"alterner les cultures","f":["brûler toutes les forêts","jeter les récoltes"],"e":"La rotation des cultures repose les sols et limite certaines maladies.","a":"Faut-il toujours planter la même chose ?"},
+{"k":"ordre","q":"Range du plus proche au plus lointain pour un habitant de France.","r":["tomate du jardin","légumes du département","orange d'Espagne","ananas du Costa Rica"],"e":"La distance parcourue augmente : jardin, département, pays voisin, autre continent.","a":"Pense à la carte."},
+{"k":"vf","q":"Une étiquette peut indiquer le pays d'origine d'un aliment.","r":true,"e":"Lire l'étiquette aide à savoir d'où vient ce que l'on mange.","a":"Regarde un emballage de fruits."},
+{"k":"qcm","q":"Qu'est-ce que la surpêche ?","r":"pêcher trop de poissons","f":["pêcher depuis un pont","pêcher la nuit"],"e":"Si on prend trop de poissons, les espèces n'ont plus le temps de se reproduire.","a":"« Sur » veut dire trop."},
+{"k":"txt","q":"Comment appelle-t-on l'élevage de poissons ou de coquillages ? L'aqua...","r":["aquaculture","l'aquaculture"],"e":"L'aquaculture élève des animaux aquatiques.","a":"Complète avec la fin de « agriculture »."},
+{"k":"tri","q":"Qui intervient dans la production, le transport ou la vente ?","r":{"Production":["éleveur","maraîcher"],"Transport":["routier","marin"],"Vente":["épicier","poissonnier"]},"e":"De nombreux métiers se relaient pour nous nourrir.","a":"Qui conduit ? Qui vend ?"}
+],
+[
+{"k":"qcm","q":"Une ville grandit et construit sur des champs. Quel effet sur l'agriculture ?","r":"il reste moins de terres à cultiver","f":["les champs se multiplient","la pluie disparaît"],"v":"🏗️","e":"Quand on construit, la terre agricole ne peut plus produire.","a":"Peut-on semer sur un parking ?"},
+{"k":"vf","q":"Une plantation de bananiers peut être organisée pour vendre à l'étranger.","r":true,"v":"🍌","e":"Certaines grandes exploitations produisent surtout pour l'exportation.","a":"D'où viennent les bananes des magasins ?"},
+{"k":"txt","q":"Comment appelle-t-on les insectes comme l'abeille qui transportent le pollen ?","r":["pollinisateurs","des pollinisateurs","les pollinisateurs","pollinisateur"],"v":"🐝","e":"Sans pollinisateurs, beaucoup de fruits et de légumes manqueraient.","a":"Le mot vient de « pollen »."},
+{"k":"paires","q":"Relie la pratique à son effet.","r":[["haies","abritent la faune"],["engrais","nourrit la plante"],["irrigation","apporte de l'eau"]],"e":"Les agriculteurs utilisent différents moyens pour protéger et nourrir les cultures.","a":"Les oiseaux nichent souvent dans les buissons."},
+{"k":"ordre","q":"Range les étapes d'un poisson jusqu'à l'assiette.","r":["pêche en mer","débarquement au port","vente au poissonnier","cuisson à la maison"],"v":"🐟","e":"Le poisson doit rester au froid tout le long de ce trajet.","a":"Le bateau doit d'abord revenir."},
+{"k":"mot","q":"Touche les deux choses qui peuvent détruire une récolte.","p":"Cette année, la grêle et la sécheresse ont frappé le champ.","r":["grêle","sécheresse"],"e":"Les agriculteurs dépendent beaucoup de la météo.","a":"Cherche ce qui vient du ciel ou du climat."}
+]
+]},
+{"id":"inegalites","titre":"Des accès inégaux","icone":"⚖️","lecon":[{"titre":"L'eau","texte":"L'eau potable est nécessaire à la vie. Tout le monde n'en a pas près de chez soi.","exemple":"Des enfants marchent longtemps pour aller en chercher."},{"titre":"Santé et école","texte":"Se soigner et s'instruire sont des droits. L'accès reste inégal selon les lieux et la pauvreté.","exemple":"Certains villages n'ont ni médecin ni école proche."}],"niveaux":[
+[
+{"k":"qcm","q":"Comment appelle-t-on l'eau que l'on peut boire sans danger ?","r":"l'eau potable","f":["l'eau salée","l'eau de pluie sale"],"v":"🚰","e":"L'eau potable a été contrôlée ou traitée pour ne pas rendre malade.","a":"Le mot commence par « pot »."},
+{"k":"vf","q":"Partout dans le monde, on a un robinet d'eau potable chez soi.","r":false,"e":"Beaucoup de familles n'ont pas l'eau courante et doivent aller la chercher.","a":"La situation est-elle la même partout ?"},
+{"k":"qcm","q":"Où va-t-on quand on est malade ?","r":"chez le médecin","f":["chez le coiffeur","à la gare"],"v":"🩺","e":"Le médecin examine et soigne.","a":"Qui soigne ?"},
+{"k":"paires","q":"Relie le besoin au lieu.","r":[["se soigner","hôpital"],["apprendre","école"],["puiser de l'eau","puits"]],"e":"Chaque besoin demande des équipements.","a":"Un puits donne de l'eau."},
+{"k":"txt","q":"Comment appelle-t-on le trou creusé pour atteindre l'eau sous la terre ?","r":["puits","un puits","le puits","forage"],"e":"Un puits ou un forage permet de tirer l'eau du sous-sol.","a":"Cinq lettres."},
+{"k":"vf","q":"Aller à l'école est un droit pour les enfants.","r":true,"v":"🏫","e":"La Convention des droits de l'enfant reconnaît le droit à l'éducation.","a":"Les enfants ont des droits."}
+],
+[
+{"k":"qcm","q":"Que faut-il pour boire sans danger ?","r":"une eau propre","f":["une eau boueuse","de l'eau de mer"],"v":"💧","e":"L'eau sale peut rendre malade ; l'eau de mer est trop salée.","a":"Quelle eau choisirais-tu ?"},
+{"k":"vf","q":"Certains enfants dans le monde n'ont pas de toilettes chez eux.","r":true,"v":"🚽","e":"Sans toilettes, les microbes se répandent plus facilement.","a":"Toutes les maisons sont-elles équipées de la même façon ?"},
+{"k":"tri","q":"Métier de la santé ou de l'école ?","r":{"Santé":["infirmière","médecin"],"École":["enseignant","directeur d'école"]},"e":"Ces métiers rendent des services essentiels à la population.","a":"Qui soigne ? Qui enseigne ?"},
+{"k":"paires","q":"Relie l'image au besoin.","r":[["📚","apprendre"],["🩹","se soigner"],["🚰","boire"]],"e":"Boire, se soigner et apprendre sont des besoins importants.","a":"Le pansement sert à quoi ?"},
+{"k":"txt","q":"Comment appelle-t-on la personne qui fait la classe ?","r":["enseignant","enseignante","maître","maîtresse","professeur"],"v":"🧑‍🏫","e":"L'enseignant transmet des savoirs aux élèves.","a":"Elle explique les leçons aux élèves."},
+{"k":"qcm","q":"Quel service aide à soigner une personne blessée en urgence ?","r":"les secours","f":["la bibliothèque","la boulangerie"],"v":"🚑","e":"Les secours interviennent vite ; l'accès n'est pas aussi rapide partout.","a":"Qui arrive avec une sirène ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi une eau sale est-elle dangereuse ?","r":"elle peut donner des maladies","f":["elle est trop froide","elle est bleue"],"e":"Des microbes invisibles peuvent vivre dans l'eau non traitée.","a":"Que peut contenir l'eau sale ?"},
+{"k":"vf","q":"Se laver les mains aide à éviter des maladies.","r":true,"v":"🧼","e":"Le savon et l'eau propre enlèvent les microbes.","a":"Pourquoi te laves-tu les mains avant de manger ?"},
+{"k":"tri","q":"Cela aide ou gêne l'accès à l'école ?","r":{"Aide":["école proche","cantine gratuite"],"Gêne":["longue marche","travail des enfants"]},"e":"La distance et le travail empêchent certains enfants d'aller en classe.","a":"Qu'est-ce qui prend du temps à l'enfant ?"},
+{"k":"qcm","q":"Qui va souvent chercher l'eau dans beaucoup de villages sans robinet ?","r":"les femmes et les filles","f":["les robots","personne"],"e":"Cette tâche leur prend du temps, parfois aux dépens de l'école.","a":"Cela peut empêcher des filles d'aller en classe."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["potable","bonne à boire"],["vaccin","protège d'une maladie"],["analphabète","ne sait pas lire"]],"e":"Ces mots aident à parler de santé et d'instruction.","a":"« Alphabet » est caché dans un mot."},
+{"k":"ordre","q":"Eau du robinet : range le trajet.","r":["on capte l'eau","on la traite","on la distribue","on la boit"],"e":"L'eau est prélevée, rendue potable puis envoyée dans les tuyaux.","a":"Il faut la nettoyer avant de la boire."}
+],
+[
+{"k":"qcm","q":"Que peut-on faire pour rendre une eau douteuse moins dangereuse ?","r":"la faire bouillir","f":["la remuer","la mettre au soleil une minute"],"e":"Bouillir l'eau tue la plupart des microbes.","a":"La chaleur détruit-elle les microbes ?"},
+{"k":"vf","q":"Beaucoup de personnes dans le monde n'ont pas l'électricité chez elles.","r":true,"v":"💡","e":"Sans électricité, il est plus difficile de s'éclairer, de conserver les aliments ou de se soigner.","a":"Toutes les maisons sont-elles reliées à un réseau ?"},
+{"k":"txt","q":"Comment appelle-t-on l'eau déjà utilisée qui sort de l'évier ? Des eaux...","r":["usées","usagées"],"e":"Les eaux usées doivent être nettoyées avant de retourner dans la nature.","a":"Elles ont déjà servi."},
+{"k":"paires","q":"Relie l'équipement à son rôle.","r":[["château d'eau","stocke l'eau"],["canalisation","transporte l'eau"],["station d'épuration","nettoie l'eau usée"]],"e":"Ces installations coûtent cher : tous les lieux n'en ont pas.","a":"Une tour peut servir de réservoir."},
+{"k":"ordre","q":"Eaux usées : range le trajet.","r":["on utilise l'eau","elle part dans les égouts","elle est nettoyée","elle retourne à la rivière"],"e":"L'épuration évite de polluer les cours d'eau.","a":"Que se passe-t-il avant le retour dans la nature ?"},
+{"k":"tri","q":"Équipement pour l'eau ou pour l'école ?","r":{"Eau":["pompe","réservoir"],"École":["tableau","cahiers"]},"e":"Sans équipements, les services ne peuvent pas fonctionner.","a":"Qu'utilise-t-on en classe ?"}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on la différence d'accès aux services entre des populations ?","r":"une inégalité","f":["une saison","une légende"],"e":"Il y a inégalité quand certains ont accès à un service et d'autres non.","a":"Le contraire d'égalité."},
+{"k":"vf","q":"Les inégalités existent aussi à l'intérieur d'un même pays.","r":true,"e":"Entre quartiers, ou entre villes et campagnes, l'accès peut différer.","a":"Y a-t-il autant de médecins partout en France ?"},
+{"k":"txt","q":"Comment appelle-t-on le manque d'argent pour vivre correctement ?","r":["pauvreté","la pauvreté","misère"],"e":"La pauvreté rend plus difficile l'accès aux soins, à l'eau et à l'école.","a":"Le mot vient de « pauvre »."},
+{"k":"qcm","q":"Qu'est-ce qu'un désert médical ?","r":"un endroit où les médecins manquent","f":["un désert de sable avec un hôpital","un hôpital vide la nuit"],"e":"Dans ces zones, il faut aller loin pour consulter.","a":"C'est une image : qu'est-ce qui est rare ?"},
+{"k":"tri","q":"Santé, eau ou école ?","r":{"Santé":["vaccin","dispensaire"],"Eau":["forage","robinet"],"École":["classe","manuel"]},"e":"Un dispensaire est un petit centre de soins.","a":"À quoi sert chacun ?"},
+{"k":"mot","q":"Touche les deux services qui manquent à ce village.","p":"Ce village n'a ni médecin ni école à proximité.","r":["médecin","école"],"e":"Santé et éducation sont des services essentiels.","a":"Cherche ce que le village n'a pas."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un quartier pauvre, fait d'abris précaires ?","r":"un bidonville","f":["un lotissement","un centre commercial"],"e":"Dans les bidonvilles, l'eau, l'électricité et l'hygiène manquent souvent.","a":"Les abris y sont faits de matériaux de récupération."},
+{"k":"vf","q":"Se soigner peut coûter trop cher pour certaines familles.","r":true,"v":"💊","e":"Quand on est pauvre, payer le médecin ou les médicaments est parfois impossible.","a":"Les soins sont-ils gratuits partout ?"},
+{"k":"txt","q":"Comment appelle-t-on la maladie transmise par un moustique, très présente en Afrique ?","r":["paludisme","le paludisme","malaria","la malaria"],"e":"Le paludisme touche surtout les pays chauds. Des moyens de prévention existent.","a":"Le moustique qui la transmet pique surtout la nuit."},
+{"k":"paires","q":"Relie le manque à la conséquence.","r":[["pas d'eau propre","maux de ventre"],["pas d'école","ne sait pas lire"],["pas de lumière","devoirs difficiles"]],"e":"Chaque service manquant change la vie quotidienne.","a":"Sans lampe, que fait-on le soir ?"},
+{"k":"ordre","q":"Ouvrir un puits dans un village : range les étapes.","r":["chercher l'eau sous le sol","creuser","installer la pompe","boire l'eau"],"e":"Il faut trouver l'eau avant de creuser et de pomper.","a":"Où creuser si l'on ne sait pas où est l'eau ?"},
+{"k":"qcm","q":"Pourquoi est-il plus difficile de se soigner dans un village isolé ?","r":"l'hôpital est loin et les routes rares","f":["les maladies y sont interdites","les médecins y dorment toujours"],"e":"La distance et les transports limitent l'accès aux soins.","a":"Comment y aller quand on est malade ?"}
+],
+[
+{"k":"qcm","q":"Quelle organisation défend les droits des enfants dans le monde ?","r":"l'UNICEF","f":["la FIFA","la SNCF"],"e":"L'UNICEF est l'organisme des Nations unies pour l'enfance.","a":"Son nom commence par « UNI »."},
+{"k":"vf","q":"Les vaccins protègent contre certaines maladies graves.","r":true,"v":"💉","e":"Le vaccin apprend au corps à se défendre.","a":"Pense à Pasteur."},
+{"k":"paires","q":"Relie le problème à une solution.","r":[["eau sale","traiter l'eau"],["pas d'école","construire des classes"],["pas de soins","ouvrir un dispensaire"]],"e":"À chaque problème, des actions concrètes sont possibles.","a":"Cherche ce qui répond au manque."},
+{"k":"qcm","q":"Pourquoi l'accès à l'eau est-il difficile dans les régions arides ?","r":"il pleut très peu","f":["il neige tout le temps","l'eau y est interdite"],"e":"Aride veut dire très sec : l'eau y est rare.","a":"Aride veut dire sec."},
+{"k":"txt","q":"Comment appelle-t-on une longue période sans pluie ?","r":["sécheresse","la sécheresse","une sécheresse"],"e":"La sécheresse assèche les rivières et les champs.","a":"Le mot vient de « sec »."},
+{"k":"vf","q":"Dans le monde, tous les enfants terminent l'école primaire.","r":false,"e":"Des millions d'enfants ne vont pas à l'école ou la quittent trop tôt.","a":"La pauvreté et les guerres ont des effets."}
+],
+[
+{"k":"qcm","q":"Que signifie l'abréviation OMS ?","r":"Organisation mondiale de la santé","f":["Office municipal des sports","Organisation des mers et du sel"],"v":"🏥","e":"L'OMS aide les pays à protéger la santé des populations.","a":"Le S parle de ce que soigne un médecin."},
+{"k":"vf","q":"La Journée mondiale de l'eau a lieu chaque année au mois de mars.","r":true,"e":"Le 22 mars, on rappelle l'importance de l'eau et les difficultés d'accès.","a":"Le printemps commence dans ce mois."},
+{"k":"txt","q":"Comment appelle-t-on les installations qui évacuent et traitent les eaux sales ?","r":["assainissement","l'assainissement"],"e":"L'assainissement protège la santé et l'environnement.","a":"Le mot vient de « sain »."},
+{"k":"tri","q":"Aide urgente ou équipement durable ?","r":{"Urgente":["donner des bouteilles","envoyer des tentes"],"Durable":["construire un puits","bâtir une école"]},"e":"L'urgence répond au besoin immédiat ; l'équipement sert pendant des années.","a":"Qu'est-ce qui reste après la crise ?"},
+{"k":"paires","q":"Relie l'association ou l'organisme à son action.","r":[["UNICEF","protège les enfants"],["Médecins sans frontières","soigne en zone de crise"],["OMS","veille à la santé"]],"e":"Des organisations agissent pour réduire les inégalités.","a":"Le nom du deuxième dit ce qu'il fait."},
+{"k":"mot","q":"Touche les deux choses que les panneaux apportent au village.","p":"Les panneaux solaires donnent de la lumière et de l'électricité.","r":["lumière","électricité"],"e":"Avec le soleil, les panneaux produisent de l'électricité, qui sert à s'éclairer.","a":"Cherche ce que les panneaux fournissent."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les pays où la plupart des habitants vivent avec de bons services ?","r":"des pays riches ou développés","f":["des pays imaginaires","des pays sans habitants"],"e":"Le niveau de richesse influence l'accès à l'eau, aux soins et à l'école.","a":"Pense à la richesse."},
+{"k":"tri","q":"Cause ou conséquence du manque d'eau potable ?","r":{"Cause":["sécheresse","absence de tuyaux"],"Conséquence":["maladies","longues marches"]},"e":"La sécheresse et le manque d'équipements provoquent maladies et corvées d'eau.","a":"Qu'est-ce qui arrive en premier ?"},
+{"k":"vf","q":"Une guerre peut empêcher des enfants d'aller à l'école.","r":true,"e":"Les écoles peuvent être détruites et les familles obligées de fuir.","a":"Que devient la vie quotidienne pendant un conflit ?"},
+{"k":"qcm","q":"Que veut dire économiser l'eau ?","r":"ne pas la gaspiller","f":["la vendre très cher","la jeter vite"],"e":"Fermer le robinet en se brossant les dents évite le gaspillage.","a":"Pense au robinet qui coule."},
+{"k":"ordre","q":"Range du geste qui utilise le moins d'eau à celui qui en utilise le plus.","r":["boire un verre","prendre une douche","remplir une piscine"],"e":"Un verre contient peu, une douche des dizaines de litres, une piscine des milliers.","a":"Imagine les quantités."},
+{"k":"txt","q":"Comment appelle-t-on une personne qui ne sait ni lire ni écrire ?","r":["analphabète","un analphabète"],"e":"Aller à l'école permet d'éviter l'analphabétisme.","a":"Le mot contient « alphabet »."}
+],
+[
+{"k":"qcm","q":"Qu'est-ce qu'un dispensaire ?","r":"un petit centre de soins","f":["une grande école","un réservoir d'eau"],"v":"🩺","e":"Au dispensaire, on reçoit des soins simples et des vaccins, près de chez soi.","a":"On y va quand on a un problème de santé."},
+{"k":"vf","q":"Dans un pays riche, tous les habitants se soignent aussi facilement.","r":false,"e":"Des inégalités existent aussi dans les pays riches, à cause de la distance ou de la pauvreté.","a":"Tous les habitants d'un même pays ont-ils les mêmes moyens ?"},
+{"k":"txt","q":"Comment appelle-t-on le fait de partir vivre ailleurs, parfois faute d'eau ou de travail ?","r":["migration","migrer","la migration","l'exode","exode","émigrer","émigration","l'émigration"],"v":"🧳","e":"Certaines personnes quittent leur région à cause de la sécheresse, de la guerre ou de la pauvreté.","a":"Les oiseaux le font aussi à l'automne."},
+{"k":"paires","q":"Relie la mesure à son effet.","r":[["vacciner","évite des maladies"],["creuser un forage","rapproche l'eau"],["ouvrir une école","permet d'apprendre"]],"e":"Des actions concrètes réduisent les inégalités.","a":"Un forage atteint l'eau souterraine."},
+{"k":"ordre","q":"Range cet enchaînement, de la cause à la dernière conséquence.","r":["le puits est à sec","l'eau est loin","les enfants vont la chercher","ils manquent l'école"],"e":"Sans puits, il faut marcher loin pour l'eau, et ce temps est pris sur la classe.","a":"Qu'est-ce qui se passe en premier ?"},
+{"k":"tri","q":"Grande ville ou campagne isolée ? Classe.","r":{"Grande ville":["grand hôpital","université"],"Campagne isolée":["peu de commerces","longs trajets"]},"e":"Les grands équipements se trouvent surtout en ville.","a":"Où sont les grands bâtiments ?"}
+],
+[
+{"k":"qcm","q":"Une famille sans eau courante fait 3 heures de trajet par jour. Quel effet ?","r":"moins de temps pour l'école ou le travail","f":["plus de temps libre","aucun effet"],"e":"Le temps passé à chercher l'eau ne sert pas à apprendre ou travailler.","a":"Que ne peut-on pas faire pendant ce temps ?"},
+{"k":"vf","q":"Instruire les filles aide tout un village à progresser.","r":true,"e":"Une personne instruite peut mieux soigner sa famille, travailler et transmettre.","a":"À quoi sert d'apprendre ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["aride","très sec"],["hygiène","soins de propreté"],["solidarité","entraide"],["équipement","installation utile"]],"e":"Ces mots expliquent les enjeux de l'accès aux services.","a":"La solidarité, c'est s'aider."},
+{"k":"qcm","q":"Qu'est-ce qu'une ONG ?","r":"une association qui agit, hors gouvernement","f":["un impôt","un type de train"],"e":"Une organisation non gouvernementale peut construire des puits ou soigner.","a":"N et G : non gouvernementale."},
+{"k":"tri","q":"Besoin vital ou loisir ?","r":{"Vital":["boire","se soigner"],"Loisir":["jeu vidéo","parc d'attractions"]},"e":"Boire et se soigner sont indispensables à la vie.","a":"Peut-on vivre sans ?"},
+{"k":"txt","q":"Comment appelle-t-on l'aide que l'on apporte aux autres dans la difficulté ?","r":["solidarité","la solidarité","entraide","l'entraide"],"e":"La solidarité consiste à aider ceux qui en ont besoin.","a":"Le mot commence par « soli » ou « entr »."}
+],
+[
+{"k":"qcm","q":"Une école n'a pas de toilettes. Quel effet cela peut-il avoir ?","r":"des élèves, surtout des filles, la quittent","f":["les notes montent","l'eau devient potable"],"e":"Sans toilettes séparées et propres, certaines filles ne peuvent plus venir.","a":"Qui peut avoir du mal à rester toute la journée ?"},
+{"k":"vf","q":"Deux quartiers d'une même ville peuvent avoir un accès différent aux services.","r":true,"e":"Certains quartiers ont plus de commerces, de médecins ou de transports.","a":"Une ville est-elle partout pareille ?"},
+{"k":"txt","q":"Comment appelle-t-on les règles de propreté pour rester en bonne santé ?","r":["hygiène","l'hygiène"],"v":"🧼","e":"L'hygiène, comme le lavage des mains, réduit les maladies.","a":"Se brosser les dents en fait partie."},
+{"k":"paires","q":"Relie le droit à un exemple.","r":[["droit à l'éducation","aller en classe"],["droit à la santé","être soigné"],["droit à l'eau","boire sans danger"],["droit au jeu","s'amuser"]],"e":"Les enfants ont des droits reconnus dans le monde.","a":"Quel droit parle des loisirs ?"},
+{"k":"ordre","q":"Comprendre un problème : range les étapes.","r":["observer le manque","chercher la cause","proposer une solution","vérifier le résultat"],"e":"Pour agir, il faut d'abord comprendre ce qui ne va pas.","a":"Peut-on vérifier avant d'avoir agi ?"},
+{"k":"tri","q":"Cause d'inégalité ou moyen de la réduire ?","r":{"Cause":["pauvreté","guerre","isolement"],"Moyen":["école gratuite","construire des routes"]},"e":"Des routes et une école gratuite aident les familles à accéder aux services.","a":"Qu'est-ce qui empêche, qu'est-ce qui aide ?"}
+]
+]},
+{"id":"deplacer","titre":"Se déplacer","icone":"🚲","lecon":[{"titre":"Des moyens variés","texte":"On se déplace à pied, à vélo, en voiture, en bus, en train, en bateau ou en avion. Le choix dépend de la distance et de l'endroit.","exemple":"Pour aller à 500 mètres, on peut marcher."},{"titre":"Mieux se déplacer","texte":"Les transports en commun et le vélo polluent moins par personne. Tout le monde n'a pas les mêmes transports.","exemple":"Un bus plein remplace beaucoup de voitures."}],"niveaux":[
+[
+{"k":"qcm","q":"Quel moyen de transport roule sur des rails ?","r":"le train","f":["l'avion","le vélo"],"v":"🚆","e":"Le train circule sur une voie ferrée faite de rails.","a":"Il part d'une gare."},
+{"k":"vf","q":"Le vélo n'a pas besoin de carburant.","r":true,"v":"🚲","e":"Il avance grâce à la force des jambes.","a":"Qu'est-ce qui le fait avancer ?"},
+{"k":"tri","q":"Sur terre, sur l'eau ou dans les airs ?","r":{"Terre":["bus","vélo"],"Eau":["ferry","péniche"],"Air":["avion","hélicoptère"]},"e":"Ferry et péniche naviguent ; avion et hélicoptère volent.","a":"Où se déplacent-ils ?"},
+{"k":"paires","q":"Relie le véhicule à son lieu de départ.","r":[["train","gare"],["avion","aéroport"],["bateau","port"]],"e":"Chaque transport a ses lieux de départ.","a":"Le bateau est au bord de l'eau."},
+{"k":"qcm","q":"Pour aller de Paris à New York rapidement, on prend...","r":"l'avion","f":["le tramway","le vélo"],"e":"Il faut traverser l'océan Atlantique : l'avion est le plus rapide.","a":"Il y a un océan à franchir."},
+{"k":"txt","q":"Comment appelle-t-on une personne qui marche dans la rue ?","r":["piéton","un piéton","piétonne"],"e":"Le piéton doit utiliser le trottoir et les passages protégés.","a":"Le mot vient de « pied »."}
+],
+[
+{"k":"qcm","q":"Où marche-t-on en ville pour être à l'abri des voitures ?","r":"sur le trottoir","f":["au milieu de la route","sur les rails"],"v":"🚶","e":"Le trottoir est réservé aux piétons.","a":"Il est à côté de la chaussée."},
+{"k":"vf","q":"Au feu piéton vert, on peut traverser après avoir regardé.","r":true,"v":"🚦","e":"Même au vert, on vérifie que les voitures sont arrêtées.","a":"Que veut dire le petit bonhomme vert ?"},
+{"k":"paires","q":"Relie l'image au transport.","r":[["🚁","hélicoptère"],["⛴️","ferry"],["🚋","tramway"]],"e":"Ces transports circulent dans les airs, sur l'eau ou sur des rails.","a":"Le ferry traverse l'eau."},
+{"k":"txt","q":"Comment appelle-t-on la personne qui conduit un avion ?","r":["pilote","un pilote","le pilote"],"v":"✈️","e":"Le pilote est installé dans le cockpit.","a":"Ce mot de six lettres se dit aussi pour une voiture de course."},
+{"k":"tri","q":"Rail ou route ?","r":{"Sur rails":["train","tramway"],"Sur route":["car","camion"]},"e":"Le train et le tramway suivent des rails ; le car et le camion roulent sur la route.","a":"Lesquels ne peuvent pas tourner où ils veulent ?"},
+{"k":"qcm","q":"Que faut-il attacher en voiture ?","r":"sa ceinture de sécurité","f":["ses lacets à la porte","son cartable au volant"],"v":"🚗","e":"La ceinture protège en cas de choc ; elle est obligatoire.","a":"Elle retient le corps au siège."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les transports partagés par beaucoup de personnes ?","r":"les transports en commun","f":["les voitures de sport","les camions de course"],"e":"Bus, métro, tramway et train transportent beaucoup de gens à la fois.","a":"« En commun » veut dire ensemble."},
+{"k":"vf","q":"Le métro circule souvent sous la terre.","r":true,"v":"🚇","e":"Passer sous la ville évite les embouteillages.","a":"On descend des escaliers pour le prendre."},
+{"k":"ordre","q":"Range du plus lent au plus rapide.","r":["à pied","à vélo","en TGV","en avion de ligne"],"e":"La marche est la plus lente, l'avion de ligne le plus rapide.","a":"Lequel n'utilise que tes jambes sans roues ?"},
+{"k":"paires","q":"Relie le trajet au transport adapté.","r":[["aller à l'école voisine","la marche"],["traverser la ville","le bus"],["changer de continent","l'avion"]],"e":"Le transport choisi dépend surtout de la distance.","a":"Plus c'est loin, plus on va vite."},
+{"k":"qcm","q":"Que doit porter un cycliste pour se protéger la tête ?","r":"un casque","f":["une cravate","des palmes"],"v":"⛑️","e":"Le casque protège en cas de chute. Il est obligatoire pour les enfants de moins de 12 ans.","a":"Il se met sur la tête."},
+{"k":"txt","q":"Comment appelle-t-on la file de voitures qui n'avancent presque plus ?","r":["embouteillage","un embouteillage","bouchon","un bouchon"],"e":"Les embouteillages se forment quand trop de véhicules circulent.","a":"Les voitures sont coincées les unes derrière les autres."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on les routes rapides à plusieurs voies, sans carrefour ?","r":"les autoroutes","f":["les chemins","les ruelles"],"v":"🛣️","e":"Les autoroutes relient les grandes villes. Certaines sont payantes.","a":"Les voitures y roulent vite."},
+{"k":"vf","q":"Les piétons et les vélos ont le droit de circuler sur l'autoroute.","r":false,"e":"L'autoroute est réservée aux véhicules rapides : c'est trop dangereux à pied ou à vélo.","a":"Les voitures y roulent-elles lentement ?"},
+{"k":"txt","q":"Comment appelle-t-on l'endroit où l'on paie pour utiliser une autoroute ?","r":["péage","un péage","le péage"],"e":"Au péage, on paie selon la distance parcourue et le véhicule.","a":"On s'y arrête souvent devant une barrière."},
+{"k":"paires","q":"Relie le lieu au mot.","r":[["terminus","dernier arrêt"],["quai","où l'on attend"],["plan","dessin des lignes"]],"e":"Ces mots aident à prendre le bus ou le métro.","a":"« Terminus » fait penser à « terminer »."},
+{"k":"ordre","q":"Prendre le bus : range les actions.","r":["attendre à l'arrêt","monter","valider son ticket","descendre à son arrêt"],"e":"On valide après être monté, avant de s'installer.","a":"On ne peut pas valider avant d'être dans le bus."},
+{"k":"tri","q":"En ville ou pour de longues distances ?","r":{"En ville":["tramway","métro"],"Longues distances":["avion","TGV"]},"e":"Le tramway et le métro s'arrêtent souvent ; l'avion et le TGV vont loin.","a":"Lesquels vont d'un pays à un autre ?"}
+],
+[
+{"k":"qcm","q":"Quel transport pollue le moins sur un court trajet ?","r":"la marche","f":["la voiture","la moto"],"e":"Marcher n'émet aucun gaz d'échappement.","a":"Aucun moteur n'est nécessaire."},
+{"k":"vf","q":"Une piste cyclable est réservée aux vélos.","r":true,"e":"Elle sépare les cyclistes des voitures et les protège.","a":"« Cyclable » vient de cycle."},
+{"k":"tri","q":"Avec moteur ou sans moteur ?","r":{"Avec moteur":["scooter","camion"],"Sans moteur":["trottinette simple","rollers"]},"e":"Les rollers et la trottinette simple avancent grâce aux jambes.","a":"Faut-il du carburant ou de l'électricité ?"},
+{"k":"qcm","q":"Qu'est-ce que le covoiturage ?","r":"partager une voiture à plusieurs","f":["laver sa voiture","acheter deux voitures"],"e":"À plusieurs dans une voiture, on réduit la pollution et le coût.","a":"« Co » veut dire ensemble."},
+{"k":"txt","q":"Comment appelle-t-on les déplacements entre la maison et le travail ? Les...","r":["navettes","trajets","trajets quotidiens","migrations pendulaires"],"e":"Chaque jour, beaucoup de gens font des trajets aller-retour.","a":"On les fait matin et soir."},
+{"k":"mot","q":"Touche les deux transports en commun.","p":"Léa prend le tramway puis le métro pour voir son père.","r":["tramway","métro"],"e":"Le tramway et le métro transportent de nombreux voyageurs.","a":"Cherche les véhicules."}
+],
+[
+{"k":"qcm","q":"Quel tunnel permet d'aller en train de France en Angleterre ?","r":"le tunnel sous la Manche","f":["le tunnel du métro","le tunnel du Mont-Blanc"],"e":"Ouvert en 1994, il passe sous la mer. Le tunnel du Mont-Blanc relie la France à l'Italie.","a":"La France et l'Angleterre sont séparées par une mer."},
+{"k":"vf","q":"Une écluse permet à un bateau de passer d'un niveau d'eau à un autre.","r":true,"v":"🚤","e":"Entre ses deux portes, l'eau monte ou descend avec le bateau.","a":"Comment un bateau franchit-il une pente sur un canal ?"},
+{"k":"txt","q":"Comment appelle-t-on la tour qui éclaire la mer pour guider les bateaux ?","r":["phare","un phare","le phare"],"v":"🌊","e":"Le phare signale les côtes et les dangers, surtout la nuit.","a":"C'est une haute tour, au bord de l'eau, qui brille la nuit."},
+{"k":"paires","q":"Relie le port ou l'aéroport à sa ville.","r":[["Roissy Charles-de-Gaulle","Paris"],["Vieux-Port","Marseille"],["grand port normand","Le Havre"]],"e":"Ces lieux relient la France au reste du monde.","a":"Le Havre est en Normandie."},
+{"k":"qcm","q":"Quel transport utilise des cabines suspendues à des câbles en montagne ?","r":"le téléphérique","f":["la péniche","le métro"],"v":"🚠","e":"Le téléphérique franchit de fortes pentes sans route.","a":"Il est très utile aux skieurs."},
+{"k":"mot","q":"Touche les deux ouvrages qui permettent de franchir un obstacle.","p":"Le train passe par un tunnel puis traverse un viaduc.","r":["tunnel","viaduc"],"e":"Le tunnel passe sous la montagne ; le viaduc enjambe une vallée.","a":"Cherche les constructions."}
+],
+[
+{"k":"qcm","q":"Pourquoi certaines campagnes dépendent-elles beaucoup de la voiture ?","r":"les transports en commun y sont rares","f":["les routes sont interdites","personne n'y travaille"],"e":"Quand les maisons sont dispersées, les bus passent peu.","a":"Y a-t-il un métro à la campagne ?"},
+{"k":"vf","q":"Dans certains pays, des familles se déplacent en pirogue.","r":true,"v":"🛶","e":"Le long des grands fleuves, la pirogue est un moyen courant.","a":"Pense aux régions sans routes."},
+{"k":"paires","q":"Relie le lieu à un transport courant.","r":[["Venise","bateau"],["désert","chameau ou 4x4"],["grande ville","métro"]],"e":"Le milieu influence la façon de se déplacer.","a":"Venise a des canaux."},
+{"k":"qcm","q":"Qu'est-ce qu'une personne à mobilité réduite a souvent besoin d'avoir ?","r":"des rampes et des ascenseurs","f":["des escaliers plus hauts","des trottoirs plus étroits"],"e":"Ces aménagements permettent à tous de circuler.","a":"Pense à un fauteuil roulant."},
+{"k":"ordre","q":"Prendre le train : range les actions.","r":["acheter son billet","aller sur le quai","monter dans le train","descendre à l'arrivée"],"e":"Il faut un billet avant de voyager.","a":"Que fait-on avant d'aller sur le quai ?"},
+{"k":"txt","q":"Comment appelle-t-on les heures de passage prévues pour les bus ?","r":["horaire","horaires","les horaires"],"e":"Les horaires aident à organiser son trajet.","a":"Le mot vient de « heure »."}
+],
+[
+{"k":"qcm","q":"Quel grand pont d'autoroute enjambe la vallée du Tarn en Aveyron ?","r":"le viaduc de Millau","f":["le pont d'Avignon","le pont Neuf"],"e":"Ouvert en 2004, il est célèbre pour ses piles très hautes.","a":"Il porte le nom d'une ville d'Aveyron."},
+{"k":"vf","q":"La première ligne de TGV en France a relié Paris à Lyon.","r":true,"v":"🚄","e":"Elle a été mise en service en 1981.","a":"Quelle grande ville est au sud-est de Paris ?"},
+{"k":"txt","q":"Quel canal permet aux navires de passer de la Méditerranée à la mer Rouge ?","r":["Suez","canal de Suez","de Suez"],"e":"Le canal de Suez, en Égypte, évite de contourner l'Afrique.","a":"Il se trouve en Égypte."},
+{"k":"paires","q":"Relie le lieu au transport qu'on y prend.","r":[["gare routière","car"],["héliport","hélicoptère"],["embarcadère","bateau"]],"e":"Chaque transport a son lieu de départ.","a":"Un car prend ses passagers près d'une route."},
+{"k":"ordre","q":"Prendre l'avion : range les étapes.","r":["enregistrer ses bagages","passer le contrôle","embarquer","atterrir"],"e":"On confie ses bagages, on est contrôlé, puis on monte à bord.","a":"Le contrôle se fait avant de monter."},
+{"k":"tri","q":"Plutôt pour le froid polaire ou le désert chaud ?","r":{"Grand froid":["motoneige","traîneau à chiens"],"Désert chaud":["dromadaire","véhicule tout-terrain"]},"e":"On adapte le transport au terrain : neige ou sable.","a":"Lesquels glissent sur la neige ?"}
+],
+[
+{"k":"qcm","q":"Quel transport convient pour des marchandises lourdes sur un fleuve ?","r":"la péniche","f":["la trottinette","le planeur"],"e":"Une péniche transporte beaucoup à la fois, en consommant peu.","a":"C'est un long bateau plat."},
+{"k":"vf","q":"Un bus rempli émet moins par passager que des voitures avec une seule personne.","r":true,"e":"Le moteur du bus sert à de nombreux voyageurs à la fois.","a":"Partage la pollution entre les passagers."},
+{"k":"tri","q":"Voyageurs ou marchandises ?","r":{"Voyageurs":["autocar","métro"],"Marchandises":["porte-conteneurs","train de fret"]},"e":"Le fret désigne les marchandises transportées.","a":"Qu'est-ce qu'il y a à bord ?"},
+{"k":"qcm","q":"Qu'est-ce qu'un parking relais ?","r":"où l'on se gare avant de prendre le bus","f":["un garage pour avions","une course à pied"],"e":"On laisse sa voiture à l'entrée de la ville et on continue en transports en commun.","a":"« Relais » : on change de transport."},
+{"k":"txt","q":"Comment appelle-t-on la combinaison de plusieurs transports dans un trajet : l'inter...","r":["intermodalité","l'intermodalité","modalité"],"e":"L'intermodalité, c'est par exemple vélo puis train.","a":"Entre deux « modes » de transport : inter + ..."},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["gare","arrêt des trains"],["escale","arrêt en voyage"],["trafic","ensemble des véhicules"],["fret","marchandises"]],"e":"Ce vocabulaire sert à décrire les mobilités.","a":"Une escale coupe un long voyage."}
+],
+[
+{"k":"qcm","q":"Pourquoi construit-on des rocades autour de certaines villes ?","r":"pour éviter de traverser le centre","f":["pour arrêter les trains","pour élargir les maisons"],"e":"La rocade détourne la circulation et réduit les embouteillages au centre.","a":"Un camion de passage doit-il traverser la ville ?"},
+{"k":"vf","q":"Transporter des marchandises par train peut remplacer de nombreux camions.","r":true,"e":"Un seul train peut transporter autant que des dizaines de camions.","a":"Combien de wagons un train peut-il tirer ?"},
+{"k":"txt","q":"Comment appelle-t-on les grandes caisses métalliques empilées sur les cargos ?","r":["conteneurs","des conteneurs","conteneur","containers"],"v":"📦","e":"Les conteneurs passent facilement du bateau au train ou au camion.","a":"Le mot vient de « contenir »."},
+{"k":"tri","q":"Hier ou aujourd'hui ?","r":{"Plutôt hier":["diligence","bateau à voiles marchand"],"Plutôt aujourd'hui":["TGV","porte-conteneurs"]},"e":"Les moyens de transport sont devenus plus rapides et plus grands.","a":"Lesquels utilisent des moteurs puissants ?"},
+{"k":"paires","q":"Relie la contrainte au moyen de s'adapter.","r":[["montagne","tunnel"],["large rivière","pont"],["île","bateau"]],"e":"Les obstacles naturels demandent des solutions particulières.","a":"Une île est entourée d'eau."},
+{"k":"qcm","q":"Une famille vit loin de tout arrêt de bus. Que fait-elle souvent ?","r":"elle utilise une voiture","f":["elle prend le métro","elle attend un tramway"],"e":"Sans transports en commun proches, la voiture devient difficile à remplacer.","a":"Métro et tramway vont-ils partout ?"}
+],
+[
+{"k":"qcm","q":"Une mairie veut moins de pollution. Que peut-elle faire ?","r":"créer des pistes cyclables et des bus","f":["supprimer les trottoirs","interdire la marche"],"e":"Offrir d'autres choix que la voiture réduit la pollution.","a":"Quels transports polluent peu ?"},
+{"k":"ordre","q":"Range du transport qui a le moins de places à celui qui en a le plus.","r":["vélo","voiture","bus","TGV"],"e":"Un vélo porte une personne, une voiture quelques-unes, un bus des dizaines, un TGV des centaines.","a":"Imagine les sièges."},
+{"k":"vf","q":"Tous les habitants de la planète peuvent facilement prendre l'avion.","r":false,"e":"L'avion coûte cher : une grande partie de l'humanité ne le prend jamais.","a":"Tout le monde a-t-il les mêmes moyens ?"},
+{"k":"qcm","q":"Pourquoi un tramway est-il appelé « propre » en ville ?","r":"il roule à l'électricité, sans fumée","f":["il est lavé chaque minute","il roule à l'essence"],"e":"Il n'émet pas de gaz d'échappement dans la rue.","a":"Regarde les fils au-dessus."},
+{"k":"txt","q":"Comment appelle-t-on les gaz qui réchauffent la planète ? Les gaz à effet de...","r":["serre","effet de serre"],"e":"Les transports à essence ou gazole émettent des gaz à effet de serre.","a":"Comme l'abri chaud des jardiniers."},
+{"k":"tri","q":"Trajet court ou très long : quel choix ?","r":{"Court":["marcher","trottinette"],"Très long":["avion","train de nuit"]},"e":"On adapte le transport à la distance.","a":"Lesquels vont loin ?"}
+],
+[
+{"k":"qcm","q":"Pourquoi un grand port attire-t-il des usines et des entrepôts ?","r":"les marchandises y arrivent et repartent","f":["la mer s'y arrête","les avions y flottent"],"v":"⚓","e":"Un port relie la mer aux routes et aux trains, ce qui attire des activités.","a":"À quoi sert un port ?"},
+{"k":"vf","q":"Des transports plus rapides permettent d'habiter plus loin de son travail.","r":true,"e":"En une même durée, on parcourt plus de distance.","a":"Jusqu'où peut-on aller en une heure à pied ou en train ?"},
+{"k":"ordre","q":"Un colis venu de Chine par mer : range.","r":["usine","camion vers le port","porte-conteneurs","camion vers le magasin"],"e":"Le colis passe d'un transport à l'autre.","a":"Il faut atteindre la mer avant de la traverser."},
+{"k":"tri","q":"Cela réduit ou augmente la circulation en ville ?","r":{"Réduit":["covoiturage","vélo en libre-service"],"Augmente":["une voiture par personne","plus de grands parkings"]},"e":"Plus il est facile de venir en voiture, plus il y a de voitures.","a":"Quels choix remplissent les rues ?"},
+{"k":"paires","q":"Relie le choix à un avantage.","r":[["marche","aucun véhicule"],["train","des centaines de places"],["avion","franchit vite les océans"],["péniche","porte de lourdes charges"]],"e":"Chaque mode de transport a ses avantages selon le trajet et ce que l'on transporte.","a":"Une péniche navigue sur les fleuves."},
+{"k":"txt","q":"Comment appelle-t-on le trajet entre un entrepôt et le client : le dernier...","r":["kilomètre","km"],"e":"On parle du « dernier kilomètre » : il se fait parfois à vélo en ville.","a":"C'est une unité de distance."}
+]
+]},
+{"id":"internet","titre":"Internet et le monde","icone":"🌐","lecon":[{"titre":"Un grand réseau","texte":"Internet relie des ordinateurs du monde entier. Des câbles, au sol et sous la mer, transportent les données.","exemple":"Un message peut traverser l'océan en moins d'une seconde."},{"titre":"Des inégalités","texte":"Tout le monde n'a pas accès à Internet. Certaines zones sont mal reliées.","exemple":"Un village isolé peut avoir une connexion très lente."}],"niveaux":[
+[
+{"k":"qcm","q":"Qu'est-ce qu'Internet ?","r":"un réseau mondial d'ordinateurs","f":["une chaîne de montagnes","un livre en papier"],"v":"🌐","e":"Internet relie des millions de machines pour échanger des informations.","a":"C'est comme une immense toile."},
+{"k":"vf","q":"Avec Internet, on peut envoyer un message à l'autre bout du monde.","r":true,"v":"✉️","e":"Les données voyagent très vite d'un pays à l'autre.","a":"La distance est-elle un obstacle ?"},
+{"k":"qcm","q":"Quel appareil permet d'aller sur Internet ?","r":"un ordinateur connecté","f":["un grille-pain ordinaire","un crayon"],"e":"Ordinateurs, tablettes et téléphones peuvent se connecter.","a":"Il a un écran."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["écran","affiche les images"],["clavier","sert à écrire"],["souris","sert à pointer"]],"e":"Ce sont des parties d'un ordinateur.","a":"La souris fait bouger la flèche."},
+{"k":"txt","q":"Comment appelle-t-on le message envoyé par boîte électronique ? Un...","r":["courriel","mail","e-mail","email"],"e":"Le courriel arrive en quelques secondes.","a":"Mot proche de « courrier »."},
+{"k":"tri","q":"Besoin d'Internet ou non ?","r":{"Avec Internet":["visio","envoyer un courriel"],"Sans Internet":["lire un livre papier","parler à table"]},"e":"La visio et le courriel passent par le réseau.","a":"Faut-il un réseau ?"}
+],
+[
+{"k":"qcm","q":"Quel appareil tient dans la poche et va sur Internet ?","r":"un téléphone portable","f":["une gomme","une brosse à dents"],"v":"📱","e":"Les téléphones intelligents se connectent au réseau.","a":"On s'en sert aussi pour appeler."},
+{"k":"vf","q":"On peut regarder une carte du monde grâce à Internet.","r":true,"v":"🗺️","e":"Des sites montrent des cartes et des photos vues du ciel.","a":"Internet ne contient-il que du texte ?"},
+{"k":"paires","q":"Relie l'image au mot.","r":[["🎧","casque audio"],["📷","appareil photo"],["🖨️","imprimante"]],"e":"Ces appareils peuvent être reliés à un ordinateur.","a":"L'imprimante sort des feuilles."},
+{"k":"tri","q":"Appareil ou site ?","r":{"Appareil":["tablette","ordinateur"],"Sur Internet":["page Web","vidéo en ligne"]},"e":"L'appareil se tient en main ; la page et la vidéo s'affichent dessus.","a":"Qu'est-ce que tu peux toucher et porter ?"},
+{"k":"txt","q":"Quel appareil capte la voix pendant un appel vidéo ?","r":["micro","un micro","le micro","microphone"],"v":"🗣️","e":"Le micro transforme la voix en données qui voyagent sur le réseau.","a":"Les chanteurs en tiennent un."},
+{"k":"qcm","q":"À quoi sert la caméra pendant une visioconférence ?","r":"à montrer son visage","f":["à imprimer","à chauffer la pièce"],"v":"📹","e":"La caméra filme, le micro capte la voix.","a":"Que voient les autres ?"}
+],
+[
+{"k":"qcm","q":"Par où passent la plupart des données entre les continents ?","r":"par des câbles sous-marins","f":["par la poste","par des montgolfières"],"e":"De longs câbles posés au fond des océans transportent presque toutes les données.","a":"Ils sont au fond de l'eau."},
+{"k":"vf","q":"Toute information trouvée sur Internet est vraie.","r":false,"e":"N'importe qui peut publier : il faut vérifier la source.","a":"Qui a écrit cette information ?"},
+{"k":"qcm","q":"Comment appelle-t-on le logiciel qui permet de visiter des sites ?","r":"un navigateur","f":["une calculatrice","un traitement d'images"],"e":"Le navigateur affiche les pages du Web.","a":"On « navigue » avec lui."},
+{"k":"ordre","q":"Chercher une information : range les étapes.","r":["écrire des mots-clés","choisir un site","lire la page","vérifier ailleurs"],"e":"Une bonne recherche se termine par une vérification.","a":"On commence par taper quelques mots."},
+{"k":"txt","q":"Comment appelle-t-on les mots que l'on tape pour chercher ? Des mots-...","r":["clés","clefs","mots-clés"],"e":"Des mots-clés précis donnent de meilleurs résultats.","a":"Ce qui ouvre une porte."},
+{"k":"paires","q":"Relie l'usage à un exemple.","r":[["communiquer","appel vidéo"],["s'informer","lire des nouvelles"],["apprendre","leçon en ligne"]],"e":"Internet sert à de nombreuses activités.","a":"Une leçon sert à apprendre."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on l'adresse tapée pour atteindre un site précis ?","r":"une URL","f":["un code postal","une plaque d'immatriculation"],"e":"Chaque page du Web a son adresse, appelée URL.","a":"On la voit en haut du navigateur."},
+{"k":"vf","q":"Une adresse de site qui finit par .fr désigne souvent un site français.","r":true,"e":"Le .fr est l'extension attribuée à la France.","a":"Quelles sont les deux premières lettres de France ?"},
+{"k":"txt","q":"Comment appelle-t-on le fait de copier un fichier d'Internet sur son appareil ?","r":["télécharger","téléchargement","un téléchargement"],"v":"⬇️","e":"Il faut demander à un adulte avant de télécharger.","a":"C'est le contraire d'envoyer un fichier."},
+{"k":"paires","q":"Relie l'extension au pays.","r":[[".fr","France"],[".be","Belgique"],[".ch","Suisse"],[".ca","Canada"]],"e":"Chaque pays a une extension d'adresse.","a":"CH vient du nom latin d'un pays de montagnes."},
+{"k":"ordre","q":"Ouvrir un site : range les étapes.","r":["allumer l'appareil","ouvrir le navigateur","taper l'adresse","lire la page"],"e":"Le navigateur doit être ouvert avant de saisir l'adresse.","a":"Un appareil éteint ne fait rien."},
+{"k":"tri","q":"Information sur toi à protéger, ou information générale ?","r":{"À protéger":["ma photo","mon école"],"Information générale":["hauteur d'une tour","nom d'un fleuve"]},"e":"Une photo ou le nom de son école peut permettre de te reconnaître.","a":"Est-ce que cela parle de toi ?"}
+],
+[
+{"k":"qcm","q":"Que doit-on garder secret sur Internet ?","r":"son mot de passe","f":["la couleur du ciel","le nom d'un continent"],"v":"🔒","e":"Le mot de passe protège ton compte.","a":"Il ouvre ton compte."},
+{"k":"vf","q":"Il faut demander à un adulte avant de donner son adresse sur Internet.","r":true,"e":"Les informations personnelles doivent être protégées.","a":"Sais-tu toujours qui est derrière l'écran ?"},
+{"k":"tri","q":"On peut le partager ou non avec un inconnu en ligne ?","r":{"À garder pour soi":["adresse","mot de passe"],"Sans danger":["capitale d'un pays","nom d'un animal"]},"e":"Les informations personnelles ne se donnent pas à un inconnu.","a":"Est-ce que cela permet de te retrouver ?"},
+{"k":"qcm","q":"Qu'est-ce que le Wi-Fi ?","r":"une connexion sans fil","f":["un câble sous-marin","un jeu de cartes"],"e":"Le Wi-Fi relie les appareils à la box par des ondes.","a":"Aucun fil n'est nécessaire."},
+{"k":"txt","q":"Comment appelle-t-on le boîtier qui apporte Internet à la maison ?","r":["box","la box","une box","modem","routeur"],"e":"La box relie la maison au réseau.","a":"Un mot anglais de trois lettres."},
+{"k":"mot","q":"Touche les deux moyens de transporter les données.","p":"Les informations passent par des câbles et des satellites.","r":["câbles","satellites"],"e":"Les données circulent par câbles, fibres, ondes et satellites.","a":"L'un est au sol ou sous l'eau, l'autre dans l'espace."}
+],
+[
+{"k":"qcm","q":"Comment appelle-t-on un nom inventé pour ne pas donner son vrai nom en ligne ?","r":"un pseudo","f":["un hyperlien","un serveur"],"e":"Le pseudo protège un peu ton identité.","a":"Les joueurs en choisissent souvent un."},
+{"k":"vf","q":"Avant de publier la photo d'un camarade, il faut son accord.","r":true,"v":"📸","e":"Chacun a le droit à son image ; pour un enfant, les parents doivent aussi être d'accord.","a":"Aimerais-tu qu'on publie ta photo sans te demander ?"},
+{"k":"txt","q":"Comment appelle-t-on les courriels publicitaires non demandés ?","r":["spam","spams","pourriel","des spams"],"e":"Mieux vaut ne pas cliquer sur les liens d'un spam.","a":"Un mot anglais de quatre lettres."},
+{"k":"paires","q":"Relie le mot à son sens.","r":[["pièce jointe","fichier dans un message"],["identifiant","nom pour se connecter"],["antivirus","protège l'appareil"]],"e":"Ces outils accompagnent l'usage d'Internet.","a":"« Anti » veut dire contre."},
+{"k":"ordre","q":"Envoyer un courriel : range les étapes.","r":["ouvrir la messagerie","écrire le message","cliquer sur envoyer"],"e":"Le message ne part qu'après l'envoi.","a":"Peut-on envoyer un message pas encore écrit ?"},
+{"k":"tri","q":"Mot de passe solide ou fragile ?","r":{"Solide":["Loup!7vert_Nuage","Kiwi#42_Tambour"],"Fragile":["1234","azerty"]},"e":"Un mot de passe long, avec des lettres, des chiffres et des signes, se devine mal.","a":"Lesquels sont faciles à deviner ?"}
+],
+[
+{"k":"qcm","q":"Quel fil très fin transporte les données sous forme de lumière ?","r":"la fibre optique","f":["la ficelle","le tuyau d'eau"],"e":"La fibre optique envoie des signaux lumineux, très rapidement.","a":"« Optique » parle de la lumière."},
+{"k":"vf","q":"Dans certaines régions du monde, peu de gens ont accès à Internet.","r":true,"e":"Le manque d'équipements, d'électricité ou d'argent limite l'accès.","a":"Faut-il de l'argent et des installations ?"},
+{"k":"paires","q":"Relie le mot à sa définition.","r":[["serveur","stocke des sites"],["réseau","machines reliées"],["moteur de recherche","trouve des pages"]],"e":"Un serveur est un ordinateur qui fournit des données aux autres.","a":"Le moteur cherche."},
+{"k":"qcm","q":"Qu'appelle-t-on la « fracture numérique » ?","r":"l'inégalité d'accès au numérique","f":["un écran cassé","une panne de courant"],"e":"Certains ont le matériel et la connexion, d'autres non.","a":"Une fracture sépare."},
+{"k":"tri","q":"Ce qui aide ou gêne la connexion ?","r":{"Aide":["fibre optique","antenne-relais"],"Gêne":["coupure de courant","zone très isolée"]},"e":"Sans électricité ni équipements proches, la connexion est difficile.","a":"Qu'est-ce qui apporte le signal ?"},
+{"k":"txt","q":"Comment appelle-t-on un appareil en orbite qui peut relayer Internet ?","r":["satellite","un satellite"],"v":"🛰️","e":"Le satellite renvoie les signaux vers des zones éloignées.","a":"Il tourne autour de la Terre."}
+],
+[
+{"k":"qcm","q":"Quelle antenne permet aux téléphones de communiquer dans une région ?","r":"l'antenne-relais","f":["le paratonnerre","l'éolienne"],"v":"📡","e":"Les antennes-relais transmettent les appels et les données par des ondes.","a":"On en voit souvent en haut de grands pylônes."},
+{"k":"vf","q":"Des bateaux spécialisés posent les câbles au fond des océans.","r":true,"v":"🚢","e":"Ces navires câbliers déroulent et réparent les câbles sous-marins.","a":"Comment un câble arrive-t-il au fond de la mer ?"},
+{"k":"txt","q":"Quand un appareil est relié à Internet, on dit qu'il a une...","r":["connexion","une connexion"],"e":"La connexion peut passer par un câble, le Wi-Fi ou le réseau mobile.","a":"Elle peut être rapide ou lente."},
+{"k":"paires","q":"Relie le support à la manière de transporter les données.","r":[["fibre optique","lumière"],["Wi-Fi","ondes près de la box"],["satellite","relais dans l'espace"]],"e":"Plusieurs techniques permettent de faire circuler les informations.","a":"La fibre envoie des signaux lumineux."},
+{"k":"ordre","q":"Regarder une vidéo venue de loin : range le trajet des données.","r":["centre de données","câbles du réseau","box de la maison","écran"],"e":"La vidéo est stockée au loin, voyage puis s'affiche chez toi.","a":"Où la vidéo est-elle gardée avant d'arriver ?"},
+{"k":"tri","q":"Avec un fil ou sans fil ?","r":{"Avec fil":["câble sous-marin","fibre optique"],"Sans fil":["Wi-Fi","satellite"]},"e":"Les câbles sont matériels ; le Wi-Fi et le satellite utilisent des ondes.","a":"Qu'est-ce qu'on peut dérouler ?"}
+],
+[
+{"k":"qcm","q":"Où sont gardées les données des sites Internet ?","r":"dans des centres de données","f":["dans les nuages du ciel","dans les arbres"],"e":"Le « cloud » désigne en réalité des ordinateurs dans de grands bâtiments.","a":"Le « nuage » est une image."},
+{"k":"vf","q":"Internet consomme de l'électricité.","r":true,"e":"Les appareils, le réseau et les centres de données ont besoin d'énergie.","a":"Ton appareil marche-t-il sans recharge ?"},
+{"k":"ordre","q":"Envoyer un message au Japon : range le trajet.","r":["ton appareil","la box","les câbles du réseau","l'appareil de ton ami"],"e":"Le message part de l'appareil, passe par le réseau puis arrive.","a":"Commence chez toi."},
+{"k":"qcm","q":"Que faire face à une information surprenante ?","r":"comparer avec une source fiable","f":["la partager tout de suite","la croire si l'image est jolie"],"e":"Vérifier évite de propager de fausses informations.","a":"Que fait un bon enquêteur ?"},
+{"k":"txt","q":"Comment appelle-t-on une fausse information qui circule ? Une infox ou une fausse...","r":["nouvelle","information","rumeur"],"e":"Une infox cherche à tromper.","a":"Synonyme d'information."},
+{"k":"paires","q":"Relie la situation au bon réflexe.","r":[["message inconnu","ne pas cliquer"],["doute sur une info","vérifier"],["on m'insulte","prévenir un adulte"]],"e":"Ces réflexes protègent en ligne.","a":"Un adulte peut toujours t'aider."}
+],
+[
+{"k":"qcm","q":"Quand il est midi en France, quelle heure peut-il être au Japon ?","r":"le soir","f":["midi aussi","le matin très tôt"],"v":"🕛","e":"La Terre tourne : au Japon, c'est déjà le soir, 7 ou 8 heures plus tard.","a":"Le Japon voit le soleil se lever avant nous."},
+{"k":"vf","q":"Une encyclopédie en ligne peut contenir des erreurs.","r":true,"e":"Il est utile de vérifier avec un livre ou un autre site fiable.","a":"Qui écrit les articles ? Peut-on se tromper ?"},
+{"k":"txt","q":"Comment appelle-t-on l'origine d'une information, qu'il faut vérifier ?","r":["source","la source","une source"],"e":"Connaître la source aide à juger si l'on peut faire confiance.","a":"Une rivière en a une aussi."},
+{"k":"paires","q":"Relie l'usage à son avantage.","r":[["visio","voir un proche loin"],["cours en ligne","apprendre chez soi"],["carte en ligne","trouver son chemin"]],"e":"Internet rend de nombreux services.","a":"Avec une carte, on se repère."},
+{"k":"qcm","q":"Pourquoi un village de montagne peut-il avoir une connexion lente ?","r":"l'installation du réseau y est difficile","f":["les montagnes bloquent les livres","il n'y a jamais de soleil"],"e":"Poser des câbles et des antennes dans le relief coûte cher et prend du temps.","a":"Est-il facile de travailler en pente ?"},
+{"k":"mot","q":"Touche les deux choses à protéger en ligne.","p":"Sur Internet, je garde secrets mon adresse et mon code.","r":["adresse","code"],"e":"Ces informations permettent de te trouver ou d'entrer dans ton compte.","a":"Cherche ce qui doit rester secret."}
+],
+[
+{"k":"qcm","q":"Qui a imaginé le Web vers 1990 ?","r":"Tim Berners-Lee","f":["Louis Pasteur","Christophe Colomb"],"e":"Ce chercheur britannique a créé le Web au CERN, près de Genève.","a":"C'est un informaticien britannique."},
+{"k":"vf","q":"Le Web et Internet sont exactement la même chose.","r":false,"e":"Internet est le réseau ; le Web est un de ses services, fait de pages reliées.","a":"Le courriel passe par Internet sans être une page."},
+{"k":"tri","q":"Matériel ou service ?","r":{"Matériel":["câble","serveur","antenne"],"Service":["courriel","visio","encyclopédie en ligne"]},"e":"Le matériel se touche ; les services s'utilisent grâce à lui.","a":"Peut-on le toucher ?"},
+{"k":"qcm","q":"Pourquoi dit-on qu'Internet « rapproche » le monde ?","r":"on échange vite malgré la distance","f":["les continents bougent","les avions sont supprimés"],"e":"La distance réelle ne change pas, mais la communication devient très rapide.","a":"Combien de temps met un message ?"},
+{"k":"txt","q":"Comment appelle-t-on le lien de texte sur lequel on clique pour changer de page ?","r":["lien","un lien","hyperlien"],"e":"Les liens relient les pages du Web entre elles.","a":"Il « relie » deux pages."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["lettre portée à cheval","télégraphe","téléphone fixe","message par Internet"],"e":"Les moyens de communiquer sont devenus de plus en plus rapides.","a":"Le cheval vient en premier."}
+],
+[
+{"k":"qcm","q":"Quel organisme veille en France à la protection des données personnelles ?","r":"la CNIL","f":["la SNCF","l'UNICEF"],"e":"La CNIL fait respecter les règles sur les informations personnelles.","a":"Les deux autres s'occupent de trains et d'enfants."},
+{"k":"vf","q":"Ce qu'on publie sur Internet peut être copié et difficile à effacer.","r":true,"e":"Mieux vaut réfléchir avant de publier un message ou une image.","a":"Si quelqu'un l'a copié, peux-tu le retirer partout ?"},
+{"k":"txt","q":"Comment appelle-t-on le fait d'insulter sans cesse quelqu'un en ligne ? Le cyber...","r":["harcèlement","cyberharcèlement"],"e":"C'est puni par la loi. Il faut en parler à un adulte.","a":"Le mot évoque des attaques répétées."},
+{"k":"tri","q":"Cela consomme de l'énergie ou en économise ?","r":{"Consomme beaucoup":["vidéos toute la journée","racheter une tablette"],"Économise":["éteindre l'écran","garder son appareil"]},"e":"Fabriquer et utiliser des appareils demande de l'énergie et des matières.","a":"Qu'est-ce qui prolonge la vie d'un appareil ?"},
+{"k":"paires","q":"Relie la date ou l'époque à une invention.","r":[["vers 1450","imprimerie"],["vers 1840","télégraphe électrique"],["vers 1990","Web"]],"e":"Chaque invention a permis de diffuser les informations plus vite.","a":"Le Web est le plus récent."},
+{"k":"ordre","q":"Vérifier une information étonnante : range les étapes.","r":["la lire","chercher sa source","comparer ailleurs","décider de la partager"],"e":"On partage seulement après avoir vérifié.","a":"Le partage vient à la fin."}
+]
+]}
+]}

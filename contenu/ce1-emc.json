@@ -1,0 +1,198 @@
+{"classe":"ce1","matiere":"emc","sections":[
+{"id":"ensemble","titre":"Vivre ensemble","icone":"🤝","lecon":[{"titre":"La politesse","texte":"Dire bonjour, merci et s'il te plaît montre qu'on respecte les autres. C'est agréable pour tout le monde.","exemple":"« Bonjour madame, merci beaucoup. »"},{"titre":"Les règles","texte":"Les règles permettent à chacun de vivre et d'apprendre en sécurité. Tout le monde doit les respecter.","exemple":"En classe, on lève le doigt pour parler."},{"titre":"Les émotions","texte":"La joie, la tristesse, la colère et la peur sont des émotions. On peut en parler avec des mots.","exemple":"« Je suis triste, j'ai besoin d'aide. »"}],"niveaux":[
+[
+{"k":"qcm","q":"Que dit-on quand on reçoit un cadeau ?","r":"merci","f":["pousse-toi","rien du tout"],"e":"Dire merci montre qu'on est content et qu'on respecte celui qui donne.","a":"C'est un mot de politesse très court.","v":"🎁"},
+{"k":"vf","q":"Le matin, on peut dire bonjour à sa maîtresse ou à son maître.","r":true,"e":"Dire bonjour est une marque de politesse.","a":"Que dis-tu en arrivant ?","v":"👋"},
+{"k":"qcm","q":"En classe, que fait-on pour parler ?","r":"on lève le doigt","f":["on crie","on monte sur la table"],"e":"Lever le doigt permet à chacun de parler à son tour.","a":"Pense à ce que fait ta classe.","v":"✋"},
+{"k":"vf","q":"On a le droit de taper un camarade.","r":false,"e":"Taper fait mal et c'est interdit. On parle ou on demande l'aide d'un adulte.","a":"Aimerais-tu qu'on te tape ?"},
+{"k":"paires","q":"Relie le visage à l'émotion.","r":[["😀","la joie"],["😢","la tristesse"],["😠","la colère"]],"e":"Le visage montre souvent ce que l'on ressent.","a":"Lequel pleure ?"},
+{"k":"txt","q":"Pour demander quelque chose : « s'il te... »","r":["plaît","plait","plaît.","te plaît","te plait"],"e":"« S'il te plaît » est la formule polie pour demander.","a":"C'est la fin de la formule de politesse."}
+],
+[
+{"k":"qcm","q":"Que dit-on avant d'aller se coucher ?","r":"bonne nuit","f":["bon appétit","bon voyage"],"e":"On souhaite une bonne nuit à ceux qu'on quitte pour dormir.","a":"Que dit ta famille quand on éteint la lumière ?","v":"🌙"},
+{"k":"vf","q":"Sourire à un camarade est un geste gentil.","r":true,"e":"Un sourire montre qu'on est content de voir l'autre.","a":"Que ressens-tu quand on te sourit ?","v":"🙂"},
+{"k":"txt","q":"Au début d'un repas, on se souhaite « bon... »","r":["appétit","appetit","bon appétit"],"e":"« Bon appétit » est une petite phrase agréable avant de manger.","a":"C'est lié à l'envie de manger.","v":"🍽️"},
+{"k":"qcm","q":"Un ami te prête son livre. Que dis-tu ?","r":"merci beaucoup","f":["donne-m'en d'autres","ce n'est pas trop tôt"],"e":"Remercier montre qu'on apprécie le geste.","a":"Cherche la phrase qui fait plaisir à l'autre.","v":"📕"},
+{"k":"vf","q":"Crier dans la bibliothèque aide les autres à lire.","r":false,"e":"Pour lire, on a besoin de calme : on chuchote ou on se tait.","a":"As-tu envie de lire dans le bruit ?"},
+{"k":"paires","q":"Relie la phrase au moment.","r":[["bon anniversaire","on a un an de plus"],["bonne nuit","on va dormir"],["à demain","on se quitte le soir"]],"e":"Chaque moment a sa petite formule.","a":"Imagine que tu entends chaque phrase."}
+],
+[
+{"k":"tri","q":"Poli ou pas poli ?","r":{"Poli":["dire bonjour","dire merci"],"Pas poli":["couper la parole","se moquer"]},"e":"La politesse, c'est faire attention aux autres.","a":"Qu'est-ce qui ferait plaisir aux autres ?"},
+{"k":"qcm","q":"Tu bouscules quelqu'un sans le faire exprès. Que dis-tu ?","r":"pardon","f":["tant pis pour toi","bien fait"],"e":"S'excuser montre qu'on ne voulait pas faire mal.","a":"Que dit-on pour s'excuser ?"},
+{"k":"vf","q":"Se moquer d'un camarade peut lui faire de la peine.","r":true,"e":"Les moqueries blessent, même si elles ne laissent pas de trace.","a":"Comment te sentirais-tu à sa place ?"},
+{"k":"qcm","q":"Ton ami est tombé. Que fais-tu ?","r":"je l'aide et préviens un adulte","f":["je ris de lui","je m'en vais sans rien dire"],"e":"Aider quelqu'un qui a mal est très important.","a":"Qui peut le soigner à l'école ?"},
+{"k":"ordre","q":"Comment prendre la parole en classe ?","r":["je lève le doigt","j'attends mon tour","je parle"],"e":"On lève le doigt, on attend d'être interrogé, puis on parle.","a":"On ne parle pas avant d'être interrogé."},
+{"k":"txt","q":"Quand on arrive le matin, on dit...","r":["bonjour"],"e":"Bonjour est le mot pour saluer pendant la journée.","a":"Le mot commence par « bon »."}
+],
+[
+{"k":"tri","q":"Gentil ou pas gentil ?","r":{"Gentil":["tenir la porte","prêter un crayon"],"Pas gentil":["tirer les cheveux","cacher un cartable"]},"e":"Aider fait plaisir ; tirer les cheveux ou cacher des affaires fait du mal.","a":"Aimerais-tu qu'on te le fasse ?"},
+{"k":"qcm","q":"Deux adultes parlent et tu veux leur dire quelque chose. Que fais-tu ?","r":"j'attends qu'ils finissent","f":["je crie plus fort","je tire sur leurs habits"],"e":"Attendre son tour évite de couper la parole. En cas d'urgence, on prévient tout de suite.","a":"Que fais-tu quand quelqu'un parle déjà ?"},
+{"k":"txt","q":"Avant d'entrer dans une pièce fermée, je...","r":["frappe","je frappe","toque","je toque"],"e":"Frapper prévient la personne et respecte son intimité.","a":"On utilise sa main contre la porte.","v":"🚪"},
+{"k":"vf","q":"Dire « s'il vous plaît » à la boulangère est poli.","r":true,"e":"On demande avec respect, même à une personne qu'on voit peu.","a":"Comment demandes-tu quelque chose poliment ?","v":"🥖"},
+{"k":"ordre","q":"Comment offrir ton aide à un camarade ?","r":["je vois qu'il a du mal","je lui propose mon aide","il accepte","on le fait ensemble"],"e":"On observe, on propose, et on aide si l'autre est d'accord.","a":"Peut-on aider avant d'avoir remarqué le problème ?"},
+{"k":"mot","q":"Touche les mots de politesse.","p":"Bonjour, je voudrais un verre, merci.","r":["Bonjour","merci"],"e":"« Bonjour » et « merci » montrent qu'on respecte la personne.","a":"Cherche les mots qui saluent ou remercient."}
+],
+[
+{"k":"qcm","q":"Pourquoi y a-t-il des règles à l'école ?","r":"pour vivre ensemble en sécurité","f":["pour embêter les enfants","pour que personne n'apprenne"],"e":"Les règles protègent chacun et permettent d'apprendre au calme.","a":"Que se passerait-il si tout le monde criait ?"},
+{"k":"tri","q":"Autorisé ou interdit à l'école ?","r":{"Autorisé":["jouer avec les autres","demander de l'aide"],"Interdit":["frapper","voler une gomme"]},"e":"Frapper et voler font du tort aux autres : c'est interdit.","a":"Est-ce que cela fait du mal à quelqu'un ?"},
+{"k":"vf","q":"On doit écouter celui qui parle.","r":true,"e":"Écouter est une marque de respect.","a":"Aimes-tu qu'on t'écoute ?"},
+{"k":"paires","q":"Relie la situation à l'émotion probable.","r":[["on me fait une fête","la joie"],["j'ai perdu mon doudou","la tristesse"],["un gros chien aboie","la peur"]],"e":"Ce que nous vivons fait naître des émotions.","a":"Imagine-toi dans chaque situation."},
+{"k":"qcm","q":"Tu es très en colère. Que peux-tu faire ?","r":"respirer et le dire avec des mots","f":["casser un objet","taper quelqu'un"],"e":"Respirer calme le corps, et parler permet d'être compris.","a":"Cherche ce qui ne fait de mal à personne."},
+{"k":"txt","q":"Quand on fait une bêtise, on demande...","r":["pardon","des excuses","excuse","excuses"],"e":"Demander pardon aide à réparer.","a":"On le dit quand on regrette ce qu'on a fait."}
+],
+[
+{"k":"qcm","q":"Dans les escaliers de l'école, comment descend-on ?","r":"en marchant calmement","f":["en sautant les marches","en poussant devant"],"e":"Marcher calmement évite les chutes, pour soi et pour les autres.","a":"Pense à la sécurité de tout le monde."},
+{"k":"tri","q":"Quelle émotion est agréable ou désagréable ?","r":{"Agréable":["la joie","la fierté"],"Désagréable":["la tristesse","la peur","la colère"]},"e":"Toutes les émotions sont normales, même celles qui sont désagréables.","a":"Dans lesquelles te sens-tu bien ?"},
+{"k":"vf","q":"La classe est plus calme si chacun attend son tour.","r":true,"e":"Quand on parle l'un après l'autre, on s'entend et on se comprend.","a":"Que se passe-t-il si tout le monde parle en même temps ?"},
+{"k":"txt","q":"Un enfant sourit, rit et saute de plaisir : il est...","r":["joyeux","content","heureux","joyeuse","contente","heureuse"],"e":"Le sourire et le rire montrent souvent la joie.","a":"C'est le contraire de triste."},
+{"k":"qcm","q":"La maîtresse range le matériel. Que peux-tu faire ?","r":"l'aider à ranger","f":["tout renverser","me cacher sous la table"],"e":"Aider à ranger, c'est prendre soin de la classe qu'on partage.","a":"À qui sert la classe ?"},
+{"k":"paires","q":"Relie la règle à son but.","r":[["marcher dans le couloir","ne pas se blesser"],["chuchoter en lecture","rester concentré"],["jeter à la poubelle","garder propre"]],"e":"Chaque règle a une raison qui aide tout le monde.","a":"Demande-toi à quoi sert chaque règle."}
+],
+[
+{"k":"qcm","q":"Un nouvel élève est seul dans la cour. Que fais-tu ?","r":"je lui propose de jouer","f":["je me moque de lui","je lui dis de partir"],"e":"Inviter quelqu'un l'aide à se sentir bien dans son nouveau lieu.","a":"Qu'aimerais-tu à sa place ?"},
+{"k":"vf","q":"On peut prendre les affaires des autres sans demander.","r":false,"e":"On demande toujours la permission avant d'emprunter.","a":"C'est à qui, ces affaires ?"},
+{"k":"ordre","q":"Que faire pour emprunter une gomme ?","r":["je demande","j'attends la réponse","je l'utilise","je la rends"],"e":"On demande, on attend l'accord, puis on rend l'objet.","a":"On ne prend pas avant la réponse."},
+{"k":"tri","q":"Ça aide ou ça blesse ?","r":{"Aide":["consoler","encourager","partager"],"Blesse":["insulter","exclure","bousculer"]},"e":"Nos gestes et nos mots peuvent faire du bien ou du mal.","a":"Qu'est-ce qui te rend heureux ?"},
+{"k":"qcm","q":"Que veut dire « respecter quelqu'un » ?","r":"le traiter avec attention","f":["faire semblant de ne pas le voir","se moquer de lui"],"e":"Respecter, c'est faire attention à la personne et à ce qui est à elle.","a":"Pense à la politesse."},
+{"k":"txt","q":"On jette les papiers dans la...","r":["poubelle","la poubelle","corbeille","une poubelle","la corbeille"],"e":"Jeter ses déchets garde les lieux propres pour tous.","a":"Il y en a une dans la classe."}
+],
+[
+{"k":"ordre","q":"Tu as cassé le jouet d'un ami. Que fais-tu ?","r":["je le lui dis","je demande pardon","je propose de réparer"],"e":"Dire la vérité, s'excuser puis réparer aide à rester amis.","a":"Peut-on s'excuser avant d'avoir avoué ?"},
+{"k":"qcm","q":"Une camarade parle avec un accent différent. Que fais-tu ?","r":"je l'écoute avec respect","f":["je l'imite pour rire","je refuse de jouer avec elle"],"e":"Chacun a sa façon de parler. On ne se moque pas.","a":"Comment aimerais-tu qu'on t'écoute ?"},
+{"k":"vf","q":"Avoir peur, c'est toujours une honte.","r":false,"e":"La peur est une émotion normale : elle peut nous prévenir d'un danger.","a":"Les adultes ont-ils parfois peur aussi ?"},
+{"k":"tri","q":"À moi ou à partager ?","r":{"Personnel":["ma brosse à dents","mon doudou"],"À tous en classe":["le tableau","les livres du coin"]},"e":"Certaines choses sont personnelles, d'autres servent à toute la classe.","a":"Qui utilise chaque objet ?"},
+{"k":"mot","q":"Touche le mot qui nomme une émotion.","p":"Paul sent la colère monter dans la cour.","r":["colère"],"e":"La colère est une émotion. On peut respirer et en parler.","a":"Cherche ce que Paul ressent."},
+{"k":"txt","q":"Je prête, puis c'est ton tour : on apprend à...","r":["partager","partage"],"e":"Partager permet à chacun de profiter.","a":"C'est ce qu'on fait avec un paquet de biscuits entre amis."}
+],
+[
+{"k":"qcm","q":"Deux enfants veulent le même ballon. Quelle est la bonne solution ?","r":"jouer chacun son tour","f":["se battre","crever le ballon"],"e":"Se mettre d'accord permet à chacun de jouer.","a":"Comment les deux peuvent-ils être contents ?","v":"⚽"},
+{"k":"vf","q":"Les filles et les garçons peuvent jouer aux mêmes jeux.","r":true,"e":"Les jeux et les activités sont pour tous les enfants.","a":"Un ballon sait-il qui le lance ?"},
+{"k":"vf","q":"Raconter à un adulte qu'un enfant est en danger, c'est rapporter méchamment.","r":false,"e":"Prévenir un adulte quand quelqu'un est en danger, c'est l'aider.","a":"Que vaut la sécurité d'un camarade ?"},
+{"k":"paires","q":"Relie la formule à la situation.","r":[["bonjour","j'arrive"],["au revoir","je pars"],["merci","on m'aide"],["pardon","j'ai bousculé"]],"e":"Chaque situation a sa formule de politesse.","a":"Commence par celle que tu dis en partant."},
+{"k":"qcm","q":"Ton camarade a un fauteuil roulant. Que fais-tu ?","r":"je joue avec lui en l'incluant","f":["je le laisse à l'écart","je pousse sans demander"],"e":"Chacun a sa place. Avant d'aider, on demande à la personne.","a":"Pense à le respecter et à l'inclure."},
+{"k":"txt","q":"Devant un danger, on tremble et le cœur bat fort. Cette émotion est la...","r":["peur","la peur"],"e":"La peur nous prévient d'un danger. On peut en parler à un adulte.","a":"Ce n'est ni la joie ni la colère."}
+],
+[
+{"k":"qcm","q":"Des enfants se moquent toujours du même élève. Que fais-tu ?","r":"je préviens un adulte","f":["je me moque avec eux","je fais comme si de rien"],"e":"Des moqueries répétées font beaucoup souffrir. Un adulte peut les arrêter.","a":"Qui peut faire cesser cela à l'école ?"},
+{"k":"vf","q":"On peut être fâché sans dire de méchancetés.","r":true,"e":"On peut dire « je suis fâché » et expliquer pourquoi, sans blesser.","a":"Existe-t-il des mots calmes pour dire sa colère ?"},
+{"k":"paires","q":"Relie le signe à l'émotion probable.","r":[["des larmes","la tristesse"],["des poings serrés","la colère"],["des yeux qui pétillent","la joie"],["les joues qui rougissent","la gêne"]],"e":"Le visage et le corps donnent des indices sur ce que l'on ressent.","a":"Mime chaque signe devant un miroir imaginaire."},
+{"k":"tri","q":"Cela calme ou cela aggrave une dispute ?","r":{"Calme":["écouter l'autre","parler doucement"],"Aggrave":["hurler","donner un coup","se moquer"]},"e":"Écouter et parler doucement aident à trouver un accord.","a":"Qu'est-ce qui donne envie de répondre méchamment ?"},
+{"k":"qcm","q":"Tu as perdu à un jeu. Quelle réaction est la bonne ?","r":"féliciter le gagnant","f":["renverser le jeu","accuser tout le monde"],"e":"On peut être déçu et rester fair-play : on rejouera une autre fois.","a":"Qu'aimerais-tu entendre si tu gagnais ?","v":"🎲"},
+{"k":"txt","q":"Quand on est à l'écart et sans ami, on se sent...","r":["seul","seule","triste"],"e":"Proposer de jouer peut aider un camarade qui se sent seul.","a":"C'est le mot pour dire qu'il n'y a personne avec soi."}
+],
+[
+{"k":"qcm","q":"On te demande de garder un secret qui te fait peur. Que fais-tu ?","r":"j'en parle à un adulte de confiance","f":["je le garde toujours","je le cache bien"],"e":"Un secret qui fait peur ou fait mal ne doit pas rester caché : un adulte peut t'aider.","a":"Qui peut te protéger ?"},
+{"k":"vf","q":"Tu as le droit de dire non si on veut toucher ton corps et que cela te gêne.","r":true,"e":"Ton corps est à toi. Dis non et parles-en à un adulte de confiance.","a":"À qui appartient ton corps ?"},
+{"k":"ordre","q":"Comment régler une dispute ?","r":["je me calme","on se parle","on trouve un accord","on rejoue ensemble"],"e":"On se calme, on parle chacun à son tour, on se met d'accord, puis on rejoue.","a":"On ne discute pas bien en colère."},
+{"k":"tri","q":"Règle de la classe ou de la cantine ?","r":{"En classe":["lever le doigt","ranger son cahier"],"À la cantine":["goûter un aliment","débarrasser son plateau"]},"e":"Chaque lieu a ses règles.","a":"Où utilise-t-on un plateau ?"},
+{"k":"qcm","q":"Tu n'es pas d'accord avec un ami. Que peux-tu faire ?","r":"lui expliquer calmement","f":["l'insulter","lui arracher ses affaires"],"e":"On a le droit de ne pas être d'accord, en restant respectueux.","a":"Comment se faire comprendre ?"},
+{"k":"txt","q":"Faire ensemble en s'aidant, c'est s'...","r":["entraider","entraide","s'entraider"],"e":"S'entraider, c'est s'aider les uns les autres.","a":"Le mot contient « aider »."}
+],
+[
+{"k":"qcm","q":"Une amie te confie qu'un grand la frappe. Que fais-tu ?","r":"j'en parle vite à un adulte","f":["je garde ça pour moi","je vais le frapper"],"e":"Seul un adulte peut la protéger. En parler, c'est l'aider.","a":"Qui a le pouvoir de la mettre à l'abri ?"},
+{"k":"vf","q":"Ton corps t'appartient, même face à un adulte.","r":true,"e":"Personne ne doit te toucher d'une façon qui te gêne : tu peux dire non et en parler.","a":"Qui décide quand il s'agit de ton corps ?"},
+{"k":"ordre","q":"Un jeu à plusieurs : dans quel ordre ?","r":["on choisit le jeu","on explique les règles","on joue","on range"],"e":"Se mettre d'accord sur les règles évite bien des disputes.","a":"Que faut-il savoir avant de commencer à jouer ?"},
+{"k":"tri","q":"Droit ou devoir à l'école ?","r":{"J'ai le droit":["d'être protégé","d'apprendre"],"J'ai le devoir":["de respecter les autres","de suivre les règles"]},"e":"Les droits protègent chacun ; les devoirs sont ce qu'on doit faire pour les autres.","a":"Qu'est-ce que je reçois et qu'est-ce que je fais ?"},
+{"k":"mot","q":"Touche les deux actions qui aident.","p":"Lina console Sami, Noé l'ignore et Zoé l'encourage.","r":["console","encourage"],"e":"Consoler et encourager font du bien.","a":"Cherche les verbes qui font du bien à quelqu'un."},
+{"k":"paires","q":"Relie la situation à la bonne phrase.","r":[["un jeu me déplaît","« Je préfère arrêter. »"],["on me bouscule","« Fais attention ! »"],["je ne comprends pas","« Peux-tu répéter ? »"],["on m'aide","« C'est gentil ! »"]],"e":"Dire les choses avec des mots clairs évite de se fâcher.","a":"Imagine que la situation t'arrive."}
+]
+]},
+{"id":"securite","titre":"Ma sécurité","icone":"🚦","lecon":[{"titre":"Dans la rue","texte":"On traverse sur le passage piéton, quand le bonhomme est vert. On regarde à gauche, à droite, puis encore à gauche.","exemple":"Bonhomme rouge : j'attends."},{"titre":"À la maison","texte":"Le feu, les produits ménagers et les prises électriques sont dangereux. On n'y touche pas.","exemple":"Je ne joue jamais avec des allumettes."},{"titre":"Les secours","texte":"Le 15 appelle le SAMU, le 17 la police, le 18 les pompiers. Le 112 marche dans toute l'Europe.","exemple":"En cas d'incendie, j'appelle le 18."}],"niveaux":[
+[
+{"k":"qcm","q":"Où doit-on traverser la rue ?","r":"sur le passage piéton","f":["entre deux voitures","dans un virage"],"e":"Le passage piéton est l'endroit prévu : les conducteurs y font attention.","a":"Ce sont des bandes blanches sur la route.","v":"🚸"},
+{"k":"vf","q":"Quand le bonhomme est rouge, je traverse.","r":false,"e":"Rouge veut dire : j'attends. On traverse quand le bonhomme est vert.","a":"Que veut dire la couleur rouge ?","v":"🚦"},
+{"k":"qcm","q":"Peut-on jouer avec des allumettes ?","r":"non, jamais","f":["oui, sur le lit","oui, sous la table"],"e":"Une allumette peut déclencher un incendie et brûler.","a":"Qu'est-ce qu'une allumette fabrique ?","v":"🔥"},
+{"k":"vf","q":"Les pompiers éteignent les incendies.","r":true,"e":"Les pompiers combattent le feu et portent secours.","a":"Pense au camion rouge.","v":"🚒"},
+{"k":"paires","q":"Relie le métier à son véhicule.","r":[["les pompiers","le camion rouge"],["le SAMU","l'ambulance"],["la police","la voiture de police"]],"e":"Chaque service de secours a son véhicule.","a":"Quel véhicule transporte les malades ?"},
+{"k":"txt","q":"Pour traverser, j'attends que le bonhomme soit...","r":["vert","verte"],"e":"Le bonhomme vert autorise les piétons à traverser.","a":"Rouge, on attend. Quelle est l'autre couleur ?"}
+],
+[
+{"k":"vf","q":"Je donne la main à un adulte près d'une route.","r":true,"e":"Tenir la main aide à rester en sécurité près des voitures.","a":"Que fait-on avec un adulte au bord d'une rue ?","v":"🤝"},
+{"k":"qcm","q":"Où est-il sûr de jouer au ballon ?","r":"dans un parc","f":["sur la route","sur un parking"],"e":"Au parc, il n'y a pas de voitures qui passent.","a":"Cherche l'endroit sans voitures.","v":"⚽"},
+{"k":"txt","q":"Le feu piéton montre un bonhomme de couleur... : je m'arrête.","r":["rouge"],"e":"Au bonhomme rouge, les voitures peuvent passer : on attend.","a":"C'est la couleur d'un stop."},
+{"k":"tri","q":"Jouet ou pas un jouet ?","r":{"Jouet":["une toupie","une poupée"],"Pas un jouet":["des ciseaux pointus","un briquet"]},"e":"Les ciseaux pointus peuvent couper et un briquet peut brûler.","a":"Lesquels peuvent blesser ?"},
+{"k":"qcm","q":"Qui vient en camion rouge quand il y a le feu ?","r":"les pompiers","f":["les facteurs","les jardiniers"],"e":"Les pompiers sont formés pour éteindre les incendies et secourir.","a":"Ils portent un grand casque.","v":"🚒"},
+{"k":"vf","q":"On peut goûter un produit trouvé sous l'évier.","r":false,"e":"Sous l'évier, il y a souvent des produits ménagers qui peuvent rendre très malade.","a":"À quoi servent les produits rangés là ?"}
+],
+[
+{"k":"qcm","q":"Quel numéro appelle les pompiers ?","r":"18","f":["10","12"],"e":"Le 18 est le numéro des pompiers. Le 112 fonctionne aussi.","a":"Il est juste après le 17.","v":"📞"},
+{"k":"vf","q":"Sur le trottoir, on marche loin du bord de la route.","r":true,"e":"S'éloigner du bord protège des voitures.","a":"Où sont les voitures ?"},
+{"k":"tri","q":"Sans danger ou dangereux ?","r":{"Sans danger":["un livre","une peluche"],"Dangereux":["un couteau pointu","l'eau de Javel"]},"e":"Le couteau coupe et l'eau de Javel est toxique : on n'y touche pas seul.","a":"Qu'est-ce qui peut blesser ?"},
+{"k":"qcm","q":"Que fais-tu si la casserole est sur le feu ?","r":"je ne la touche pas","f":["je tire sur le manche","je la prends à mains nues"],"e":"Elle est brûlante et peut se renverser sur toi.","a":"La casserole est-elle chaude ?"},
+{"k":"ordre","q":"Pour traverser, que fais-tu dans l'ordre ?","r":["je m'arrête","je regarde","je traverse en marchant"],"e":"On s'arrête au bord, on regarde bien, puis on traverse sans courir.","a":"Avant d'avancer, il faut regarder."},
+{"k":"txt","q":"En voiture, je dois toujours attacher ma...","r":["ceinture","ma ceinture","la ceinture","ceinture de sécurité"],"e":"La ceinture retient le corps en cas de freinage ou de choc.","a":"Elle passe sur l'épaule et le ventre."}
+],
+[
+{"k":"qcm","q":"Une voiture recule pour sortir d’un garage. Que fais-tu ?","r":"j’attends qu’elle soit partie","f":["je passe vite derrière","je tape sur le coffre"],"e":"Le conducteur voit mal derrière lui : on attend, loin de la voiture.","a":"Le conducteur peut-il bien te voir derrière lui ?","v":"🚗"},
+{"k":"vf","q":"Entre deux voitures garées, les conducteurs me voient bien.","r":false,"e":"Les voitures garées cachent un enfant : mieux vaut le passage piéton bien dégagé.","a":"Imagine que tu es petit derrière une grosse voiture."},
+{"k":"txt","q":"On traverse sur les bandes blanches du passage...","r":["piéton","piétons","pieton","pour piétons"],"e":"Le passage piéton est l'endroit prévu pour traverser.","a":"C'est le nom de celui qui va à pied."},
+{"k":"paires","q":"Relie le danger à la conséquence.","r":[["le four chaud","une brûlure"],["un couteau","une coupure"],["un sol mouillé","une chute"]],"e":"Connaître le risque aide à faire attention.","a":"Qu'est-ce qui pourrait arriver avec chaque chose ?"},
+{"k":"tri","q":"À la maison : je peux ou je ne touche pas ?","r":{"Je peux":["mon puzzle","mon oreiller"],"Je ne touche pas":["le fer à repasser","l'allume-gaz"]},"e":"Le fer chaud et l'allume-gaz peuvent brûler : ils sont réservés aux adultes.","a":"Qu'est-ce qui chauffe ou fait des flammes ?"},
+{"k":"qcm","q":"Un chien inconnu s'approche de toi. Que fais-tu ?","r":"je reste calme sans le toucher","f":["je lui tire la queue","je crie et je cours vite"],"e":"Un chien inconnu peut avoir peur : on reste calme et on appelle un adulte.","a":"Qu'est-ce qui risquerait d'exciter le chien ?","v":"🐕"}
+],
+[
+{"k":"qcm","q":"Quel numéro appelle la police ?","r":"17","f":["13","19"],"e":"Le 17 est le numéro de la police et de la gendarmerie.","a":"Il est juste avant celui des pompiers.","v":"👮"},
+{"k":"qcm","q":"Quel numéro appelle le SAMU pour un malade grave ?","r":"15","f":["11","50"],"e":"Le 15 est le numéro du SAMU, l'aide médicale d'urgence.","a":"Ce nombre vient avant 17 et 18."},
+{"k":"vf","q":"À vélo, un enfant de moins de 12 ans doit porter un casque.","r":true,"e":"C'est la loi : le casque protège la tête en cas de chute.","a":"Qu'est-ce qui protège la tête ?","v":"🚲"},
+{"k":"tri","q":"Bon réflexe ou mauvais réflexe ?","r":{"Bon":["attacher sa ceinture","mettre son casque"],"Mauvais":["courir sur la route","pousser au bord du quai"]},"e":"Les bons réflexes évitent les accidents.","a":"Qu'est-ce qui met en danger ?"},
+{"k":"paires","q":"Relie le numéro au service.","r":[["15","SAMU"],["17","police"],["18","pompiers"]],"e":"15 pour le SAMU, 17 pour la police, 18 pour les pompiers.","a":"Commence par le numéro que tu connais le mieux."},
+{"k":"txt","q":"Le numéro d'urgence valable dans toute l'Europe est le...","r":["112"],"e":"Le 112 est le numéro d'urgence européen.","a":"Il a trois chiffres : ce n'est ni le 15, ni le 17, ni le 18."}
+],
+[
+{"k":"qcm","q":"En voiture, où s'assoit un enfant de 7 ans ?","r":"à l'arrière","f":["sur les genoux d'un adulte","dans le coffre"],"e":"À cet âge, on s'installe à l'arrière, attaché sur un siège adapté.","a":"Pense à l'endroit le plus protégé avec une ceinture.","v":"🚗"},
+{"k":"vf","q":"Il ne faut pas se pencher à une fenêtre ouverte.","r":true,"e":"On peut basculer et tomber. On reste loin du rebord.","a":"Que risque-t-on si on penche trop son corps dehors ?","v":"🪟"},
+{"k":"mot","q":"Touche les deux objets dangereux à la maison.","p":"Une allumette, un coussin, une peluche et un rasoir.","r":["allumette","rasoir"],"e":"L'allumette peut brûler et le rasoir peut couper.","a":"Qu'est-ce qui brûle ou qui coupe ?"},
+{"k":"ordre","q":"Comment sortir d'une voiture garée ?","r":["la voiture s'arrête","je regarde dehors","j'ouvre côté trottoir","je descends"],"e":"On attend l'arrêt, on vérifie, puis on descend côté trottoir.","a":"Peut-on ouvrir quand la voiture roule encore ?"},
+{"k":"txt","q":"Tu vois des flammes. Quel numéro composer pour les pompiers ?","r":["18","le 18","112","le 112"],"e":"Le 18 est le numéro des pompiers. Le 112 marche aussi.","a":"Ce n'est ni celui de la police ni celui du SAMU."},
+{"k":"paires","q":"Relie le lieu à la règle de prudence.","r":[["la piscine","ne pas y aller seul"],["le quai","rester en arrière"],["la cuisine","feu réservé aux grands"]],"e":"Chaque lieu a ses dangers et ses bons réflexes.","a":"Imagine ce qui pourrait arriver dans chaque lieu."}
+],
+[
+{"k":"qcm","q":"Que fais-tu si tu trouves des médicaments ?","r":"je préviens un adulte","f":["je les goûte","je les donne à un ami"],"e":"Des médicaments pris sans avis peuvent rendre très malade.","a":"Ce ne sont pas des bonbons.","v":"💊"},
+{"k":"vf","q":"On peut appeler les secours pour faire une blague.","r":false,"e":"Une fausse alerte empêche d'aider quelqu'un qui en a vraiment besoin. C'est interdit.","a":"Et si quelqu'un avait besoin d'eux au même moment ?"},
+{"k":"ordre","q":"Au téléphone avec les secours, que fais-tu ?","r":["je compose le numéro","je dis où je suis et ce qui se passe","je réponds aux questions","je raccroche quand on me le dit"],"e":"Les secours doivent savoir où aller et ce qui se passe. On ne raccroche que quand ils le disent.","a":"On raccroche à la toute fin."},
+{"k":"qcm","q":"Un inconnu te propose de monter dans sa voiture. Que fais-tu ?","r":"je refuse et préviens un adulte","f":["je monte vite","je le suis à pied"],"e":"On ne suit jamais un inconnu et on va vers un adulte de confiance.","a":"Qui peut te protéger ?"},
+{"k":"tri","q":"Peut-on toucher ?","r":{"Oui":["mes jouets","mon cahier"],"Non":["une prise électrique","un briquet"]},"e":"La prise et le briquet peuvent brûler ou électrocuter.","a":"Qu'est-ce qui brûle ou donne du courant ?"},
+{"k":"txt","q":"Pour me protéger la tête à vélo, je mets un...","r":["casque","un casque","le casque","mon casque"],"e":"Le casque absorbe les chocs.","a":"On l'attache sous le menton."}
+],
+[
+{"k":"qcm","q":"De l'eau coule près d'un appareil branché. Que fais-tu ?","r":"je préviens un adulte","f":["j'essuie l'appareil","je débranche les mains mouillées"],"e":"L'eau et l'électricité ensemble sont très dangereuses : on ne touche à rien.","a":"Qui sait couper le courant sans danger ?","v":"🔌"},
+{"k":"vf","q":"On peut mettre un sac en plastique sur sa tête pour jouer.","r":false,"e":"Le sac peut empêcher de respirer : ce n'est jamais un jouet.","a":"Que faut-il à ton nez et à ta bouche ?"},
+{"k":"tri","q":"Quand le soleil tape fort : bien ou pas bien ?","r":{"Bien":["mettre une casquette","boire de l'eau","rester à l'ombre"],"Pas bien":["regarder le soleil","courir en plein soleil"]},"e":"On se protège la tête et la peau, et on boit souvent.","a":"Qu'est-ce qui protège et qu'est-ce qui fatigue ou abîme ?","v":"☀️"},
+{"k":"ordre","q":"Tu vois un début d'incendie à la maison.","r":["je préviens les adultes","je sors de la maison","on appelle le 18","on attend dehors"],"e":"On alerte, on sort, on appelle les pompiers et on ne retourne pas à l'intérieur.","a":"Faut-il se mettre à l'abri avant de téléphoner ?","v":"🔥"},
+{"k":"qcm","q":"Tu es perdu dans un magasin. Que fais-tu ?","r":"je vais voir un vendeur","f":["je sors sur le parking","je suis un inconnu"],"e":"Un employé peut faire une annonce pour retrouver tes parents. Reste dans le magasin.","a":"Qui travaille sur place et peut appeler tes parents ?"},
+{"k":"txt","q":"En bateau, pour ne pas couler, on met un gilet de...","r":["sauvetage","de sauvetage"],"e":"Le gilet de sauvetage aide à flotter si on tombe à l'eau.","a":"Ce mot vient du verbe « sauver »."}
+],
+[
+{"k":"qcm","q":"La maison est pleine de fumée. Comment avancer ?","r":"baissé, près du sol","f":["sur la pointe des pieds","en montant sur une chaise"],"e":"La fumée monte : l'air est plus respirable près du sol.","a":"La fumée va-t-elle vers le haut ou le bas ?"},
+{"k":"vf","q":"En cas d'incendie, on prend l'ascenseur.","r":false,"e":"L'ascenseur peut s'arrêter ou se remplir de fumée. On prend les escaliers.","a":"Que se passe-t-il si le courant est coupé ?"},
+{"k":"qcm","q":"Tu t'es brûlé la main. Que faire d'abord ?","r":"la passer sous l'eau tempérée","f":["mettre du beurre","souffler sur une flamme"],"e":"L'eau tempérée qui coule refroidit la brûlure. Puis on prévient un adulte.","a":"Il faut refroidir doucement."},
+{"k":"ordre","q":"L'alarme incendie sonne à l'école.","r":["je laisse mes affaires","je me range","je sors dans le calme","on fait l'appel"],"e":"On ne perd pas de temps avec ses affaires et l'appel vérifie que tout le monde est là.","a":"On compte les élèves une fois dehors."},
+{"k":"tri","q":"Quel numéro composer ?","r":{"17":["un cambriolage","un vol sous tes yeux"],"18":["un feu dans la cuisine","fumée chez le voisin"]},"e":"Le 18 pour le feu, le 17 pour les délits.","a":"Pompiers ou police ?"},
+{"k":"txt","q":"Si ça brûle, j'appelle les...","r":["pompiers","les pompiers"],"e":"Les pompiers sont appelés au 18 ou au 112.","a":"Ils ont une grande échelle."}
+],
+[
+{"k":"qcm","q":"Au téléphone avec les secours, que dois-tu dire ?","r":"l'adresse où je suis","f":["mon dessin animé préféré","la couleur de mon pull"],"e":"Les secours doivent savoir où venir.","a":"De quoi les secours ont-ils besoin pour te trouver ?","v":"📞"},
+{"k":"vf","q":"Le 119 est le numéro pour un enfant en danger ou maltraité.","r":true,"e":"Le 119 est gratuit. Un enfant à qui on fait du mal peut l'appeler pour être écouté et aidé.","a":"Il existe un numéro spécial pour protéger les enfants."},
+{"k":"paires","q":"Relie la situation au numéro.","r":[["un incendie","18"],["un voleur","17"],["un malaise grave","15"]],"e":"18 pompiers, 17 police, 15 SAMU. Le 112 marche aussi.","a":"Pense à qui doit venir dans chaque cas."},
+{"k":"tri","q":"Faut-il appeler les secours ?","r":{"Oui":["une maison en feu","une personne évanouie"],"Non":["un jouet cassé","un crayon perdu"]},"e":"On appelle les secours quand une personne est en danger ou gravement blessée.","a":"Dans quels cas quelqu'un est-il en danger ?"},
+{"k":"mot","q":"Touche le bon numéro européen d'urgence.","p":"On peut composer 100, 112, 121 ou 211.","r":["112"],"e":"Le 112 est le numéro d'urgence valable dans toute l'Europe.","a":"C'est celui qui marche dans tous les pays d'Europe."},
+{"k":"ordre","q":"Un ami saigne beaucoup au parc.","r":["je préviens un adulte","l'adulte appelle le 15","on suit les consignes","les secours arrivent"],"e":"Un enfant alerte d'abord un adulte, qui appelle le SAMU.","a":"Qui faut-il prévenir avant tout ?"}
+],
+[
+{"k":"vf","q":"Le 112 peut être appelé depuis un téléphone portable.","r":true,"e":"Le 112 fonctionne depuis les fixes et les portables, gratuitement.","a":"C'est un numéro fait pour toutes les urgences."},
+{"k":"qcm","q":"Un camarade tombe et ne répond plus. Que fais-tu en premier ?","r":"j'alerte vite un adulte ou le 15","f":["je lui donne à manger","je le secoue très fort"],"e":"Il faut vite de l'aide : un adulte, ou le 15 ou le 112.","a":"Qui sait soigner ?"},
+{"k":"qcm","q":"Le soir à pied, comment être bien vu ?","r":"porter un objet réfléchissant","f":["s'habiller tout en noir","marcher au milieu de la route"],"e":"Les bandes réfléchissantes renvoient la lumière des phares.","a":"Qu'est-ce qui brille sous les phares ?"},
+{"k":"tri","q":"Prudent ou imprudent ?","r":{"Prudent":["attendre le bus reculé","descendre côté trottoir"],"Imprudent":["traverser devant le bus","courir vers le bus"]},"e":"Le bus cache les autres voitures : on attend qu'il soit parti pour traverser.","a":"Peut-on voir la route derrière un bus ?"},
+{"k":"paires","q":"Relie le danger au bon geste.","r":[["prise électrique","ne rien y enfoncer"],["escalier","tenir la rampe"],["piscine","un adulte surveille"]],"e":"Chaque danger a son geste de prudence.","a":"Où peut-on se noyer ?"},
+{"k":"txt","q":"Numéro du SAMU :","r":["15"],"e":"Le 15 est le numéro du SAMU.","a":"Il est plus petit que 17 et 18."}
+],
+[
+{"k":"qcm","q":"Seul à la maison, on sonne à la porte. Que fais-tu ?","r":"je n'ouvre pas","f":["j'ouvre tout de suite","je dis que je suis seul"],"e":"On n'ouvre pas quand on est seul, et on appelle un adulte de confiance.","a":"Sais-tu qui est derrière la porte ?","v":"🔔"},
+{"k":"vf","q":"Sur Internet, je donne mon adresse à un inconnu.","r":false,"e":"On ne donne ni adresse ni nom complet en ligne. On en parle à un adulte.","a":"Sais-tu vraiment qui écrit derrière l'écran ?","v":"💻"},
+{"k":"txt","q":"Sur un écran, une image te fait peur. Tu en parles à un...","r":["adulte","un adulte","grand","un grand"],"e":"Un adulte peut te rassurer et fermer ce qui te fait peur. Tu n'as rien fait de mal.","a":"Qui peut t'aider et te rassurer ?","v":"💻"},
+{"k":"tri","q":"Secret à garder ou à dire à un adulte ?","r":{"On peut le garder":["une surprise de fête","un cadeau caché"],"Il faut le dire":["on me fait du mal","on me menace"]},"e":"Une surprise fait plaisir. Un secret qui fait peur ou mal doit être raconté.","a":"Comment te sens-tu avec chacun de ces secrets ?"},
+{"k":"qcm","q":"Un camarade avale un produit d'entretien. Que faire ?","r":"alerter un adulte ou le 15","f":["le faire vomir de force","attendre le lendemain"],"e":"Le SAMU ou un adulte dira quoi faire. On ne le fait pas vomir.","a":"Qui sait soigner en urgence ?"},
+{"k":"paires","q":"Relie la situation au bon réflexe.","r":[["odeur de gaz","sortir sans rien allumer"],["orage dehors","quitter la piscine"],["vélo le soir","allumer les lumières"],["fumée dans la pièce","se baisser et sortir"]],"e":"Ces réflexes permettent de se mettre à l'abri du danger.","a":"Imagine chaque situation et ce qui la rend dangereuse."}
+]
+]}
+]}

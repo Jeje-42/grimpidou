@@ -1,0 +1,198 @@
+{"classe":"ce2","matiere":"histoire","sections":[
+{"id":"frise","titre":"La frise du temps","icone":"⏳","lecon":[{"titre":"Les grandes périodes","texte":"L'histoire est découpée en grandes périodes. Elles se suivent sur la frise.","exemple":"Préhistoire, Antiquité, Moyen Âge, Temps modernes, époque contemporaine."},{"titre":"Les siècles","texte":"Un siècle dure 100 ans. On l'écrit souvent en chiffres romains.","exemple":"L'année 1515 est au XVIe siècle (16e)."}],"niveaux":[
+[
+{"k":"qcm","q":"Quelle est la plus ancienne de ces périodes ?","r":"la Préhistoire","f":["le Moyen Âge","l'Antiquité"],"e":"La Préhistoire est la première période : elle commence avec les premiers humains.","a":"C'est le temps d'avant l'écriture."},
+{"k":"vf","q":"Un siècle dure 100 ans.","r":true,"e":"Un siècle, c'est 100 années qui se suivent.","a":"Pense au mot « centenaire »."},
+{"k":"ordre","q":"Range ces périodes de la plus ancienne à la plus récente.","r":["Préhistoire","Antiquité","Moyen Âge"],"e":"La Préhistoire vient d'abord, puis l'Antiquité, puis le Moyen Âge.","a":"Les hommes des cavernes viennent en premier."},
+{"k":"paires","q":"Relie chaque image à sa période.","r":[["mammouth","Préhistoire"],["gladiateur romain","Antiquité"],["château fort","Moyen Âge"]],"e":"Les mammouths vivaient à la Préhistoire, les gladiateurs dans l'Antiquité, les châteaux forts au Moyen Âge.","a":"Commence par l'animal disparu."},
+{"k":"qcm","q":"À quoi sert une frise chronologique ?","r":"à placer les événements dans l'ordre","f":["à mesurer la température","à trouver son chemin"],"e":"La frise montre ce qui s'est passé avant et après, comme une ligne du temps.","a":"« Chronologique » parle du temps."},
+{"k":"txt","q":"Combien d'années dure un millénaire ?","r":["1000","mille","1 000","1000 ans","mille ans"],"e":"Un millénaire dure 1 000 ans, soit 10 siècles.","a":"Le mot ressemble à « mille »."}
+],
+[
+{"k":"qcm","q":"Dans quelle période des hommes peignaient-ils des animaux dans des grottes ?","r":"la Préhistoire","f":["l'époque contemporaine","les Temps modernes"],"v":"🦬","e":"Les peintures des grottes ont été faites très longtemps avant l'invention de l'écriture.","a":"C'est la période la plus ancienne."},
+{"k":"vf","q":"Sur une frise, on avance du passé vers le présent.","r":true,"v":"➡️","e":"La frise commence par les périodes anciennes et arrive à aujourd'hui.","a":"Dans quel sens lit-on une ligne du temps ?"},
+{"k":"tri","q":"Très ancien ou très récent ?","r":{"Très ancien":["hache en pierre","feu de camp des grottes"],"Très récent":["ordinateur","fusée"]},"e":"La hache de pierre remonte à la Préhistoire. L'ordinateur et la fusée sont récents.","a":"Lesquels ont besoin d'électricité ou de moteurs ?"},
+{"k":"txt","q":"Quelle période vient juste avant l'Antiquité ?","r":["Préhistoire","la Préhistoire","prehistoire"],"e":"L'ordre est : Préhistoire, puis Antiquité.","a":"Pense au temps des mammouths."},
+{"k":"paires","q":"Relie chaque mot à sa durée.","r":[["une décennie","10 ans"],["un siècle","100 ans"],["un millénaire","1 000 ans"]],"e":"Ces mots servent à mesurer de longues durées.","a":"Le millénaire fait penser au nombre mille."},
+{"k":"qcm","q":"À quelle période appartiennent les chevaliers et leurs tournois ?","r":"le Moyen Âge","f":["la Préhistoire","l'Antiquité"],"v":"🛡️","e":"Les tournois de chevaliers étaient des combats sportifs du Moyen Âge.","a":"C'est l'époque des châteaux forts."}
+],
+[
+{"k":"qcm","q":"Quelle invention marque le début de l'Histoire ?","r":"l'écriture","f":["le feu","l'électricité"],"v":"✍️","e":"La Préhistoire se termine avec l'invention de l'écriture. Le feu était connu bien avant.","a":"Elle permet de garder des traces écrites."},
+{"k":"vf","q":"Le Moyen Âge vient avant l'Antiquité.","r":false,"e":"L'ordre est : Préhistoire, Antiquité, puis Moyen Âge.","a":"Les Romains de l'Antiquité ont-ils connu les châteaux forts ?"},
+{"k":"ordre","q":"Remets les 5 grandes périodes dans l'ordre.","r":["Préhistoire","Antiquité","Moyen Âge","Temps modernes","Époque contemporaine"],"e":"Contemporaine veut dire « de notre temps » : elle est donc la dernière.","a":"La dernière est celle où nous vivons."},
+{"k":"qcm","q":"Dans quelle période vivons-nous ?","r":"l'époque contemporaine","f":["l'Antiquité","le Moyen Âge"],"e":"L'époque contemporaine commence en 1789 et continue aujourd'hui.","a":"« Contemporain » veut dire « de maintenant »."},
+{"k":"txt","q":"Comment s'appelle la période entre l'Antiquité et les Temps modernes ?","r":["Moyen Âge","le Moyen Âge","Moyen-Âge","moyen age"],"e":"Le Moyen Âge dure environ mille ans, entre l'Antiquité et les Temps modernes.","a":"C'est le temps des chevaliers."},
+{"k":"tri","q":"Préhistoire ou Moyen Âge ?","r":{"Préhistoire":["silex taillé","peintures de grotte"],"Moyen Âge":["cathédrale","chevalier en armure"]},"e":"Le silex et les grottes peintes sont préhistoriques. Cathédrales et chevaliers sont du Moyen Âge.","a":"Lesquels datent d'avant l'invention de l'écriture ?"}
+],
+[
+{"k":"qcm","q":"Quels monuments en pierre dressée les hommes de la Préhistoire ont-ils laissés ?","r":"les menhirs","f":["les cathédrales","les gratte-ciel"],"v":"🗿","e":"Les menhirs, comme ceux de Carnac, sont de grandes pierres plantées debout.","a":"On en voit de longs alignements à Carnac, en Bretagne."},
+{"k":"vf","q":"Le pont du Gard a été construit par les Romains pendant l'Antiquité.","r":true,"e":"C'est un aqueduc romain : il transportait de l'eau vers la ville de Nîmes.","a":"Qui bâtissait de grands aqueducs en Gaule ?"},
+{"k":"ordre","q":"Range ces habitations, de la plus ancienne à la plus récente.","r":["abri sous la roche","villa romaine","château fort","gratte-ciel"],"e":"Préhistoire, Antiquité, Moyen Âge puis époque contemporaine.","a":"Associe chaque habitation à une période."},
+{"k":"paires","q":"Relie chaque trace à sa période.","r":[["dolmen","Préhistoire"],["arènes de Nîmes","Antiquité"],["cathédrale gothique","Moyen Âge"],["cinéma","époque contemporaine"]],"e":"Chaque période a laissé des traces différentes.","a":"Le cinéma est la plus récente."},
+{"k":"txt","q":"Pendant quelle période les Romains ont-ils conquis la Gaule ?","r":["Antiquité","l'Antiquité","antiquite","pendant l'Antiquité"],"e":"César a conquis la Gaule au Ier siècle avant J.-C., pendant l'Antiquité.","a":"C'est le temps des légions."},
+{"k":"qcm","q":"Combien d'années dure un demi-siècle ?","r":"50 ans","f":["5 ans","500 ans"],"e":"Un siècle dure 100 ans, et la moitié de 100 est 50.","a":"Partage un siècle en deux parts égales."}
+],
+[
+{"k":"qcm","q":"Comment écrit-on 15 en chiffres romains ?","r":"XV","f":["VX","XL"],"e":"X vaut 10 et V vaut 5 : XV fait 15.","a":"X vaut 10, V vaut 5."},
+{"k":"paires","q":"Relie les chiffres romains aux nombres.","r":[["V","5"],["X","10"],["XX","20"],["XV","15"]],"e":"V vaut 5 et X vaut 10. On les additionne : XX = 20, XV = 15.","a":"Commence par les lettres seules."},
+{"k":"vf","q":"Le 21e siècle a commencé autour de l'an 2000.","r":true,"e":"Nous sommes au 21e siècle : les années 2001 à 2100.","a":"En quelle année es-tu né ?"},
+{"k":"txt","q":"Écris en chiffres ordinaires le numéro du siècle : XIX.","r":["19","19e","19ème"],"e":"X vaut 10 et IX vaut 9 (10 moins 1) : XIX vaut 19.","a":"IX, c'est 10 moins 1."},
+{"k":"ordre","q":"Range ces siècles du plus ancien au plus récent.","r":["Ve siècle","Xe siècle","XVe siècle","XXe siècle"],"e":"V = 5, X = 10, XV = 15, XX = 20 : plus le nombre est grand, plus le siècle est récent.","a":"Traduis chaque chiffre romain."},
+{"k":"qcm","q":"L'année 1515 est dans quel siècle ?","r":"le XVIe siècle","f":["le XVe siècle","le XIVe siècle"],"e":"De 1501 à 1600, c'est le 16e siècle. On ajoute 1 au nombre des centaines.","a":"Pour 1515, regarde « 15 » et ajoute 1."}
+],
+[
+{"k":"qcm","q":"Comment écrit-on 14 en chiffres romains ?","r":"XIV","f":["XVI","XI"],"e":"X vaut 10 et IV vaut 4 : XIV fait 14. XVI ferait 16.","a":"IV, c'est 5 moins 1."},
+{"k":"vf","q":"En chiffres romains, IV vaut 4.","r":true,"e":"Un I placé avant le V se retire : 5 - 1 = 4.","a":"Regarde si le I est avant ou après le V."},
+{"k":"txt","q":"Écris en chiffres ordinaires le nombre romain XII.","r":["12","douze"],"e":"X vaut 10 et II vaut 2 : XII fait 12.","a":"Additionne les lettres."},
+{"k":"paires","q":"Relie chaque nombre romain à sa valeur.","r":[["VI","6"],["IX","9"],["XI","11"],["XVI","16"]],"e":"Une lettre plus petite placée avant se retire ; placée après, elle s'ajoute.","a":"Compare IX et XI : le I est d'un côté ou de l'autre."},
+{"k":"ordre","q":"Range ces siècles du plus ancien au plus récent.","r":["IXe siècle","XIe siècle","XIVe siècle","XIXe siècle"],"e":"IX = 9, XI = 11, XIV = 14 et XIX = 19.","a":"Traduis chaque nombre avant de comparer."},
+{"k":"mot","q":"Touche les deux nombres écrits en chiffres romains.","p":"Au chapitre XII, on parle de 3 tours hautes de XX mètres.","r":["XII","XX"],"e":"XII vaut 12 et XX vaut 20 : ce sont des nombres écrits avec des lettres.","a":"Cherche les nombres formés de lettres."}
+],
+[
+{"k":"qcm","q":"L'année 1789 est dans quel siècle ?","r":"le XVIIIe siècle","f":["le XVIIe siècle","le XIXe siècle"],"e":"De 1701 à 1800, c'est le 18e siècle, noté XVIII.","a":"17 centaines : ajoute 1."},
+{"k":"vf","q":"« Avant Jésus-Christ » désigne des dates avant l'an 1.","r":true,"e":"Notre calendrier compte à partir de la naissance supposée de Jésus-Christ.","a":"Que veut dire « avant » ?"},
+{"k":"ordre","q":"Range ces événements du plus ancien au plus récent.","r":["bataille d'Alésia","sacre de Charlemagne","prise de la Bastille"],"e":"Alésia a lieu dans l'Antiquité, le sacre en l'an 800, la Bastille est prise en 1789.","a":"Gaulois, puis empereur du Moyen Âge, puis Révolution."},
+{"k":"paires","q":"Relie chaque date à son événement.","r":[["800","sacre de Charlemagne"],["1492","voyage de Colomb"],["1789","prise de la Bastille"]],"e":"Ces trois dates sont de grands repères de la frise.","a":"Commence par la Révolution française."},
+{"k":"txt","q":"En quelle année la Bastille a-t-elle été prise ?","r":["1789"],"e":"La Bastille est prise le 14 juillet 1789, au début de la Révolution.","a":"C'est à la fin du XVIIIe siècle."},
+{"k":"qcm","q":"Quel événement marque souvent la fin de l'Antiquité ?","r":"la chute de l'Empire romain d'Occident","f":["l'invention de l'écriture","la prise de la Bastille"],"e":"En 476, l'Empire romain d'Occident disparaît : le Moyen Âge commence.","a":"Pense aux Romains."}
+],
+[
+{"k":"qcm","q":"L'année 800 est dans quel siècle ?","r":"le VIIIe siècle","f":["le IXe siècle","le VIIe siècle"],"e":"De 701 à 800, c'est le 8e siècle : l'an 800 en est la dernière année.","a":"L'an 800 termine-t-il un siècle ou en commence-t-il un ?"},
+{"k":"vf","q":"L'année 2000 appartient au XXe siècle.","r":true,"e":"Le 20e siècle va de 1901 à 2000. Le 21e commence en 2001.","a":"Où commence le siècle suivant ?"},
+{"k":"txt","q":"L'année 1969 est dans le siècle numéro... (en chiffres)","r":["20","20e","XX","XXe","20ème"],"e":"De 1901 à 2000, c'est le 20e siècle.","a":"Regarde les centaines et ajoute 1."},
+{"k":"tri","q":"Range ces années selon leur siècle.","r":{"XVIe siècle":["1515","1534"],"XVIIIe siècle":["1783","1791"]},"e":"De 1501 à 1600 : XVIe. De 1701 à 1800 : XVIIIe.","a":"Ajoute 1 au nombre formé par les deux premiers chiffres."},
+{"k":"ordre","q":"Range ces inventions de la plus ancienne à la plus récente.","r":["imprimerie de Gutenberg","ballon des Montgolfier","cinéma des Lumière","homme sur la Lune"],"e":"Vers 1450, 1783, 1895 puis 1969.","a":"Pense à la façon de voyager et de voir des images."},
+{"k":"paires","q":"Relie chaque date à son événement.","r":[["1515","bataille de Marignan"],["1882","école obligatoire"],["1969","pas sur la Lune"]],"e":"Ces dates sont des repères de la frise.","a":"Repère d'abord l'événement qui se passe dans l'espace."}
+],
+[
+{"k":"qcm","q":"Quelle date marque la fin du Moyen Âge dans beaucoup de frises ?","r":"1492","f":["800","1914"],"e":"1492, année du voyage de Christophe Colomb, ouvre souvent les Temps modernes.","a":"C'est l'année d'un grand voyage en mer."},
+{"k":"vf","q":"Les Temps modernes se terminent avec la Révolution française.","r":true,"e":"En 1789, la Révolution ouvre l'époque contemporaine.","a":"Quelle période commence en 1789 ?"},
+{"k":"tri","q":"Range ces années selon leur siècle.","r":{"XVe siècle":["1429","1492"],"XIXe siècle":["1848","1885"]},"e":"Les années 1401 à 1500 sont au XVe siècle, les années 1801 à 1900 au XIXe.","a":"Ajoute 1 aux deux premiers chiffres."},
+{"k":"txt","q":"Quel siècle vient après le XIXe ? Écris son numéro en chiffres.","r":["20","20e","XX","XXe","20ème"],"e":"Après le 19e siècle vient le 20e, de 1901 à 2000.","a":"19 + 1."},
+{"k":"ordre","q":"Range du plus ancien au plus récent.","r":["peintures de Lascaux","pyramides d'Égypte","châteaux forts","tour Eiffel"],"e":"Préhistoire (Lascaux), Antiquité (pyramides), Moyen Âge (châteaux), puis la tour Eiffel en 1889.","a":"Associe chaque élément à une période."},
+{"k":"qcm","q":"Combien de siècles y a-t-il dans un millénaire ?","r":"10","f":["100","5"],"e":"10 siècles de 100 ans font 1 000 ans.","a":"Combien de fois 100 dans 1 000 ?"}
+],
+[
+{"k":"qcm","q":"Combien de siècles séparent l'an 800 de l'an 1800 ?","r":"10","f":["8","18"],"e":"1800 - 800 = 1 000 ans, soit 10 siècles.","a":"Fais la soustraction, puis pense en centaines."},
+{"k":"vf","q":"L'an 300 avant J.-C. est plus récent que l'an 500 avant J.-C.","r":true,"e":"Avant J.-C., le nombre diminue quand le temps avance : 300 vient après 500.","a":"C'est comme un compte à rebours."},
+{"k":"txt","q":"Combien d'années se sont écoulées entre 1789 et 1889 ?","r":["100","cent","100 ans","cent ans","un siècle"],"e":"1889 - 1789 = 100 : la tour Eiffel a été construite pour ce centenaire.","a":"Soustrais la petite année de la grande."},
+{"k":"ordre","q":"Range ces dates de la plus ancienne à la plus récente.","r":["100 av. J.-C.","10 av. J.-C.","10 après J.-C.","100 après J.-C."],"e":"Les années avant J.-C. viennent d'abord, à rebours, puis on compte à l'endroit.","a":"Repère d'abord les dates « avant »."},
+{"k":"tri","q":"Avant ou après l'an 1000 ?","r":{"Avant 1000":["Clovis","Charlemagne"],"Après 1000":["Jeanne d'Arc","François Ier"]},"e":"Clovis et Charlemagne vivent avant l'an 1000 ; Jeanne d'Arc et François Ier après.","a":"Charlemagne est couronné en 800."},
+{"k":"qcm","q":"Une personne née en 1950 avait quel âge en l'an 2000 ?","r":"50 ans","f":["40 ans","150 ans"],"e":"2000 - 1950 = 50.","a":"Fais la différence entre les deux années."}
+],
+[
+{"k":"qcm","q":"Quel événement est arrivé en premier ?","r":"la construction des pyramides","f":["le sacre de Charlemagne","le baptême de Clovis"],"e":"Les pyramides datent de l'Antiquité égyptienne, des milliers d'années avant Clovis.","a":"L'un vient d'Égypte."},
+{"k":"ordre","q":"Range ces personnages du plus ancien au plus récent.","r":["Vercingétorix","Clovis","Jeanne d'Arc","Louis XIV"],"e":"Vercingétorix (Antiquité), Clovis (vers l'an 500), Jeanne d'Arc (XVe), Louis XIV (XVIIe).","a":"Commence par le chef gaulois."},
+{"k":"txt","q":"L'an 1610 est dans le siècle numéro... (en chiffres)","r":["17","17e","XVII","XVIIe","17ème"],"e":"De 1601 à 1700, c'est le 17e siècle.","a":"Prends 16 et ajoute 1."},
+{"k":"vf","q":"L'année 50 avant J.-C. est plus ancienne que l'année 10 avant J.-C.","r":true,"e":"Avant J.-C., on compte à rebours : plus le nombre est grand, plus c'est ancien.","a":"Imagine un compte à rebours."},
+{"k":"tri","q":"Avant ou après la prise de la Bastille (1789) ?","r":{"Avant 1789":["Henri IV","les croisades"],"Après 1789":["Napoléon empereur","la tour Eiffel"]},"e":"Henri IV et les croisades sont plus anciens. Napoléon (1804) et la tour Eiffel (1889) viennent après.","a":"Qui vient après la Révolution ?"},
+{"k":"paires","q":"Relie chaque siècle à un repère.","r":[["Ier siècle av. J.-C.","bataille d'Alésia"],["XVe siècle","Jeanne d'Arc"],["XVIIe siècle","Louis XIV"],["XIXe siècle","Louis Pasteur"]],"e":"Ces repères aident à situer les siècles sur la frise.","a":"Pasteur est le plus récent."}
+],
+[
+{"k":"qcm","q":"L'an 1066 est dans quel siècle ?","r":"le XIe siècle","f":["le Xe siècle","le XIIe siècle"],"e":"De 1001 à 1100, c'est le 11e siècle, noté XI.","a":"Regarde les deux premiers chiffres, puis ajoute 1."},
+{"k":"vf","q":"La Préhistoire a duré bien plus longtemps que le Moyen Âge.","r":true,"e":"La Préhistoire couvre des centaines de milliers d'années, le Moyen Âge environ mille.","a":"Compare les premiers humains et l'an 500."},
+{"k":"ordre","q":"Range ces faits du plus ancien au plus récent.","r":["début de l'écriture","chute de Rome en 476","imprimerie vers 1450","euro dans les poches en 2002"],"e":"L'écriture est très ancienne, puis viennent 476, vers 1450 et 2002.","a":"Le fait sans date est le plus ancien de la liste."},
+{"k":"txt","q":"Environ combien de siècles dure le Moyen Âge, de 476 à 1492 ?","r":["10","dix","10 siècles","dix siècles"],"e":"1492 - 476 = 1016 ans, soit environ 10 siècles.","a":"Calcule la durée en années, puis en centaines."},
+{"k":"paires","q":"Relie chaque siècle à un grand fait.","r":[["XVe siècle","voyage de Colomb"],["XVIIIe siècle","Révolution française"],["XIXe siècle","tour Eiffel"],["XXe siècle","pas sur la Lune"]],"e":"Situer les siècles aide à comprendre les grands changements.","a":"Cherche les dates que tu connais."},
+{"k":"mot","q":"Touche les deux noms de périodes.","p":"Au musée, j'ai vu l'Antiquité puis la Préhistoire.","r":["Antiquité","Préhistoire"],"e":"L'Antiquité et la Préhistoire sont deux grandes périodes de la frise.","a":"Cherche les mots qui désignent un long temps passé."}
+]
+]},
+{"id":"personnages","titre":"Grands personnages","icone":"👑","lecon":[{"titre":"Gaulois et rois","texte":"Vercingétorix était un chef gaulois. Charlemagne fut roi des Francs puis empereur.","exemple":"Charlemagne est couronné empereur en l'an 800."},{"titre":"Des femmes et des hommes","texte":"Certaines personnes ont marqué l'histoire par leur courage ou leurs découvertes.","exemple":"Marie Curie a étudié la radioactivité."}],"niveaux":[
+[
+{"k":"qcm","q":"Vercingétorix était le chef de quel peuple ?","r":"les Gaulois","f":["les Romains","les Vikings"],"e":"Vercingétorix a réuni des Gaulois pour résister aux Romains de Jules César.","a":"Ce peuple vivait sur le territoire de la France actuelle."},
+{"k":"vf","q":"Louis XIV était surnommé le Roi-Soleil.","r":true,"v":"☀️","e":"Louis XIV avait choisi le Soleil comme symbole de sa puissance.","a":"Pense à son emblème brillant."},
+{"k":"paires","q":"Relie chaque personnage à ce qui le décrit.","r":[["Vercingétorix","chef gaulois"],["Louis XIV","roi à Versailles"],["Marie Curie","savante"]],"e":"Vercingétorix était gaulois, Louis XIV roi, Marie Curie une grande scientifique.","a":"Commence par celui qui portait une couronne."},
+{"k":"qcm","q":"Quel château Louis XIV a-t-il fait agrandir pour y vivre ?","r":"Versailles","f":["Chambord","Carcassonne"],"e":"Louis XIV a transformé Versailles en un immense palais où vivait sa cour.","a":"Ce château est près de Paris."},
+{"k":"vf","q":"Jeanne d'Arc était une jeune femme du Moyen Âge.","r":true,"e":"Jeanne d'Arc a vécu au XVe siècle, pendant la guerre de Cent Ans.","a":"Elle portait une armure comme les chevaliers."},
+{"k":"txt","q":"Quel chef gaulois a combattu Jules César à Alésia ?","r":["Vercingétorix","vercingetorix"],"e":"C'est Vercingétorix. Il a dû se rendre à César en 52 avant J.-C.","a":"Son nom commence par « Ver »."}
+],
+[
+{"k":"qcm","q":"Quelle savante a fait des recherches sur le radium à Paris ?","r":"Marie Curie","f":["Jeanne d'Arc","Cléopâtre"],"v":"⚗️","e":"Marie Curie a travaillé dans son laboratoire à Paris sur la radioactivité.","a":"C'est une scientifique, pas une reine."},
+{"k":"vf","q":"Charlemagne était un roi du Moyen Âge.","r":true,"e":"Charlemagne a régné vers l'an 800, au Moyen Âge.","a":"A-t-il vécu avant ou après les châteaux forts ?"},
+{"k":"tri","q":"Femme ou homme ?","r":{"Femme":["Jeanne d'Arc","Marie Curie"],"Homme":["Charlemagne","Louis XIV"]},"e":"Jeanne d'Arc et Marie Curie sont des femmes célèbres.","a":"Pense à la façon dont on parle d'eux."},
+{"k":"txt","q":"Qui a écrit la fable « Le Corbeau et le Renard » ?","r":["La Fontaine","de La Fontaine"],"v":"🧀","e":"Jean de La Fontaine a écrit de nombreuses fables, au temps de Louis XIV.","a":"Ses fables font souvent parler les animaux."},
+{"k":"paires","q":"Relie le personnage à un objet qui fait penser à lui.","r":[["Louis XIV","emblème du Soleil"],["Jeanne d'Arc","armure et étendard"],["Marie Curie","laboratoire"]],"e":"Ces symboles aident à se souvenir de chacun.","a":"Qui travaillait avec des éprouvettes ?"},
+{"k":"qcm","q":"Quelle jeune fille a aidé Charles VII à défendre son royaume ?","r":"Jeanne d'Arc","f":["Marie Curie","Aliénor d'Aquitaine"],"e":"Jeanne d'Arc a mené des soldats pour soutenir le roi.","a":"Elle venait du village de Domrémy."}
+],
+[
+{"k":"qcm","q":"Qui a vaincu Vercingétorix ?","r":"Jules César","f":["Charlemagne","Napoléon"],"e":"Jules César, général romain, a gagné à Alésia en 52 avant J.-C.","a":"C'était un général romain."},
+{"k":"vf","q":"Les Gaulois vivaient souvent dans des maisons en bois et au toit de chaume.","r":true,"e":"Leurs maisons étaient faites de bois et de terre, avec un toit de paille ou de roseaux.","a":"Pense aux matériaux qu'on trouve dans la nature."},
+{"k":"qcm","q":"Charlemagne fut roi des Francs puis...","r":"empereur","f":["pape","président"],"v":"👑","e":"En l'an 800, le pape le couronne empereur à Rome.","a":"C'est un titre plus grand que roi."},
+{"k":"tri","q":"Gaulois ou Romains ?","r":{"Gaulois":["Vercingétorix","druide"],"Romains":["Jules César","légionnaire"]},"e":"Le druide était un savant et prêtre gaulois. Le légionnaire était un soldat romain.","a":"Les légions appartenaient à César."},
+{"k":"txt","q":"Comment s'appelait le prêtre et savant des Gaulois ?","r":["druide","le druide","un druide"],"e":"Le druide connaissait les plantes, rendait la justice et dirigeait des cérémonies.","a":"On le voit cueillir du gui dans les récits."},
+{"k":"paires","q":"Relie le personnage à un lieu de son histoire.","r":[["Vercingétorix","Alésia"],["Jeanne d'Arc","Orléans"],["Louis XIV","Versailles"]],"e":"Alésia, Orléans et Versailles sont trois lieux célèbres de notre histoire.","a":"Jeanne a délivré une ville."}
+],
+[
+{"k":"qcm","q":"Quelle reine d'Égypte est très célèbre dans l'Antiquité ?","r":"Cléopâtre","f":["Marie Curie","Aliénor"],"v":"🏺","e":"Cléopâtre a régné sur l'Égypte, à l'époque de Jules César.","a":"Elle vivait au bord du Nil."},
+{"k":"vf","q":"Charlemagne était le fils de Pépin le Bref.","r":true,"e":"Pépin le Bref, roi des Francs, est le père de Charlemagne.","a":"Pense au roi des Francs qui régnait juste avant lui."},
+{"k":"paires","q":"Relie chaque personnage à son rôle.","r":[["Clovis","roi des Francs"],["César","général romain"],["Gutenberg","imprimeur"],["Molière","auteur de théâtre"]],"e":"Chacun a marqué son époque à sa manière.","a":"L'imprimeur a fabriqué des livres."},
+{"k":"tri","q":"Antiquité ou Moyen Âge ?","r":{"Antiquité":["Cléopâtre","Jules César"],"Moyen Âge":["Charlemagne","Saint Louis"]},"e":"Cléopâtre et César vivent dans l'Antiquité ; Charlemagne et le roi Saint Louis au Moyen Âge.","a":"Qui vivait au temps des cathédrales ?"},
+{"k":"txt","q":"Quel Allemand a mis au point l'imprimerie à caractères mobiles en Europe ?","r":["Gutenberg","Johannes Gutenberg","Johann Gutenberg"],"v":"📖","e":"Vers 1450, Gutenberg rend les livres beaucoup plus rapides à fabriquer.","a":"Il a imprimé une célèbre Bible."},
+{"k":"qcm","q":"Quel roi rendait la justice sous un chêne, selon le récit célèbre ?","r":"Saint Louis","f":["Louis XIV","Clovis"],"v":"🌳","e":"On raconte que Louis IX, appelé Saint Louis, écoutait les gens sous un chêne à Vincennes.","a":"Ce roi a vécu au XIIIe siècle, au temps des cathédrales."}
+],
+[
+{"k":"qcm","q":"Quelle ville Jeanne d'Arc a-t-elle aidé à délivrer en 1429 ?","r":"Orléans","f":["Marseille","Lille"],"e":"Les Anglais assiégeaient Orléans. Jeanne d'Arc a aidé à libérer la ville.","a":"Cette ville est au bord de la Loire."},
+{"k":"vf","q":"Charlemagne a encouragé la création d'écoles.","r":true,"e":"Il voulait des personnes instruites, surtout des moines et des clercs, pour l'aider à gouverner.","a":"Une chanson lui attribue l'invention de l'école."},
+{"k":"qcm","q":"Contre quelle maladie Louis Pasteur a-t-il trouvé un vaccin célèbre ?","r":"la rage","f":["la grippe","la varicelle"],"v":"🔬","e":"En 1885, Pasteur soigne le jeune Joseph Meister contre la rage.","a":"Elle se transmet par la morsure d'un animal."},
+{"k":"ordre","q":"Range la vie de Jeanne d'Arc.","r":["naissance à Domrémy","elle rencontre le roi","délivrance d'Orléans","sacre du roi à Reims"],"e":"Née à Domrémy, elle convainc Charles VII, libère Orléans puis assiste à son sacre à Reims.","a":"Elle doit d'abord convaincre le roi avant de combattre."},
+{"k":"txt","q":"Quel savant a donné son nom à la pasteurisation ?","r":["Pasteur","Louis Pasteur"],"e":"Louis Pasteur a montré que chauffer un liquide détruit beaucoup de microbes.","a":"Le nom est caché dans le mot."},
+{"k":"paires","q":"Relie le personnage à son action.","r":[["Pasteur","vaccin contre la rage"],["Braille","écriture en relief"],["Eiffel","tour en fer à Paris"]],"e":"Braille a inventé une écriture que les aveugles lisent avec les doigts.","a":"La tour porte le nom d'un des trois."}
+],
+[
+{"k":"qcm","q":"Quel roi a fait venir en France le peintre Léonard de Vinci ?","r":"François Ier","f":["Clovis","Louis XVI"],"e":"François Ier invite Léonard de Vinci, qui s'installe près d'Amboise.","a":"Ce roi a aussi fait construire Chambord."},
+{"k":"vf","q":"Guillaume le Conquérant a traversé la mer pour conquérir l'Angleterre.","r":true,"e":"En 1066, Guillaume, duc de Normandie, gagne et devient roi d'Angleterre.","a":"Son surnom dit ce qu'il a fait."},
+{"k":"paires","q":"Relie la personne à son œuvre.","r":[["La Fontaine","des fables"],["Molière","des pièces"],["Jules Verne","des romans d'aventure"],["Léonard","la Joconde"]],"e":"Des artistes et des écrivains ont aussi marqué l'histoire.","a":"Cherche d'abord le peintre."},
+{"k":"qcm","q":"Aliénor, duchesse d'Aquitaine, fut reine de France, puis reine de quel pays ?","r":"d'Angleterre","f":["d'Espagne","d'Italie"],"e":"Aliénor a épousé le roi de France, puis le futur roi d'Angleterre.","a":"Ce pays est de l'autre côté de la Manche."},
+{"k":"ordre","q":"Range ces personnages dans l'ordre du temps.","r":["Jules César","Clovis","Guillaume le Conquérant","François Ier"],"e":"Antiquité, vers 500, vers 1066, puis le XVIe siècle.","a":"Le Romain est le plus ancien."},
+{"k":"qcm","q":"Quelle grande broderie raconte la conquête de l'Angleterre par Guillaume ?","r":"la tapisserie de Bayeux","f":["la Joconde","la carte de Cassini"],"v":"🧵","e":"La tapisserie de Bayeux montre en images l'expédition de 1066.","a":"Elle porte le nom d'une ville de Normandie."}
+],
+[
+{"k":"qcm","q":"Qu'a découvert Marie Curie avec Pierre Curie ?","r":"le radium","f":["l'électricité","le vaccin contre la rage"],"e":"Marie et Pierre Curie ont découvert deux éléments : le polonium et le radium.","a":"Son nom évoque les rayonnements."},
+{"k":"vf","q":"Marie Curie a reçu deux prix Nobel.","r":true,"v":"🏅","e":"Elle a reçu le Nobel de physique en 1903 et celui de chimie en 1911.","a":"C'est une savante exceptionnelle."},
+{"k":"txt","q":"Dans quel pays Marie Curie est-elle née ?","r":["Pologne","en Pologne","la Pologne"],"e":"Marie Curie est née à Varsovie, en Pologne, puis elle est venue étudier à Paris.","a":"Elle a appelé un élément « polonium » en son honneur."},
+{"k":"qcm","q":"Qui organisait de grandes fêtes au château de Versailles ?","r":"Louis XIV","f":["Vercingétorix","Louis Pasteur"],"e":"Louis XIV organisait de grandes fêtes pour montrer sa puissance.","a":"C'était un roi."},
+{"k":"tri","q":"Rois ou savants ?","r":{"Rois":["Clovis","Louis XIV"],"Savants":["Louis Pasteur","Marie Curie"]},"e":"Clovis et Louis XIV ont régné. Pasteur et Marie Curie ont fait des découvertes.","a":"Qui portait une couronne ?"},
+{"k":"mot","q":"Touche le métier des deux personnages.","p":"Pasteur et Marie Curie étaient des savants.","r":["savants"],"e":"Un savant cherche à comprendre et fait des découvertes.","a":"Cherche le mot qui dit ce qu'ils faisaient."}
+],
+[
+{"k":"qcm","q":"Qui était roi de France quand la Révolution a commencé en 1789 ?","r":"Louis XVI","f":["Louis XIV","François Ier"],"e":"Louis XVI régnait quand la Bastille a été prise.","a":"C'est le roi qui régnait au moment de la prise de la Bastille."},
+{"k":"vf","q":"Napoléon a créé des lycées en France.","r":true,"e":"En 1802, Napoléon Bonaparte crée les premiers lycées.","a":"Il a voulu organiser la France, même les écoles."},
+{"k":"paires","q":"Relie l'aventurier ou l'inventeur à son exploit.","r":[["Jacques Cartier","explore le Canada"],["Montgolfier","le ballon à air chaud"],["Lumière","le cinéma"]],"e":"Des inventeurs et des explorateurs ont changé la vie des gens.","a":"Qui est parti sur l'océan ?"},
+{"k":"txt","q":"Quel roi a signé l'édit de Nantes en 1598 pour ramener la paix religieuse ?","r":["Henri IV","Henri 4","henry IV"],"e":"Henri IV met fin aux guerres de Religion avec l'édit de Nantes.","a":"C'est le roi de la « poule au pot »."},
+{"k":"tri","q":"Il a écrit ou il a gouverné ?","r":{"A écrit":["Victor Hugo","Jean de La Fontaine"],"A gouverné":["Napoléon","Henri IV"]},"e":"Hugo et La Fontaine sont des écrivains. Napoléon et Henri IV ont dirigé la France.","a":"Qui a porté une couronne ou un titre de chef ?"},
+{"k":"qcm","q":"Qui a fait voter les lois pour l'école gratuite et obligatoire ?","r":"Jules Ferry","f":["Jules Verne","Jules César"],"e":"Les lois de Jules Ferry, en 1881 et 1882, rendent l'école gratuite puis obligatoire.","a":"Trois Jules : lequel était un homme politique du XIXe ?"}
+],
+[
+{"k":"qcm","q":"Quel roi des Francs s'est fait baptiser vers l'an 500 ?","r":"Clovis","f":["Louis XIV","Henri IV"],"e":"Clovis, roi des Francs, s'est converti au christianisme et a été baptisé à Reims.","a":"C'est l'un des premiers rois des Francs."},
+{"k":"vf","q":"Louis XIV est devenu roi alors qu'il n'avait que 4 ans.","r":true,"e":"Né en 1638, il devient roi en 1643. Sa mère gouverne avec Mazarin en attendant.","a":"Peut-on être roi quand on est très jeune ?"},
+{"k":"qcm","q":"Comment les Gaulois transportaient-ils souvent le vin et la bière ?","r":"dans des tonneaux","f":["dans des bouteilles en plastique","dans des briques en carton"],"v":"🛢️","e":"Les Gaulois étaient habiles à fabriquer des tonneaux en bois.","a":"C'est un grand récipient en bois."},
+{"k":"paires","q":"Relie le personnage à sa période.","r":[["Vercingétorix","Antiquité"],["Charlemagne","Moyen Âge"],["Louis XIV","Temps modernes"],["Marie Curie","Époque contemporaine"]],"e":"Chaque personnage appartient à une grande période de la frise.","a":"La savante est la plus récente."},
+{"k":"txt","q":"Quel empereur a été couronné à Rome en l'an 800 ?","r":["Charlemagne"],"e":"Charlemagne est couronné empereur le jour de Noël de l'an 800.","a":"Son nom veut dire « Charles le Grand »."},
+{"k":"ordre","q":"Range ces personnages dans l'ordre du temps.","r":["Charlemagne","Jeanne d'Arc","Louis XIV","Louis Pasteur"],"e":"Charlemagne vers l'an 800, Jeanne d'Arc au XVe siècle, Louis XIV au XVIIe et Pasteur au XIXe.","a":"Commence par l'empereur."}
+],
+[
+{"k":"qcm","q":"Victor Schœlcher a fait abolir l'esclavage dans les colonies en 1848. En quel siècle ?","r":"au XIXe siècle","f":["au XVIIe siècle","au XXe siècle"],"e":"1848 est entre 1801 et 1900 : c'est le XIXe siècle.","a":"Regarde les deux premiers chiffres de l'année, puis ajoute 1."},
+{"k":"vf","q":"Les femmes françaises peuvent voter depuis 1944.","r":true,"e":"Le droit de vote leur est accordé en 1944 ; elles votent pour la première fois en 1945.","a":"Cela s'est passé au milieu du XXe siècle."},
+{"k":"qcm","q":"En 1791, Olympe de Gouges a écrit pour défendre les droits des femmes. À quelle époque ?","r":"pendant la Révolution","f":["au Moyen Âge","pendant l'Antiquité"],"e":"La Révolution commence en 1789 : Olympe de Gouges écrit deux ans plus tard.","a":"Quel grand événement a commencé en 1789 ?"},
+{"k":"paires","q":"Relie la personne à son voyage ou métier.","r":[["Neil Armstrong","marche sur la Lune"],["Claudie Haigneré","astronaute française"],["Christophe Colomb","traverse l'Atlantique"]],"e":"L'exploration a continué des océans jusqu'à l'espace.","a":"Qui a voyagé en bateau ?"},
+{"k":"ordre","q":"Range ces personnes dans l'ordre du temps.","r":["Molière","Olympe de Gouges","Victor Hugo","Marie Curie"],"e":"XVIIe siècle, Révolution, XIXe siècle, puis tournant du XXe siècle.","a":"Molière vivait au temps de Louis XIV, Olympe de Gouges pendant la Révolution."},
+{"k":"tri","q":"Avant ou après la Révolution de 1789 ?","r":{"Avant":["La Fontaine","Gutenberg"],"Après":["Jules Ferry","Claudie Haigneré"]},"e":"La Fontaine et Gutenberg vivent avant 1789, Ferry et Haigneré bien après.","a":"Qui est parti dans l'espace ?"}
+],
+[
+{"k":"qcm","q":"Qui a été couronné à Reims grâce à l'aide de Jeanne d'Arc ?","r":"Charles VII","f":["Louis XIV","Charlemagne"],"e":"En 1429, Charles VII est sacré roi à Reims.","a":"Ce roi porte le numéro 7."},
+{"k":"vf","q":"Charlemagne a vécu après Louis XIV.","r":false,"e":"Charlemagne a vécu vers l'an 800, Louis XIV au XVIIe siècle : bien après.","a":"Compare l'an 800 et le XVIIe siècle."},
+{"k":"txt","q":"Quelle écriture en relief permet aux aveugles de lire avec les doigts ?","r":["braille","le braille"],"e":"Le braille, inventé par Louis Braille au XIXe siècle, est toujours utilisé.","a":"Elle porte le nom de son inventeur."},
+{"k":"tri","q":"Qui a vécu avant ou après 1500 ?","r":{"Avant 1500":["Clovis","Jeanne d'Arc"],"Après 1500":["Louis XIV","Marie Curie"]},"e":"Clovis (vers 500) et Jeanne d'Arc (XVe) sont avant 1500. Les deux autres sont bien après.","a":"Jeanne d'Arc est au XVe siècle."},
+{"k":"qcm","q":"Comment appelait-on les envoyés de Charlemagne dans les provinces ?","r":"les missi dominici","f":["les druides","les mousquetaires"],"e":"Les « missi dominici » (envoyés du maître) vérifiaient que ses ordres étaient suivis.","a":"C'est une expression en latin."},
+{"k":"paires","q":"Relie la découverte ou l'œuvre à son auteur.","r":[["radium","Marie Curie"],["pasteurisation","Louis Pasteur"],["Les Misérables","Victor Hugo"]],"e":"Victor Hugo est un grand écrivain du XIXe siècle.","a":"L'un des trois est un écrivain."}
+],
+[
+{"k":"qcm","q":"Rouget de Lisle a composé en 1792 un chant devenu l'hymne de la France. Lequel ?","r":"La Marseillaise","f":["Au clair de la lune","Frère Jacques"],"v":"🎵","e":"Rouget de Lisle écrit ce chant à Strasbourg ; il deviendra l'hymne national.","a":"C'est le chant que l'on entend avant les matchs de l'équipe de France."},
+{"k":"vf","q":"Le médecin Alexander Fleming a découvert la pénicilline.","r":true,"e":"En 1928, Fleming découvre qu'une moisissure empêche des microbes de pousser.","a":"Il observait des boîtes de microbes dans son laboratoire."},
+{"k":"txt","q":"Quel astronaute français est parti vers la station spatiale en 2016, puis en 2021 ?","r":["Thomas Pesquet","Pesquet"],"v":"🚀","e":"Thomas Pesquet a vécu deux longs séjours à bord de la station spatiale.","a":"On a souvent vu ses photos de la Terre."},
+{"k":"paires","q":"Relie le personnage à son siècle.","r":[["Saint Louis","XIIIe siècle"],["François Ier","XVIe siècle"],["Molière","XVIIe siècle"],["Victor Hugo","XIXe siècle"]],"e":"Chacun se place à un moment différent de la frise.","a":"Le roi qui rendait la justice est le plus ancien."},
+{"k":"ordre","q":"Range ces voyages et aventures du plus ancien au plus récent.","r":["César en Gaule","Guillaume en Angleterre","Colomb en Amérique","Armstrong sur la Lune"],"e":"Ier siècle av. J.-C., 1066, 1492 puis 1969.","a":"Le dernier s'est fait en fusée."},
+{"k":"tri","q":"Sciences ou lettres ?","r":{"Sciences":["Fleming","Pasteur"],"Écriture":["Molière","Victor Hugo"]},"e":"Fleming et Pasteur étudiaient les microbes. Molière et Victor Hugo étaient des écrivains.","a":"Qui travaillait dans un laboratoire ?"}
+]
+]}
+]}
