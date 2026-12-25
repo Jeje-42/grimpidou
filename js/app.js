@@ -117,7 +117,7 @@ ECR.exo=()=>{if(!S){pile.pop();return ECR.camp()}const x=S.file[S.i],p=moi(),lg=
  <div class="zone" id="z"></div><p class="indice" id="ind" hidden></p></main>
  <footer class="pied"><button class="second" id="aide">💡 Un indice</button><button class="gros" id="val" hidden disabled>Valider</button></footer>`;
  const z=$('#z'),val=$('#val'),audio=x.k==='dictee'?x.d:x.en;
- $('#x').onclick=quitter;$('#son').onclick=()=>dire(x.q+(x.t?'. '+x.t:''));
+ $('#x').onclick=quitter;$('#son').onclick=()=>dire(x.q+(x.t&&x.ref?.c!=='cp'?'. '+x.t:''))/* au CP, l'enfant lit le texte lui-même */;
  if($('#ec')){$('#ec').onclick=()=>dire(audio,LD);$('#ecl').onclick=()=>dire(audio,LD,true);setTimeout(()=>dire(audio,LD),350)}else if(p.voix)setTimeout(()=>dire(x.q),300);
  const indice=(auto)=>{const i=$('#ind');i.hidden=false;i.innerHTML=`<b>${auto?'Pas encore. Un indice pour t’aider :':'Indice :'}</b> ${esc(x.a)}`;i.classList.remove('secoue');void i.offsetWidth;if(auto)i.classList.add('secoue');$('#aide').hidden=true};
  $('#aide').onclick=()=>{son('clic');indice(false)};
